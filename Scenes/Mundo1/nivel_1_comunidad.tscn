@@ -1,0 +1,1121 @@
+[gd_scene format=3 uid="uid://mt0rgu7d5cso"]
+
+[ext_resource type="PackedScene" uid="uid://dydsvaor3cm7s" path="res://Assets/Mundo 1/Pisos modulares/Stone Path.fbx" id="2_2iwhu"]
+[ext_resource type="PackedScene" uid="uid://51ovd1vjap00" path="res://Assets/Mundo 1/Pisos modulares/Terreno.fbx" id="2_ay7ru"]
+[ext_resource type="PackedScene" uid="uid://cfjm67vv4qu8t" path="res://Assets/Mundo 1/Vegetacion/Arbol.fbx" id="2_cs0fb"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/ecodato.tscn" id="6_rt614"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/moneda_nitrogeno.tscn" id="7_ghj03"]
+[ext_resource type="PackedScene" uid="uid://cj31fuay2wq3s" path="res://Assets/Mundo 1/Edificios/Universidad.fbx" id="7_ipf0x"]
+[ext_resource type="PackedScene" uid="uid://owhv7tmcd18g" path="res://Scenes/Objetos/foco_acceso_bloqueado.tscn" id="8_ay7ru"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/mugrin.tscn" id="9_he6wt"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/capsula_reparacion.tscn" id="10_as8q6"]
+[ext_resource type="PackedScene" uid="uid://odbu365goyd8" path="res://Assets/Mundo 1/Funcionales/Estacion de Reciclaje.fbx" id="12_cvxve"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/baliza.tscn" id="12_mfbsq"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/dispensador.tscn" id="13_cvxve"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/foco_contaminacion.tscn" id="14_ipf0x"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/foco_pequeno.tscn" id="15_gw8sg"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/salida_nivel.tscn" id="16_50x2q"]
+[ext_resource type="PackedScene" uid="uid://dakrwm3ab2tlf" path="res://Assets/Mundo 1/Decoracion/Poste de Luz.fbx" id="17_gw8sg"]
+[ext_resource type="PackedScene" uid="uid://c58kk7pe7ty28" path="res://Scenes/Interfaz/hud_nivel.tscn" id="17_yjgxf"]
+[ext_resource type="AudioStream" uid="uid://brx0eo4bo2m8p" path="res://Audio/musica_menu.wav" id="18_657pi"]
+[ext_resource type="PackedScene" uid="uid://bsa746om1u27o" path="res://Assets/Mundo 1/Decoracion/Valla de Metal.fbx" id="20_he6wt"]
+[ext_resource type="PackedScene" uid="uid://bf8e4601t8dhr" path="res://Assets/Mundo 1/Pisos modulares/Zona Verde.fbx" id="21_ipf0x"]
+[ext_resource type="PackedScene" uid="uid://ihe54aavo5qp" path="res://Assets/Mundo 1/Edificios/Edificio Comercial.fbx" id="22_gw8sg"]
+[ext_resource type="PackedScene" uid="uid://b40fpjpw6kwjo" path="res://Assets/Mundo 1/Edificios/Edificio.fbx" id="23_50x2q"]
+[ext_resource type="Texture2D" uid="uid://bc3mr5vkfqad7" path="res://Assets/Mundo 1/SkyBox.png" id="24_yjgxf"]
+[ext_resource type="Script" uid="uid://chocko8gtroel" path="res://Scripts/Nivel/estacion_reciclaje.gd" id="estacion_logica"]
+[ext_resource type="Script" uid="uid://be6hw0p3owle5" path="res://Scripts/Sistemas/visual_ajustable.gd" id="fit_visual"]
+[ext_resource type="PackedScene" uid="uid://1f8ghsjim2js" path="res://Assets/Guardian/Guardian with Idle.fbx" id="guardian_visual"]
+[ext_resource type="Script" uid="uid://ruvsg47g8y2o" path="res://Scripts/nivel_1_comunidad.gd" id="logic"]
+[ext_resource type="Script" uid="uid://cs5m53w7kspcn" path="res://Scripts/guardian_guia_nivel1.gd" id="move"]
+
+[sub_resource type="BoxShape3D" id="shape_1"]
+size = Vector3(72, 0.9, 65.84515)
+
+[sub_resource type="StandardMaterial3D" id="m_carretera"]
+albedo_color = Color(0.28235, 0.33333, 0.35294, 1)
+metallic = 0.03
+
+[sub_resource type="BoxMesh" id="box_2"]
+size = Vector3(7.5, 0.1, 59.251404)
+
+[sub_resource type="StandardMaterial3D" id="m_pavimento"]
+albedo_color = Color(0.84706, 0.83529, 0.77255, 1)
+metallic = 0.03
+
+[sub_resource type="BoxMesh" id="box_5"]
+size = Vector3(7.5, 0.1, 9.368286)
+
+[sub_resource type="BoxMesh" id="box_6"]
+size = Vector3(49, 0.1, 6)
+
+[sub_resource type="BoxMesh" id="box_8"]
+size = Vector3(2, 0.1, 57.18457)
+
+[sub_resource type="StandardMaterial3D" id="m_calle_linea"]
+albedo_color = Color(0.96471, 0.91765, 0.73725, 1)
+metallic = 0.03
+
+[sub_resource type="BoxMesh" id="box_12"]
+size = Vector3(0.17, 0.012, 3)
+
+[sub_resource type="BoxShape3D" id="shape_9"]
+size = Vector3(72, 4, 1)
+
+[sub_resource type="BoxShape3D" id="shape_10"]
+size = Vector3(1, 4, 72)
+
+[sub_resource type="CapsuleShape3D" id="capsule_col"]
+radius = 0.43
+height = 1.7072265
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_02w3n"]
+panorama = ExtResource("24_yjgxf")
+energy_multiplier = 2.0
+
+[sub_resource type="Sky" id="Sky_1o2o0"]
+sky_material = SubResource("PanoramaSkyMaterial_02w3n")
+
+[sub_resource type="Environment" id="Environment_lcdqc"]
+background_mode = 2
+background_energy_multiplier = 0.67
+sky = SubResource("Sky_1o2o0")
+
+[node name="Nivel1_PrimerProblemaComunidad" type="Node3D" unique_id=1079264817]
+script = ExtResource("logic")
+
+[node name="Sol" type="DirectionalLight3D" parent="." unique_id=169519684]
+transform = Transform3D(0.91553736, -0.12037787, 0.38379753, -0.22885612, 0.628777, 0.74314487, -0.33078125, -0.7682113, 0.54811966, 0, 0, 0)
+light_energy = 0.3
+light_indirect_energy = 0.5
+light_volumetric_fog_energy = 1.475
+shadow_enabled = true
+shadow_bias = 0.0
+shadow_normal_bias = 0.0
+shadow_reverse_cull_face = true
+shadow_opacity = 0.79
+shadow_blur = 2.188
+
+[node name="01_TerrenoYCalles" type="Node3D" parent="." unique_id=718039355]
+editor_description = "Terreno, vias y plaza. Sustituye estos bloques por tus aceras y calles modeladas."
+
+[node name="SueloConColision" type="StaticBody3D" parent="01_TerrenoYCalles" unique_id=1957899751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.45, 0)
+
+[node name="Terreno" parent="01_TerrenoYCalles/SueloConColision" unique_id=1966306395 instance=ExtResource("2_ay7ru")]
+transform = Transform3D(38.253, 0, 0, 0, 9.698, 0, 0, 0, 32.665, 6.4138265, -0.7405661, 6.1606216)
+
+[node name="Colision" type="CollisionShape3D" parent="01_TerrenoYCalles/SueloConColision" unique_id=2145066984]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3.077423)
+shape = SubResource("shape_1")
+
+[node name="Centro1" parent="01_TerrenoYCalles" unique_id=629757533 instance=ExtResource("2_2iwhu")]
+transform = Transform3D(5, 0, 0, 0, 1, 0, 0, 0, 5, -1.6490574, 0.13775724, 6.9534273)
+
+[node name="Centro2" parent="01_TerrenoYCalles" unique_id=185187892 instance=ExtResource("2_2iwhu")]
+transform = Transform3D(5, 0, 0, 0, 1, 0, 0, 0, 5, 8.355553, 0.12064642, 6.9534273)
+
+[node name="Centro3" parent="01_TerrenoYCalles" unique_id=2108864076 instance=ExtResource("2_2iwhu")]
+transform = Transform3D(5, 0, 0, 0, 1, 0, 0, 0, 5, -1.6490574, 0.12064642, 16.93809)
+
+[node name="Centro4" parent="01_TerrenoYCalles" unique_id=101101723 instance=ExtResource("2_2iwhu")]
+transform = Transform3D(5, 0, 0, 0, 1, 0, 0, 0, 5, 8.355553, 0.22904009, 16.93809)
+
+[node name="CalleOeste" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=285980434]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31, 0.03, -2.144104)
+material_override = SubResource("m_carretera")
+mesh = SubResource("box_2")
+
+[node name="CalleEste" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=271066440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31, 0.03, -2.2736406)
+material_override = SubResource("m_carretera")
+mesh = SubResource("box_2")
+
+[node name="CaminoCentral" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=628979723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.055, 22.92241)
+material_override = SubResource("m_pavimento")
+mesh = SubResource("box_5")
+
+[node name="CaminoTransversal" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=1131640952]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.019685324, -6)
+material_override = SubResource("m_pavimento")
+mesh = SubResource("box_6")
+
+[node name="AcerasEste" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=1619722317]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.5, 0.06, -3.0922852)
+material_override = SubResource("m_pavimento")
+mesh = SubResource("box_8")
+
+[node name="AcerasOeste" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=157401589]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.5, 0.06, -2.5366821)
+material_override = SubResource("m_pavimento")
+mesh = SubResource("box_8")
+
+[node name="Raya_CalleOeste_01" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=73755578]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31, 0.1, -21)
+material_override = SubResource("m_calle_linea")
+mesh = SubResource("box_12")
+
+[node name="Raya_CalleOeste_02" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=593945249]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31, 0.1, -14)
+material_override = SubResource("m_calle_linea")
+mesh = SubResource("box_12")
+
+[node name="Raya_CalleOeste_03" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=677067699]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31, 0.1, -7)
+material_override = SubResource("m_calle_linea")
+mesh = SubResource("box_12")
+
+[node name="Raya_CalleOeste_04" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=144696965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31, 0.1, 0)
+material_override = SubResource("m_calle_linea")
+mesh = SubResource("box_12")
+
+[node name="Raya_CalleOeste_05" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=695783890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31, 0.1, 7)
+material_override = SubResource("m_calle_linea")
+mesh = SubResource("box_12")
+
+[node name="Raya_CalleOeste_06" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=349023985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31, 0.1, 14)
+material_override = SubResource("m_calle_linea")
+mesh = SubResource("box_12")
+
+[node name="Raya_CalleOeste_07" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=1033092039]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31, 0.1, 21)
+material_override = SubResource("m_calle_linea")
+mesh = SubResource("box_12")
+
+[node name="Raya_CalleEste_01" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=550594801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31, 0.1, -21)
+material_override = SubResource("m_calle_linea")
+mesh = SubResource("box_12")
+
+[node name="Raya_CalleEste_02" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=1977800012]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31, 0.1, -14)
+material_override = SubResource("m_calle_linea")
+mesh = SubResource("box_12")
+
+[node name="Raya_CalleEste_03" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=1115485085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31, 0.1, -7)
+material_override = SubResource("m_calle_linea")
+mesh = SubResource("box_12")
+
+[node name="Raya_CalleEste_04" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=1412004071]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31, 0.1, 0)
+material_override = SubResource("m_calle_linea")
+mesh = SubResource("box_12")
+
+[node name="Raya_CalleEste_05" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=387418862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31, 0.1, 7)
+material_override = SubResource("m_calle_linea")
+mesh = SubResource("box_12")
+
+[node name="Raya_CalleEste_06" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=1175318965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31, 0.1, 14)
+material_override = SubResource("m_calle_linea")
+mesh = SubResource("box_12")
+
+[node name="Raya_CalleEste_07" type="MeshInstance3D" parent="01_TerrenoYCalles" unique_id=53223620]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31, 0.1, 21)
+material_override = SubResource("m_calle_linea")
+mesh = SubResource("box_12")
+
+[node name="Zona Verde" parent="01_TerrenoYCalles" unique_id=7275654 instance=ExtResource("21_ipf0x")]
+transform = Transform3D(5, 0, 0, 0, 2, 0, 0, 0, 5, 18.468805, 0.25317308, 10.901613)
+
+[node name="Zona Verde2" parent="01_TerrenoYCalles" unique_id=2038441824 instance=ExtResource("21_ipf0x")]
+transform = Transform3D(4.91, 0, 0, 0, 2.571, 0, 0, 0, 7.075, -19.225513, 0.05116722, -16.982922)
+
+[node name="03_ParqueYVegetacion" type="Node3D" parent="." unique_id=1413870003]
+editor_description = "Arboles y jardineras low-poly; deja los grupos y sustituye las mallas de forma individual."
+
+[node name="Arbol1" parent="03_ParqueYVegetacion" unique_id=364676450 instance=ExtResource("2_cs0fb")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 18.72361, 0.38686603, 21.314714)
+
+[node name="Arbol2" parent="03_ParqueYVegetacion" unique_id=894170058 instance=ExtResource("2_cs0fb")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 16.713917, 0.38686603, 8.111695)
+
+[node name="Arbol3" parent="03_ParqueYVegetacion" unique_id=1490139159 instance=ExtResource("2_cs0fb")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, -0.78175974, 0.38686603, 21.314714)
+
+[node name="Arbol4" parent="03_ParqueYVegetacion" unique_id=424682644 instance=ExtResource("2_cs0fb")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -10.311447, 0.24813217, 21.314714)
+
+[node name="Arbol5" parent="03_ParqueYVegetacion" unique_id=1193001302 instance=ExtResource("2_cs0fb")]
+transform = Transform3D(2.763556, 0, -1.167372, 0, 3, 0, 1.167372, 0, 2.763556, -15.202082, 0.25175804, -12.492188)
+
+[node name="Arbol6" parent="03_ParqueYVegetacion" unique_id=1829966773 instance=ExtResource("2_cs0fb")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 16.687933, 0.38686603, -10.89582)
+
+[node name="Arbol7" parent="03_ParqueYVegetacion" unique_id=520605913 instance=ExtResource("2_cs0fb")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 14.146351, 0.26141113, -22.524048)
+
+[node name="Arbol8" parent="03_ParqueYVegetacion" unique_id=956981462 instance=ExtResource("2_cs0fb")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -18.993984, 0.38686603, 14.779732)
+
+[node name="Arbol9" parent="03_ParqueYVegetacion" unique_id=2046276666 instance=ExtResource("2_cs0fb")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 7.9120283, 0.29395026, 1.3491325)
+
+[node name="Arbol10" parent="03_ParqueYVegetacion" unique_id=997802115 instance=ExtResource("2_cs0fb")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 17.841064, 0.34551978, 14.145109)
+
+[node name="Arbol11" parent="03_ParqueYVegetacion" unique_id=564533735 instance=ExtResource("2_cs0fb")]
+transform = Transform3D(1.6295233, 0, -2.5188596, 0, 3, 0, 2.5188596, 0, 1.6295233, -16.155895, 0.34551978, -3.1858926)
+
+[node name="Arbol12" parent="03_ParqueYVegetacion" unique_id=885313911 instance=ExtResource("2_cs0fb")]
+transform = Transform3D(1.8423707, 0, 0.7782479, 0, 2, 0, -0.7782479, 0, 1.8423707, -17.00423, 0.34551978, 9.960013)
+
+[node name="Arbol13" parent="03_ParqueYVegetacion" unique_id=150342697 instance=ExtResource("2_cs0fb")]
+transform = Transform3D(3.6847415, 0, 1.5564959, 0, 4, 0, -1.5564959, 0, 3.6847415, -28.57523, 0.2541306, -23.93761)
+
+[node name="Arbol14" parent="03_ParqueYVegetacion" unique_id=930358108 instance=ExtResource("2_cs0fb")]
+transform = Transform3D(3.6847415, 0, 1.5564959, 0, 4, 0, -1.5564959, 0, 3.6847415, 8.690304, 0.2541306, -13.783358)
+
+[node name="Arbol15" parent="03_ParqueYVegetacion" unique_id=1568435316 instance=ExtResource("2_cs0fb")]
+transform = Transform3D(4.605927, 0, 1.9456198, 0, 5, 0, -1.9456198, 0, 4.605927, -43.587036, 0.2541306, 30.69794)
+
+[node name="Arbol16" parent="03_ParqueYVegetacion" unique_id=1108984554 instance=ExtResource("2_cs0fb")]
+transform = Transform3D(4.605927, 0, 1.9456198, 0, 5, 0, -1.9456198, 0, 4.605927, 27.32581, 0.2541306, 31.658855)
+
+[node name="Arbol18" parent="03_ParqueYVegetacion" unique_id=785715974 instance=ExtResource("2_cs0fb")]
+transform = Transform3D(4.605927, 0, 1.9456198, 0, 5, 0, -1.9456198, 0, 4.605927, 27.32581, 0.2541306, -29.22136)
+
+[node name="Arbol17" parent="03_ParqueYVegetacion" unique_id=672075067 instance=ExtResource("2_cs0fb")]
+transform = Transform3D(4.605927, 0, 1.9456198, 0, 5, 0, -1.9456198, 0, 4.605927, -42.235935, 0.2541306, -29.22136)
+
+[node name="04_MobiliarioUrbano" type="Node3D" parent="." unique_id=1529124542]
+editor_description = "Vallas y mobiliario importados; los límites jugables conservan sus colisiones originales."
+
+[node name="Valla_norte_0" type="Node3D" parent="04_MobiliarioUrbano" unique_id=2131224756]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.592903, 0.75, -33)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Valla_norte_0" unique_id=27863976]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.1608644, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Valla_norte_0/VisualAsset" unique_id=2040286712]
+transform = Transform3D(2.9337447, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.065755814, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Valla_norte_0/VisualAsset/Ajuste" unique_id=1000403667 instance=ExtResource("20_he6wt")]
+
+[node name="Valla_norte_1" type="Node3D" parent="04_MobiliarioUrbano" unique_id=65778380]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.427673, 0.75, -33)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Valla_norte_1" unique_id=2028304759]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.1608644, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Valla_norte_1/VisualAsset" unique_id=1135156168]
+transform = Transform3D(2.9337447, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.065755814, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Valla_norte_1/VisualAsset/Ajuste" unique_id=165811154 instance=ExtResource("20_he6wt")]
+
+[node name="Valla_norte_2" type="Node3D" parent="04_MobiliarioUrbano" unique_id=651028278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0.75, -33)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Valla_norte_2" unique_id=1150774326]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.1608644, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Valla_norte_2/VisualAsset" unique_id=1422896314]
+transform = Transform3D(2.9337447, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.065755814, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Valla_norte_2/VisualAsset/Ajuste" unique_id=265681776 instance=ExtResource("20_he6wt")]
+
+[node name="Valla_norte_3" type="Node3D" parent="04_MobiliarioUrbano" unique_id=2069336046]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0.75, -33)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Valla_norte_3" unique_id=1357812476]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.1608644, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Valla_norte_3/VisualAsset" unique_id=1207850804]
+transform = Transform3D(2.9337447, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.065755814, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Valla_norte_3/VisualAsset/Ajuste" unique_id=235447731 instance=ExtResource("20_he6wt")]
+
+[node name="Valla_norte_5" type="Node3D" parent="04_MobiliarioUrbano" unique_id=1891665226]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0.75, -33)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Valla_norte_5" unique_id=1928098667]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.1608644, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Valla_norte_5/VisualAsset" unique_id=1220040208]
+transform = Transform3D(2.9337447, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.065755814, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Valla_norte_5/VisualAsset/Ajuste" unique_id=1211403436 instance=ExtResource("20_he6wt")]
+
+[node name="Valla_norte_6" type="Node3D" parent="04_MobiliarioUrbano" unique_id=1615987597]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.567652, 0.75, -33)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Valla_norte_6" unique_id=171565453]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.1608644, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Valla_norte_6/VisualAsset" unique_id=896378450]
+transform = Transform3D(2.9337447, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.065755814, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Valla_norte_6/VisualAsset/Ajuste" unique_id=1306391510 instance=ExtResource("20_he6wt")]
+
+[node name="Valla_norte_7" type="Node3D" parent="04_MobiliarioUrbano" unique_id=1829399715]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.951723, 0.75, -33)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Valla_norte_7" unique_id=1492663876]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.1608644, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Valla_norte_7/VisualAsset" unique_id=1254413062]
+transform = Transform3D(2.9337447, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.065755814, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Valla_norte_7/VisualAsset/Ajuste" unique_id=523796446 instance=ExtResource("20_he6wt")]
+
+[node name="Valla_norte_8" type="Node3D" parent="04_MobiliarioUrbano" unique_id=2100312427]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.906761, 0.75, -33)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Valla_norte_8" unique_id=1691227312]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.1608644, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Valla_norte_8/VisualAsset" unique_id=185307784]
+transform = Transform3D(2.9337447, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.065755814, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Valla_norte_8/VisualAsset/Ajuste" unique_id=1152975019 instance=ExtResource("20_he6wt")]
+
+[node name="Valla_sur_0" type="Node3D" parent="04_MobiliarioUrbano" unique_id=994612557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28, 0.75, 28.898994)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Valla_sur_0" unique_id=386696727]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.1608644, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Valla_sur_0/VisualAsset" unique_id=20956212]
+transform = Transform3D(2.9337447, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.065755814, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Valla_sur_0/VisualAsset/Ajuste" unique_id=188538166 instance=ExtResource("20_he6wt")]
+
+[node name="Valla_sur_1" type="Node3D" parent="04_MobiliarioUrbano" unique_id=322902448]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21, 0.75, 28.898994)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Valla_sur_1" unique_id=1433330308]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.1608644, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Valla_sur_1/VisualAsset" unique_id=760926542]
+transform = Transform3D(2.9337447, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.065755814, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Valla_sur_1/VisualAsset/Ajuste" unique_id=1408531293 instance=ExtResource("20_he6wt")]
+
+[node name="Valla_sur_2" type="Node3D" parent="04_MobiliarioUrbano" unique_id=194906628]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0.75, 28.898994)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Valla_sur_2" unique_id=1802804876]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.1608644, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Valla_sur_2/VisualAsset" unique_id=545012096]
+transform = Transform3D(2.9337447, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.065755814, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Valla_sur_2/VisualAsset/Ajuste" unique_id=1756120352 instance=ExtResource("20_he6wt")]
+
+[node name="Valla_sur_3" type="Node3D" parent="04_MobiliarioUrbano" unique_id=1515777937]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0.75, 28.898994)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Valla_sur_3" unique_id=416450812]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.1608644, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Valla_sur_3/VisualAsset" unique_id=1301305118]
+transform = Transform3D(2.9337447, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.065755814, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Valla_sur_3/VisualAsset/Ajuste" unique_id=1180105672 instance=ExtResource("20_he6wt")]
+
+[node name="Valla_sur_4" type="Node3D" parent="04_MobiliarioUrbano" unique_id=277292949]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 28.898994)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Valla_sur_4" unique_id=868266437]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.1608644, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Valla_sur_4/VisualAsset" unique_id=878190786]
+transform = Transform3D(2.9337447, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.065755814, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Valla_sur_4/VisualAsset/Ajuste" unique_id=1664059317 instance=ExtResource("20_he6wt")]
+
+[node name="Valla_sur_5" type="Node3D" parent="04_MobiliarioUrbano" unique_id=1890984290]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0.75, 28.898994)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Valla_sur_5" unique_id=1111630786]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.1608644, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Valla_sur_5/VisualAsset" unique_id=918779207]
+transform = Transform3D(2.9337447, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.065755814, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Valla_sur_5/VisualAsset/Ajuste" unique_id=475494190 instance=ExtResource("20_he6wt")]
+
+[node name="Valla_sur_6" type="Node3D" parent="04_MobiliarioUrbano" unique_id=852222589]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0.75, 28.898994)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Valla_sur_6" unique_id=1210100402]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.1608644, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Valla_sur_6/VisualAsset" unique_id=1281896240]
+transform = Transform3D(2.9337447, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.065755814, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Valla_sur_6/VisualAsset/Ajuste" unique_id=1632364877 instance=ExtResource("20_he6wt")]
+
+[node name="Valla_sur_7" type="Node3D" parent="04_MobiliarioUrbano" unique_id=1611817007]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 0.75, 28.898994)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Valla_sur_7" unique_id=1071860069]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.1608644, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Valla_sur_7/VisualAsset" unique_id=983776026]
+transform = Transform3D(2.9337447, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.065755814, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Valla_sur_7/VisualAsset/Ajuste" unique_id=1146317335 instance=ExtResource("20_he6wt")]
+
+[node name="Valla_sur_8" type="Node3D" parent="04_MobiliarioUrbano" unique_id=233964272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0.75, 28.898994)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Valla_sur_8" unique_id=1058068651]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.1608644, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Valla_sur_8/VisualAsset" unique_id=1342111780]
+transform = Transform3D(2.9337447, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.065755814, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Valla_sur_8/VisualAsset/Ajuste" unique_id=551052698 instance=ExtResource("20_he6wt")]
+
+[node name="Verja_oeste_0" type="Node3D" parent="04_MobiliarioUrbano" unique_id=682982019]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.5, 0.75, -28)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Verja_oeste_0" unique_id=1952041743]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.0985413, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Verja_oeste_0/VisualAsset" unique_id=767980020]
+transform = Transform3D(2.904067, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.06509063, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Verja_oeste_0/VisualAsset/Ajuste" unique_id=1980402213 instance=ExtResource("20_he6wt")]
+
+[node name="Verja_oeste_1" type="Node3D" parent="04_MobiliarioUrbano" unique_id=1966295716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.5, 0.75, -21)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Verja_oeste_1" unique_id=213688486]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.0985413, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Verja_oeste_1/VisualAsset" unique_id=257246181]
+transform = Transform3D(2.904067, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.06509063, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Verja_oeste_1/VisualAsset/Ajuste" unique_id=1614098611 instance=ExtResource("20_he6wt")]
+
+[node name="Verja_oeste_2" type="Node3D" parent="04_MobiliarioUrbano" unique_id=1994880616]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.5, 0.75, -14)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Verja_oeste_2" unique_id=1524206956]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.0985413, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Verja_oeste_2/VisualAsset" unique_id=422205244]
+transform = Transform3D(2.904067, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.06509063, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Verja_oeste_2/VisualAsset/Ajuste" unique_id=2099209049 instance=ExtResource("20_he6wt")]
+
+[node name="Verja_oeste_3" type="Node3D" parent="04_MobiliarioUrbano" unique_id=733089699]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.5, 0.75, -7)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Verja_oeste_3" unique_id=865117899]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.0985413, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Verja_oeste_3/VisualAsset" unique_id=1849001606]
+transform = Transform3D(2.904067, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.06509063, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Verja_oeste_3/VisualAsset/Ajuste" unique_id=1546766588 instance=ExtResource("20_he6wt")]
+
+[node name="Verja_oeste_4" type="Node3D" parent="04_MobiliarioUrbano" unique_id=202392181]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.5, 0.75, 0)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Verja_oeste_4" unique_id=334389095]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.0985413, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Verja_oeste_4/VisualAsset" unique_id=40531956]
+transform = Transform3D(2.904067, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.06509063, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Verja_oeste_4/VisualAsset/Ajuste" unique_id=1709172213 instance=ExtResource("20_he6wt")]
+
+[node name="Verja_oeste_5" type="Node3D" parent="04_MobiliarioUrbano" unique_id=2114456748]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.5, 0.75, 7)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Verja_oeste_5" unique_id=1896542180]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.0985413, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Verja_oeste_5/VisualAsset" unique_id=1117492387]
+transform = Transform3D(2.904067, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.06509063, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Verja_oeste_5/VisualAsset/Ajuste" unique_id=646495604 instance=ExtResource("20_he6wt")]
+
+[node name="Verja_oeste_6" type="Node3D" parent="04_MobiliarioUrbano" unique_id=240916111]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.5, 0.75, 14.860357)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Verja_oeste_6" unique_id=478050367]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.0985413, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Verja_oeste_6/VisualAsset" unique_id=615549361]
+transform = Transform3D(2.904067, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.06509063, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Verja_oeste_6/VisualAsset/Ajuste" unique_id=1125285756 instance=ExtResource("20_he6wt")]
+
+[node name="Verja_oeste_7" type="Node3D" parent="04_MobiliarioUrbano" unique_id=757700171]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.5, 0.75, 22.716183)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Verja_oeste_7" unique_id=1321903397]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.0985413, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Verja_oeste_7/VisualAsset" unique_id=1167220753]
+transform = Transform3D(2.904067, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.06509063, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Verja_oeste_7/VisualAsset/Ajuste" unique_id=1962417155 instance=ExtResource("20_he6wt")]
+
+[node name="Verja_este_0" type="Node3D" parent="04_MobiliarioUrbano" unique_id=2068285206]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.811844, 0.75, -28)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Verja_este_0" unique_id=1640675712]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.0985413, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Verja_este_0/VisualAsset" unique_id=1333786067]
+transform = Transform3D(2.904067, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.06509063, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Verja_este_0/VisualAsset/Ajuste" unique_id=31405638 instance=ExtResource("20_he6wt")]
+
+[node name="Verja_este_1" type="Node3D" parent="04_MobiliarioUrbano" unique_id=1998341244]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.811844, 0.75, -21)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Verja_este_1" unique_id=704664190]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.0985413, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Verja_este_1/VisualAsset" unique_id=1279038902]
+transform = Transform3D(2.904067, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.06509063, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Verja_este_1/VisualAsset/Ajuste" unique_id=209553344 instance=ExtResource("20_he6wt")]
+
+[node name="Verja_este_2" type="Node3D" parent="04_MobiliarioUrbano" unique_id=1402752317]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.811844, 0.75, -14)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Verja_este_2" unique_id=68967731]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.0985413, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Verja_este_2/VisualAsset" unique_id=1400692866]
+transform = Transform3D(2.904067, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.06509063, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Verja_este_2/VisualAsset/Ajuste" unique_id=1525557094 instance=ExtResource("20_he6wt")]
+
+[node name="Verja_este_3" type="Node3D" parent="04_MobiliarioUrbano" unique_id=1845163674]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.811844, 0.75, -7)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Verja_este_3" unique_id=1639479811]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.0985413, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Verja_este_3/VisualAsset" unique_id=1129731561]
+transform = Transform3D(2.904067, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.06509063, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Verja_este_3/VisualAsset/Ajuste" unique_id=751408890 instance=ExtResource("20_he6wt")]
+
+[node name="Verja_este_4" type="Node3D" parent="04_MobiliarioUrbano" unique_id=343323822]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.811844, 0.75, 0)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Verja_este_4" unique_id=1491103688]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.0985413, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Verja_este_4/VisualAsset" unique_id=1555754099]
+transform = Transform3D(2.904067, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.06509063, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Verja_este_4/VisualAsset/Ajuste" unique_id=1569939872 instance=ExtResource("20_he6wt")]
+
+[node name="Verja_este_5" type="Node3D" parent="04_MobiliarioUrbano" unique_id=100717014]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.811844, 0.75, 7)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Verja_este_5" unique_id=1073536160]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.0985413, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Verja_este_5/VisualAsset" unique_id=1192860818]
+transform = Transform3D(2.904067, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.06509063, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Verja_este_5/VisualAsset/Ajuste" unique_id=1683446447 instance=ExtResource("20_he6wt")]
+
+[node name="Verja_este_6" type="Node3D" parent="04_MobiliarioUrbano" unique_id=81593460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.811844, 0.75, 14)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Verja_este_6" unique_id=495981922]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.0985413, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Verja_este_6/VisualAsset" unique_id=494143556]
+transform = Transform3D(2.904067, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.06509063, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Verja_este_6/VisualAsset/Ajuste" unique_id=125241798 instance=ExtResource("20_he6wt")]
+
+[node name="Verja_este_7" type="Node3D" parent="04_MobiliarioUrbano" unique_id=1886753578]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.811844, 0.75, 21)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Verja_este_7" unique_id=301864619]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.0985413, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Verja_este_7/VisualAsset" unique_id=678004269]
+transform = Transform3D(2.904067, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.06509063, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Verja_este_7/VisualAsset/Ajuste" unique_id=1335651430 instance=ExtResource("20_he6wt")]
+
+[node name="Verja_este_8" type="Node3D" parent="04_MobiliarioUrbano" unique_id=142921987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.811844, 0.75, 24.352097)
+
+[node name="VisualAsset" type="Node3D" parent="04_MobiliarioUrbano/Verja_este_8" unique_id=1719092773]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(6.0985413, 1.5, 0.4)
+centrar_vertical = true
+ajuste_exacto = true
+
+[node name="Ajuste" type="Node3D" parent="04_MobiliarioUrbano/Verja_este_8/VisualAsset" unique_id=1038029788]
+transform = Transform3D(2.904067, 0, 0, 0, 1.092045, 0, 0, 0, 1.2499995, 0.06509063, -0.11540424, 0.0027647417)
+
+[node name="Modelo" parent="04_MobiliarioUrbano/Verja_este_8/VisualAsset/Ajuste" unique_id=1020725054 instance=ExtResource("20_he6wt")]
+
+[node name="LimitesJugables" type="Node3D" parent="04_MobiliarioUrbano" unique_id=481522168]
+editor_description = "Colisiones invisibles para que el personaje no salga del mapa."
+
+[node name="Limite_Norte" type="StaticBody3D" parent="04_MobiliarioUrbano/LimitesJugables" unique_id=1033325957]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -35.5)
+
+[node name="ColisionInvisible" type="CollisionShape3D" parent="04_MobiliarioUrbano/LimitesJugables/Limite_Norte" unique_id=572282642]
+shape = SubResource("shape_9")
+
+[node name="Limite_Sur" type="StaticBody3D" parent="04_MobiliarioUrbano/LimitesJugables" unique_id=854269261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 35.5)
+
+[node name="ColisionInvisible" type="CollisionShape3D" parent="04_MobiliarioUrbano/LimitesJugables/Limite_Sur" unique_id=1677567442]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -5.8967323)
+shape = SubResource("shape_9")
+
+[node name="Limite_Oeste" type="StaticBody3D" parent="04_MobiliarioUrbano/LimitesJugables" unique_id=1749764539]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -35.5, 2, 0)
+
+[node name="ColisionInvisible" type="CollisionShape3D" parent="04_MobiliarioUrbano/LimitesJugables/Limite_Oeste" unique_id=2068054114]
+shape = SubResource("shape_10")
+
+[node name="Limite_Este" type="StaticBody3D" parent="04_MobiliarioUrbano/LimitesJugables" unique_id=1128017111]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.5, 2, 0)
+
+[node name="ColisionInvisible" type="CollisionShape3D" parent="04_MobiliarioUrbano/LimitesJugables/Limite_Este" unique_id=2043102436]
+shape = SubResource("shape_10")
+
+[node name="Poste de Luz" parent="04_MobiliarioUrbano" unique_id=267519907 instance=ExtResource("17_gw8sg")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -24.418766, 2.960558, -19.311832)
+
+[node name="Poste de Luz2" parent="04_MobiliarioUrbano" unique_id=265855753 instance=ExtResource("17_gw8sg")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -24.418766, 2.960558, -10.352751)
+
+[node name="Poste de Luz5" parent="04_MobiliarioUrbano" unique_id=1245817098 instance=ExtResource("17_gw8sg")]
+transform = Transform3D(-8.742278e-08, 0, 2, 0, 2, 0, -2, 0, -8.742278e-08, 10.774899, 2.960558, -9.232593)
+
+[node name="Poste de Luz6" parent="04_MobiliarioUrbano" unique_id=1444324626 instance=ExtResource("17_gw8sg")]
+transform = Transform3D(-8.742278e-08, 0, 2, 0, 2, 0, -2, 0, -8.742278e-08, 3.3936281, 2.960558, -9.232593)
+
+[node name="Poste de Luz8" parent="04_MobiliarioUrbano" unique_id=1332704786 instance=ExtResource("17_gw8sg")]
+transform = Transform3D(-8.742278e-08, 0, -2, 0, 2, 0, 2, 0, -8.742278e-08, -15.385496, 2.960558, -2.9952488)
+
+[node name="Poste de Luz7" parent="04_MobiliarioUrbano" unique_id=355652023 instance=ExtResource("17_gw8sg")]
+transform = Transform3D(-8.742278e-08, 0, -2, 0, 2, 0, 2, 0, -8.742278e-08, -8.004226, 2.960558, -2.9952488)
+
+[node name="Poste de Luz4" parent="04_MobiliarioUrbano" unique_id=1559840486 instance=ExtResource("17_gw8sg")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -13.912403, 2.960558, -10.352751)
+
+[node name="Poste de Luz9" parent="04_MobiliarioUrbano" unique_id=128269927 instance=ExtResource("17_gw8sg")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 25.922588, 2.960558, -10.352751)
+
+[node name="Poste de Luz10" parent="04_MobiliarioUrbano" unique_id=1954601946 instance=ExtResource("17_gw8sg")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 26.471678, 2.7684073, 16.345245)
+
+[node name="Poste de Luz3" parent="04_MobiliarioUrbano" unique_id=1063755857 instance=ExtResource("17_gw8sg")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -13.912403, 2.960558, -19.311832)
+
+[node name="Valla de Metal" parent="04_MobiliarioUrbano" unique_id=1146056635 instance=ExtResource("20_he6wt")]
+transform = Transform3D(2.6, 0, 0, 0, 2.6, 0, 0, 0, 2.6, -6.477257, 1.365756, 19.344536)
+
+[node name="Valla de Metal4" parent="04_MobiliarioUrbano" unique_id=1601887019 instance=ExtResource("20_he6wt")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -21.140263, 1.365756, 19.344536)
+
+[node name="Valla de Metal10" parent="04_MobiliarioUrbano" unique_id=951131729 instance=ExtResource("20_he6wt")]
+transform = Transform3D(-1.09278474e-07, 0, -2.5, 0, 2.5, 0, 2.5, 0, -1.09278474e-07, -24.010773, 1.365756, 26.44243)
+
+[node name="Valla de Metal12" parent="04_MobiliarioUrbano" unique_id=386212295 instance=ExtResource("20_he6wt")]
+transform = Transform3D(-1.09278474e-07, 0, -2.5, 0, 2.5, 0, 2.5, 0, -1.09278474e-07, 23.190567, 1.365756, 21.768839)
+
+[node name="Valla de Metal11" parent="04_MobiliarioUrbano" unique_id=577602291 instance=ExtResource("20_he6wt")]
+transform = Transform3D(-1.09278474e-07, 0, -2.5, 0, 2.5, 0, 2.5, 0, -1.09278474e-07, 23.103191, 1.365756, 26.44243)
+
+[node name="Valla de Metal9" parent="04_MobiliarioUrbano" unique_id=149202141 instance=ExtResource("20_he6wt")]
+transform = Transform3D(-1.09278474e-07, 0, -2.5, 0, 2.5, 0, 2.5, 0, -1.09278474e-07, -23.923397, 1.365756, 21.768839)
+
+[node name="Valla de Metal3" parent="04_MobiliarioUrbano" unique_id=663026523 instance=ExtResource("20_he6wt")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -16.465855, 1.365756, 19.344536)
+
+[node name="Valla de Metal2" parent="04_MobiliarioUrbano" unique_id=1342988669 instance=ExtResource("20_he6wt")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -11.77792, 1.365756, 19.344536)
+
+[node name="Valla de Metal8" parent="04_MobiliarioUrbano" unique_id=75238249 instance=ExtResource("20_he6wt")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 16.245325, 1.365756, 19.344536)
+
+[node name="Valla de Metal7" parent="04_MobiliarioUrbano" unique_id=1197901568 instance=ExtResource("20_he6wt")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 11.55739, 1.365756, 19.344536)
+
+[node name="Valla de Metal6" parent="04_MobiliarioUrbano" unique_id=1984871883 instance=ExtResource("20_he6wt")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 6.8829823, 1.365756, 19.344536)
+
+[node name="Valla de Metal5" parent="04_MobiliarioUrbano" unique_id=1823929287 instance=ExtResource("20_he6wt")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 20.919735, 1.365756, 19.344536)
+
+[node name="06_MarcadoresParaModelar" type="Node3D" parent="." unique_id=396114440]
+editor_description = "Usa los Marker3D para ubicar misiones, NPC, basura, enemigos y salida. Son guías sin lógica de gameplay."
+
+[node name="InicioJugador" type="Marker3D" parent="06_MarcadoresParaModelar" unique_id=1753626103]
+editor_description = "Aparece el Guardián al comenzar el Nivel 1."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 23)
+
+[node name="Mision_01_LimpiarPlaza" type="Marker3D" parent="06_MarcadoresParaModelar" unique_id=893319512]
+editor_description = "Zona 1: primera basura en la plaza central."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, 3)
+
+[node name="Mision_02_LimpiarCamino" type="Marker3D" parent="06_MarcadoresParaModelar" unique_id=1015464746]
+editor_description = "Zona 2: basura junto al camino de la comunidad."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -9)
+
+[node name="Mision_03_LimpiarParque" type="Marker3D" parent="06_MarcadoresParaModelar" unique_id=1345995602]
+editor_description = "Zona 3: residuos dentro del parque."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21, 0, -19)
+
+[node name="CentroDeReciclaje" type="Marker3D" parent="06_MarcadoresParaModelar" unique_id=1142621517]
+editor_description = "Llevar aquí residuos clasificados, mecánica futura."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 0, 15)
+
+[node name="SalidaDelNivel" type="Marker3D" parent="06_MarcadoresParaModelar" unique_id=1856702383]
+editor_description = "Zona de finalización a implementar en una fase posterior."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -27)
+
+[node name="PosicionNPC_Vecino" type="Marker3D" parent="06_MarcadoresParaModelar" unique_id=222530314]
+editor_description = "Lugar sugerido para un vecino que entrega una misión."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 13)
+
+[node name="PosicionNPC_Trabajador" type="Marker3D" parent="06_MarcadoresParaModelar" unique_id=100187000]
+editor_description = "Lugar sugerido para personaje auxiliar del reciclaje."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0, 10)
+
+[node name="JugadorGuia" type="CharacterBody3D" parent="." unique_id=111004249]
+editor_description = "Clic izquierdo/J: disparar al cursor sin poder moverse durante el tiro. WASD, salto e idle conservados. Arma guardada a los 2 s sin disparar."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9272597, 23)
+script = ExtResource("move")
+ajuste_fino_apuntado_grados = 2.0
+
+[node name="ColisionJugador" type="CollisionShape3D" parent="JugadorGuia" unique_id=1929432245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.001464963, 0)
+shape = SubResource("capsule_col")
+
+[node name="ReferenciaPersonaje" type="Node3D" parent="JugadorGuia" unique_id=189616733]
+editor_description = "Pivote de giro del Guardián. La cápsula de colisión es invisible; el Guardián FBX es la malla visible."
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.729907, 0)
+
+[node name="GuardianModelo" parent="JugadorGuia/ReferenciaPersonaje" unique_id=698648799 instance=ExtResource("guardian_visual")]
+
+[node name="CamaraIsometrica" type="Camera3D" parent="JugadorGuia" unique_id=1416606558]
+transform = Transform3D(0.68518287, -0.5672494, 0.45689443, 0, 0.6272825, 0.7787918, -0.7283711, -0.5336148, 0.42980322, 5.7530866, 9.5425625, 5.541378)
+h_offset = 0.03
+v_offset = -0.55
+current = true
+fov = 34.8
+size = 8.061
+near = 0.001
+far = 475.77
+
+[node name="05_Edificios" type="Node3D" parent="." unique_id=1848320221]
+
+[node name="Universidad" parent="05_Edificios" unique_id=1164620234 instance=ExtResource("7_ipf0x")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, -0.682189, 4.7817516, -16.317818)
+
+[node name="Edificio Comercial" parent="05_Edificios" unique_id=239405873 instance=ExtResource("22_gw8sg")]
+transform = Transform3D(3.5, 0, 0, 0, 3.5, 0, 0, 0, 3.5, 18.673918, 3.613934, 2.959248)
+
+[node name="Edificio Comercial2" parent="05_Edificios" unique_id=223675790 instance=ExtResource("22_gw8sg")]
+transform = Transform3D(-1.3113416e-07, 0, -3, 0, 3, 0, 3, 0, -1.3113416e-07, -22.774624, 3.102365, 12.378885)
+
+[node name="Edificio" parent="05_Edificios" unique_id=1067995916 instance=ExtResource("23_50x2q")]
+transform = Transform3D(-1.7484555e-07, 0, 4, 0, 4, 0, -4, 0, -1.7484555e-07, -18.761898, 6.304516, 3.1018758)
+
+[node name="VistaGeneral_ParaModelar" type="Camera3D" parent="." unique_id=836473885]
+editor_description = "Cámara cenital para revisar la distribución: actívala con Preview Camera en el editor."
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 64, 0)
+projection = 1
+size = 75.0
+
+[node name="07_Juego" type="Node3D" parent="." unique_id=262860133]
+
+[node name="SectorA_Entrada" type="Node3D" parent="07_Juego" unique_id=527125670]
+
+[node name="EcoDato_1" parent="07_Juego/SectorA_Entrada" unique_id=1894464837 instance=ExtResource("6_rt614")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3619022, -0.2420466, 25.6)
+id_objeto = "1-1/ED1"
+titulo = "Latas que vuelven"
+texto = "Reciclar una lata de aluminio ahorra cerca del 95 % de la energía que se necesita para fabricarla desde cero."
+
+[node name="Moneda_01" parent="07_Juego/SectorA_Entrada" unique_id=808332693 instance=ExtResource("7_ghj03")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.992897, -0.24246418, 23.941061)
+id_objeto = "1-1/M01"
+
+[node name="SectorB_Acceso" type="Node3D" parent="07_Juego" unique_id=932874625]
+
+[node name="FocoContaminacion" parent="07_Juego/SectorB_Acceso" unique_id=1685236475 instance=ExtResource("8_ay7ru")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0.0003862381, 0.14380288, 18.959686)
+bloquea_paso = true
+
+[node name="SectorC_PrimerEncuentro" type="Node3D" parent="07_Juego" unique_id=2097721861]
+
+[node name="Mugrin_1" parent="07_Juego/SectorC_PrimerEncuentro" unique_id=1854641191 instance=ExtResource("9_he6wt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.66806287, 10)
+id_mugrin = "MG1"
+puntos_patrulla = Array[Vector3]([Vector3(-5, 0, 0), Vector3(5, 0, 0)])
+empieza_dormido = true
+
+[node name="Capsula_1" parent="07_Juego/SectorC_PrimerEncuentro" unique_id=10974587 instance=ExtResource("10_as8q6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0.05, 4)
+id_objeto = "1-1/CR1"
+
+[node name="SectorD_Reciclaje" type="Node3D" parent="07_Juego" unique_id=1247278229]
+
+[node name="Estacion de Reciclaje" parent="07_Juego/SectorD_Reciclaje" unique_id=1476458523 instance=ExtResource("12_cvxve")]
+transform = Transform3D(-8.742278e-08, 0, -2, 0, 2, 0, 2, 0, -8.742278e-08, 18.5817, 1.8344347, 10.960452)
+script = ExtResource("estacion_logica")
+
+[node name="SectorE_Parque" type="Node3D" parent="07_Juego" unique_id=154717138]
+
+[node name="Baliza_P01" parent="07_Juego/SectorE_Parque" unique_id=1089005569 instance=ExtResource("12_mfbsq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.81818557, 0.0805891, -5.9473515)
+
+[node name="Dispensador" parent="07_Juego/SectorE_Parque" unique_id=1839497780 instance=ExtResource("13_cvxve")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 16.28946, -0.083416894, -9.943764)
+
+[node name="Foco_C1" parent="07_Juego/SectorE_Parque" unique_id=1667277477 instance=ExtResource("14_ipf0x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0.05535221, 3)
+id_foco = "C1"
+nombre_visible = "FOCO 1"
+residuos = Array[String](["periodico", "botella_vidrio", "cascara_banana"])
+
+[node name="Foco_C2" parent="07_Juego/SectorE_Parque" unique_id=1562536403 instance=ExtResource("14_ipf0x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.008797, 0, -5.645464)
+id_foco = "C2"
+nombre_visible = "FOCO 2"
+residuos = Array[String](["bolsa_plastico", "tapa_metal", "caja_carton"])
+
+[node name="Foco_C3" parent="07_Juego/SectorE_Parque" unique_id=500160748 instance=ExtResource("14_ipf0x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.995483, 0, -20.291811)
+id_foco = "C3"
+nombre_visible = "FOCO 3"
+residuos = Array[String](["frasco_vidrio", "lata", "resto_manzana"])
+
+[node name="Mugrin_2" parent="07_Juego/SectorE_Parque" unique_id=979024803 instance=ExtResource("9_he6wt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.947536, 0.50096256, 14.559267)
+id_mugrin = "MG2"
+puntos_patrulla = Array[Vector3]([Vector3(-5, 0, 0), Vector3(5, 0, 0)])
+residuos = Array[String](["lata", "periodico"])
+
+[node name="Mugrin_3" parent="07_Juego/SectorE_Parque" unique_id=1646188879 instance=ExtResource("9_he6wt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.549339, 0.40503985, -17.011665)
+id_mugrin = "MG3"
+puntos_patrulla = Array[Vector3]([Vector3(0, 0, -3.5), Vector3(0, 0, 3.5)])
+residuos = Array[String](["botella_plastico", "cascara_banana"])
+
+[node name="Capsula_2" parent="07_Juego/SectorE_Parque" unique_id=1982933604 instance=ExtResource("10_as8q6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.787094, 0.05, -14.943761)
+id_objeto = "1-1/CR2"
+
+[node name="SectorF_Desvio" type="Node3D" parent="07_Juego" unique_id=414669475]
+
+[node name="Foco_F_Desvio" parent="07_Juego/SectorF_Desvio" unique_id=1621850988 instance=ExtResource("15_gw8sg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.71726, 0, 10.979158)
+id_foco = "F"
+nombre_visible = "Desvío"
+suciedad_maxima = 3.0
+residuos = Array[String](["botella_vidrio", "periodico"])
+es_opcional = true
+
+[node name="EcoDato_2" parent="07_Juego/SectorF_Desvio" unique_id=710666833 instance=ExtResource("6_rt614")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.451662, 0.05, -5.9574547)
+id_objeto = "1-1/ED2"
+titulo = "Plástico que dura"
+texto = "Una botella de plástico puede tardar cientos de años en degradarse si queda tirada en el ambiente."
+
+[node name="SectorG_Salida" type="Node3D" parent="07_Juego" unique_id=798592210]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.281914, 0, -0.9775076)
+
+[node name="Salida" parent="07_Juego/SectorG_Salida" unique_id=918783530 instance=ExtResource("16_50x2q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, -27)
+
+[node name="Coleccionables" type="Node3D" parent="07_Juego" unique_id=1516026342]
+
+[node name="EcoDato_3" parent="07_Juego/Coleccionables" unique_id=790283973 instance=ExtResource("6_rt614")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.360199, 0.05, -5.9546585)
+id_objeto = "1-1/ED3"
+titulo = "Comida que alimenta el suelo"
+texto = "Los restos de frutas y verduras pueden convertirse en compost, un abono natural para parques y huertos."
+
+[node name="Moneda_02" parent="07_Juego/Coleccionables" unique_id=2046518736 instance=ExtResource("7_ghj03")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.05, 14)
+id_objeto = "1-1/M02"
+
+[node name="Moneda_03" parent="07_Juego/Coleccionables" unique_id=1559577837 instance=ExtResource("7_ghj03")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.05, 7)
+id_objeto = "1-1/M03"
+
+[node name="Moneda_04" parent="07_Juego/Coleccionables" unique_id=2143127533 instance=ExtResource("7_ghj03")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0.05, 1)
+id_objeto = "1-1/M04"
+
+[node name="Moneda_05" parent="07_Juego/Coleccionables" unique_id=1756768001 instance=ExtResource("7_ghj03")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.43039, 0.05, -4.9683647)
+id_objeto = "1-1/M05"
+
+[node name="Moneda_06" parent="07_Juego/Coleccionables" unique_id=1728072519 instance=ExtResource("7_ghj03")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.658829, 0.05, 12.142294)
+id_objeto = "1-1/M06"
+
+[node name="Moneda_07" parent="07_Juego/Coleccionables" unique_id=1147370202 instance=ExtResource("7_ghj03")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.002811, 0.05, -5.9864445)
+id_objeto = "1-1/M07"
+
+[node name="Moneda_08" parent="07_Juego/Coleccionables" unique_id=188566911 instance=ExtResource("7_ghj03")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.768541, 0.05, -20)
+id_objeto = "1-1/M08"
+
+[node name="Moneda_09" parent="07_Juego/Coleccionables" unique_id=2128318289 instance=ExtResource("7_ghj03")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0.05, -8)
+id_objeto = "1-1/M09"
+
+[node name="Moneda_10" parent="07_Juego/Coleccionables" unique_id=2018495565 instance=ExtResource("7_ghj03")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0.05, -12)
+id_objeto = "1-1/M10"
+
+[node name="Moneda_11" parent="07_Juego/Coleccionables" unique_id=1018504762 instance=ExtResource("7_ghj03")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.57029, 0.05, -15.878709)
+id_objeto = "1-1/M11"
+
+[node name="Moneda_12" parent="07_Juego/Coleccionables" unique_id=266098793 instance=ExtResource("7_ghj03")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.212793, 0.05, -24.521399)
+id_objeto = "1-1/M12"
+
+[node name="HUD" parent="." unique_id=1837283973 instance=ExtResource("17_yjgxf")]
+
+[node name="MusicaNivel" type="AudioStreamPlayer" parent="." unique_id=1200562935]
+editor_description = "Provisional: reemplazar por la música de exploración del Mundo 1."
+stream = ExtResource("18_657pi")
+volume_db = -10.0
+bus = &"Musica"
+
+[node name="Ambiente" type="WorldEnvironment" parent="." unique_id=1608747085]
+environment = SubResource("Environment_lcdqc")

@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cpg8a3fqq7fa"
+
+[deps]
+
+files=["res://Assets/UI/Reciclaje/registro_assets.origen.translation", "res://Assets/UI/Reciclaje/registro_assets.licencia.translation", "res://Assets/UI/Reciclaje/registro_assets.modificacion.translation"]
+
+source_file="res://Assets/UI/Reciclaje/registro_assets.csv"
+dest_files=["res://Assets/UI/Reciclaje/registro_assets.origen.translation", "res://Assets/UI/Reciclaje/registro_assets.licencia.translation", "res://Assets/UI/Reciclaje/registro_assets.modificacion.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

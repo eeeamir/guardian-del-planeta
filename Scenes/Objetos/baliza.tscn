@@ -1,0 +1,86 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Nivel/baliza.gd" id="1_lqdbm"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2bea2"]
+albedo_color = Color(0.3, 0.32, 0.36, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="BoxMesh_omihi"]
+material = SubResource("StandardMaterial3D_2bea2")
+size = Vector3(1.2, 0.3, 1.2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uabwa"]
+albedo_color = Color(0.85, 0.88, 0.9, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="BoxMesh_u28rf"]
+material = SubResource("StandardMaterial3D_uabwa")
+size = Vector3(0.16, 3.2, 0.16)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_q0o58"]
+albedo_color = Color(0.15, 0.55, 1, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="BoxMesh_uyg84"]
+material = SubResource("StandardMaterial3D_q0o58")
+size = Vector3(1, 0.6, 0.06)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p1mu6"]
+albedo_color = Color(0.4, 0.45, 0.5, 1)
+roughness = 0.85
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_xygop"]
+material = SubResource("StandardMaterial3D_p1mu6")
+top_radius = 1.4
+bottom_radius = 1.4
+height = 0.04
+radial_segments = 24
+rings = 1
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_s6oh2"]
+size = Vector3(0.5, 3.4, 0.5)
+
+[node name="Baliza" type="Node3D" unique_id=1089005569]
+script = ExtResource("1_lqdbm")
+
+[node name="Poste" type="Node3D" parent="." unique_id=1361929697]
+
+[node name="Base" type="MeshInstance3D" parent="Poste" unique_id=259823578]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
+mesh = SubResource("BoxMesh_omihi")
+
+[node name="Mastil" type="MeshInstance3D" parent="Poste" unique_id=2018310465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.75, 0)
+mesh = SubResource("BoxMesh_u28rf")
+
+[node name="Bandera" type="Node3D" parent="." unique_id=10728989]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+
+[node name="Tela" type="MeshInstance3D" parent="Bandera" unique_id=882439822]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, 0, 0)
+mesh = SubResource("BoxMesh_uyg84")
+
+[node name="Anillo" type="MeshInstance3D" parent="." unique_id=1463034662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03, 0)
+mesh = SubResource("CylinderMesh_xygop")
+
+[node name="Luz" type="OmniLight3D" parent="." unique_id=1729363191]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.8, 0)
+light_color = Color(0.3, 0.9, 1, 1)
+light_energy = 1.8
+
+[node name="CuerpoFisico" type="StaticBody3D" parent="." unique_id=1962868660]
+
+[node name="Colision" type="CollisionShape3D" parent="CuerpoFisico" unique_id=2014538231]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
+shape = SubResource("BoxShape3D_s6oh2")
+
+[node name="Rotulo" type="Label3D" parent="." unique_id=600678622]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.8, 0)
+pixel_size = 0.008
+billboard = 1
+modulate = Color(0.5, 0.9, 1, 1)
+text = "BALIZA"
+font_size = 52
+outline_size = 14

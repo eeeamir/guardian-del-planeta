@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Nivel/vidrio_roto.gd" id="1_e8825"]
+
+[node name="VidrioRoto" type="Node3D" unique_id=1318521971]
+script = ExtResource("1_e8825")

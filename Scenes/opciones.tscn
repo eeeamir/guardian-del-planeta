@@ -1,0 +1,431 @@
+[gd_scene format=3 uid="uid://rctukk6sgokh"]
+
+[ext_resource type="Texture2D" uid="uid://dn7b46qfms868" path="res://Img/Banners/Opciones.png" id="banner"]
+[ext_resource type="Texture2D" uid="uid://cxbv7f3xs26v5" path="res://Img/Backgrounds/menu background.png" id="bg"]
+[ext_resource type="Script" uid="uid://bwyjgyjtnvrn" path="res://Scripts/opciones.gd" id="logic"]
+[ext_resource type="Texture2D" uid="uid://d1faecmtudogj" path="res://Img/Logo/Guardian del Planeta Logo.png" id="logo"]
+
+[ext_resource type="AudioStream" path="res://Audio/musica_menu.wav" id="music"]
+[ext_resource type="AudioStream" path="res://Audio/clic_menu.wav" id="click"]
+
+[sub_resource type="StyleBoxFlat" id="mainpanel"]
+bg_color = Color(0.02353, 0.19216, 0.37255, 0.9098)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.32157, 0.84314, 0.98039, 1)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 10
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="section"]
+bg_color = Color(0.05098, 0.35686, 0.53333, 0.83529)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.35686, 0.92549, 0.98039, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[sub_resource type="StyleBoxFlat" id="red_normal"]
+bg_color = Color(0.61961, 0.14118, 0.27843, 0.96863)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 0.40784, 0.54118, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 7
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="red_pressed"]
+bg_color = Color(0.43137, 0.0902, 0.21569, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 0.54118, 0.62353, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="red_hover"]
+bg_color = Color(0.78824, 0.17255, 0.33725, 0.98824)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 0.76863, 0.81569, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 11
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="red_focus"]
+bg_color = Color(1, 1, 1, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="green_normal"]
+bg_color = Color(0.07843, 0.58431, 0.20392, 0.92941)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.50196, 0.98431, 0.37647, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 7
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="green_pressed"]
+bg_color = Color(0.03529, 0.35686, 0.12549, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.50196, 1, 0.57255, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="green_hover"]
+bg_color = Color(0.15686, 0.70588, 0.29412, 0.92549)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.77255, 1, 0.47843, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 11
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="green_focus"]
+bg_color = Color(1, 1, 1, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[node name="Opciones" type="Control" unique_id=367466667]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("logic")
+
+[node name="ImagenFondo" type="TextureRect" parent="." unique_id=1435270652]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -6.0
+offset_bottom = 9.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="LogoGuardian" type="TextureRect" parent="." unique_id=1464734090]
+layout_mode = 1
+offset_left = 778.0
+offset_top = 14.0
+offset_right = 1137.0
+offset_bottom = 195.0
+mouse_filter = 2
+texture = ExtResource("logo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BannerOpciones" type="TextureRect" parent="." unique_id=931046757]
+layout_mode = 1
+offset_left = 707.0
+offset_top = 188.0
+offset_right = 1203.0
+offset_bottom = 261.0
+mouse_filter = 2
+texture = ExtResource("banner")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PanelOpciones" type="Panel" parent="." unique_id=1242108810]
+layout_mode = 1
+offset_left = 600.0
+offset_top = 271.0
+offset_right = 1350.0
+offset_bottom = 763.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("mainpanel")
+
+[node name="CabeceraSonido" type="Panel" parent="PanelOpciones" unique_id=1165923283]
+layout_mode = 1
+offset_left = 40.0
+offset_top = 19.0
+offset_right = 280.0
+offset_bottom = 76.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("section")
+
+[node name="TituloSonido" type="Label" parent="PanelOpciones" unique_id=1970732295]
+layout_mode = 1
+offset_left = 52.0
+offset_top = 23.0
+offset_right = 277.0
+offset_bottom = 73.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 26
+text = "♪  SONIDO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextoGeneral" type="Label" parent="PanelOpciones" unique_id=1286262142]
+layout_mode = 1
+offset_left = 49.0
+offset_top = 85.0
+offset_right = 305.0
+offset_bottom = 130.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Volumen general"
+vertical_alignment = 1
+
+[node name="VolumenGeneral" type="HSlider" parent="PanelOpciones" unique_id=912298726]
+layout_mode = 1
+offset_left = 334.0
+offset_top = 94.0
+offset_right = 589.0
+offset_bottom = 122.0
+mouse_default_cursor_shape = 2
+value = 80.0
+
+[node name="ValorGeneral" type="Label" parent="PanelOpciones" unique_id=2033189628]
+layout_mode = 1
+offset_left = 615.0
+offset_top = 85.0
+offset_right = 723.0
+offset_bottom = 130.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 23
+text = "80 %"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextoMusica" type="Label" parent="PanelOpciones" unique_id=545535768]
+layout_mode = 1
+offset_left = 49.0
+offset_top = 149.0
+offset_right = 305.0
+offset_bottom = 194.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Música"
+vertical_alignment = 1
+
+[node name="VolumenMusica" type="HSlider" parent="PanelOpciones" unique_id=1488294406]
+layout_mode = 1
+offset_left = 334.0
+offset_top = 158.0
+offset_right = 589.0
+offset_bottom = 186.0
+mouse_default_cursor_shape = 2
+value = 60.0
+
+[node name="ValorMusica" type="Label" parent="PanelOpciones" unique_id=1427788398]
+layout_mode = 1
+offset_left = 615.0
+offset_top = 149.0
+offset_right = 723.0
+offset_bottom = 194.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 23
+text = "60 %"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextoEfectos" type="Label" parent="PanelOpciones" unique_id=2136795456]
+layout_mode = 1
+offset_left = 49.0
+offset_top = 213.0
+offset_right = 305.0
+offset_bottom = 258.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Efectos"
+vertical_alignment = 1
+
+[node name="VolumenEfectos" type="HSlider" parent="PanelOpciones" unique_id=548693935]
+layout_mode = 1
+offset_left = 334.0
+offset_top = 222.0
+offset_right = 589.0
+offset_bottom = 250.0
+mouse_default_cursor_shape = 2
+value = 90.0
+
+[node name="ValorEfectos" type="Label" parent="PanelOpciones" unique_id=278939612]
+layout_mode = 1
+offset_left = 615.0
+offset_top = 213.0
+offset_right = 723.0
+offset_bottom = 258.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 23
+text = "90 %"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CabeceraVideo" type="Panel" parent="PanelOpciones" unique_id=1175295237]
+layout_mode = 1
+offset_left = 40.0
+offset_top = 294.0
+offset_right = 297.0
+offset_bottom = 348.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("section")
+
+[node name="TituloVideo" type="Label" parent="PanelOpciones" unique_id=955222050]
+layout_mode = 1
+offset_left = 45.0
+offset_top = 296.0
+offset_right = 294.0
+offset_bottom = 345.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "▣  RESOLUCIÓN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextoResolucion" type="Label" parent="PanelOpciones" unique_id=1760778258]
+layout_mode = 1
+offset_left = 50.0
+offset_top = 362.0
+offset_right = 273.0
+offset_bottom = 407.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Resolución"
+vertical_alignment = 1
+
+[node name="Resolucion" type="OptionButton" parent="PanelOpciones" unique_id=1189443735]
+layout_mode = 1
+offset_left = 346.0
+offset_top = 364.0
+offset_right = 712.0
+offset_bottom = 409.0
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 22
+selected = 0
+item_count = 5
+popup/item_0/text = "1280 x 720"
+popup/item_0/id = 0
+popup/item_1/text = "1366 x 768"
+popup/item_1/id = 1
+popup/item_2/text = "1600 x 900"
+popup/item_2/id = 2
+popup/item_3/text = "1920 x 1080"
+popup/item_3/id = 3
+popup/item_4/text = "2560 x 1440"
+popup/item_4/id = 4
+
+[node name="TextoPantalla" type="Label" parent="PanelOpciones" unique_id=541720636]
+layout_mode = 1
+offset_left = 50.0
+offset_top = 421.0
+offset_right = 317.0
+offset_bottom = 464.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Pantalla completa"
+vertical_alignment = 1
+
+[node name="PantallaCompleta" type="CheckButton" parent="PanelOpciones" unique_id=1678329614]
+layout_mode = 1
+offset_left = 592.0
+offset_top = 421.0
+offset_right = 709.0
+offset_bottom = 461.0
+mouse_default_cursor_shape = 2
+
+[node name="Volver" type="Button" parent="." unique_id=311428728]
+layout_mode = 1
+offset_left = 627.0
+offset_top = 794.0
+offset_right = 950.0
+offset_bottom = 867.0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 27
+theme_override_styles/normal = SubResource("red_normal")
+theme_override_styles/pressed = SubResource("red_pressed")
+theme_override_styles/hover = SubResource("red_hover")
+theme_override_styles/focus = SubResource("red_focus")
+text = "↶   VOLVER"
+
+[node name="Aplicar" type="Button" parent="." unique_id=1766930491]
+layout_mode = 1
+offset_left = 977.0
+offset_top = 794.0
+offset_right = 1322.0
+offset_bottom = 867.0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 27
+theme_override_styles/normal = SubResource("green_normal")
+theme_override_styles/pressed = SubResource("green_pressed")
+theme_override_styles/hover = SubResource("green_hover")
+theme_override_styles/focus = SubResource("green_focus")
+text = "✓   APLICAR"
+
+[node name="MusicaMenu" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("music")
+volume_db = -7.0
+autoplay = true
+bus = &"Musica"
+
+[node name="SonidoBotones" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("click")
+bus = &"Efectos"

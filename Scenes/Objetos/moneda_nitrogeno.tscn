@@ -1,0 +1,45 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Nivel/recolectable.gd" id="1_n7yto"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ew3rd"]
+albedo_color = Color(0.35, 0.75, 1, 1)
+roughness = 0.85
+emission_enabled = true
+emission = Color(0.35, 0.75, 1, 1)
+emission_energy_multiplier = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_axfyu"]
+material = SubResource("StandardMaterial3D_ew3rd")
+size = Vector3(0.36, 0.36, 0.36)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0jrxs"]
+roughness = 0.85
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 0.5
+
+[sub_resource type="BoxMesh" id="BoxMesh_45k13"]
+material = SubResource("StandardMaterial3D_0jrxs")
+size = Vector3(0.2, 0.2, 0.4)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_gqvoq"]
+radius = 0.7
+
+[node name="MonedaNitrogeno" type="Node3D" unique_id=808332693]
+script = ExtResource("1_n7yto")
+
+[node name="Visual" type="Node3D" parent="." unique_id=642172169]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+
+[node name="Ficha" type="MeshInstance3D" parent="Visual" unique_id=1215949353]
+mesh = SubResource("BoxMesh_axfyu")
+
+[node name="Nucleo" type="MeshInstance3D" parent="Visual" unique_id=1430218616]
+mesh = SubResource("BoxMesh_45k13")
+
+[node name="Zona" type="Area3D" parent="." unique_id=532971298]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+
+[node name="Forma" type="CollisionShape3D" parent="Zona" unique_id=375393050]
+shape = SubResource("SphereShape3D_gqvoq")

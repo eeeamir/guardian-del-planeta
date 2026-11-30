@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Nivel/bolsa_fragil.gd" id="1_im2ke"]
+
+[node name="BolsaFragil" type="Node3D" unique_id=647626362]
+script = ExtResource("1_im2ke")

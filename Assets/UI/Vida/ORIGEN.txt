@@ -1,0 +1,3 @@
+Corazón low poly generado con IA (OpenAI ImageGen), recortado y limpiado; versión vacía derivada en escala de grises. Uso dentro del HUD del juego.
+
+energia_brillo.svg: vector original creados para este proyecto (HUD de energía).

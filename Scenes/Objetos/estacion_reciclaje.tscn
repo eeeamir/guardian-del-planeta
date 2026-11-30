@@ -1,0 +1,222 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Assets/Mundo 1/Funcionales/Bote de Reciclaje.fbx" id="bote_asset"]
+
+[ext_resource type="Script" path="res://Scripts/Sistemas/visual_ajustable.gd" id="fit_visual"]
+
+[ext_resource type="Script" path="res://Scripts/Nivel/estacion_reciclaje.gd" id="1_lvydu"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e7x0r"]
+albedo_color = Color(0.82, 0.88, 0.84, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="BoxMesh_mecy0"]
+material = SubResource("StandardMaterial3D_e7x0r")
+size = Vector3(9, 0.2, 3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uwtxv"]
+roughness = 0.85
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 0.3
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_6ey87"]
+material = SubResource("StandardMaterial3D_uwtxv")
+top_radius = 0.32
+bottom_radius = 0.32
+height = 0.05
+radial_segments = 4
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_elvr1"]
+roughness = 0.85
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 0.3
+
+[sub_resource type="BoxMesh" id="BoxMesh_dnbsi"]
+material = SubResource("StandardMaterial3D_elvr1")
+size = Vector3(0.48, 0.48, 0.05)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dfw61"]
+roughness = 0.85
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 0.3
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_76a0m"]
+material = SubResource("StandardMaterial3D_dfw61")
+top_radius = 0.27
+bottom_radius = 0.27
+height = 0.05
+radial_segments = 20
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hj51m"]
+roughness = 0.85
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 0.3
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_1rtgt"]
+material = SubResource("StandardMaterial3D_hj51m")
+top_radius = 0.28
+bottom_radius = 0.28
+height = 0.05
+radial_segments = 6
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8adxj"]
+roughness = 0.85
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 0.3
+
+[sub_resource type="BoxMesh" id="BoxMesh_srqbv"]
+material = SubResource("StandardMaterial3D_8adxj")
+size = Vector3(0.38, 0.38, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lduho"]
+size = Vector3(8.6, 1.7, 1.4)
+
+[node name="EstacionReciclaje" type="Node3D" unique_id=164325704]
+script = ExtResource("1_lvydu")
+
+[node name="Plataforma" type="MeshInstance3D" parent="." unique_id=1728816066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0)
+mesh = SubResource("BoxMesh_mecy0")
+
+[node name="Compartimientos" type="Node3D" parent="." unique_id=216847844]
+
+[node name="plastico" type="Node3D" parent="Compartimientos" unique_id=1107446290]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 0.2, 0)
+
+[node name="VisualAsset" type="Node3D" parent="Compartimientos/plastico"]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(1.4, 1.65, 1.3)
+centrar_vertical = false
+ajuste_exacto = false
+
+[node name="Ajuste" type="Node3D" parent="Compartimientos/plastico/VisualAsset"]
+
+[node name="Modelo" parent="Compartimientos/plastico/VisualAsset/Ajuste" instance=ExtResource("bote_asset")]
+
+[node name="Simbolo" type="MeshInstance3D" parent="Compartimientos/plastico" unique_id=891561712]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 0, 0.95, 0.68)
+mesh = SubResource("CylinderMesh_6ey87")
+
+[node name="Nombre" type="Label3D" parent="Compartimientos/plastico" unique_id=1707959885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38, 0.67)
+pixel_size = 0.006
+text = "PLÁSTICO"
+font_size = 40
+outline_size = 10
+
+[node name="papel" type="Node3D" parent="Compartimientos" unique_id=143757651]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7, 0.2, 0)
+
+[node name="VisualAsset" type="Node3D" parent="Compartimientos/papel"]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(1.4, 1.65, 1.3)
+centrar_vertical = false
+ajuste_exacto = false
+
+[node name="Ajuste" type="Node3D" parent="Compartimientos/papel/VisualAsset"]
+
+[node name="Modelo" parent="Compartimientos/papel/VisualAsset/Ajuste" instance=ExtResource("bote_asset")]
+
+[node name="Simbolo" type="MeshInstance3D" parent="Compartimientos/papel" unique_id=697970023]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0.68)
+mesh = SubResource("BoxMesh_dnbsi")
+
+[node name="Nombre" type="Label3D" parent="Compartimientos/papel" unique_id=1489272949]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38, 0.67)
+pixel_size = 0.006
+text = "PAPEL Y
+CARTÓN"
+font_size = 40
+outline_size = 10
+
+[node name="organico" type="Node3D" parent="Compartimientos" unique_id=1048807913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+
+[node name="VisualAsset" type="Node3D" parent="Compartimientos/organico"]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(1.4, 1.65, 1.3)
+centrar_vertical = false
+ajuste_exacto = false
+
+[node name="Ajuste" type="Node3D" parent="Compartimientos/organico/VisualAsset"]
+
+[node name="Modelo" parent="Compartimientos/organico/VisualAsset/Ajuste" instance=ExtResource("bote_asset")]
+
+[node name="Simbolo" type="MeshInstance3D" parent="Compartimientos/organico" unique_id=292669330]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.95, 0.68)
+mesh = SubResource("CylinderMesh_76a0m")
+
+[node name="Nombre" type="Label3D" parent="Compartimientos/organico" unique_id=1998106056]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38, 0.67)
+pixel_size = 0.006
+text = "ORGÁNICOS"
+font_size = 40
+outline_size = 10
+
+[node name="metal" type="Node3D" parent="Compartimientos" unique_id=140847617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7, 0.2, 0)
+
+[node name="VisualAsset" type="Node3D" parent="Compartimientos/metal"]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(1.4, 1.65, 1.3)
+centrar_vertical = false
+ajuste_exacto = false
+
+[node name="Ajuste" type="Node3D" parent="Compartimientos/metal/VisualAsset"]
+
+[node name="Modelo" parent="Compartimientos/metal/VisualAsset/Ajuste" instance=ExtResource("bote_asset")]
+
+[node name="Simbolo" type="MeshInstance3D" parent="Compartimientos/metal" unique_id=756398927]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.95, 0.68)
+mesh = SubResource("CylinderMesh_1rtgt")
+
+[node name="Nombre" type="Label3D" parent="Compartimientos/metal" unique_id=562240807]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38, 0.67)
+pixel_size = 0.006
+text = "METAL"
+font_size = 40
+outline_size = 10
+
+[node name="vidrio" type="Node3D" parent="Compartimientos" unique_id=1285420934]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4, 0.2, 0)
+
+[node name="VisualAsset" type="Node3D" parent="Compartimientos/vidrio"]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(1.4, 1.65, 1.3)
+centrar_vertical = false
+ajuste_exacto = false
+
+[node name="Ajuste" type="Node3D" parent="Compartimientos/vidrio/VisualAsset"]
+
+[node name="Modelo" parent="Compartimientos/vidrio/VisualAsset/Ajuste" instance=ExtResource("bote_asset")]
+
+[node name="Simbolo" type="MeshInstance3D" parent="Compartimientos/vidrio" unique_id=2000153864]
+transform = Transform3D(0.70710677, -0.70710677, 0, 0.70710677, 0.70710677, 0, 0, 0, 1, 0, 0.95, 0.68)
+mesh = SubResource("BoxMesh_srqbv")
+
+[node name="Nombre" type="Label3D" parent="Compartimientos/vidrio" unique_id=459759320]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38, 0.67)
+pixel_size = 0.006
+text = "VIDRIO"
+font_size = 40
+outline_size = 10
+
+[node name="CuerpoFisico" type="StaticBody3D" parent="." unique_id=1440503665]
+
+[node name="Colision" type="CollisionShape3D" parent="CuerpoFisico" unique_id=1041043864]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+shape = SubResource("BoxShape3D_lduho")
+
+[node name="Titulo" type="Label3D" parent="." unique_id=1176715989]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9, 0)
+pixel_size = 0.008
+billboard = 1
+modulate = Color(0.6, 1, 0.7, 1)
+text = "ESTACIÓN DE RECICLAJE"
+font_size = 64
+outline_size = 14

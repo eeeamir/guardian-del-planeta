@@ -1,0 +1,1 @@
+Composición local de los nombres del catálogo y los iconos existentes de Assets/UI/Reciclaje/Emojis (conservar sus licencias). Mini contiene versiones reducidas de esos mismos iconos.

@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Nivel/bola_mugrin.gd" id="1_xpy4i"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sviee"]
+albedo_color = Color(0.35, 0.27, 0.16, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="BoxMesh_e42y7"]
+material = SubResource("StandardMaterial3D_sviee")
+size = Vector3(0.38, 0.38, 0.38)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4idtc"]
+albedo_color = Color(0.55, 0.45, 0.2, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="BoxMesh_wkou0"]
+material = SubResource("StandardMaterial3D_4idtc")
+size = Vector3(0.2, 0.2, 0.2)
+
+[node name="BolaMugrin" type="Node3D" unique_id=447973964]
+script = ExtResource("1_xpy4i")
+
+[node name="Nucleo" type="MeshInstance3D" parent="." unique_id=70501001]
+mesh = SubResource("BoxMesh_e42y7")
+
+[node name="Trozo" type="MeshInstance3D" parent="." unique_id=24174884]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15, 0.12, 0.1)
+mesh = SubResource("BoxMesh_wkou0")

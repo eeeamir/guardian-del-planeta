@@ -1,0 +1,68 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dx6847uit8ijb" path="res://Scripts/Nivel/ala_sucia.gd" id="1_xvj1y"]
+[ext_resource type="PackedScene" uid="uid://do28otp32xbxn" path="res://Assets/Mundo 1/Enemigos/Bicho Volador.fbx" id="2_modelo"]
+[ext_resource type="Script" uid="uid://be6hw0p3owle5" path="res://Scripts/Sistemas/visual_ajustable.gd" id="3_ajuste"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_imo5i"]
+size = Vector3(2.1, 1.1, 1.45)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fhb2p"]
+albedo_color = Color(0.55, 0.35, 0.15, 1)
+roughness = 0.85
+emission_enabled = true
+emission = Color(0.55, 0.35, 0.15, 1)
+emission_energy_multiplier = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_6jfq6"]
+material = SubResource("StandardMaterial3D_fhb2p")
+size = Vector3(0.22, 0.12, 0.05)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hgn2g"]
+albedo_color = Color(0.55, 0.35, 0.15, 1)
+roughness = 0.85
+emission_enabled = true
+emission = Color(0.55, 0.35, 0.15, 1)
+emission_energy_multiplier = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_rm63u"]
+material = SubResource("StandardMaterial3D_hgn2g")
+size = Vector3(0.22, 0.12, 0.05)
+
+[node name="AlaSucia" type="CharacterBody3D" unique_id=1890438096]
+script = ExtResource("1_xvj1y")
+
+[node name="Colision" type="CollisionShape3D" parent="." unique_id=1584270014]
+shape = SubResource("BoxShape3D_imo5i")
+
+[node name="Cuerpo" type="Node3D" parent="." unique_id=808615485]
+
+[node name="VisualAsset" type="Node3D" parent="Cuerpo"]
+script = ExtResource("3_ajuste")
+tamano_objetivo = Vector3(3.0, 1.5, 1.9)
+centrar_vertical = true
+
+[node name="Ajuste" type="Node3D" parent="Cuerpo/VisualAsset"]
+
+[node name="Modelo" parent="Cuerpo/VisualAsset/Ajuste" instance=ExtResource("2_modelo")]
+
+[node name="Aviso" type="Label3D" parent="." unique_id=907700287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3, 0)
+pixel_size = 0.008
+billboard = 1
+no_depth_test = true
+modulate = Color(1, 0.3, 0.2, 1)
+text = "!"
+font_size = 110
+outline_size = 14
+
+[node name="Pips" type="Node3D" parent="." unique_id=2077390636]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+
+[node name="Pip_0" type="MeshInstance3D" parent="Pips" unique_id=1198206263 groups=["sin_contorno"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.14, 0, 0)
+mesh = SubResource("BoxMesh_6jfq6")
+
+[node name="Pip_1" type="MeshInstance3D" parent="Pips" unique_id=822060433 groups=["sin_contorno"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14, 0, 0)
+mesh = SubResource("BoxMesh_rm63u")

@@ -1,0 +1,124 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Nivel/compactador.gd" id="1_wl3lb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o8gr4"]
+albedo_color = Color(0.18, 0.18, 0.2, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="BoxMesh_mhx67"]
+material = SubResource("StandardMaterial3D_o8gr4")
+size = Vector3(4, 5, 1.6)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_14oon"]
+albedo_color = Color(1, 0.75, 0.1, 1)
+roughness = 0.85
+emission_enabled = true
+emission = Color(1, 0.75, 0.1, 1)
+emission_energy_multiplier = 1.2
+
+[sub_resource type="BoxMesh" id="BoxMesh_lc1bi"]
+material = SubResource("StandardMaterial3D_14oon")
+size = Vector3(1.6, 0.6, 0.1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_igyvq"]
+albedo_color = Color(0.95, 0.8, 0.1, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="BoxMesh_jfb5h"]
+material = SubResource("StandardMaterial3D_igyvq")
+size = Vector3(0.6, 0.35, 0.05)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wij4r"]
+albedo_color = Color(0.1, 0.1, 0.1, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="BoxMesh_ncxxe"]
+material = SubResource("StandardMaterial3D_wij4r")
+size = Vector3(0.6, 0.35, 0.05)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dhcyv"]
+albedo_color = Color(0.95, 0.8, 0.1, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="BoxMesh_ebqka"]
+material = SubResource("StandardMaterial3D_dhcyv")
+size = Vector3(0.6, 0.35, 0.05)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_72ngj"]
+albedo_color = Color(0.1, 0.1, 0.1, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="BoxMesh_ybyy7"]
+material = SubResource("StandardMaterial3D_72ngj")
+size = Vector3(0.6, 0.35, 0.05)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tugpj"]
+albedo_color = Color(0.95, 0.8, 0.1, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="BoxMesh_dq3gv"]
+material = SubResource("StandardMaterial3D_tugpj")
+size = Vector3(0.6, 0.35, 0.05)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s04k4"]
+albedo_color = Color(0.22, 0.22, 0.25, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="BoxMesh_ip76p"]
+material = SubResource("StandardMaterial3D_s04k4")
+size = Vector3(4, 0.5, 3.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rcrbq"]
+size = Vector3(4, 5, 1.6)
+
+[node name="Compactador" type="Node3D" unique_id=1106774508]
+script = ExtResource("1_wl3lb")
+
+[node name="Maquina" type="StaticBody3D" parent="." unique_id=608864497]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3)
+
+[node name="Cuerpo" type="MeshInstance3D" parent="Maquina" unique_id=390029491]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, 0)
+mesh = SubResource("BoxMesh_mhx67")
+
+[node name="Visor" type="MeshInstance3D" parent="Maquina" unique_id=635141904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6, 0.85)
+mesh = SubResource("BoxMesh_lc1bi")
+
+[node name="Franja0" type="MeshInstance3D" parent="Maquina" unique_id=1364281879]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 1, 0.82)
+mesh = SubResource("BoxMesh_jfb5h")
+
+[node name="Franja1" type="MeshInstance3D" parent="Maquina" unique_id=536218713]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 1, 0.82)
+mesh = SubResource("BoxMesh_ncxxe")
+
+[node name="Franja2" type="MeshInstance3D" parent="Maquina" unique_id=554493337]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0.82)
+mesh = SubResource("BoxMesh_ebqka")
+
+[node name="Franja3" type="MeshInstance3D" parent="Maquina" unique_id=1129815597]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 1, 0.82)
+mesh = SubResource("BoxMesh_ybyy7")
+
+[node name="Franja4" type="MeshInstance3D" parent="Maquina" unique_id=1808750779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6, 1, 0.82)
+mesh = SubResource("BoxMesh_dq3gv")
+
+[node name="Brazo" type="MeshInstance3D" parent="Maquina" unique_id=1920361927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.2, 1.5)
+mesh = SubResource("BoxMesh_ip76p")
+
+[node name="Colision" type="CollisionShape3D" parent="Maquina" unique_id=1673024993]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, 0)
+shape = SubResource("BoxShape3D_rcrbq")
+
+[node name="Rotulo" type="Label3D" parent="." unique_id=1543577195]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.3, -3)
+pixel_size = 0.008
+billboard = 1
+modulate = Color(1, 0.8, 0.3, 1)
+text = "COMPACTADOR"
+font_size = 44
+outline_size = 14

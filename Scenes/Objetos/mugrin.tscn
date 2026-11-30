@@ -1,0 +1,86 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Assets/Mundo 1/Enemigos/Mugrin.fbx" id="modelo_asset"]
+
+[ext_resource type="Script" path="res://Scripts/Sistemas/visual_ajustable.gd" id="fit_visual"]
+
+[ext_resource type="Script" path="res://Scripts/Nivel/mugrin.gd" id="1_o7tpx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qfe8k"]
+size = Vector3(1.3, 1.6, 1.3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_eugov"]
+albedo_color = Color(0.55, 0.35, 0.15, 1)
+roughness = 0.85
+emission_enabled = true
+emission = Color(0.55, 0.35, 0.15, 1)
+emission_energy_multiplier = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_bfj5o"]
+material = SubResource("StandardMaterial3D_eugov")
+size = Vector3(0.22, 0.12, 0.05)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xpddb"]
+albedo_color = Color(0.55, 0.35, 0.15, 1)
+roughness = 0.85
+emission_enabled = true
+emission = Color(0.55, 0.35, 0.15, 1)
+emission_energy_multiplier = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_v0mb5"]
+material = SubResource("StandardMaterial3D_xpddb")
+size = Vector3(0.22, 0.12, 0.05)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_deqlg"]
+albedo_color = Color(0.55, 0.35, 0.15, 1)
+roughness = 0.85
+emission_enabled = true
+emission = Color(0.55, 0.35, 0.15, 1)
+emission_energy_multiplier = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_2y1l2"]
+material = SubResource("StandardMaterial3D_deqlg")
+size = Vector3(0.22, 0.12, 0.05)
+
+[node name="Mugrin" type="CharacterBody3D" unique_id=1854641191]
+script = ExtResource("1_o7tpx")
+
+[node name="Colision" type="CollisionShape3D" parent="." unique_id=918244705]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+shape = SubResource("BoxShape3D_qfe8k")
+
+[node name="Cuerpo" type="Node3D" parent="." unique_id=1157810305]
+
+[node name="VisualAsset" type="Node3D" parent="Cuerpo"]
+script = ExtResource("fit_visual")
+tamano_objetivo = Vector3(1.55, 1.65, 1.45)
+centrar_vertical = false
+ajuste_exacto = false
+
+[node name="Ajuste" type="Node3D" parent="Cuerpo/VisualAsset"]
+
+[node name="Modelo" parent="Cuerpo/VisualAsset/Ajuste" instance=ExtResource("modelo_asset")]
+
+[node name="Aviso" type="Label3D" parent="." unique_id=1508514092]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4, 0)
+pixel_size = 0.008
+billboard = 1
+no_depth_test = true
+modulate = Color(1, 0.3, 0.2, 1)
+text = "!"
+font_size = 120
+outline_size = 14
+
+[node name="Pips" type="Node3D" parent="." unique_id=632259539]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.05, 0)
+
+[node name="Pip_0" type="MeshInstance3D" parent="Pips" unique_id=1704794549 groups=["sin_contorno"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.28, 0, 0)
+mesh = SubResource("BoxMesh_bfj5o")
+
+[node name="Pip_1" type="MeshInstance3D" parent="Pips" unique_id=1900462925 groups=["sin_contorno"]]
+mesh = SubResource("BoxMesh_v0mb5")
+
+[node name="Pip_2" type="MeshInstance3D" parent="Pips" unique_id=159349522 groups=["sin_contorno"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.28, 0, 0)
+mesh = SubResource("BoxMesh_2y1l2")

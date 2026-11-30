@@ -1,0 +1,304 @@
+[gd_scene format=3 uid="uid://b2q5j5rebfs66"]
+
+[ext_resource type="Texture2D" uid="uid://cxbv7f3xs26v5" path="res://Img/Backgrounds/menu background.png" id="1_crked"]
+[ext_resource type="Texture2D" uid="uid://d1faecmtudogj" path="res://Img/Logo/Guardian del Planeta Logo.png" id="2_y4xp8"]
+
+[ext_resource type="Script" path="res://Scripts/menu_principal.gd" id="logic_main"]
+
+[ext_resource type="AudioStream" path="res://Audio/musica_menu.wav" id="music"]
+[ext_resource type="AudioStream" path="res://Audio/clic_menu.wav" id="click"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lcdqc"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_color = Color(0.8, 0.8, 0.8, 0)
+corner_detail = 20
+shadow_color = Color(0, 0, 0, 0.34509805)
+shadow_size = 110
+
+[sub_resource type="StyleBoxFlat" id="darkpanel"]
+bg_color = Color(0.023529412, 0.19215687, 0.37254903, 0.9098039)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.32156864, 0.84313726, 0.98039216, 1)
+corner_radius_top_left = 40
+corner_radius_top_right = 40
+corner_radius_bottom_right = 40
+corner_radius_bottom_left = 40
+corner_detail = 10
+shadow_color = Color(0, 0.1882353, 0.3529412, 0.35686275)
+shadow_size = 54
+shadow_offset = Vector2(4.93, 7.09)
+
+[sub_resource type="StyleBoxFlat" id="green_normal"]
+bg_color = Color(0.08235, 0.55294, 0.14902, 0.92941)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.56078, 0.99216, 0.32941, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 7
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="green_pressed"]
+bg_color = Color(0.03922, 0.39216, 0.08627, 0.93333)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.44314, 1, 0.33333, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="green_hover"]
+bg_color = Color(0.1451, 0.72157, 0.23137, 0.93333)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.8, 1, 0.58431, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 11
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="green_focus"]
+bg_color = Color(1, 1, 1, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="blue_normal"]
+bg_color = Color(0.02745, 0.33725, 0.61569, 0.96863)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.23137, 0.92157, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 7
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="blue_pressed"]
+bg_color = Color(0.02353, 0.23922, 0.48627, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.39608, 0.72941, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="blue_hover"]
+bg_color = Color(0.03529, 0.47451, 0.82353, 0.98824)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.76863, 0.96863, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 11
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="blue_focus"]
+bg_color = Color(1, 1, 1, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="red_normal"]
+bg_color = Color(0.63922, 0.12157, 0.23922, 0.92941)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 0.38824, 0.4902, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 7
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="red_pressed"]
+bg_color = Color(0.48627, 0.09412, 0.21961, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 0.4549, 0.60784, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="red_hover"]
+bg_color = Color(0.84314, 0.19216, 0.32549, 0.96863)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 0.65882, 0.72157, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 11
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="red_focus"]
+bg_color = Color(1, 1, 1, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[node name="Menu Principal" type="Control" unique_id=2079943554]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("logic_main")
+
+[node name="ImagenFondo" type="TextureRect" parent="." unique_id=1454720454]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_crked")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Sombra Logo" type="Panel" parent="." unique_id=1584554287]
+layout_mode = 0
+offset_left = 817.0
+offset_top = 86.0
+offset_right = 993.0
+offset_bottom = 232.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_lcdqc")
+
+[node name="LogoGuardian" type="TextureRect" parent="Sombra Logo" unique_id=439083718]
+layout_mode = 1
+offset_left = -142.0
+offset_top = -84.0
+offset_right = 333.0
+offset_bottom = 228.0
+mouse_filter = 2
+texture = ExtResource("2_y4xp8")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PanelBotones" type="Panel" parent="." unique_id=693329504]
+layout_mode = 1
+offset_left = 640.0
+offset_top = 315.0
+offset_right = 1214.0
+offset_bottom = 720.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("darkpanel")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1404179270]
+layout_mode = 1
+offset_left = 678.0
+offset_top = 362.0
+offset_right = 1175.0
+offset_bottom = 715.0
+theme_override_constants/separation = 19
+
+[node name="Jugar" type="Button" parent="VBoxContainer" unique_id=107987500]
+custom_minimum_size = Vector2(405, 89)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 34
+theme_override_styles/normal = SubResource("green_normal")
+theme_override_styles/pressed = SubResource("green_pressed")
+theme_override_styles/hover = SubResource("green_hover")
+theme_override_styles/focus = SubResource("green_focus")
+text = "JUGAR"
+
+[node name="Opciones" type="Button" parent="VBoxContainer" unique_id=748530716]
+custom_minimum_size = Vector2(405, 89)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 34
+theme_override_styles/normal = SubResource("blue_normal")
+theme_override_styles/pressed = SubResource("blue_pressed")
+theme_override_styles/hover = SubResource("blue_hover")
+theme_override_styles/focus = SubResource("blue_focus")
+text = "OPCIONES"
+
+[node name="Salir" type="Button" parent="VBoxContainer" unique_id=982610321]
+custom_minimum_size = Vector2(405, 89)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 34
+theme_override_styles/normal = SubResource("red_normal")
+theme_override_styles/pressed = SubResource("red_pressed")
+theme_override_styles/hover = SubResource("red_hover")
+theme_override_styles/focus = SubResource("red_focus")
+text = "SALIR"
+
+[node name="MusicaMenu" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("music")
+volume_db = -7.0
+autoplay = true
+bus = &"Musica"
+
+[node name="SonidoBotones" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("click")
+bus = &"Efectos"

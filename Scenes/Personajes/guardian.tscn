@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://c5m6le25xo85f"]
+
+[ext_resource type="Script" uid="uid://cs5m53w7kspcn" path="res://Scripts/guardian_guia_nivel1.gd" id="1_s8eul"]
+[ext_resource type="PackedScene" uid="uid://1f8ghsjim2js" path="res://Assets/Guardian/Guardian with Idle.fbx" id="2_1ky1i"]
+
+[sub_resource type="CapsuleShape3D" id="capsule_col"]
+radius = 0.43
+height = 2.15
+
+[node name="JugadorGuia" type="CharacterBody3D" unique_id=763210029]
+editor_description = "Clic izquierdo/J: disparar al cursor sin poder moverse durante el tiro. WASD, salto e idle conservados. Arma guardada a los 2 s sin disparar."
+script = ExtResource("1_s8eul")
+ajuste_fino_apuntado_grados = 2.0
+
+[node name="ColisionJugador" type="CollisionShape3D" parent="." unique_id=839025887]
+shape = SubResource("capsule_col")
+
+[node name="ReferenciaPersonaje" type="Node3D" parent="." unique_id=2123286469]
+editor_description = "Pivote de giro del Guardián. La cápsula de colisión es invisible; el Guardián FBX es la malla visible."
+
+[node name="GuardianModelo" parent="ReferenciaPersonaje" unique_id=217886491 instance=ExtResource("2_1ky1i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.7511162, 0)
+
+[node name="CamaraIsometrica" type="Camera3D" parent="." unique_id=1494807107]
+transform = Transform3D(0.6427874, -0.5611605, 0.5214626, 0, 0.6807209, 0.7325429, -0.7660446, -0.47086933, 0.43755883, 5.420557, 7.562721, 4.62397)
+h_offset = 0.03
+v_offset = 0.09
+current = true
+fov = 44.9
+size = 7.593
+far = 683.07

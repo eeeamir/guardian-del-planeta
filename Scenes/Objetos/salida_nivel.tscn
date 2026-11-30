@@ -1,0 +1,105 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Nivel/salida_nivel.gd" id="1_c1qyy"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l2buf"]
+albedo_color = Color(0.4, 0.4, 0.45, 1)
+roughness = 0.85
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_8w6e1"]
+material = SubResource("StandardMaterial3D_l2buf")
+top_radius = 1.6
+bottom_radius = 1.6
+height = 0.04
+radial_segments = 24
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6hquy"]
+albedo_color = Color(0.3, 1, 0.5, 1)
+roughness = 0.85
+emission_enabled = true
+emission = Color(0.3, 1, 0.5, 1)
+emission_energy_multiplier = 1.2
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_7s6fx"]
+material = SubResource("StandardMaterial3D_6hquy")
+top_radius = 1.8
+bottom_radius = 1.8
+height = 0.05
+radial_segments = 24
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r6ec4"]
+albedo_color = Color(0.9, 0.9, 0.9, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="BoxMesh_jb7cv"]
+material = SubResource("StandardMaterial3D_r6ec4")
+size = Vector3(0.14, 3, 0.14)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pcdbn"]
+albedo_color = Color(0.2, 0.85, 0.35, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="BoxMesh_i0ioc"]
+material = SubResource("StandardMaterial3D_pcdbn")
+size = Vector3(1, 0.65, 0.06)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_0ujyx"]
+radius = 1.8
+
+[node name="SalidaNivel" type="Node3D" unique_id=918783530]
+script = ExtResource("1_c1qyy")
+
+[node name="Bloqueado" type="Node3D" parent="." unique_id=379323410]
+
+[node name="Disco" type="MeshInstance3D" parent="Bloqueado" unique_id=974074525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08, 0)
+mesh = SubResource("CylinderMesh_8w6e1")
+
+[node name="Rotulo" type="Label3D" parent="Bloqueado" unique_id=1017080673]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, 0)
+pixel_size = 0.008
+billboard = 1
+modulate = Color(0.8, 0.8, 0.85, 1)
+text = "SALIDA
+(completa los objetivos)"
+font_size = 44
+outline_size = 14
+
+[node name="Visual" type="Node3D" parent="." unique_id=1809922167]
+
+[node name="Disco" type="MeshInstance3D" parent="Visual" unique_id=2112434427]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08, 0)
+mesh = SubResource("CylinderMesh_7s6fx")
+
+[node name="Bandera" type="Node3D" parent="Visual" unique_id=1878519790]
+
+[node name="Mastil" type="MeshInstance3D" parent="Visual/Bandera" unique_id=1143917121]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+mesh = SubResource("BoxMesh_jb7cv")
+
+[node name="Tela" type="MeshInstance3D" parent="Visual/Bandera" unique_id=616584847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, 2.6, 0)
+mesh = SubResource("BoxMesh_i0ioc")
+
+[node name="Rotulo" type="Label3D" parent="Visual" unique_id=483104348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6, 0)
+pixel_size = 0.008
+billboard = 1
+modulate = Color(0.5, 1, 0.6, 1)
+text = "¡SALIDA!"
+font_size = 64
+outline_size = 14
+
+[node name="Luz" type="OmniLight3D" parent="Visual" unique_id=1317216944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+light_color = Color(0.4, 1, 0.5, 1)
+light_energy = 2.0
+omni_range = 6.0
+
+[node name="Zona" type="Area3D" parent="." unique_id=514575989]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+
+[node name="Forma" type="CollisionShape3D" parent="Zona" unique_id=191392888]
+shape = SubResource("SphereShape3D_0ujyx")

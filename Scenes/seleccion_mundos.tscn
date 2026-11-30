@@ -1,0 +1,557 @@
+[gd_scene format=3 uid="uid://ccd5wi36xywha"]
+
+[ext_resource type="Texture2D" uid="uid://cjpq2nb0vdfb3" path="res://Img/Banners/Seleccion de mundos.png" id="banner"]
+[ext_resource type="Texture2D" uid="uid://cxbv7f3xs26v5" path="res://Img/Backgrounds/menu background.png" id="bg"]
+[ext_resource type="Texture2D" uid="uid://d1faecmtudogj" path="res://Img/Logo/Guardian del Planeta Logo.png" id="logo"]
+[ext_resource type="Texture2D" uid="uid://dxtmvieqiovva" path="res://Img/World Selection/Mundo 1.png" id="w1"]
+[ext_resource type="Texture2D" uid="uid://bi04ehlo7ohuv" path="res://Img/World Selection/Mundo 2.png" id="w2"]
+[ext_resource type="Texture2D" uid="uid://du06s7xf5khvc" path="res://Img/World Selection/Mundo 3.png" id="w3"]
+[ext_resource type="Texture2D" uid="uid://b0eontexdlerp" path="res://Img/World Selection/Mundo 4.png" id="w4"]
+[ext_resource type="Texture2D" uid="uid://vwuhy8b5ve8b" path="res://Img/World Selection/Mundo 5.png" id="w5"]
+
+[ext_resource type="Script" path="res://Scripts/seleccion_mundos.gd" id="logic_mundos"]
+
+[ext_resource type="AudioStream" path="res://Audio/musica_menu.wav" id="music"]
+[ext_resource type="AudioStream" path="res://Audio/clic_menu.wav" id="click"]
+
+[sub_resource type="StyleBoxFlat" id="panelbg"]
+bg_color = Color(0.01569, 0.09412, 0.16863, 0.54902)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 0.2)
+corner_radius_top_left = 22
+corner_radius_top_right = 22
+corner_radius_bottom_right = 22
+corner_radius_bottom_left = 22
+
+[sub_resource type="StyleBoxFlat" id="world1"]
+bg_color = Color(0.02745, 0.15294, 0.2902, 0.94902)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.12549, 0.77255, 1, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 8
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="green_normal"]
+bg_color = Color(0.07451, 0.61961, 0.17255, 0.99216)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.6902, 1, 0.33333, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 7
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="green_pressed"]
+bg_color = Color(0.03529, 0.41176, 0.10588, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.44706, 0.98431, 0.27843, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="green_hover"]
+bg_color = Color(0.13333, 0.77255, 0.23529, 0.99216)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.90196, 1, 0.64314, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 11
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="green_focus"]
+bg_color = Color(1, 1, 1, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="world2"]
+bg_color = Color(0.02745, 0.15294, 0.2902, 0.94902)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.2549, 0.9098, 0.43922, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 8
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="world3"]
+bg_color = Color(0.02745, 0.15294, 0.2902, 0.94902)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.80784, 0.55294, 1, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 8
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="world4"]
+bg_color = Color(0.02745, 0.15294, 0.2902, 0.94902)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.08627, 0.8549, 0.98039, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 8
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="world5"]
+bg_color = Color(0.02745, 0.15294, 0.2902, 0.94902)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.74118, 0.47451, 0.97255, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 8
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="red_normal"]
+bg_color = Color(0.64706, 0.13725, 0.28235, 0.96863)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 0.47059, 0.58431, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 7
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="red_pressed"]
+bg_color = Color(0.40784, 0.07451, 0.16078, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 0.41569, 0.54118, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="red_hover"]
+bg_color = Color(0.78824, 0.25882, 0.37647, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 0.67059, 0.6902, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 11
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="red_focus"]
+bg_color = Color(1, 1, 1, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[node name="Mundos" type="Control" unique_id=1720207643]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("logic_mundos")
+
+[node name="ImagenFondo" type="TextureRect" parent="." unique_id=699819751]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="CapaOscura" type="ColorRect" parent="." unique_id=1117043309]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.01176, 0.0902, 0.20392, 0.39608)
+
+[node name="LogoGuardian" type="TextureRect" parent="." unique_id=603786954]
+layout_mode = 1
+offset_left = 607.0
+offset_top = -1.0
+offset_right = 982.0
+offset_bottom = 196.0
+mouse_filter = 2
+texture = ExtResource("logo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BannerMundos" type="TextureRect" parent="." unique_id=143010790]
+layout_mode = 1
+offset_left = 450.0
+offset_top = 181.0
+offset_right = 1170.0
+offset_bottom = 270.0
+mouse_filter = 2
+texture = ExtResource("banner")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MarcoTarjetas" type="Panel" parent="." unique_id=799753540]
+layout_mode = 1
+offset_left = 32.0
+offset_top = 282.0
+offset_right = 1569.0
+offset_bottom = 792.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("panelbg")
+
+[node name="ContenedorMundos" type="HBoxContainer" parent="." unique_id=800716722]
+layout_mode = 1
+offset_left = 64.0
+offset_top = 302.0
+offset_right = 1536.0
+offset_bottom = 775.0
+theme_override_constants/separation = 16
+
+[node name="Mundo1" type="PanelContainer" parent="ContenedorMundos" unique_id=330450676]
+custom_minimum_size = Vector2(281, 455)
+layout_mode = 2
+theme_override_styles/panel = SubResource("world1")
+
+[node name="Margen" type="MarginContainer" parent="ContenedorMundos/Mundo1" unique_id=2146257668]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 9
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ContenedorMundos/Mundo1/Margen" unique_id=1438679113]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Imagen" type="TextureRect" parent="ContenedorMundos/Mundo1/Margen/VBoxContainer" unique_id=906593775]
+custom_minimum_size = Vector2(0, 253)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("w1")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Titulo" type="Label" parent="ContenedorMundos/Mundo1/Margen/VBoxContainer" unique_id=1542683065]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "MUNDO 1
+Residuos y
+comunidad"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Jugar" type="Button" parent="ContenedorMundos/Mundo1/Margen/VBoxContainer" unique_id=923555626]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("green_normal")
+theme_override_styles/pressed = SubResource("green_pressed")
+theme_override_styles/hover = SubResource("green_hover")
+theme_override_styles/focus = SubResource("green_focus")
+text = "▶  JUGAR"
+
+[node name="Mundo2" type="PanelContainer" parent="ContenedorMundos" unique_id=393162422]
+custom_minimum_size = Vector2(281, 455)
+layout_mode = 2
+theme_override_styles/panel = SubResource("world2")
+
+[node name="Margen" type="MarginContainer" parent="ContenedorMundos/Mundo2" unique_id=1473733665]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 9
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ContenedorMundos/Mundo2/Margen" unique_id=1605833805]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Imagen" type="TextureRect" parent="ContenedorMundos/Mundo2/Margen/VBoxContainer" unique_id=1815481226]
+custom_minimum_size = Vector2(0, 253)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("w2")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Titulo" type="Label" parent="ContenedorMundos/Mundo2/Margen/VBoxContainer" unique_id=1190775793]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "MUNDO 2
+El bosque
+en peligro"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Jugar" type="Button" parent="ContenedorMundos/Mundo2/Margen/VBoxContainer" unique_id=548497989]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("green_normal")
+theme_override_styles/pressed = SubResource("green_pressed")
+theme_override_styles/hover = SubResource("green_hover")
+theme_override_styles/focus = SubResource("green_focus")
+text = "▶  JUGAR"
+
+[node name="Mundo3" type="PanelContainer" parent="ContenedorMundos" unique_id=2054111570]
+custom_minimum_size = Vector2(281, 455)
+layout_mode = 2
+theme_override_styles/panel = SubResource("world3")
+
+[node name="Margen" type="MarginContainer" parent="ContenedorMundos/Mundo3" unique_id=1803168953]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 9
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ContenedorMundos/Mundo3/Margen" unique_id=449381700]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Imagen" type="TextureRect" parent="ContenedorMundos/Mundo3/Margen/VBoxContainer" unique_id=1492489466]
+custom_minimum_size = Vector2(0, 253)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("w3")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Titulo" type="Label" parent="ContenedorMundos/Mundo3/Margen/VBoxContainer" unique_id=286884061]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "MUNDO 3
+Ciudad
+sin aire"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Jugar" type="Button" parent="ContenedorMundos/Mundo3/Margen/VBoxContainer" unique_id=403642806]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("green_normal")
+theme_override_styles/pressed = SubResource("green_pressed")
+theme_override_styles/hover = SubResource("green_hover")
+theme_override_styles/focus = SubResource("green_focus")
+text = "▶  JUGAR"
+
+[node name="Mundo4" type="PanelContainer" parent="ContenedorMundos" unique_id=1244325687]
+custom_minimum_size = Vector2(281, 455)
+layout_mode = 2
+theme_override_styles/panel = SubResource("world4")
+
+[node name="Margen" type="MarginContainer" parent="ContenedorMundos/Mundo4" unique_id=711410537]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 9
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ContenedorMundos/Mundo4/Margen" unique_id=437894127]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Imagen" type="TextureRect" parent="ContenedorMundos/Mundo4/Margen/VBoxContainer" unique_id=1811094617]
+custom_minimum_size = Vector2(0, 253)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("w4")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Titulo" type="Label" parent="ContenedorMundos/Mundo4/Margen/VBoxContainer" unique_id=1448632718]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "MUNDO 4
+Océanos
+en peligro"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Jugar" type="Button" parent="ContenedorMundos/Mundo4/Margen/VBoxContainer" unique_id=519973072]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("green_normal")
+theme_override_styles/pressed = SubResource("green_pressed")
+theme_override_styles/hover = SubResource("green_hover")
+theme_override_styles/focus = SubResource("green_focus")
+text = "▶  JUGAR"
+
+[node name="Mundo5" type="PanelContainer" parent="ContenedorMundos" unique_id=422899621]
+custom_minimum_size = Vector2(281, 455)
+layout_mode = 2
+theme_override_styles/panel = SubResource("world5")
+
+[node name="Margen" type="MarginContainer" parent="ContenedorMundos/Mundo5" unique_id=632396696]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 9
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ContenedorMundos/Mundo5/Margen" unique_id=307408125]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Imagen" type="TextureRect" parent="ContenedorMundos/Mundo5/Margen/VBoxContainer" unique_id=483591985]
+custom_minimum_size = Vector2(0, 253)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("w5")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Titulo" type="Label" parent="ContenedorMundos/Mundo5/Margen/VBoxContainer" unique_id=1711554487]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "MUNDO 5
+Crisis
+atmosférica"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Jugar" type="Button" parent="ContenedorMundos/Mundo5/Margen/VBoxContainer" unique_id=1081848629]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("green_normal")
+theme_override_styles/pressed = SubResource("green_pressed")
+theme_override_styles/hover = SubResource("green_hover")
+theme_override_styles/focus = SubResource("green_focus")
+text = "▶  JUGAR"
+
+[node name="Volver" type="Button" parent="." unique_id=1258675824]
+layout_mode = 1
+offset_left = 42.0
+offset_top = 809.0
+offset_right = 328.0
+offset_bottom = 884.0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 29
+theme_override_styles/normal = SubResource("red_normal")
+theme_override_styles/pressed = SubResource("red_pressed")
+theme_override_styles/hover = SubResource("red_hover")
+theme_override_styles/focus = SubResource("red_focus")
+text = "←  VOLVER"
+
+[node name="MusicaMenu" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("music")
+volume_db = -7.0
+autoplay = true
+bus = &"Musica"
+
+[node name="SonidoBotones" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("click")
+bus = &"Efectos"
+
+[node name="AvisoProximamente" type="AcceptDialog" parent="."]
+title = "Próximamente"
+initial_position = 1
+size = Vector2i(440, 130)
