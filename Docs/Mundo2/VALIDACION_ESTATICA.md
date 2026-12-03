@@ -1,0 +1,2 @@
+# Comprobaciones antes de publicación
+Ámbito: implementación candidata adaptada del paquete anterior; escenas declarativas generadas con objetivos y decoración editables. Se comprobaron las referencias externas de las escenas, IDs y dependencias de objetivos. No se dispone de Godot ni de un runner remoto configurado; compilación, pruebas de escena, jugabilidad, calidad visual, sonido y rendimiento no están certificados. No se debe declarar PASS de ejecución. Revisar el PR antes de integrarlo.
