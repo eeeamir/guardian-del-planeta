@@ -40,6 +40,26 @@ func _ejecutar() -> void:
 		comprobar(nivel.get("ecodatos").size() == 3, id + " tres EcoDatos")
 		comprobar(not bool(nivel.call("_obligatorios_cumplidos")), id + " salida bloqueada")
 		var total: int = nivel.call("_tareas_totales")
+		var player: Node = nivel.get("jugador")
+		var cp: Node = nivel.get("balizas")[0]
+		player.set("carga", 0.0)
+		cp.call("interactuar", player)
+		comprobar(float(player.get("carga")) == float(player.get("carga_maxima")), id + " baliza recarga")
+		comprobar(not Progreso.checkpoint_de(id).is_empty(), id + " baliza guarda")
+		var xp_cp: int = Progreso.xp_total()
+		cp.call("interactuar", player)
+		comprobar(Progreso.xp_total() == xp_cp, id + " baliza no duplica XP")
+		var objetivos: Array = nivel.get("objetivos_bosque")
+		var primero: Node = objetivos[0]
+		var estado_previo: int = int(primero.get("estado"))
+		var vida_previa: int = int(player.get("vida"))
+		var carga_previa: float = float(player.get("carga"))
+		var invalido: Dictionary = primero.call("recibir_herramienta", "Purificador")
+		comprobar(not bool(invalido.get("ok", true)) and int(primero.get("estado")) == estado_previo and int(player.get("vida")) == vida_previa and float(player.get("carga")) == carga_previa, id + " herramienta inválida no penaliza")
+		if i == 2:
+			var nucleo: Node = nivel.get("por_codigo")["N01"]
+			comprobar(not bool(nucleo.call("recibir_herramienta", "Desarmador")["ok"]), id + " núcleo bloqueado al entrar")
+
 		var iteraciones: int = 0
 		while not bool(nivel.call("_obligatorios_cumplidos")) and iteraciones < 80:
 			iteraciones += 1
@@ -70,6 +90,21 @@ func _ejecutar() -> void:
 				comprobar(int(nivel.get("fase")) == nueva_fase, id + " restaura fase " + str(nueva_fase))
 				comprobar(Progreso.xp_total() == xp, id + " XP no duplicada")
 		comprobar(bool(nivel.call("_obligatorios_cumplidos")), id + " objetivos completos")
+		var opcionales: Array = []
+		for objetivo in nivel.get("objetivos_bosque"):
+			if bool(objetivo.get("opcional")):
+				opcionales.append(objetivo)
+		comprobar(opcionales.size() == 1 and not bool(opcionales[0].call("completo")), id + " opcional no bloquea victoria")
+		if not opcionales.is_empty():
+			var opcional: Node = opcionales[0]
+			var modo: String = REGLAS.herramienta(String(opcional.get("tipo")), int(opcional.get("estado")))
+			comprobar(bool(opcional.call("recibir_herramienta", modo)["ok"]), id + " opcional disponible")
+			modo = REGLAS.herramienta(String(opcional.get("tipo")), int(opcional.get("estado")))
+			comprobar(bool(opcional.call("recibir_herramienta", modo)["ok"]), id + " opcional completo")
+			var xp_opcional: int = Progreso.xp_total()
+			comprobar(not bool(opcional.call("recibir_herramienta", modo)["ok"]) and Progreso.xp_total() == xp_opcional, id + " objetivo repetido sin recompensa")
+		await get_tree().process_frame
+		await get_tree().process_frame
 		comprobar(int(nivel.call("_tareas_totales")) == total, id + " denominador estable")
 		comprobar(bool(nivel.get("salida").get("activa")), id + " salida activa")
 		nivel.call("terminar_nivel")
@@ -99,3 +134,4 @@ func descargar(nivel: Node) -> void:
 	nivel.queue_free()
 	await get_tree().process_frame
 	await get_tree().process_frame
+

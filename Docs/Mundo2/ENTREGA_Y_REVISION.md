@@ -25,3 +25,7 @@ Pruebas automatizadas Tests/Mundo2/qa_bosque.tscn: reglas, carga, objetivos y vi
 3. Proponer mejoras de escenario y modelos provisionales. No asumir que las cantidades son definitivas.
 4. Abdiel ejecuta manual QA M2-01 a M2-17 y regresión M1. Entregar SHA, vídeo y reporte.
 5. PR hacia desarrollo/mundo-2; sin merge a main ni integración hasta autorización y pruebas.
+
+
+## Ampliación para entrega funcional
+Escenarios ampliados con sectores restaurables, plataformas y rampas, decoración FBX, delimitación de arena, escudo, señalización y ocho prefabs editables. Herramientas con iconos y guía contextual; aviso visual de ataques, partículas de fuego, corte recuperable y guardado repetible por baliza. Consultar PARAMETROS_Y_CROQUIS.md y PRUEBAS_EDGAR.md. Esta entrega cubre desarrollo de ambos integrantes, sin afirmar aprobación artística ni ejecución real. No hay cambios en sistemas comunes ni en ramas ajenas. Mantener PR borrador hasta QA.

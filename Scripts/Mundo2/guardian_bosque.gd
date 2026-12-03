@@ -18,7 +18,28 @@ func seleccionar_modo(indice: int) -> void:
 func _ajustar_objetivo(punto: Vector3, cursor: Vector2) -> Vector3:
 	if modo_forestal == 0:
 		return super._ajustar_objetivo(punto, cursor)
-	return _limitar_alcance(punto)
+	# Ayuda en pantalla, con alcance y línea de visión; nunca dispara a través de obstáculos.
+	var elegido: Vector3 = punto
+	var mejor: float = 44.0 * get_viewport().get_visible_rect().size.y / 900.0
+	var origen: Vector3 = global_position + Vector3.UP * 0.6
+	for candidato in get_tree().get_nodes_in_group("m2_objetivo"):
+		var n := candidato as Node3D
+		if n == null or not n.is_visible_in_tree() or not bool(n.get("habilitado")) or bool(n.call("completo")):
+			continue
+		var centro: Vector3 = n.call("punto_de_mira")
+		if camara.is_position_behind(centro) or origen.distance_to(centro) > alcance:
+			continue
+		var d: float = camara.unproject_position(centro).distance_to(cursor)
+		if d >= mejor:
+			continue
+		var consulta := PhysicsRayQueryParameters3D.create(origen, centro)
+		consulta.exclude = [get_rid()]
+		var choque: Dictionary = get_world_3d().direct_space_state.intersect_ray(consulta)
+		var cuerpo: Node = choque.get("collider") as Node
+		if cuerpo != null and (cuerpo == n or n.is_ancestor_of(cuerpo)):
+			mejor = d
+			elegido = centro
+	return _limitar_alcance(elegido)
 
 func _lanzar_proyectil() -> void:
 	if modo_forestal == 0:
@@ -42,7 +63,7 @@ func _lanzar_proyectil() -> void:
 	while blanco != null and not blanco.has_method("recibir_herramienta"):
 		blanco = blanco.get_parent()
 	if blanco == null:
-		mensaje.emit("Apunta al objetivo forestal señalado.")
+		mensaje.emit("Acércate y apunta al centro del objetivo forestal, sin obstáculos.")
 		return
 	var respuesta: Dictionary = blanco.call("recibir_herramienta", REGLAS.MODOS[modo_forestal])
 	mensaje.emit(String(respuesta.get("texto", "")))
@@ -51,6 +72,7 @@ func _lanzar_proyectil() -> void:
 	carga = maxf(0.0, carga - costo_disparo)
 	carga_cambiada.emit(carga, carga_maxima)
 	Sonidos.reproducir("disparo", -4.0)
+	Sonidos.reproducir("impacto", -7.0, 1.2 if modo_forestal == 1 else 1.0)
 	_animar_retroceso(rumbo.normalized())
 	accion_tutorial.emit("disparar")
 	var trazo := MeshInstance3D.new()
@@ -67,3 +89,4 @@ func _lanzar_proyectil() -> void:
 	if absf(rumbo.normalized().dot(Vector3.UP)) < 0.99:
 		trazo.look_at(impacto, Vector3.UP)
 	get_tree().create_timer(0.18, false).timeout.connect(trazo.queue_free)
+

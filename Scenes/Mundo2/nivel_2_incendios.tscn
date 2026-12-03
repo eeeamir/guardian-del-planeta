@@ -1,8 +1,11 @@
-[gd_scene load_steps=30 format=3]
+[gd_scene load_steps=54 format=3]
 
 [ext_resource type="Script" path="res://Scripts/Mundo2/nivel_bosque.gd" id="level"]
 [ext_resource type="Script" path="res://Scripts/Mundo2/guardian_bosque.gd" id="player"]
-[ext_resource type="Script" path="res://Scripts/Mundo2/objetivo_bosque.gd" id="objective"]
+[ext_resource type="PackedScene" path="res://Scenes/Mundo2/Objetos/FocoIncendio.tscn" id="obj_fuego"]
+[ext_resource type="PackedScene" path="res://Scenes/Mundo2/Objetos/Incendiaria.tscn" id="obj_incendiaria"]
+[ext_resource type="PackedScene" path="res://Scenes/Mundo2/Objetos/Cortadora.tscn" id="obj_cortadora"]
+[ext_resource type="PackedScene" path="res://Scenes/Mundo2/Objetos/PuntoPlantacion.tscn" id="obj_plantar"]
 [ext_resource type="Script" path="res://Scripts/Mundo2/decoracion_bosque.gd" id="decor"]
 [ext_resource type="PackedScene" path="res://Scenes/Personajes/guardian.tscn" id="guardian"]
 [ext_resource type="PackedScene" path="res://Scenes/Interfaz/hud_nivel.tscn" id="hud"]
@@ -22,6 +25,28 @@
 [ext_resource type="PackedScene" path="res://Assets/Mundo 2/Decoracion/N18_Tronco_caido_completo.fbx" id="log"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 2/Funcionales/N37_Deposito_agua.fbx" id="water"]
 
+
+[ext_resource type="Script" path="res://Scripts/Mundo2/baliza_bosque.gd" id="bcp"]
+[ext_resource type="Script" path="res://Scripts/Mundo2/sector_bosque.gd" id="sector"]
+[ext_resource type="Script" path="res://Scripts/Mundo2/pasarela_bosque.gd" id="pasarela"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Terreno/O01_Suelo_cesped.fbx" id="grass"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Terreno/O02_Suelo_tierra_expuesta.fbx" id="dry"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Contaminacion/N31_Suelo_quemado_extenso.fbx" id="charred"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Terreno/N12_Suelo_hojas.fbx" id="leaves"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Vegetacion/N10_Helecho.fbx" id="fern"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Obstaculos/N46_Flor_silvestre.fbx" id="flower"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Decoracion/N20_Tocon_alternativo.fbx" id="stump2"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Decoracion/N19_Ramas_cortadas.fbx" id="branches"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Decoracion/O06_Troncos_apilados.fbx" id="logs"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Obstaculos/N43_Roca_mediana.fbx" id="rock2"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Pisos modulares/N24_Puente_madera.fbx" id="bridge"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Pisos modulares/N26_Pasarela_elevada_madera.fbx" id="walkway"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Pisos modulares/N17_Rampa_natural.fbx" id="ramp"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Pisos modulares/N04_Cruce_cuatro.fbx" id="cross"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Funcionales/O10_Maquina_riego_enfriamiento.fbx" id="irrigation"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Funcionales/O11_Dispositivo_sembrador.fbx" id="sower"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Funcionales/O12_Estacion_restauracion.fbx" id="reststation"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Vegetacion/N11_Hierba_alta.fbx" id="grass2"]
 
 [sub_resource type="StandardMaterial3D" id="ground_mat"]
 albedo_color = Color(0.29, 0.27, 0.19, 1)
@@ -142,6 +167,7 @@ script = ExtResource("decor")
 recurso = ExtResource("path")
 dimensiones = Vector3(3.8, 0.12, 4.8)
 colision = false
+ajuste_exacto = true
 ancho_colision = 0.8
 
 [node name="Arbol_1_O" type="Node3D" parent="Decoracion"]
@@ -166,6 +192,7 @@ script = ExtResource("decor")
 recurso = ExtResource("path")
 dimensiones = Vector3(3.8, 0.12, 4.8)
 colision = false
+ajuste_exacto = true
 ancho_colision = 0.8
 
 [node name="Arbol_2_O" type="Node3D" parent="Decoracion"]
@@ -206,6 +233,7 @@ script = ExtResource("decor")
 recurso = ExtResource("path")
 dimensiones = Vector3(3.8, 0.12, 4.8)
 colision = false
+ajuste_exacto = true
 ancho_colision = 0.8
 
 [node name="Arbol_3_O" type="Node3D" parent="Decoracion"]
@@ -230,6 +258,7 @@ script = ExtResource("decor")
 recurso = ExtResource("path")
 dimensiones = Vector3(3.8, 0.12, 4.8)
 colision = false
+ajuste_exacto = true
 ancho_colision = 0.8
 
 [node name="Arbol_4_O" type="Node3D" parent="Decoracion"]
@@ -270,6 +299,7 @@ script = ExtResource("decor")
 recurso = ExtResource("path")
 dimensiones = Vector3(3.8, 0.12, 4.8)
 colision = false
+ajuste_exacto = true
 ancho_colision = 0.8
 
 [node name="Arbol_5_O" type="Node3D" parent="Decoracion"]
@@ -294,6 +324,7 @@ script = ExtResource("decor")
 recurso = ExtResource("path")
 dimensiones = Vector3(3.8, 0.12, 4.8)
 colision = false
+ajuste_exacto = true
 ancho_colision = 0.8
 
 [node name="Arbol_6_O" type="Node3D" parent="Decoracion"]
@@ -334,6 +365,7 @@ script = ExtResource("decor")
 recurso = ExtResource("path")
 dimensiones = Vector3(3.8, 0.12, 4.8)
 colision = false
+ajuste_exacto = true
 ancho_colision = 0.8
 
 [node name="RocaNorte" type="Node3D" parent="Decoracion"]
@@ -372,93 +404,79 @@ ancho_colision = 0.8
 
 [node name="Objetivos" type="Node3D" parent="07_Juego"]
 
-[node name="F01" type="Node3D" parent="07_Juego/Objetivos"]
+[node name="F01" parent="07_Juego/Objetivos" instance=ExtResource("obj_fuego")]
 position = Vector3(-3, 0, -5)
-script = ExtResource("objective")
 codigo = "F01"
-tipo = "fuego"
 fase = 1
 opcional = false
 dependencias = Array[String]([])
 
-[node name="I01" type="Node3D" parent="07_Juego/Objetivos"]
+[node name="I01" parent="07_Juego/Objetivos" instance=ExtResource("obj_incendiaria")]
 position = Vector3(3, 0, -8)
-script = ExtResource("objective")
 codigo = "I01"
-tipo = "incendiaria"
 fase = 1
 opcional = false
 dependencias = Array[String](["F01"])
 
-[node name="F02" type="Node3D" parent="07_Juego/Objetivos"]
+[node name="F02" parent="07_Juego/Objetivos" instance=ExtResource("obj_fuego")]
 position = Vector3(-5, 0, -17)
-script = ExtResource("objective")
 codigo = "F02"
-tipo = "fuego"
 fase = 2
 opcional = false
 dependencias = Array[String]([])
 
-[node name="F03" type="Node3D" parent="07_Juego/Objetivos"]
+[node name="F03" parent="07_Juego/Objetivos" instance=ExtResource("obj_fuego")]
 position = Vector3(5, 0, -22)
-script = ExtResource("objective")
 codigo = "F03"
-tipo = "fuego"
 fase = 2
 opcional = false
 dependencias = Array[String]([])
 
-[node name="I02" type="Node3D" parent="07_Juego/Objetivos"]
+[node name="I02" parent="07_Juego/Objetivos" instance=ExtResource("obj_incendiaria")]
 position = Vector3(0, 0, -20)
-script = ExtResource("objective")
 codigo = "I02"
-tipo = "incendiaria"
 fase = 2
 opcional = false
 dependencias = Array[String](["F02", "F03"])
 
-[node name="C01" type="Node3D" parent="07_Juego/Objetivos"]
+[node name="C01" parent="07_Juego/Objetivos" instance=ExtResource("obj_cortadora")]
 position = Vector3(1, 0, -28)
-script = ExtResource("objective")
 codigo = "C01"
-tipo = "cortadora"
 fase = 2
 opcional = false
 dependencias = Array[String]([])
+eje_patrulla = Vector3(0, 0, 1)
+amplitud_patrulla = 1.8
 
-[node name="P01" type="Node3D" parent="07_Juego/Objetivos"]
+[node name="P01" parent="07_Juego/Objetivos" instance=ExtResource("obj_plantar")]
 position = Vector3(-6, 0, -26)
-script = ExtResource("objective")
 codigo = "P01"
-tipo = "plantar"
 fase = 2
 opcional = false
 dependencias = Array[String](["F02"])
 
-[node name="P02" type="Node3D" parent="07_Juego/Objetivos"]
+[node name="P02" parent="07_Juego/Objetivos" instance=ExtResource("obj_plantar")]
 position = Vector3(6, 0, -30)
-script = ExtResource("objective")
 codigo = "P02"
-tipo = "plantar"
 fase = 2
 opcional = false
 dependencias = Array[String](["F03"])
 
-[node name="P03" type="Node3D" parent="07_Juego/Objetivos"]
-position = Vector3(-9, 0, -27)
-script = ExtResource("objective")
+[node name="P03" parent="07_Juego/Objetivos" instance=ExtResource("obj_plantar")]
+position = Vector3(-8.7, 0.8, -29)
 codigo = "P03"
-tipo = "plantar"
 fase = 2
 opcional = true
 dependencias = Array[String]([])
 
 [node name="BalizaEntrada" parent="07_Juego" instance=ExtResource("cp")]
 position = Vector3(-5, 0, 0)
+script = ExtResource("bcp")
 id_baliza = "CP01"
 
 [node name="BalizaCentral" parent="07_Juego" instance=ExtResource("cp")]
 position = Vector3(0, 0, -13)
+script = ExtResource("bcp")
 id_baliza = "CP02"
 
 [node name="Reciclaje" parent="07_Juego" instance=ExtResource("recycle")]
@@ -516,3 +534,279 @@ texto = "Plantar y cuidar árboles ayuda a recuperar el bosque."
 
 [node name="Salida" parent="07_Juego" instance=ExtResource("exit")]
 position = Vector3(0, 0, -33)
+
+[node name="CruceEntrada" type="Node3D" parent="Decoracion"]
+position = Vector3(0, 0.012, -1)
+script = ExtResource("decor")
+recurso = ExtResource("cross")
+dimensiones = Vector3(5.3, 0.13, 3.7)
+colision = false
+ancho_colision = 0.8
+ajuste_exacto = true
+
+[node name="SembradorExhibicion" type="Node3D" parent="Decoracion"]
+position = Vector3(-9, 0, 1)
+script = ExtResource("decor")
+recurso = ExtResource("sower")
+dimensiones = Vector3(1.4, 1.5, 1.4)
+colision = true
+ancho_colision = 0.8
+ajuste_exacto = false
+
+[node name="RiegoExhibicion" type="Node3D" parent="Decoracion"]
+position = Vector3(9, 0, 1)
+script = ExtResource("decor")
+recurso = ExtResource("irrigation")
+dimensiones = Vector3(1.4, 1.6, 1.4)
+colision = true
+ancho_colision = 0.8
+ajuste_exacto = false
+
+[node name="EstacionRestauracionVisual" type="Node3D" parent="Decoracion"]
+position = Vector3(8.8, 0, -5.5)
+script = ExtResource("decor")
+recurso = ExtResource("reststation")
+dimensiones = Vector3(1.8, 1.6, 1.5)
+colision = true
+ancho_colision = 0.8
+ajuste_exacto = false
+
+[node name="SueloHojas0" type="Node3D" parent="Decoracion"]
+position = Vector3(-7, 0.008, -6)
+script = ExtResource("decor")
+recurso = ExtResource("leaves")
+dimensiones = Vector3(3.3, 0.08, 3.3)
+colision = false
+ancho_colision = 0.8
+ajuste_exacto = true
+
+[node name="Helecho0" type="Node3D" parent="Decoracion"]
+position = Vector3(11.7, 0, -7.6)
+script = ExtResource("decor")
+recurso = ExtResource("fern")
+dimensiones = Vector3(0.9, 0.7, 0.9)
+colision = false
+ancho_colision = 0.8
+ajuste_exacto = false
+
+[node name="Flor0" type="Node3D" parent="Decoracion"]
+position = Vector3(-11.7, 0, -5.2)
+script = ExtResource("decor")
+recurso = ExtResource("flower")
+dimensiones = Vector3(0.6, 0.45, 0.6)
+colision = false
+ancho_colision = 0.8
+ajuste_exacto = false
+
+[node name="Hierba0" type="Node3D" parent="Decoracion"]
+position = Vector3(-10.4, 0, -4.5)
+script = ExtResource("decor")
+recurso = ExtResource("grass2")
+dimensiones = Vector3(0.7, 0.65, 0.7)
+colision = false
+ancho_colision = 0.8
+ajuste_exacto = false
+
+[node name="SueloHojas1" type="Node3D" parent="Decoracion"]
+position = Vector3(7, 0.008, -13)
+script = ExtResource("decor")
+recurso = ExtResource("leaves")
+dimensiones = Vector3(3.3, 0.08, 3.3)
+colision = false
+ancho_colision = 0.8
+ajuste_exacto = true
+
+[node name="Helecho1" type="Node3D" parent="Decoracion"]
+position = Vector3(-11.7, 0, -14.6)
+script = ExtResource("decor")
+recurso = ExtResource("fern")
+dimensiones = Vector3(0.9, 0.7, 0.9)
+colision = false
+ancho_colision = 0.8
+ajuste_exacto = false
+
+[node name="Flor1" type="Node3D" parent="Decoracion"]
+position = Vector3(11.7, 0, -12.2)
+script = ExtResource("decor")
+recurso = ExtResource("flower")
+dimensiones = Vector3(0.6, 0.45, 0.6)
+colision = false
+ancho_colision = 0.8
+ajuste_exacto = false
+
+[node name="Hierba1" type="Node3D" parent="Decoracion"]
+position = Vector3(10.4, 0, -11.5)
+script = ExtResource("decor")
+recurso = ExtResource("grass2")
+dimensiones = Vector3(0.7, 0.65, 0.7)
+colision = false
+ancho_colision = 0.8
+ajuste_exacto = false
+
+[node name="SueloHojas2" type="Node3D" parent="Decoracion"]
+position = Vector3(-7, 0.008, -20)
+script = ExtResource("decor")
+recurso = ExtResource("leaves")
+dimensiones = Vector3(3.3, 0.08, 3.3)
+colision = false
+ancho_colision = 0.8
+ajuste_exacto = true
+
+[node name="Helecho2" type="Node3D" parent="Decoracion"]
+position = Vector3(11.7, 0, -21.6)
+script = ExtResource("decor")
+recurso = ExtResource("fern")
+dimensiones = Vector3(0.9, 0.7, 0.9)
+colision = false
+ancho_colision = 0.8
+ajuste_exacto = false
+
+[node name="Flor2" type="Node3D" parent="Decoracion"]
+position = Vector3(-11.7, 0, -19.2)
+script = ExtResource("decor")
+recurso = ExtResource("flower")
+dimensiones = Vector3(0.6, 0.45, 0.6)
+colision = false
+ancho_colision = 0.8
+ajuste_exacto = false
+
+[node name="Hierba2" type="Node3D" parent="Decoracion"]
+position = Vector3(-10.4, 0, -18.5)
+script = ExtResource("decor")
+recurso = ExtResource("grass2")
+dimensiones = Vector3(0.7, 0.65, 0.7)
+colision = false
+ancho_colision = 0.8
+ajuste_exacto = false
+
+[node name="SueloHojas3" type="Node3D" parent="Decoracion"]
+position = Vector3(7, 0.008, -27)
+script = ExtResource("decor")
+recurso = ExtResource("leaves")
+dimensiones = Vector3(3.3, 0.08, 3.3)
+colision = false
+ancho_colision = 0.8
+ajuste_exacto = true
+
+[node name="Helecho3" type="Node3D" parent="Decoracion"]
+position = Vector3(-11.7, 0, -28.6)
+script = ExtResource("decor")
+recurso = ExtResource("fern")
+dimensiones = Vector3(0.9, 0.7, 0.9)
+colision = false
+ancho_colision = 0.8
+ajuste_exacto = false
+
+[node name="Flor3" type="Node3D" parent="Decoracion"]
+position = Vector3(11.7, 0, -26.2)
+script = ExtResource("decor")
+recurso = ExtResource("flower")
+dimensiones = Vector3(0.6, 0.45, 0.6)
+colision = false
+ancho_colision = 0.8
+ajuste_exacto = false
+
+[node name="Hierba3" type="Node3D" parent="Decoracion"]
+position = Vector3(10.4, 0, -25.5)
+script = ExtResource("decor")
+recurso = ExtResource("grass2")
+dimensiones = Vector3(0.7, 0.65, 0.7)
+colision = false
+ancho_colision = 0.8
+ajuste_exacto = false
+
+[node name="Ramas" type="Node3D" parent="Decoracion"]
+position = Vector3(-10.9, 0, -9)
+script = ExtResource("decor")
+recurso = ExtResource("branches")
+dimensiones = Vector3(1.7, 0.5, 1.4)
+colision = false
+ancho_colision = 0.8
+ajuste_exacto = false
+
+[node name="TroncosApilados" type="Node3D" parent="Decoracion"]
+position = Vector3(10.2, 0, -14)
+script = ExtResource("decor")
+recurso = ExtResource("logs")
+dimensiones = Vector3(1.7, 1, 1.4)
+colision = true
+ancho_colision = 0.8
+ajuste_exacto = false
+
+[node name="RocaMediana" type="Node3D" parent="Decoracion"]
+position = Vector3(-11.1, 0, -18)
+script = ExtResource("decor")
+recurso = ExtResource("rock2")
+dimensiones = Vector3(1.1, 0.8, 1.1)
+colision = true
+ancho_colision = 0.8
+ajuste_exacto = false
+
+[node name="EntradaGuia" type="Label3D" parent="Decoracion"]
+position = Vector3(0, 3.4, 2)
+billboard = 1
+font_size = 45
+outline_size = 11
+pixel_size = 0.006
+modulate = Color(0.86, 1, 0.79, 1)
+text = "SECTOR 1 · Apaga y enfría"
+
+[node name="SectorPrincipal" type="Label3D" parent="Decoracion"]
+position = Vector3(0, 3.4, -12)
+billboard = 1
+font_size = 45
+outline_size = 11
+pixel_size = 0.006
+modulate = Color(0.86, 1, 0.79, 1)
+text = "SECTOR 2 · Recupera el bosque"
+
+[node name="RestauracionEntrada" type="Node3D" parent="Decoracion"]
+position = Vector3(0, 0.015, -6)
+script = ExtResource("sector")
+objetivos = Array[String](["F01", "I01"])
+suelo_danado = ExtResource("charred")
+suelo_sano = ExtResource("grass")
+arbol_danado = ExtResource("stump2")
+arbol_sano = ExtResource("fern")
+dimensiones = Vector3(4.6, 0.1, 5.2)
+
+[node name="RestauracionOeste" type="Node3D" parent="Decoracion"]
+position = Vector3(-5.4, 0.015, -21)
+script = ExtResource("sector")
+objetivos = Array[String](["F02", "P01"])
+suelo_danado = ExtResource("charred")
+suelo_sano = ExtResource("grass")
+arbol_danado = ExtResource("stump2")
+arbol_sano = ExtResource("fern")
+dimensiones = Vector3(4.6, 0.1, 5.2)
+
+[node name="RestauracionEste" type="Node3D" parent="Decoracion"]
+position = Vector3(5.4, 0.015, -25)
+script = ExtResource("sector")
+objetivos = Array[String](["F03", "I02", "P02"])
+suelo_danado = ExtResource("charred")
+suelo_sano = ExtResource("grass")
+arbol_danado = ExtResource("stump2")
+arbol_sano = ExtResource("fern")
+dimensiones = Vector3(4.6, 0.1, 5.2)
+
+[node name="PasarelaSobreSueloQuemado" type="Node3D" parent="Decoracion"]
+position = Vector3(-8.7, 0, -29)
+script = ExtResource("pasarela")
+plataforma = ExtResource("bridge")
+rampa = ExtResource("ramp")
+altura = 0.8
+ancho = 3.8
+profundidad = 4.0
+recorrido = 3.0
+
+[node name="DesvioOpcional" type="Label3D" parent="Decoracion"]
+position = Vector3(-8.7, 3, -26.2)
+billboard = 1
+font_size = 45
+outline_size = 11
+pixel_size = 0.006
+modulate = Color(0.86, 1, 0.79, 1)
+text = "DESVÍO · Recupera una parcela"
+
+

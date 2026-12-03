@@ -1,5 +1,11 @@
 extends "res://Scripts/Nivel/nivel_base.gd"
 const REGLAS = preload("res://Scripts/Mundo2/reglas_bosque.gd")
+const ICONOS_MODO: Array[Texture2D] = [
+	preload("res://Assets/UI/Mundo2/limpieza.svg"),
+	preload("res://Assets/UI/Mundo2/sembrador.svg"),
+	preload("res://Assets/UI/Mundo2/riego.svg"),
+	preload("res://Assets/UI/Mundo2/desarmador.svg"),
+]
 const RESIDUO = preload("res://Scenes/Objetos/residuo.tscn")
 const RUTAS = ["res://Scenes/Mundo2/nivel_1_raices.tscn", "res://Scenes/Mundo2/nivel_2_incendios.tscn", "res://Scenes/Mundo2/nivel_3_tronchador.tscn"]
 const TITULOS = ["Raíces en peligro", "Incendios en la arboleda", "Tronchador"]
@@ -12,6 +18,8 @@ var salvamento: Dictionary = {}
 var botones_modo: Array[Button] = []
 var arena: Node3D
 var actualizacion_pendiente: bool = false
+var clave_guia: String = ""
+var tiempo_guia: float = 0.0
 
 func id_nivel() -> String:
 	return "2-%d" % numero
@@ -45,6 +53,8 @@ func _ready() -> void:
 	super._ready()
 	_crear_selector_modos()
 	_actualizar_barra()
+	_actualizar_sectores()
+	_actualizar_escudo()
 
 func datos_mision() -> Dictionary:
 	var objetivos: Array = []
@@ -59,8 +69,8 @@ func _crear_selector_modos() -> void:
 	panel.name = "ModosBosque"
 	hud.add_child(panel)
 	panel.set_anchors_and_offsets_preset(Control.PRESET_CENTER_BOTTOM)
-	panel.offset_left = -320
-	panel.offset_right = 320
+	panel.offset_left = -350
+	panel.offset_right = 350
 	panel.offset_top = -66
 	panel.offset_bottom = -16
 	var fila := HBoxContainer.new()
@@ -69,7 +79,9 @@ func _crear_selector_modos() -> void:
 	for i in range(REGLAS.MODOS.size()):
 		var b := Button.new()
 		b.text = REGLAS.MODOS[i]
-		b.custom_minimum_size = Vector2(138, 40)
+		b.icon = ICONOS_MODO[i]
+		b.expand_icon = false
+		b.custom_minimum_size = Vector2(148, 44)
 		b.focus_mode = Control.FOCUS_NONE
 		b.toggle_mode = true
 		b.pressed.connect(_seleccionar_modo.bind(i))
@@ -95,7 +107,11 @@ func _process(delta: float) -> void:
 	super._process(delta)
 	var panel := hud.get_node_or_null("ModosBosque") as Control
 	if panel != null:
-		panel.visible = not get_tree().paused and not terminado and not bool(jugador.get("muerto"))
+		panel.visible = not get_tree().paused and not terminado and not bool(jugador.get("muerto")) and not bool(jugador.get("bloqueado"))
+	tiempo_guia += delta
+	if tiempo_guia >= 0.25 and not terminado:
+		tiempo_guia = 0.0
+		_refrescar_indicacion()
 	if not terminado and jugador.global_position.y < -8.0 and not bool(jugador.get("muerto")):
 		jugador.call("recibir_danio", 5, jugador.global_position, "Regresa a la ruta segura.")
 		if not bool(jugador.get("muerto")):
@@ -114,6 +130,9 @@ func _aplicar_fase() -> void:
 	var cuerpo := get_node_or_null("07_Juego/CuerpoTronchador") as Node3D
 	if cuerpo != null:
 		cuerpo.visible = fase > 0
+		var colision := cuerpo.get_node_or_null("CuerpoFisico/Forma") as CollisionShape3D
+		if colision != null:
+			colision.set_deferred("disabled", fase == 0)
 		var etiqueta := cuerpo.get_node_or_null("Estado") as Label3D
 		if etiqueta != null:
 			etiqueta.text = "TRONCHADOR · FASE %d/3\nModelo provisional" % fase
@@ -158,17 +177,15 @@ func _al_incendiar(obj: Node3D) -> void:
 			break
 
 func _al_cortar(obj: Node3D) -> void:
-	if fase != 1 or numero != 3:
-		return
 	var cercano: Node3D
 	var distancia: float = INF
 	for arbol in objetivos_bosque:
-		if String(arbol.get("tipo")) == "joven" and not bool(arbol.call("completo")):
+		if String(arbol.get("tipo")) in ["joven", "plantar"] and bool(arbol.get("habilitado")) and not bool(arbol.call("completo")):
 			var d: float = arbol.global_position.distance_to(obj.global_position)
 			if d < distancia:
 				cercano = arbol
 				distancia = d
-	if cercano != null:
+	if cercano != null and distancia <= 6.5:
 		cercano.call("recibir_corte")
 
 func _actualizar_fase() -> void:
@@ -179,6 +196,7 @@ func _actualizar_fase() -> void:
 		fase += 1
 		_aplicar_fase()
 		if numero == 3 and arena != null:
+			Sonidos.reproducir("rugido_basuron", -10.0, 0.75)
 			baliza_actual = arena
 			arena.call("encender", false)
 			jugador.call("recargar", 1000.0)
@@ -188,6 +206,8 @@ func _actualizar_fase() -> void:
 			hud.mostrar_mensaje("¡Bien! Continúa al siguiente sector.", 3.0)
 	_actualizar_todo()
 	_actualizar_barra()
+	_actualizar_sectores()
+	_actualizar_escudo()
 
 func _definir_pasos() -> Array:
 	return [{"id":"bosque", "objetivo":"Restaura el bosque", "indicacion":"Q cambia de modo. Apunta y usa clic.", "cumplido":_obligatorios_cumplidos, "guia":_guia_bosque},
@@ -261,6 +281,10 @@ func _actualizar_todo() -> void:
 		if numero == 3:
 			objetivo = ["Prepárate para Tronchador", "Protege árboles y desarma brazos", "Apaga incendios y desarma lanzadores", "Reforesta para exponer el núcleo"][fase]
 		hud.set_paso(maxi(1, fase), fase_maxima, objetivo, "Q: modo · Clic: herramienta · E: interacción")
+	clave_guia = ""
+	_refrescar_indicacion()
+	_actualizar_sectores()
+	_actualizar_escudo()
 
 func _actualizar_barra() -> void:
 	if numero != 3 or fase == 0 or terminado:
@@ -295,6 +319,8 @@ func _restaurar_extra(estado: Dictionary) -> void:
 	_aplicar_fase()
 	jugador.set("modo_forestal", clampi(int(estado.get("modo_forestal", 0)), 0, 3))
 	jugador.call("recargar", 1000.0)
+	_actualizar_sectores()
+	_actualizar_escudo()
 
 func _preparar_ecodatos() -> void:
 	super._preparar_ecodatos()
@@ -369,3 +395,66 @@ func _ir_siguiente() -> void:
 func _volver_niveles() -> void:
 	get_tree().paused = false
 	get_tree().change_scene_to_file("res://Scenes/Mundo2/seleccion_bosque_desarrollo.tscn")
+
+# Instrucciones contextuales y transformación por sectores. Sin modificar el HUD común.
+func _refrescar_indicacion() -> void:
+	if terminado or _obligatorios_cumplidos():
+		return
+	var n: Node3D = _guia_bosque()
+	if n == null:
+		return
+	var texto: String = ""
+	var indicacion: String = ""
+	var clave: String = ""
+	if n.is_in_group("baliza") or n.is_in_group("estacion"):
+		clave = "recarga/" + String(n.name)
+		texto = "Recupera carga del EcoBláster"
+		indicacion = "Acércate y pulsa E. No pierdes objetivos."
+	else:
+		var tipo: String = String(n.get("tipo"))
+		var estado: int = int(n.get("estado"))
+		var modo: String = REGLAS.herramienta(tipo, estado)
+		clave = String(n.get("codigo")) + "/" + str(estado) + "/" + modo
+		texto = "%s · %s" % [modo, String(n.get("codigo"))]
+		match tipo:
+			"plantar": indicacion = "Q: Sembrador. Clic sobre la parcela." if estado == 0 else "Q: Riego. Clic sobre el brote."
+			"fuego": indicacion = "Q: Riego. Apunta al foco desde una zona segura."
+			"joven": indicacion = "Q: Riego. Protege o recupera el árbol."
+			"nucleo": indicacion = "Escudo abierto. Q: Desarmador y clic al núcleo."
+			_: indicacion = "Q: Riego. Enfría antes de desarmar." if estado == 0 else "Q: Desarmador. Recupera las piezas."
+	if clave == clave_guia:
+		return
+	clave_guia = clave
+	hud.set_paso(maxi(1, fase), fase_maxima, texto, indicacion)
+
+func _actualizar_sectores() -> void:
+	for s in get_tree().get_nodes_in_group("m2_sector_visual"):
+		if not is_ancestor_of(s):
+			continue
+		var completo: bool = true
+		for id in s.get("objetivos"):
+			if not por_codigo.has(id) or not bool(por_codigo[id].call("completo")):
+				completo = false
+				break
+		s.call("set_restaurado", completo)
+
+func _actualizar_escudo() -> void:
+	var escudo := get_node_or_null("07_Juego/CuerpoTronchador/Escudo") as Node3D
+	if escudo == null:
+		return
+	var nucleo: Node3D = por_codigo.get("N01") as Node3D
+	var protegido: bool = fase == 3 and nucleo != null and not _dependencias_cumplidas(nucleo)
+	escudo.visible = protegido
+	if nucleo != null and fase == 3:
+		var rotulo_nucleo: Label3D = nucleo.get("rotulo") as Label3D
+		if rotulo_nucleo != null and not bool(nucleo.call("completo")):
+			rotulo_nucleo.text = "Escudo cerrado: reforesta" if protegido else "Núcleo expuesto: desarmar"
+
+func _al_activar_baliza(b: Node3D) -> void:
+	if numero == 3 and fase > 0 and arena != null and b != arena:
+		hud.mostrar_mensaje("Carga recuperada. La baliza de la arena conserva la fase.")
+		return
+	super._al_activar_baliza(b)
+
+
+
