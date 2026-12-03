@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "smog_lila"
+albedo_color = Color(0.6421665, 0.5563933, 0.6872172, 1)
+roughness = 0.75

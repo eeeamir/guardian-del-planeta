@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "ventana_violeta"
+albedo_color = Color(0.5370987, 0.38109186, 0.6576277, 1)
+roughness = 0.43

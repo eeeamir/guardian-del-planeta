@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "agua"
+albedo_color = Color(0.061008543, 0.82665706, 0.9546871, 1)
+roughness = 0.28
+emission_enabled = true
+emission = Color(0.061008543, 0.82665706, 0.9546871, 1)
+emission_energy_multiplier = 0.5

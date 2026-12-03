@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "musgo"
+albedo_color = Color(0.6342527, 0.7735731, 0.2347951, 1)
+roughness = 0.7

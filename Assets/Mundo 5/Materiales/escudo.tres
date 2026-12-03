@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "escudo"
+transparency = 1
+albedo_color = Color(0.12835404, 0.8378605, 0.9639762, 0.18)
+roughness = 0.32
+emission_enabled = true
+emission = Color(0.12835404, 0.8378605, 0.9639762, 1)
+emission_energy_multiplier = 0.25

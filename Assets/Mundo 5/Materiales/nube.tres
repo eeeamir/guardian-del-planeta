@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "nube"
+albedo_color = Color(0.89114326, 0.91627353, 0.9911565, 1)
+roughness = 0.63

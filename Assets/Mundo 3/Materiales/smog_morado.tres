@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "smog_morado"
+albedo_color = Color(0.57487106, 0.4492039, 0.6342527, 1)
+roughness = 0.75

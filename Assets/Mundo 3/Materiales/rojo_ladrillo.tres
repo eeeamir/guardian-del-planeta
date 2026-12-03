@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "rojo_ladrillo"
+albedo_color = Color(0.76737565, 0.2827793, 0.2347951, 1)
+roughness = 0.75

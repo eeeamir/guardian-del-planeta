@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "verde_maquina_luz"
+albedo_color = Color(0.39588127, 0.7287319, 0.48452926, 1)
+roughness = 0.76

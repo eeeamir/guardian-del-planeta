@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "naranja"
+albedo_color = Color(0.9452769, 0.5271128, 0.12835404, 1)
+roughness = 0.76

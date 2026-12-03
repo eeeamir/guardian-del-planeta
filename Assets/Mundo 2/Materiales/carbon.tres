@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "carbon"
+albedo_color = Color(0.26006746, 0.24009366, 0.25278953, 1)
+roughness = 0.76

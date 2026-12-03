@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "azul_claro"
+albedo_color = Color(0.26006746, 0.7287319, 0.9013065, 1)
+roughness = 0.63

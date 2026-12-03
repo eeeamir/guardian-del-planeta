@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "sendero_claro"
+albedo_color = Color(0.9309246, 0.7419053, 0.5168811, 1)
+roughness = 0.76

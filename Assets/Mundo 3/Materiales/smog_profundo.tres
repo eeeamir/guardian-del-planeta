@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "smog_profundo"
+albedo_color = Color(0.2827793, 0.20598418, 0.34064347, 1)
+roughness = 0.75

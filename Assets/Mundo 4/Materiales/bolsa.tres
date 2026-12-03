@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "bolsa"
+albedo_color = Color(0.9309246, 0.91627353, 0.88082504, 1)
+roughness = 0.7

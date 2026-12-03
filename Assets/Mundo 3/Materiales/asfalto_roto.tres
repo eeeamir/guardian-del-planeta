@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "asfalto_roto"
+albedo_color = Color(0.43662706, 0.41687012, 0.46135613, 1)
+roughness = 0.75

@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "coral_amarillo"
+albedo_color = Color(1, 0.80363095, 0.17184411, 1)
+roughness = 0.7
