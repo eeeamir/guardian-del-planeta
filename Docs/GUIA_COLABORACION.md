@@ -23,12 +23,14 @@ Si ya tienes una copia, entra en ella y revisa `git status` antes de cambiar de 
 
 Las cuentas siguientes fueron indicadas por el equipo; los permisos de escritura dependen de las invitaciones del propietario. Ver una rama en este repositorio público permite leerla, pero no acredita permiso para publicar cambios.
 
+Verificación de publicación (3 de diciembre de 2026): Daniel, Ismael y Madeleine tienen escritura; Abdiel es administrador/propietario. Edgar (aobg1608) solo tiene lectura: el propietario eeeamir debe concederle escritura mediante la configuración de colaboradores y Edgar deberá aceptar la invitación si corresponde. Hasta entonces puede clonar y probar, pero no publicar su trabajo en la rama remota.
+
 | Integrante | Cuenta de GitHub | Rama personal | Destino de sus PR |
 |---|---|---|---|
 | Daniel Domínguez | Andres27dd | trabajo/m2-daniel | desarrollo/mundo-2 |
 | Edgar Lorenzo | aobg1608 | trabajo/m2-edgar | desarrollo/mundo-2 |
 | Ismael Ramos | IsmaelR-cpu | trabajo/m3-ismael | desarrollo/mundo-3 |
-| Madeleine Velásquez | Madeleinavelasquez | trabajo/m3-madeleine | desarrollo/mundo-3 |
+| Madeleine Velásquez | MadeleineVelasquez | trabajo/m3-madeleine | desarrollo/mundo-3 |
 | Abdiel Badillo | eeeamir | qa/abdiel-jugabilidad | main, solo documentación aprobada |
 
 Ejecuta únicamente el bloque de tu integrante desde la carpeta del repositorio. Estos comandos son para crear la rama local cuando todavía no existe:
