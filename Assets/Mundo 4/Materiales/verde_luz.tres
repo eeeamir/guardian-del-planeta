@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "verde_luz"
+albedo_color = Color(0.48452926, 0.940525, 0.12835404, 1)
+roughness = 0.35
+emission_enabled = true
+emission = Color(0.48452926, 0.940525, 0.12835404, 1)
+emission_energy_multiplier = 0.65

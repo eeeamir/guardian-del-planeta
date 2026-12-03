@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "smog_claro"
+albedo_color = Color(0.72202736, 0.7014107, 0.75478065, 1)
+roughness = 0.75

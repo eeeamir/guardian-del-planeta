@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "humo_tenue"
+transparency = 1
+albedo_color = Color(0.59261936, 0.58383155, 0.60971165, 0.3)
+roughness = 0.8

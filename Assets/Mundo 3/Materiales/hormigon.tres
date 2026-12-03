@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "hormigon"
+albedo_color = Color(0.694361, 0.6872172, 0.7287319, 1)
+roughness = 0.75

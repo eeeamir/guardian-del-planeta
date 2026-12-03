@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "acero"
+albedo_color = Color(0.7083697, 0.7287319, 0.76737565, 1)
+metallic = 0.32
+roughness = 0.75

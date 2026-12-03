@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "coral_danado"
+albedo_color = Color(0.49560964, 0.43662706, 0.57487106, 1)
+roughness = 0.7

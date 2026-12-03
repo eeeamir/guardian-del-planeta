@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "agua_luz"
+albedo_color = Color(0.12835404, 0.8152507, 0.8962439, 1)
+roughness = 0.3

@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "semilla"
+albedo_color = Color(0.9593466, 0.80363095, 0.46135613, 1)
+roughness = 0.76

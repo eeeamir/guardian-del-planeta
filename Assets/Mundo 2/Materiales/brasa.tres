@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "brasa"
+albedo_color = Color(0.9546871, 0.26006746, 0.012920001, 1)
+roughness = 0.8
+emission_enabled = true
+emission = Color(0.9546871, 0.26006746, 0.012920001, 1)

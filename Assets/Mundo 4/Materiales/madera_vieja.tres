@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "madera_vieja"
+albedo_color = Color(0.6576277, 0.47312066, 0.29337206, 1)
+roughness = 0.7

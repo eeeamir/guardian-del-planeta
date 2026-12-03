@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "coral_rosa"
+albedo_color = Color(0.9593466, 0.26006746, 0.57487106, 1)
+roughness = 0.7

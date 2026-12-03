@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "dorado"
+albedo_color = Color(0.940525, 0.6872172, 0.17184411, 1)
+metallic = 0.35
+roughness = 0.63

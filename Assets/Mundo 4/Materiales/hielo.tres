@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "hielo"
+albedo_color = Color(0.3491902, 0.8378605, 0.9452769, 1)
+roughness = 0.3

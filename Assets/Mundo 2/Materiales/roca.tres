@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "roca"
+albedo_color = Color(0.60971165, 0.6180314, 0.64995646, 1)
+roughness = 0.76

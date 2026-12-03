@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "violeta_claro"
+albedo_color = Color(0.7419053, 0.5563933, 0.8433892, 1)
+roughness = 0.63

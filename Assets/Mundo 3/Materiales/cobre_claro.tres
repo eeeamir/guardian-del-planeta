@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "cobre_claro"
+albedo_color = Color(0.87034494, 0.60124344, 0.38109186, 1)
+roughness = 0.75

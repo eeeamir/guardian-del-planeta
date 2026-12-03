@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "corte_madera"
+albedo_color = Color(0.9546871, 0.785777, 0.50638646, 1)
+roughness = 0.76

@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "tierra_sombra"
+albedo_color = Color(0.57487106, 0.4100209, 0.2347951, 1)
+roughness = 0.76

@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "beige"
+albedo_color = Color(0.77970624, 0.7419053, 0.694361, 1)
+roughness = 0.75

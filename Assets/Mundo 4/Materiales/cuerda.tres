@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "cuerda"
+albedo_color = Color(0.80946815, 0.672633, 0.42358288, 1)
+roughness = 0.7
