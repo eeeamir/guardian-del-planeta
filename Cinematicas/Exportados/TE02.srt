@@ -1,0 +1,14 @@
+1
+00:00:00,300 --> 00:00:04,490
+Ala Sucia amenaza desde el aire y avisa antes
+de atacar.
+
+2
+00:00:06,300 --> 00:00:13,091
+Sigue moviéndote cuando aparezca el aviso;
+aprovecha su recuperación para apuntar.
+
+3
+00:00:15,300 --> 00:00:20,837
+Límpiala con el EcoBláster y recoge los
+materiales que deja al ser neutralizada.

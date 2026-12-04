@@ -1,0 +1,232 @@
+[
+  {
+    "id": "C05",
+    "shot": "02",
+    "world": 5,
+    "commit": "1dc678478419ba6cd51c40490a59718a089ac578",
+    "scene": "res://Scenes/Mundo5/nivel_1_vuelo.tscn",
+    "target": "type:nodo",
+    "actions": [],
+    "narrative": true,
+    "reset": true,
+    "offset": [
+      15,
+      12,
+      16
+    ]
+  },
+  {
+    "id": "C05",
+    "shot": "03",
+    "world": 5,
+    "commit": "1dc678478419ba6cd51c40490a59718a089ac578",
+    "scene": "res://Scenes/Mundo5/nivel_1_vuelo.tscn",
+    "target": "type:nodo",
+    "actions": [
+      "restore"
+    ],
+    "narrative": true,
+    "offset": [
+      10,
+      9,
+      12
+    ]
+  },
+  {
+    "id": "J05",
+    "shot": "01",
+    "world": 5,
+    "commit": "1dc678478419ba6cd51c40490a59718a089ac578",
+    "scene": "res://Scenes/Mundo5/nivel_3_solaris.tscn",
+    "target": "Jefe",
+    "actions": [],
+    "narrative": true,
+    "reset": true,
+    "offset": [
+      17,
+      8,
+      20
+    ]
+  },
+  {
+    "id": "J05",
+    "shot": "02",
+    "world": 5,
+    "commit": "1dc678478419ba6cd51c40490a59718a089ac578",
+    "scene": "res://Scenes/Mundo5/nivel_3_solaris.tscn",
+    "target": "Jefe",
+    "actions": [],
+    "narrative": true,
+    "reset": false,
+    "offset": [
+      10,
+      6,
+      12
+    ]
+  },
+  {
+    "id": "J05",
+    "shot": "03",
+    "world": 5,
+    "commit": "1dc678478419ba6cd51c40490a59718a089ac578",
+    "scene": "res://Scenes/Mundo5/nivel_3_solaris.tscn",
+    "target": "Jefe",
+    "actions": [
+      "restore"
+    ],
+    "narrative": true,
+    "reset": false,
+    "offset": [
+      20,
+      14,
+      22
+    ]
+  },
+  {
+    "id": "C06",
+    "shot": "05",
+    "world": 5,
+    "commit": "1dc678478419ba6cd51c40490a59718a089ac578",
+    "scene": "res://Scenes/Mundo5/nivel_1_vuelo.tscn",
+    "target": "",
+    "actions": [
+      "restore"
+    ],
+    "narrative": true,
+    "reset": true,
+    "offset": [
+      11,
+      11,
+      17
+    ]
+  },
+  {
+    "id": "C06",
+    "shot": "06",
+    "world": 5,
+    "commit": "1dc678478419ba6cd51c40490a59718a089ac578",
+    "scene": "res://Scenes/Mundo5/nivel_1_vuelo.tscn",
+    "target": "",
+    "actions": [
+      "restore"
+    ],
+    "narrative": true,
+    "reset": true,
+    "offset": [
+      10,
+      11,
+      17
+    ]
+  },
+  {
+    "id": "TE14",
+    "shot": "01",
+    "world": 5,
+    "commit": "1dc678478419ba6cd51c40490a59718a089ac578",
+    "scene": "res://Scenes/Mundo5/nivel_1_vuelo.tscn",
+    "target": "type:vuelo",
+    "actions": [],
+    "reset": true,
+    "approach": true
+  },
+  {
+    "id": "TE14",
+    "shot": "02",
+    "world": 5,
+    "commit": "1dc678478419ba6cd51c40490a59718a089ac578",
+    "scene": "res://Scenes/Mundo5/nivel_1_vuelo.tscn",
+    "target": "type:vuelo",
+    "actions": [
+      "flight"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE14",
+    "shot": "03",
+    "world": 5,
+    "commit": "1dc678478419ba6cd51c40490a59718a089ac578",
+    "scene": "res://Scenes/Mundo5/nivel_1_vuelo.tscn",
+    "target": "type:vuelo",
+    "actions": [
+      "land"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE15",
+    "shot": "01",
+    "world": 5,
+    "commit": "1dc678478419ba6cd51c40490a59718a089ac578",
+    "scene": "res://Scenes/Mundo5/nivel_2_escudos.tscn",
+    "target": "type:nodo",
+    "actions": [],
+    "reset": true,
+    "approach": true
+  },
+  {
+    "id": "TE15",
+    "shot": "02",
+    "world": 5,
+    "commit": "1dc678478419ba6cd51c40490a59718a089ac578",
+    "scene": "res://Scenes/Mundo5/nivel_2_escudos.tscn",
+    "target": "type:nodo",
+    "actions": [
+      "tool:Estabilizador"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE15",
+    "shot": "03",
+    "world": 5,
+    "commit": "1dc678478419ba6cd51c40490a59718a089ac578",
+    "scene": "res://Scenes/Mundo5/nivel_2_escudos.tscn",
+    "target": "type:nodo",
+    "actions": [
+      "tool:Estabilizador"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE16",
+    "shot": "01",
+    "world": 5,
+    "commit": "1dc678478419ba6cd51c40490a59718a089ac578",
+    "scene": "res://Scenes/Mundo5/nivel_3_solaris.tscn",
+    "target": "Jefe",
+    "actions": [],
+    "reset": true,
+    "approach": true
+  },
+  {
+    "id": "TE16",
+    "shot": "02",
+    "world": 5,
+    "commit": "1dc678478419ba6cd51c40490a59718a089ac578",
+    "scene": "res://Scenes/Mundo5/nivel_3_solaris.tscn",
+    "target": "Jefe",
+    "actions": [
+      "restore_phase:3"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE16",
+    "shot": "03",
+    "world": 5,
+    "commit": "1dc678478419ba6cd51c40490a59718a089ac578",
+    "scene": "res://Scenes/Mundo5/nivel_3_solaris.tscn",
+    "target": "Jefe",
+    "actions": [
+      "restore"
+    ],
+    "reset": false,
+    "approach": false
+  }
+]

@@ -1,0 +1,828 @@
+[
+  {
+    "id": "C01",
+    "shot": "01",
+    "voice_seconds": 9.897551020408164,
+    "effects_source": "Audio/Efectos/baliza.wav",
+    "voice_sha256": "1cbcbb0e37c5503e128dc456df67efc06cb64752ffa32b68d19e45dd7025d11a"
+  },
+  {
+    "id": "C01",
+    "shot": "02",
+    "voice_seconds": 6.6873469387755105,
+    "effects_source": "Audio/Efectos/ecodato.wav",
+    "voice_sha256": "08410b0559aaab1d786bb6d048345dbd64df6f3f128d2b3b816b57bcfd08962d"
+  },
+  {
+    "id": "C01",
+    "shot": "03",
+    "voice_seconds": 5.990748299319728,
+    "effects_source": "Audio/Efectos/baliza.wav",
+    "voice_sha256": "017c161e4b70a949151dbd05cb4601b21d950fe95c93d3833c2fd94a5c0d81bb"
+  },
+  {
+    "id": "C01",
+    "shot": "04",
+    "voice_seconds": 4.1099319727891155,
+    "effects_source": "Audio/Efectos/baliza.wav",
+    "voice_sha256": "f57d66eefd420b4908716f8112323d1f02d05bbbd615406c83ebe475dcbbda1a"
+  },
+  {
+    "id": "C01",
+    "shot": "05",
+    "voice_seconds": 7.047256235827664,
+    "effects_source": "Audio/Efectos/ecodato.wav",
+    "voice_sha256": "fc72d6d1c8904a8368b627cb830ef37eafb33f6c021bd5cded9f127ea945693e"
+  },
+  {
+    "id": "C01",
+    "shot": "06",
+    "voice_seconds": 4.307301587301588,
+    "effects_source": "Audio/Efectos/baliza.wav",
+    "voice_sha256": "e77270a31d7db7b3f0e3d71d7f8e2a7b069ee9affd262ee38d4b9ebf2596c62e"
+  },
+  {
+    "id": "C01",
+    "shot": "07",
+    "voice_seconds": 7.01827664399093,
+    "effects_source": "Audio/Efectos/ecodato.wav",
+    "voice_sha256": "b0049ccd94ade405c643986108f807dc79fd1fd08b7ca5b860c8e57951b1b97f"
+  },
+  {
+    "id": "C02",
+    "shot": "01",
+    "voice_seconds": 4.783310657596372,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "3345c8461926b24bd1fdffae22281e649054052a16998c1e0abaeb8bd72145cf"
+  },
+  {
+    "id": "C02",
+    "shot": "02",
+    "voice_seconds": 4.690430839002268,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "bf14f63bb6954e744d60153eb7183600be789b784c93940de49a1c5397bd081c"
+  },
+  {
+    "id": "C02",
+    "shot": "03",
+    "voice_seconds": 4.922630385487528,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "fa55687955364d1a5a71554216e82b038c4029d9cfdf5d57295fe46926db5c50"
+  },
+  {
+    "id": "C03",
+    "shot": "01",
+    "voice_seconds": 4.80077097505669,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "8e3884cbc0e96843f6f0624b92b6a8ce93c65370b07b650ae13da3f307db2133"
+  },
+  {
+    "id": "C03",
+    "shot": "02",
+    "voice_seconds": 4.551111111111111,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "0668d2c41198323bd23290ce1690b4c8fe3db56fa93eed5477ad85d20e2b2cc7"
+  },
+  {
+    "id": "C03",
+    "shot": "03",
+    "voice_seconds": 4.516281179138322,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "516a3c8081619e30461511a6a08a93a4551d7ba1b8859281048ed9ef48059d2e"
+  },
+  {
+    "id": "C04",
+    "shot": "01",
+    "voice_seconds": 3.7500226757369615,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "4cf508e29c633c8c8ab1acc69f61f144ffea5b8db2bc116ef7074bdc699f2c31"
+  },
+  {
+    "id": "C04",
+    "shot": "02",
+    "voice_seconds": 4.307301587301588,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "2f270535617884649daf98abfceaaceed1c946e59ab84ee40ea067e7648ede6c"
+  },
+  {
+    "id": "C04",
+    "shot": "03",
+    "voice_seconds": 5.410249433106576,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "fc14abad2a91bd0cf0304853106dabdea95f529a661d4efde6109624b27ccb66"
+  },
+  {
+    "id": "C05",
+    "shot": "01",
+    "voice_seconds": 2.6354648526077096,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "9f052c61a4556930f6845bb03afab315743358a50d4084d7c48cc6ab40fb85e9"
+  },
+  {
+    "id": "C05",
+    "shot": "02",
+    "voice_seconds": 5.061950113378685,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "ba330edcc500576a16e68ba2ee9c6cf505a9ea50deaf4118bfac7ee81c4a5518"
+  },
+  {
+    "id": "C05",
+    "shot": "03",
+    "voice_seconds": 4.35374149659864,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "f7b6b19d4e6727c397bd238085d37b616ee871fbbb9bf5c75a881ed6c8218761"
+  },
+  {
+    "id": "J01",
+    "shot": "01",
+    "voice_seconds": 3.1927437641723357,
+    "effects_source": "Audio/Efectos/rugido_basuron.wav",
+    "voice_sha256": "f778c699b7a20981de76150b5784e45f1d5ac5161758db91757a2547a29ef608"
+  },
+  {
+    "id": "J01",
+    "shot": "02",
+    "voice_seconds": 7.163356009070295,
+    "effects_source": "Audio/Efectos/rugido_basuron.wav",
+    "voice_sha256": "f1475ddf606bd10777efb8962085da8aa2121cb8e23238ddfa209592a5b0281f"
+  },
+  {
+    "id": "J01",
+    "shot": "03",
+    "voice_seconds": 5.729569160997732,
+    "effects_source": "Audio/Efectos/rugido_basuron.wav",
+    "voice_sha256": "3075e02e7d3585aa322747e74e034854b3f17e19fc34d2d2ac69d022603dc71d"
+  },
+  {
+    "id": "J02",
+    "shot": "01",
+    "voice_seconds": 4.2260317460317465,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "9a6c1cd83de1985d21289e5550c11c8ecdbd93c12cbc1859607668757b6dc622"
+  },
+  {
+    "id": "J02",
+    "shot": "02",
+    "voice_seconds": 5.073560090702948,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "dcb0ed6dec7e1066cc68f7cf1cd7066c20ff76e846f508519a6b3585a10cc53b"
+  },
+  {
+    "id": "J02",
+    "shot": "03",
+    "voice_seconds": 4.1099319727891155,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "b56b45fa5a5c900304cdb7f030987c2d399456f7054becd0a986b7b4707fb53f"
+  },
+  {
+    "id": "J03",
+    "shot": "01",
+    "voice_seconds": 4.342131519274377,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "0df9dfdb127083b1ee7980e5e470851d3707228fb5e56b50cf871bde0ac98c00"
+  },
+  {
+    "id": "J03",
+    "shot": "02",
+    "voice_seconds": 3.7964625850340137,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "09dfeaba452ef876b92ee6645eee400487e77bf5d9164e702a5ccf42dda960a2"
+  },
+  {
+    "id": "J03",
+    "shot": "03",
+    "voice_seconds": 5.3986394557823125,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "c469521992a2c70078a493682edd7d550ff6a4b533a75de5fdeed59ee7a0ec4a"
+  },
+  {
+    "id": "J04",
+    "shot": "01",
+    "voice_seconds": 4.063492063492063,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "e83bd39cbb585c74ef70d78f518f4cb84412808086771acac70476a8299d141b"
+  },
+  {
+    "id": "J04",
+    "shot": "02",
+    "voice_seconds": 4.9458503401360545,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "f8bcc0437c95010b7ce32d730f6c3cd028c89ea124ad4a14066179f57a6da77a"
+  },
+  {
+    "id": "J04",
+    "shot": "03",
+    "voice_seconds": 5.12,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "5c51272f2f2a1777ddf98a96e5fd010065bfe3a2a954c2c39fd3efef3b19ff56"
+  },
+  {
+    "id": "J05",
+    "shot": "01",
+    "voice_seconds": 4.771700680272109,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "df804442376bb4475341dd6163400dfc802d82315277c6c12d43ab232acd4052"
+  },
+  {
+    "id": "J05",
+    "shot": "02",
+    "voice_seconds": 5.201269841269841,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "6e7ab9ea498083d2f015cc527d61e280f96fac7c980c5b3285a3ff79e5171e27"
+  },
+  {
+    "id": "J05",
+    "shot": "03",
+    "voice_seconds": 4.214421768707483,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "eb23340b607a1718fa2aca15bc59a26a60ac99c4f9877ac95b9a85de412a5bb2"
+  },
+  {
+    "id": "C06",
+    "shot": "01",
+    "voice_seconds": 3.053424036281179,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "dfa7572da6c57d26f0c9a807f7b0da351e44f3bd279cb962b44e8da7f4c26842"
+  },
+  {
+    "id": "C06",
+    "shot": "02",
+    "voice_seconds": 1.8808163265306121,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "cbbdf240f290e1f787e2a4e481afe36763eb02688d4ccaf6c6fe95cdc4899763"
+  },
+  {
+    "id": "C06",
+    "shot": "03",
+    "voice_seconds": 2.9837641723356008,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "6e78cf67f3d495f9ace0bcc1bf7b82ada32a942fcfc2f949514a787bbf24a000"
+  },
+  {
+    "id": "C06",
+    "shot": "04",
+    "voice_seconds": 2.5541950113378684,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "ebc20ddd8f640dab6cf39827a8d8f5e04fa5683cb9b0564122c6ba6d68085580"
+  },
+  {
+    "id": "C06",
+    "shot": "05",
+    "voice_seconds": 2.5541950113378684,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "a50bcb996ff760989491de61d3bdb8c984a58230999a41b1e1e71120abd251a2"
+  },
+  {
+    "id": "C06",
+    "shot": "06",
+    "voice_seconds": 5.03297052154195,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "746b39134dc4b2183ebfc2b4e77064241bb149c9056c9fdce641bea024e36e45"
+  },
+  {
+    "id": "TG01",
+    "shot": "01",
+    "voice_seconds": 6.002358276643991,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "5b9c2efe153ec2c3aeb583bcd4ca6fec63d4d9df68f7f36e551dc18650e7ed3f"
+  },
+  {
+    "id": "TG01",
+    "shot": "02",
+    "voice_seconds": 7.099546485260771,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "974b695dff2e6c407adbec1a8cac9abae0af1888cfc2011d36c175b5a7e77e28"
+  },
+  {
+    "id": "TG01",
+    "shot": "03",
+    "voice_seconds": 5.3986394557823125,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "e59208222c711ff71113dc82a00130102a6ffe3223dfe2911b5fa41ccb43c96c"
+  },
+  {
+    "id": "TG02",
+    "shot": "01",
+    "voice_seconds": 3.4946031746031747,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "cd4a9813d50656f0bb4e7edac3eb0955f9ba66c66093380313d21d690a50086b"
+  },
+  {
+    "id": "TG02",
+    "shot": "02",
+    "voice_seconds": 6.252018140589569,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "d076cb17bca23c38797de860ba534f01ced97d6ab71ecb9859f27e22f5b14b2f"
+  },
+  {
+    "id": "TG02",
+    "shot": "03",
+    "voice_seconds": 5.038730158730159,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "6aa057b975f325d000c87a8af15ed69ba98b03220d79bd085317162acc9afe79"
+  },
+  {
+    "id": "TG03",
+    "shot": "01",
+    "voice_seconds": 3.657142857142857,
+    "effects_source": "Audio/Efectos/doble_salto.wav",
+    "voice_sha256": "392485872d70c20e5627456c3dc6bc84d1d4ca7016b27c0c73c2d08665239642"
+  },
+  {
+    "id": "TG03",
+    "shot": "02",
+    "voice_seconds": 6.170748299319728,
+    "effects_source": "Audio/Efectos/doble_salto.wav",
+    "voice_sha256": "84cb98354cd19ad72df149155cc5f0075dfee7dee3343b1e2ff593d45f3226fe"
+  },
+  {
+    "id": "TG03",
+    "shot": "03",
+    "voice_seconds": 5.352199546485261,
+    "effects_source": "Audio/Efectos/doble_salto.wav",
+    "voice_sha256": "498ed3336297ec2484759da13fbf72f0f3fe5c06215fef709881871e944b2586"
+  },
+  {
+    "id": "TG04",
+    "shot": "01",
+    "voice_seconds": 3.7616326530612243,
+    "effects_source": "Audio/Efectos/disparo.wav",
+    "voice_sha256": "fa2cac3b6c29b0a5e7b7a16bbeba33ff2e36f4067b58df82ba575be60976abf6"
+  },
+  {
+    "id": "TG04",
+    "shot": "02",
+    "voice_seconds": 6.960226757369615,
+    "effects_source": "Audio/Efectos/disparo.wav",
+    "voice_sha256": "bdf5a9a6e8607c0fec85830005db259f9aeed05d3a895ded916ba5dcec028f85"
+  },
+  {
+    "id": "TG04",
+    "shot": "03",
+    "voice_seconds": 6.855736961451247,
+    "effects_source": "Audio/Efectos/disparo.wav",
+    "voice_sha256": "f857b355b859501b1ec9ae2558cf2eb0962d0da4b3aa51541d572963a07a2f83"
+  },
+  {
+    "id": "TG05",
+    "shot": "01",
+    "voice_seconds": 2.9373242630385485,
+    "effects_source": "Audio/Efectos/recoger.wav",
+    "voice_sha256": "33ac6e87f62c997411e784a8239ecba84ea58e76cf2a1585129f64ac860cf7b4"
+  },
+  {
+    "id": "TG05",
+    "shot": "02",
+    "voice_seconds": 5.2883900226757365,
+    "effects_source": "Audio/Efectos/recoger.wav",
+    "voice_sha256": "a5ff1b17eafb19a3ce82dc56288037243d10ff1a7945e8024dfa89fd0237ca95"
+  },
+  {
+    "id": "TG05",
+    "shot": "03",
+    "voice_seconds": 5.909478458049887,
+    "effects_source": "Audio/Efectos/recoger.wav",
+    "voice_sha256": "660acc3ffc259df9f29c709308ca202b3c0d7d7b5328286847d6b68f6c82bd0a"
+  },
+  {
+    "id": "TG06",
+    "shot": "01",
+    "voice_seconds": 3.5874829931972787,
+    "effects_source": "Audio/Efectos/clasificar_bien.wav",
+    "voice_sha256": "895ee263d69360a2045ed022857a6e2a2240911c02a956079648f059e7b44533"
+  },
+  {
+    "id": "TG06",
+    "shot": "02",
+    "voice_seconds": 6.9950566893424035,
+    "effects_source": "Audio/Efectos/clasificar_bien.wav",
+    "voice_sha256": "14e08381024a0fe51846c1591a863ec9a6318932cbc94bed8a9be64be7c91e21"
+  },
+  {
+    "id": "TG06",
+    "shot": "03",
+    "voice_seconds": 7.1459863945578235,
+    "effects_source": "Audio/Efectos/clasificar_bien.wav",
+    "voice_sha256": "1f9015b5e2545f2ea85bb8860907ab2bde279efcc464f4acf64a10c5c4d1502a"
+  },
+  {
+    "id": "TG07",
+    "shot": "01",
+    "voice_seconds": 3.2624036281179136,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "b10533f264ebd7188e99deb93d1a20fe23cc5c86d9cba985b74d73da954a8dfa"
+  },
+  {
+    "id": "TG07",
+    "shot": "02",
+    "voice_seconds": 6.948616780045351,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "de814046862ab5cc433407f70fe66cc6bde228f0230252d2725ca99eec8d6ff4"
+  },
+  {
+    "id": "TG07",
+    "shot": "03",
+    "voice_seconds": 5.961768707482993,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "7a8b6ef883f886f3d3825c4ad818ed4207f192ac82d9b0514b866e7b6d2e009a"
+  },
+  {
+    "id": "TG08",
+    "shot": "01",
+    "voice_seconds": 5.06780045351474,
+    "effects_source": "Audio/Efectos/baliza.wav",
+    "voice_sha256": "64c2bf9be6075c124f10f5aba61cead5536e0e76289f23ac848dd7fbf929f8bd"
+  },
+  {
+    "id": "TG08",
+    "shot": "02",
+    "voice_seconds": 7.354965986394558,
+    "effects_source": "Audio/Efectos/baliza.wav",
+    "voice_sha256": "ce2fbda430ce30fde847e894369bfec5704a570ac430238c378f26a2139799f2"
+  },
+  {
+    "id": "TG08",
+    "shot": "03",
+    "voice_seconds": 7.122766439909297,
+    "effects_source": "Audio/Efectos/baliza.wav",
+    "voice_sha256": "e0e47e99e85f83fe883d7e88456420286264801fd7a437a58624ce918ffb4913"
+  },
+  {
+    "id": "TG09",
+    "shot": "01",
+    "voice_seconds": 4.597551020408163,
+    "effects_source": "Audio/Efectos/moneda.wav",
+    "voice_sha256": "ea7f58b99faefd826c5e5f26977787691629c082ae33db293f71864c7bc2b574"
+  },
+  {
+    "id": "TG09",
+    "shot": "02",
+    "voice_seconds": 6.681587301587301,
+    "effects_source": "Audio/Efectos/moneda.wav",
+    "voice_sha256": "072af68c8ae4e1fbb0e816765fc69987e29a41c281e4c68d71925d9cfb1f1b91"
+  },
+  {
+    "id": "TG09",
+    "shot": "03",
+    "voice_seconds": 5.2477097505668935,
+    "effects_source": "Audio/Efectos/moneda.wav",
+    "voice_sha256": "fe71a993a3581d1038e74a5af95896fdfb1091a08572009731607b0778db2c2c"
+  },
+  {
+    "id": "TG10",
+    "shot": "01",
+    "voice_seconds": 5.799229024943311,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "710aeefee9f956201e2ab7ff8753da45663350327ccd8198c7018674826be616"
+  },
+  {
+    "id": "TG10",
+    "shot": "02",
+    "voice_seconds": 7.041496598639456,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "cc4fcb819174fdb1cdd8da8b50c8012a5d3e6b4604efd46be18e639152a44d4b"
+  },
+  {
+    "id": "TG10",
+    "shot": "03",
+    "voice_seconds": 6.193968253968254,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "6034a713328fb3803c5a4aa1f0edb653854773d2bd43bf757c9427db7c064bb9"
+  },
+  {
+    "id": "TE01",
+    "shot": "01",
+    "voice_seconds": 6.3100680272108844,
+    "effects_source": "Audio/Efectos/aviso_mugrin.wav",
+    "voice_sha256": "218e1633860ca57885cc0b3177ab784f291e61bf1839f5fd5ed6497fffbf2be8"
+  },
+  {
+    "id": "TE01",
+    "shot": "02",
+    "voice_seconds": 4.783310657596372,
+    "effects_source": "Audio/Efectos/aviso_mugrin.wav",
+    "voice_sha256": "5c0f78eadec1d63d2dd7f55649df3276a814134d6e3334685a17d75e842f9992"
+  },
+  {
+    "id": "TE01",
+    "shot": "03",
+    "voice_seconds": 6.623537414965987,
+    "effects_source": "Audio/Efectos/aviso_mugrin.wav",
+    "voice_sha256": "d410255f4007369b711436b60c18fe30f497b4ff5cec7e17733610a479200396"
+  },
+  {
+    "id": "TE02",
+    "shot": "01",
+    "voice_seconds": 4.040272108843538,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "30a2ddee219ca45f3877463222feb4ff8174519eed2d9c7c4916673c9921efd1"
+  },
+  {
+    "id": "TE02",
+    "shot": "02",
+    "voice_seconds": 6.640907029478458,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "37724cdd4caa98443d6cd9f64365c4e23874be2219b3c7947a02d5dda4a1168c"
+  },
+  {
+    "id": "TE02",
+    "shot": "03",
+    "voice_seconds": 5.38702947845805,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "ef6465d3891bae63d1df9e918329c6487b9b27bd6ae9cf3f462bb2372c980ab3"
+  },
+  {
+    "id": "TE03",
+    "shot": "01",
+    "voice_seconds": 4.121541950113379,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "1381b979c5aeb4b0ca1647fc270d9aeb263f3ccd6aed5553aee3f9dd8e97a088"
+  },
+  {
+    "id": "TE03",
+    "shot": "02",
+    "voice_seconds": 6.048798185941043,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "80df7e23c83121d06120ddd5954ce1767ce543fdda5938aba6ce7dfb24eeb95e"
+  },
+  {
+    "id": "TE03",
+    "shot": "03",
+    "voice_seconds": 6.025578231292517,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "b1dd60fc050fecd179fad017d782fd647398db5038a84c14c5e2fce2022aad48"
+  },
+  {
+    "id": "TE04",
+    "shot": "01",
+    "voice_seconds": 5.317369614512471,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "ccf861eaf029f83df68b86aabec73835e033b5f83f0f9834c32fdaa376529ec8"
+  },
+  {
+    "id": "TE04",
+    "shot": "02",
+    "voice_seconds": 5.3,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "ec6e2cc50cf7e1d9e5caacbd86190da4b1bdb8ba5ab3081adfb99a43785803bb"
+  },
+  {
+    "id": "TE04",
+    "shot": "03",
+    "voice_seconds": 6.48421768707483,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "457985ccdc6fb92d4effc585675a0e19e433971943900b58837f8b2f8c356eef"
+  },
+  {
+    "id": "TE05",
+    "shot": "01",
+    "voice_seconds": 6.112698412698412,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "42496e5a10d31f5f9e5e4e833c3a282da4282af37784baaffe859df5ffaae5f3"
+  },
+  {
+    "id": "TE05",
+    "shot": "02",
+    "voice_seconds": 5.485759637188209,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "0d5f8604b2ab2a853f92eaec0727197d79b02fe01a7114cb82204a4890ed2ed7"
+  },
+  {
+    "id": "TE05",
+    "shot": "03",
+    "voice_seconds": 5.636689342403628,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "275e4e406130252e66ff07ba9951110fd036f008d437ae118bca5a6214fb6012"
+  },
+  {
+    "id": "TE06",
+    "shot": "01",
+    "voice_seconds": 4.388571428571429,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "3bcc7c0ea0382cd3bfad573c9ca881c99e02b1f4d4451253c8e03a27e1e9b6b2"
+  },
+  {
+    "id": "TE06",
+    "shot": "02",
+    "voice_seconds": 4.794920634920635,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "93b9b84339571fe5367869fedde24087e2031e795f283bcfa183855634ecb1ee"
+  },
+  {
+    "id": "TE06",
+    "shot": "03",
+    "voice_seconds": 7.087936507936508,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "a084f688dccc8d35cbe6122de59e0acfdb6486bc6fb6f8b525f1d0882f338d9b"
+  },
+  {
+    "id": "TE07",
+    "shot": "01",
+    "voice_seconds": 5.352199546485261,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "d51ec3bd45d5b2d5b9d956ec5f4f55b4fdb961914010b269d168b6ad6af581a0"
+  },
+  {
+    "id": "TE07",
+    "shot": "02",
+    "voice_seconds": 6.03718820861678,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "190e8baf2053f240b078e3c05d9b5900666f20b22803729bc58ad33fbce1f3f2"
+  },
+  {
+    "id": "TE07",
+    "shot": "03",
+    "voice_seconds": 7.238866213151927,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "13c0ef2bb0d95f410046ab5bd8f6ebaa2880ae8dc3cc211cca17b4311462b5bf"
+  },
+  {
+    "id": "TE08",
+    "shot": "01",
+    "voice_seconds": 4.8704308390022675,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "7e953e9bd5baac6d6a0c6cb5413617540f5a73f79cdeb752f47fff5279dd9821"
+  },
+  {
+    "id": "TE08",
+    "shot": "02",
+    "voice_seconds": 8.272154195011337,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "cba043f111940819a4fa0e675cb735ac926b40db46e2bbe494f3aa0c38e56658"
+  },
+  {
+    "id": "TE08",
+    "shot": "03",
+    "voice_seconds": 5.909478458049887,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "c99eb7a0060ffa1b7d6598c25abb21965bd2ee489b33fe5b36a43249699c3cb5"
+  },
+  {
+    "id": "TE09",
+    "shot": "01",
+    "voice_seconds": 4.1099319727891155,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "6a2080fd2b8617ebcfd8ad60b9967377b1c24499da2fc778f3020b1ab0e5a766"
+  },
+  {
+    "id": "TE09",
+    "shot": "02",
+    "voice_seconds": 7.540725623582767,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "c406650253e5f6feb98183a9bb43d29e24c7221939f8e3ddc93386c961d64e82"
+  },
+  {
+    "id": "TE09",
+    "shot": "03",
+    "voice_seconds": 7.099546485260771,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "f12a5c7edee047c7fb63421921e38380d5f6ed6181cd9cba303332e6b9626619"
+  },
+  {
+    "id": "TE10",
+    "shot": "01",
+    "voice_seconds": 4.156371882086168,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "8b5742b5b982a5c5b9e3206ffec313926d283d0f7df43efa66d46fd471c72f8d"
+  },
+  {
+    "id": "TE10",
+    "shot": "02",
+    "voice_seconds": 6.693197278911565,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "fe79ed613510c23d7679bec6853f9849729682ea85f4048ad34b38eedf92dc7d"
+  },
+  {
+    "id": "TE10",
+    "shot": "03",
+    "voice_seconds": 6.176507936507937,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "2fc5d99e649f0f7a6cbf7e5dfb14b81cf866c2ff9a0a9450fc7881fa4c340451"
+  },
+  {
+    "id": "TE11",
+    "shot": "01",
+    "voice_seconds": 4.527891156462585,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "9b3e66dd577498b5b15c9b39ecabc2cdb67413af4d89639d5575e2c88cdfda86"
+  },
+  {
+    "id": "TE11",
+    "shot": "02",
+    "voice_seconds": 7.610385487528345,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "babdd1feb101f82602b959a413adfbc15d06e3c089c831da89769fb52dbab48f"
+  },
+  {
+    "id": "TE11",
+    "shot": "03",
+    "voice_seconds": 6.890566893424037,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "4f6cc3bb62b98355ffb1507f6edc1b33ac9e87c44d5f3e6a75e78d42c116585f"
+  },
+  {
+    "id": "TE12",
+    "shot": "01",
+    "voice_seconds": 6.379727891156462,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "4c1aaf9b6be0756febe883e603b674c159041aa00c92c0913e765452a824f85d"
+  },
+  {
+    "id": "TE12",
+    "shot": "02",
+    "voice_seconds": 7.01827664399093,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "acef9caadba1b863f0645718670895b103b22bdc4a598e6cbdbc54121809a32c"
+  },
+  {
+    "id": "TE12",
+    "shot": "03",
+    "voice_seconds": 6.10108843537415,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "8ac89bf00a8da143e072905617589e7ec1d2a0751e5ef95c16a97aba60f7d1fd"
+  },
+  {
+    "id": "TE13",
+    "shot": "01",
+    "voice_seconds": 5.572789115646258,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "c6940d67f19c20ef70f9444463c26a853779f5716a8d2e87247a5a1e79a0b33d"
+  },
+  {
+    "id": "TE13",
+    "shot": "02",
+    "voice_seconds": 6.565487528344671,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "d70a935b9374a2205c60bd865b3e75ccd6ac587e2a6b30ce8da9161519dc08ce"
+  },
+  {
+    "id": "TE13",
+    "shot": "03",
+    "voice_seconds": 6.30421768707483,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "873ea3687ca88c290a835eb0039a98c449034fbb10e7593b89e3aabe830473e6"
+  },
+  {
+    "id": "TE14",
+    "shot": "01",
+    "voice_seconds": 6.937006802721088,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "134eaa59edd33cae462de9fa9b3a6363d3a003826156df63e598e08085dd4396"
+  },
+  {
+    "id": "TE14",
+    "shot": "02",
+    "voice_seconds": 7.087936507936508,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "345a90320cf49aa746b0fad67bc2218a97eda3d9e4fd319e22fd8e07f8dbb6bd"
+  },
+  {
+    "id": "TE14",
+    "shot": "03",
+    "voice_seconds": 7.25047619047619,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "7849be8fec6d0d3e72d82a9ca2613312a9ad761b7a2f5a909c07d22607ba708c"
+  },
+  {
+    "id": "TE15",
+    "shot": "01",
+    "voice_seconds": 3.7616326530612243,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "871427bbf3a8c9a9dc6379fad8e01929259b49517a5f8ef604be6b44ffb575f8"
+  },
+  {
+    "id": "TE15",
+    "shot": "02",
+    "voice_seconds": 7.947074829931973,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "4a7ff8b857e794129a34227c684063827f1fc74ab9d60e1a93b7c0a7e3a26e12"
+  },
+  {
+    "id": "TE15",
+    "shot": "03",
+    "voice_seconds": 6.646757369614512,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "0a87becc6e4e1ee057c3de8cf91d016ae2f6e0c1f477b02b3241366ca5cef107"
+  },
+  {
+    "id": "TE16",
+    "shot": "01",
+    "voice_seconds": 6.815056689342404,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "7c6375937193af74d20550b165bf51c14763d3f07bf1fe4256d61c6d27bc2042"
+  },
+  {
+    "id": "TE16",
+    "shot": "02",
+    "voice_seconds": 6.873106575963718,
+    "effects_source": "Audio/Efectos/impacto.wav",
+    "voice_sha256": "8fe1e7379619b98e7f331f9773b4545e025d0412ec5d7069f4b9d2991790198f"
+  },
+  {
+    "id": "TE16",
+    "shot": "03",
+    "voice_seconds": 7.75546485260771,
+    "effects_source": "Audio/Efectos/reparacion.wav",
+    "voice_sha256": "df45a6af20aefb4428c95a5ea50c33593f00c4ece72f40d087924792a5cf8edd"
+  }
+]

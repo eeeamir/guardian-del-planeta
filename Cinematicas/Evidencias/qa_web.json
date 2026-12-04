@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-04",
+  "export_release_exit_code": 0,
+  "editor": "Godot 4.7.2 standard, Compatibility",
+  "browser": "Chrome headless, isolated temporary profile, public DevTools protocol",
+  "viewport": [1280, 720],
+  "url": "http://127.0.0.1:8767/index.html",
+  "observed": [
+    "Main menu loaded and visually inspected",
+    "Clicked Jugar at observed coordinates (740,325)",
+    "C01 player displayed official rooftop and Guardian, Spanish caption, panel 1/7 and controls",
+    "After C01 elapsed, world selection displayed without remaining cinematic overlay"
+  ],
+  "javascript_console_errors": 0,
+  "screenshots": ["web_menu.png", "web_intro.png", "web_fin_c01.png", "web_mapa.png"],
+  "scope": "Boot, first Jugar, C01 and return to map only. Controls and save preservation tested separately in native suite.",
+  "limitations": [
+    "Audio muted in browser; no auditory certification",
+    "No full Web gameplay regression or performance certification",
+    "Browser connector timed out; fallback used a separate headless Chrome instance",
+    "P key was sent after C01 had elapsed; resulting screenshot is map, not evidence of pause"
+  ],
+  "cleanup": "Owned Chrome instance and temporary profile closed; local HTTP server stopped. User browser profiles untouched."
+}

@@ -1,0 +1,14 @@
+1
+00:00:00,300 --> 00:00:06,563
+Las cortadoras amenazan a los árboles.
+Acércate sin entrar en su zona de ataque.
+
+2
+00:00:07,333 --> 00:00:12,969
+Selecciona Riego para enfriar la máquina. El
+aviso te indica el siguiente paso.
+
+3
+00:00:16,333 --> 00:00:22,120
+Cambia a Desarmador y apunta de nuevo. La
+cortadora queda desactivada.

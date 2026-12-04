@@ -43,7 +43,9 @@ python Cinematicas/render_videos.py --encoder auto
 python Cinematicas/verificar_produccion.py --decode
 ```
 
-El montaje conserva el aspecto de los personajes y todo el HUD, ajusta las viñetas a la duración real de la voz, incrusta subtítulos y escribe SRT independientes. La voz comienza a los 0,3 s y los efectos a los 0,5 s. La música oficial se mezcla a bajo nivel. `auto` comprueba Intel Quick Sync y usa libx264 si no está disponible. Los recibos de exportación incluyen hashes y evitan renderizados repetidos. `--draft` permite audio pendiente, añade una marca visible y nunca permite imágenes ausentes; no debe usarse para una entrega final.
+El montaje conserva el aspecto de los personajes y todo el HUD, ajusta las viñetas a la duración real de la voz, incrusta subtítulos y escribe SRT independientes. La voz comienza a los 0,3 s y los efectos a los 0,5 s. La música oficial se mezcla a bajo nivel y continúa durante cada video, sin reiniciarse entre viñetas. `auto` comprueba Intel Quick Sync y usa libx264 si no está disponible. Los recibos de exportación incluyen hashes y evitan renderizados repetidos. `--draft` permite audio pendiente, añade una marca visible y nunca permite imágenes ausentes; no debe usarse para una entrega final.
+
+`python Cinematicas/mezclar_audio_continuo.py` permite actualizar la mezcla de MP4 ya existentes conservando los paquetes H.264 (SHA-256 comprobado), sin recodificar la imagen. Después se debe ejecutar nuevamente la QA completa.
 
 ## Reproductor y campaña
 
@@ -59,3 +61,14 @@ Los disparadores de M1 usan pasos y señales reales. Las transiciones requieren 
 La prueba usa un archivo audiovisual temporal, comprueba el recorrido Jugar → C01 → mapa, pausa/continuar/omitir/repetición, y compara el progreso en memoria y en disco. Los resultados se guardan en `Evidencias/pruebas_reproductor.json`.
 
 Los filtros de exportación incluyen los dos JSON necesarios y excluyen MP4, registros y herramientas de producción. Godot reproduce imágenes y WAV, sin depender de MP4 nativo, tanto en Windows como en Web.
+
+## Exportación y prueba Web
+
+La edición .NET del editor no exporta Web. Utilizar el editor **estándar** 4.7.2 y la plantilla oficial Web correspondiente. `preparar_web.py` verifica SHA-256 y extrae solamente la plantilla necesaria a una caché privada; no reemplaza las plantillas existentes del usuario.
+
+```powershell
+python Cinematicas/exportar_web.py --godot "$env:USERPROFILE/.cache/guardian-audiovisual/godot-standard/Godot_v4.7.2-stable_win64_console.exe"
+python -m http.server 8767 --bind 127.0.0.1 --directory ../Cinematicas_Entrega_Web
+```
+
+El helper restaura el preset portable del proyecto después de exportar. El build local queda fuera del repositorio. En otra terminal, `python -i Cinematicas/probar_web.py` abre Chrome headless con perfil temporal propio y guarda capturas de prueba; no usa las pestañas del usuario. Los helpers `click`, `snapshot` y `close` permiten comprobar el canvas. Esta prueba requiere Chrome instalado y las dependencias de `requirements.txt`. Consultar `Evidencias/qa_web.json` para el recorrido realmente comprobado; no equivale a una regresión manual de toda la campaña.

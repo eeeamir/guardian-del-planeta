@@ -1,0 +1,18 @@
+1
+00:00:00,300 --> 00:00:04,839
+Los focos de incendio y las máquinas
+incendiarias exigen atención.
+
+2
+00:00:06,300 --> 00:00:11,245
+Usa Riego para apagar el foco y enfriar la
+máquina cuando esté disponible.
+
+3
+00:00:15,300 --> 00:00:21,975
+Aplica Desarmador sobre la máquina enfriada.
+Sigue los objetivos para reforestar el
+
+4
+00:00:21,975 --> 00:00:22,538
+sector.

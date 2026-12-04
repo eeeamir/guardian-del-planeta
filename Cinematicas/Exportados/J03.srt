@@ -1,0 +1,14 @@
+1
+00:00:00,300 --> 00:00:04,792
+Señor Smog se alimenta de las emisiones que
+oscurecen la ciudad.
+
+2
+00:00:07,300 --> 00:00:11,246
+Purifica las nubes y desactiva las fuentes de
+humo.
+
+3
+00:00:14,300 --> 00:00:19,849
+Activa las torres para recuperar la
+visibilidad y purificar el núcleo.

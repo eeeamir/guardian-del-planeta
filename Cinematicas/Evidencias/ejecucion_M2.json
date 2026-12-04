@@ -1,0 +1,41 @@
+[
+  {
+    "id": "TE07",
+    "shot": "01",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_3_tronchador.tscn",
+    "target": "Tronchador",
+    "actions": [
+      "restore_phase:1"
+    ],
+    "reset": true,
+    "approach": true
+  },
+  {
+    "id": "TE07",
+    "shot": "02",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_3_tronchador.tscn",
+    "target": "Tronchador",
+    "actions": [
+      "restore_phase:2"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE07",
+    "shot": "03",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_3_tronchador.tscn",
+    "target": "Tronchador",
+    "actions": [
+      "restore"
+    ],
+    "reset": false,
+    "approach": false
+  }
+]

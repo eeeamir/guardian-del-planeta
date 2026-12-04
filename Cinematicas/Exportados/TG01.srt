@@ -1,0 +1,14 @@
+1
+00:00:00,300 --> 00:00:06,452
+W, A, S y D, o las flechas, mueven al Guardián
+por la comunidad.
+
+2
+00:00:07,233 --> 00:00:14,483
+Mantén una dirección para caminar. La cámara
+isométrica acompaña al personaje.
+
+3
+00:00:16,233 --> 00:00:21,782
+No necesitas girar la cámara: sigue la flecha
+amarilla hasta el siguiente objetivo.

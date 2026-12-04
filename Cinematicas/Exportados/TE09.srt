@@ -1,0 +1,22 @@
+1
+00:00:00,300 --> 00:00:04,560
+Los emisores siguen creando nubes mientras
+estén activos.
+
+2
+00:00:06,300 --> 00:00:13,181
+Acércate a su terminal y pulsa E para detener
+la emisión. Después, purifica las nubes
+
+3
+00:00:13,181 --> 00:00:13,991
+restantes.
+
+4
+00:00:15,300 --> 00:00:21,728
+Vigila a los saboteadores: pueden atacar los
+filtros. Neutralízalos con la herramienta
+
+5
+00:00:21,728 --> 00:00:22,550
+disponible.

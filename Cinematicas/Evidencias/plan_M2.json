@@ -1,0 +1,273 @@
+[
+  {
+    "id": "C02",
+    "shot": "02",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_1_raices.tscn",
+    "target": "type:cortadora",
+    "actions": [],
+    "narrative": true,
+    "reset": true,
+    "offset": [
+      15,
+      12,
+      16
+    ]
+  },
+  {
+    "id": "C02",
+    "shot": "03",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_1_raices.tscn",
+    "target": "type:plantar",
+    "actions": [
+      "restore"
+    ],
+    "narrative": true,
+    "offset": [
+      10,
+      9,
+      12
+    ]
+  },
+  {
+    "id": "C03",
+    "shot": "01",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_1_raices.tscn",
+    "target": "",
+    "actions": [
+      "restore"
+    ],
+    "narrative": true,
+    "reset": true,
+    "offset": [
+      16,
+      14,
+      18
+    ]
+  },
+  {
+    "id": "J02",
+    "shot": "01",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_3_tronchador.tscn",
+    "target": "Tronchador",
+    "actions": [],
+    "narrative": true,
+    "reset": true,
+    "offset": [
+      17,
+      8,
+      20
+    ]
+  },
+  {
+    "id": "J02",
+    "shot": "02",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_3_tronchador.tscn",
+    "target": "Tronchador",
+    "actions": [],
+    "narrative": true,
+    "reset": false,
+    "offset": [
+      10,
+      6,
+      12
+    ]
+  },
+  {
+    "id": "J02",
+    "shot": "03",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_3_tronchador.tscn",
+    "target": "Tronchador",
+    "actions": [
+      "restore"
+    ],
+    "narrative": true,
+    "reset": false,
+    "offset": [
+      20,
+      14,
+      22
+    ]
+  },
+  {
+    "id": "C06",
+    "shot": "02",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_1_raices.tscn",
+    "target": "",
+    "actions": [
+      "restore"
+    ],
+    "narrative": true,
+    "reset": true,
+    "offset": [
+      14,
+      11,
+      17
+    ]
+  },
+  {
+    "id": "TE04",
+    "shot": "01",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_1_raices.tscn",
+    "target": "type:plantar",
+    "actions": [],
+    "reset": true,
+    "approach": true
+  },
+  {
+    "id": "TE04",
+    "shot": "02",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_1_raices.tscn",
+    "target": "type:plantar",
+    "actions": [
+      "tool:Sembrador"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE04",
+    "shot": "03",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_1_raices.tscn",
+    "target": "type:plantar",
+    "actions": [
+      "tool:Riego"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE05",
+    "shot": "01",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_1_raices.tscn",
+    "target": "type:cortadora",
+    "actions": [
+      "prepare_target"
+    ],
+    "reset": true,
+    "approach": true
+  },
+  {
+    "id": "TE05",
+    "shot": "02",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_1_raices.tscn",
+    "target": "type:cortadora",
+    "actions": [
+      "tool:Riego"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE05",
+    "shot": "03",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_1_raices.tscn",
+    "target": "type:cortadora",
+    "actions": [
+      "tool:Desarmador"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE06",
+    "shot": "01",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_2_incendios.tscn",
+    "target": "type:fuego",
+    "actions": [],
+    "reset": true,
+    "approach": true
+  },
+  {
+    "id": "TE06",
+    "shot": "02",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_2_incendios.tscn",
+    "target": "type:fuego",
+    "actions": [
+      "tool:Riego"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE06",
+    "shot": "03",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_2_incendios.tscn",
+    "target": "type:fuego",
+    "actions": [
+      "restore"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE07",
+    "shot": "01",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_3_tronchador.tscn",
+    "target": "Tronchador",
+    "actions": [
+      "restore_phase:1"
+    ],
+    "reset": true,
+    "approach": true
+  },
+  {
+    "id": "TE07",
+    "shot": "02",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_3_tronchador.tscn",
+    "target": "Tronchador",
+    "actions": [
+      "restore_phase:2"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE07",
+    "shot": "03",
+    "world": 2,
+    "commit": "8fb2e333eae12daa8a3c982ed9d8b2023e2b33fc",
+    "scene": "res://Scenes/Mundo2/nivel_3_tronchador.tscn",
+    "target": "Tronchador",
+    "actions": [
+      "restore"
+    ],
+    "reset": false,
+    "approach": false
+  }
+]

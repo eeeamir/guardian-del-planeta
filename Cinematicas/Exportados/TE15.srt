@@ -1,0 +1,22 @@
+1
+00:00:00,300 --> 00:00:04,212
+Selecciona Estabilizador y apunta al nodo
+inestable.
+
+2
+00:00:06,300 --> 00:00:13,061
+Aplica la herramienta indicada y evita los
+pulsos señalados. Algunos escudos necesitan
+
+3
+00:00:13,061 --> 00:00:14,397
+dos aplicaciones.
+
+4
+00:00:15,300 --> 00:00:21,711
+El nodo cambia a su estado estabilizado.
+Continúa hacia el siguiente objetivo de la
+
+5
+00:00:21,711 --> 00:00:22,097
+fase.

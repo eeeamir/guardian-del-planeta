@@ -1,0 +1,14 @@
+1
+00:00:00,300 --> 00:00:03,945
+Corre con Mayús mientras mantienes una
+dirección.
+
+2
+00:00:06,300 --> 00:00:12,702
+La resistencia disminuye al correr. Si se
+agota, el Guardián necesita recuperarse.
+
+3
+00:00:15,300 --> 00:00:20,489
+Suelta Mayús y camina para recuperar
+resistencia antes de continuar.

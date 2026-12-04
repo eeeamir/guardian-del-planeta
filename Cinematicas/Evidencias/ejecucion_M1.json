@@ -1,0 +1,316 @@
+[
+  {
+    "id": "C02",
+    "shot": "01",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "target": "",
+    "actions": [
+      "restore"
+    ],
+    "narrative": true,
+    "reset": true,
+    "offset": [
+      16,
+      14,
+      18
+    ]
+  },
+  {
+    "id": "J01",
+    "shot": "01",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_3_rey_basuron.tscn",
+    "target": "jefe",
+    "actions": [
+      "boss:1"
+    ],
+    "narrative": true,
+    "reset": true,
+    "offset": [
+      17,
+      8,
+      20
+    ]
+  },
+  {
+    "id": "J01",
+    "shot": "02",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_3_rey_basuron.tscn",
+    "target": "jefe",
+    "actions": [
+      "boss:2"
+    ],
+    "narrative": true,
+    "reset": false,
+    "offset": [
+      10,
+      6,
+      12
+    ]
+  },
+  {
+    "id": "J01",
+    "shot": "03",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_3_rey_basuron.tscn",
+    "target": "jefe",
+    "actions": [
+      "boss:3"
+    ],
+    "narrative": true,
+    "reset": false,
+    "offset": [
+      20,
+      14,
+      22
+    ]
+  },
+  {
+    "id": "C06",
+    "shot": "01",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "target": "",
+    "actions": [
+      "restore"
+    ],
+    "narrative": true,
+    "reset": true,
+    "offset": [
+      15,
+      11,
+      17
+    ]
+  },
+  {
+    "id": "TG02",
+    "shot": "01",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "target": "",
+    "actions": [],
+    "reset": true,
+    "approach": true
+  },
+  {
+    "id": "TG02",
+    "shot": "02",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "target": "",
+    "actions": [
+      "run"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TG02",
+    "shot": "03",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "target": "",
+    "actions": [
+      "move"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TG03",
+    "shot": "01",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "target": "",
+    "actions": [],
+    "reset": true,
+    "approach": true
+  },
+  {
+    "id": "TG03",
+    "shot": "02",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "target": "",
+    "actions": [
+      "jump"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TG03",
+    "shot": "03",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "target": "",
+    "actions": [
+      "jump"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TG07",
+    "shot": "01",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "target": "capsula",
+    "actions": [],
+    "reset": true,
+    "approach": true
+  },
+  {
+    "id": "TG07",
+    "shot": "02",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "target": "capsula",
+    "actions": [
+      "damage"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TG07",
+    "shot": "03",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "target": "capsula",
+    "actions": [
+      "heal"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TG08",
+    "shot": "01",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "target": "baliza",
+    "actions": [],
+    "reset": true,
+    "approach": true
+  },
+  {
+    "id": "TG08",
+    "shot": "02",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "target": "baliza",
+    "actions": [
+      "checkpoint"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TG08",
+    "shot": "03",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "target": "baliza",
+    "actions": [
+      "respawn"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TG09",
+    "shot": "01",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "target": "",
+    "actions": [],
+    "reset": true,
+    "approach": true
+  },
+  {
+    "id": "TG09",
+    "shot": "02",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "target": "",
+    "actions": [
+      "reward"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TG09",
+    "shot": "03",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "target": "",
+    "actions": [
+      "result"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE03",
+    "shot": "01",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_3_rey_basuron.tscn",
+    "target": "jefe",
+    "actions": [
+      "boss:1"
+    ],
+    "reset": true,
+    "approach": true
+  },
+  {
+    "id": "TE03",
+    "shot": "02",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_3_rey_basuron.tscn",
+    "target": "jefe",
+    "actions": [
+      "boss:2"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE03",
+    "shot": "03",
+    "world": 1,
+    "commit": "c8a774049409302d5310a4de24db5d968ec4c8c3",
+    "scene": "res://Scenes/Mundo1/nivel_3_rey_basuron.tscn",
+    "target": "jefe",
+    "actions": [
+      "boss:3"
+    ],
+    "reset": false,
+    "approach": false
+  }
+]

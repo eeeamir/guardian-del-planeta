@@ -1,0 +1,14 @@
+1
+00:00:00,300 --> 00:00:06,760
+El Mugrín avisa antes de lanzar basura.
+Observa la señal y prepara una esquiva.
+
+2
+00:00:07,533 --> 00:00:12,466
+Muévete fuera de su ataque y apunta al enemigo
+con el EcoBláster.
+
+3
+00:00:16,533 --> 00:00:23,307
+Tras tres impactos efectivos, se convierte en
+materiales reciclables. Recógelos con E.

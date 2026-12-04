@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "entries": [
+    {
+      "id": "C01",
+      "title": "El origen del Guardián",
+      "errors": [],
+      "shots": [
+        {
+          "id": "01",
+          "image_sha256": "c765e8ad31da73ff351474b886cd54773305ea341972a98348529c7c3d78a748",
+          "voice_seconds": 9.897551020408164
+        },
+        {
+          "id": "02",
+          "image_sha256": "1aaec0186e8eb783cbf8dc0b105f5253170b892d73d45d8f16130291538199df",
+          "voice_seconds": 6.6873469387755105
+        },
+        {
+          "id": "03",
+          "image_sha256": "090e8be5ecbca439e332a0247acb7c3d67b1b37423c4b30f9fb8cf22be2cb98d",
+          "voice_seconds": 5.990748299319728
+        },
+        {
+          "id": "04",
+          "image_sha256": "993d0994d7b2178d47e0ed7b33fb990e199955fe85b052b503856138d20c6292",
+          "voice_seconds": 4.1099319727891155
+        },
+        {
+          "id": "05",
+          "image_sha256": "1e60d79b04a9b19a53ee3e42a6e2ecfab072c4885767410811fd3dd0b019a2e6",
+          "voice_seconds": 7.047256235827664
+        },
+        {
+          "id": "06",
+          "image_sha256": "9a064d4748e9b98db88d58ecd886579955ca9a550bca0ad646c9fc22a5ed316b",
+          "voice_seconds": 4.307301587301588
+        },
+        {
+          "id": "07",
+          "image_sha256": "8557f9ef7afc034c44db539a812c581521c9146e02e9bf51312b86d29b2cd720",
+          "voice_seconds": 7.01827664399093
+        }
+      ],
+      "art_status": "official",
+      "video": {
+        "duration": 62.821333,
+        "bytes": 30327588,
+        "sha256": "984ca9d1fbcb22acbaf67178ef544990d672ad09da9f544d2bfa88421d71cf3d"
+      },
+      "full_decode": "passed",
+      "audio_peak_dbfs": -2.1
+    }
+  ]
+}

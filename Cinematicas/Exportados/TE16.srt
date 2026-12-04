@@ -1,0 +1,26 @@
+1
+00:00:00,300 --> 00:00:06,711
+Solaris combina lo aprendido: primero limpia,
+recoge y clasifica los residuos del
+
+2
+00:00:06,711 --> 00:00:07,265
+escudo.
+
+3
+00:00:08,033 --> 00:00:13,921
+Después siembra, riega, estabiliza, purifica
+el aire y recoge los residuos del agua
+
+4
+00:00:13,921 --> 00:00:15,056
+según cada fase.
+
+5
+00:00:17,033 --> 00:00:23,698
+En la última fase, usa la ruta de vuelo y
+estabiliza los nodos finales antes de actuar
+
+6
+00:00:23,698 --> 00:00:24,938
+sobre el núcleo.

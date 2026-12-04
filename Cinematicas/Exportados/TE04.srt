@@ -1,0 +1,14 @@
+1
+00:00:00,300 --> 00:00:05,767
+Busca un punto de plantación y selecciona
+Sembrador con Q o con el botón.
+
+2
+00:00:06,533 --> 00:00:11,983
+Apunta al punto y aplica Sembrador. La semilla
+queda plantada.
+
+3
+00:00:15,533 --> 00:00:22,167
+Cambia a Riego y úsalo sobre la semilla. El
+árbol crece y el objetivo queda restaurado.

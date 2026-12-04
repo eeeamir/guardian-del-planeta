@@ -1,0 +1,128 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Your video card drivers are known to have low quality OpenGL 3.3 support, switching to ANGLE.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8229)
+OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: aaebda1c5a40) - Compatibility - Using Device: Google Inc. (Intel) - ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)
+
+INICIO C02/01
+CARGADO res://Scenes/Mundo1/nivel_1_comunidad.tscn
+INSTANCIADO res://Scenes/Mundo1/nivel_1_comunidad.tscn
+ACCION restore
+ACCION LISTA restore
+DIBUJANDO C02/01
+CAPTURA C02/01 error=0
+INICIO J01/01
+CARGADO res://Scenes/Mundo1/nivel_3_rey_basuron.tscn
+INSTANCIADO res://Scenes/Mundo1/nivel_3_rey_basuron.tscn
+ACCION boss:1
+ACCION LISTA boss:1
+DIBUJANDO J01/01
+CAPTURA J01/01 error=0
+INICIO J01/02
+ACCION boss:2
+ACCION LISTA boss:2
+DIBUJANDO J01/02
+CAPTURA J01/02 error=0
+INICIO J01/03
+ACCION boss:3
+ACCION LISTA boss:3
+DIBUJANDO J01/03
+CAPTURA J01/03 error=0
+INICIO C06/01
+CARGADO res://Scenes/Mundo1/nivel_1_comunidad.tscn
+INSTANCIADO res://Scenes/Mundo1/nivel_1_comunidad.tscn
+ACCION restore
+ACCION LISTA restore
+DIBUJANDO C06/01
+CAPTURA C06/01 error=0
+INICIO TG02/01
+CARGADO res://Scenes/Mundo1/nivel_1_comunidad.tscn
+INSTANCIADO res://Scenes/Mundo1/nivel_1_comunidad.tscn
+DIBUJANDO TG02/01
+CAPTURA TG02/01 error=0
+INICIO TG02/02
+ACCION run
+ACCION LISTA run
+DIBUJANDO TG02/02
+CAPTURA TG02/02 error=0
+INICIO TG02/03
+ACCION move
+ACCION LISTA move
+DIBUJANDO TG02/03
+CAPTURA TG02/03 error=0
+INICIO TG03/01
+CARGADO res://Scenes/Mundo1/nivel_1_comunidad.tscn
+INSTANCIADO res://Scenes/Mundo1/nivel_1_comunidad.tscn
+DIBUJANDO TG03/01
+CAPTURA TG03/01 error=0
+INICIO TG03/02
+ACCION jump
+ACCION LISTA jump
+DIBUJANDO TG03/02
+CAPTURA TG03/02 error=0
+INICIO TG03/03
+ACCION jump
+ACCION LISTA jump
+DIBUJANDO TG03/03
+CAPTURA TG03/03 error=0
+INICIO TG07/01
+CARGADO res://Scenes/Mundo1/nivel_1_comunidad.tscn
+INSTANCIADO res://Scenes/Mundo1/nivel_1_comunidad.tscn
+DIBUJANDO TG07/01
+CAPTURA TG07/01 error=0
+INICIO TG07/02
+ACCION damage
+ACCION LISTA damage
+DIBUJANDO TG07/02
+CAPTURA TG07/02 error=0
+INICIO TG07/03
+ACCION heal
+ACCION LISTA heal
+DIBUJANDO TG07/03
+CAPTURA TG07/03 error=0
+INICIO TG08/01
+CARGADO res://Scenes/Mundo1/nivel_1_comunidad.tscn
+INSTANCIADO res://Scenes/Mundo1/nivel_1_comunidad.tscn
+DIBUJANDO TG08/01
+CAPTURA TG08/01 error=0
+INICIO TG08/02
+ACCION checkpoint
+ACCION LISTA checkpoint
+DIBUJANDO TG08/02
+CAPTURA TG08/02 error=0
+INICIO TG08/03
+ACCION respawn
+ACCION LISTA respawn
+DIBUJANDO TG08/03
+CAPTURA TG08/03 error=0
+INICIO TG09/01
+CARGADO res://Scenes/Mundo1/nivel_1_comunidad.tscn
+INSTANCIADO res://Scenes/Mundo1/nivel_1_comunidad.tscn
+DIBUJANDO TG09/01
+CAPTURA TG09/01 error=0
+INICIO TG09/02
+ACCION reward
+ACCION LISTA reward
+DIBUJANDO TG09/02
+CAPTURA TG09/02 error=0
+INICIO TG09/03
+ACCION result
+ACCION LISTA result
+DIBUJANDO TG09/03
+CAPTURA TG09/03 error=0
+INICIO TE03/01
+CARGADO res://Scenes/Mundo1/nivel_3_rey_basuron.tscn
+INSTANCIADO res://Scenes/Mundo1/nivel_3_rey_basuron.tscn
+ACCION boss:1
+ACCION LISTA boss:1
+DIBUJANDO TE03/01
+CAPTURA TE03/01 error=0
+INICIO TE03/02
+ACCION boss:2
+ACCION LISTA boss:2
+DIBUJANDO TE03/02
+CAPTURA TE03/02 error=0
+INICIO TE03/03
+ACCION boss:3
+ACCION LISTA boss:3
+DIBUJANDO TE03/03
+CAPTURA TE03/03 error=0

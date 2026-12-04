@@ -1,0 +1,22 @@
+1
+00:00:00,300 --> 00:00:04,037
+Acércate a una estación de reciclaje y pulsa
+E.
+
+2
+00:00:06,300 --> 00:00:12,979
+Selecciona un residuo y el compartimiento
+adecuado. Puedes usar los números del uno al
+
+3
+00:00:12,979 --> 00:00:13,445
+cinco.
+
+4
+00:00:15,300 --> 00:00:21,657
+La clasificación correcta entrega experiencia.
+Si te equivocas, revisa la ayuda y vuelve
+
+5
+00:00:21,657 --> 00:00:22,596
+a intentarlo.

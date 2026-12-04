@@ -1,0 +1,18 @@
+1
+00:00:00,300 --> 00:00:04,606
+Señor Smog se fortalece con los generadores de
+su arena.
+
+2
+00:00:06,300 --> 00:00:13,143
+Purifica las nubes y detén los generadores.
+Activa las torres cuando la fase lo permita.
+
+3
+00:00:15,300 --> 00:00:20,779
+Recupera aire limpio y apunta al núcleo
+expuesto con el Purificador para terminar la
+
+4
+00:00:20,779 --> 00:00:21,627
+restauración.

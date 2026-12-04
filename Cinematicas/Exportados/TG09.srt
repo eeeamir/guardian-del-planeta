@@ -1,0 +1,19 @@
+1
+00:00:00,300 --> 00:00:05,048
+Limpiar, clasificar y completar objetivos
+entrega experiencia.
+
+2
+00:00:06,300 --> 00:00:12,104
+La experiencia desbloquea niveles. Las monedas
+permiten obtener recursos en los
+
+3
+00:00:12,104 --> 00:00:13,132
+dispensadores.
+
+4
+00:00:15,300 --> 00:00:20,698
+Al terminar una misión, revisa las
+EcoMedallas: registran tus logros de
+restauración.

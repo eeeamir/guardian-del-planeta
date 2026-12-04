@@ -1,0 +1,230 @@
+[
+  {
+    "id": "C04",
+    "shot": "02",
+    "world": 4,
+    "commit": "eff0ec4a446657bf6550822ff8adb2ae9664fe80",
+    "scene": "res://Scenes/Mundo4/nivel_1_costa.tscn",
+    "target": "type:fauna",
+    "actions": [],
+    "narrative": true,
+    "reset": true,
+    "offset": [
+      15,
+      12,
+      16
+    ]
+  },
+  {
+    "id": "C04",
+    "shot": "03",
+    "world": 4,
+    "commit": "eff0ec4a446657bf6550822ff8adb2ae9664fe80",
+    "scene": "res://Scenes/Mundo4/nivel_1_costa.tscn",
+    "target": "type:hielo",
+    "actions": [
+      "restore"
+    ],
+    "narrative": true,
+    "offset": [
+      10,
+      9,
+      12
+    ]
+  },
+  {
+    "id": "C05",
+    "shot": "01",
+    "world": 4,
+    "commit": "eff0ec4a446657bf6550822ff8adb2ae9664fe80",
+    "scene": "res://Scenes/Mundo4/nivel_1_costa.tscn",
+    "target": "",
+    "actions": [
+      "restore"
+    ],
+    "narrative": true,
+    "reset": true,
+    "offset": [
+      16,
+      14,
+      18
+    ]
+  },
+  {
+    "id": "J04",
+    "shot": "01",
+    "world": 4,
+    "commit": "eff0ec4a446657bf6550822ff8adb2ae9664fe80",
+    "scene": "res://Scenes/Mundo4/nivel_3_kraken.tscn",
+    "target": "Jefe",
+    "actions": [],
+    "narrative": true,
+    "reset": true,
+    "offset": [
+      17,
+      8,
+      20
+    ]
+  },
+  {
+    "id": "J04",
+    "shot": "02",
+    "world": 4,
+    "commit": "eff0ec4a446657bf6550822ff8adb2ae9664fe80",
+    "scene": "res://Scenes/Mundo4/nivel_3_kraken.tscn",
+    "target": "Jefe",
+    "actions": [],
+    "narrative": true,
+    "reset": false,
+    "offset": [
+      10,
+      6,
+      12
+    ]
+  },
+  {
+    "id": "J04",
+    "shot": "03",
+    "world": 4,
+    "commit": "eff0ec4a446657bf6550822ff8adb2ae9664fe80",
+    "scene": "res://Scenes/Mundo4/nivel_3_kraken.tscn",
+    "target": "Jefe",
+    "actions": [
+      "restore"
+    ],
+    "narrative": true,
+    "reset": false,
+    "offset": [
+      20,
+      14,
+      22
+    ]
+  },
+  {
+    "id": "C06",
+    "shot": "04",
+    "world": 4,
+    "commit": "eff0ec4a446657bf6550822ff8adb2ae9664fe80",
+    "scene": "res://Scenes/Mundo4/nivel_1_costa.tscn",
+    "target": "",
+    "actions": [
+      "restore"
+    ],
+    "narrative": true,
+    "reset": true,
+    "offset": [
+      12,
+      11,
+      17
+    ]
+  },
+  {
+    "id": "TE11",
+    "shot": "01",
+    "world": 4,
+    "commit": "eff0ec4a446657bf6550822ff8adb2ae9664fe80",
+    "scene": "res://Scenes/Mundo4/nivel_1_costa.tscn",
+    "target": "type:residuo",
+    "actions": [],
+    "reset": true,
+    "approach": true
+  },
+  {
+    "id": "TE11",
+    "shot": "02",
+    "world": 4,
+    "commit": "eff0ec4a446657bf6550822ff8adb2ae9664fe80",
+    "scene": "res://Scenes/Mundo4/nivel_1_costa.tscn",
+    "target": "type:residuo",
+    "actions": [
+      "tool:Red"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE11",
+    "shot": "03",
+    "world": 4,
+    "commit": "eff0ec4a446657bf6550822ff8adb2ae9664fe80",
+    "scene": "res://Scenes/Mundo4/nivel_1_costa.tscn",
+    "target": "type:residuo",
+    "actions": [],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE12",
+    "shot": "01",
+    "world": 4,
+    "commit": "eff0ec4a446657bf6550822ff8adb2ae9664fe80",
+    "scene": "res://Scenes/Mundo4/nivel_2_amenazas.tscn",
+    "target": "type:hielo",
+    "actions": [],
+    "reset": true,
+    "approach": true
+  },
+  {
+    "id": "TE12",
+    "shot": "02",
+    "world": 4,
+    "commit": "eff0ec4a446657bf6550822ff8adb2ae9664fe80",
+    "scene": "res://Scenes/Mundo4/nivel_2_amenazas.tscn",
+    "target": "type:hielo",
+    "actions": [
+      "interact"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE12",
+    "shot": "03",
+    "world": 4,
+    "commit": "eff0ec4a446657bf6550822ff8adb2ae9664fe80",
+    "scene": "res://Scenes/Mundo4/nivel_2_amenazas.tscn",
+    "target": "type:fauna",
+    "actions": [
+      "tool:Red"
+    ],
+    "reset": false,
+    "approach": true
+  },
+  {
+    "id": "TE13",
+    "shot": "01",
+    "world": 4,
+    "commit": "eff0ec4a446657bf6550822ff8adb2ae9664fe80",
+    "scene": "res://Scenes/Mundo4/nivel_3_kraken.tscn",
+    "target": "Jefe",
+    "actions": [],
+    "reset": true,
+    "approach": true
+  },
+  {
+    "id": "TE13",
+    "shot": "02",
+    "world": 4,
+    "commit": "eff0ec4a446657bf6550822ff8adb2ae9664fe80",
+    "scene": "res://Scenes/Mundo4/nivel_3_kraken.tscn",
+    "target": "Jefe",
+    "actions": [
+      "restore_phase:2"
+    ],
+    "reset": false,
+    "approach": false
+  },
+  {
+    "id": "TE13",
+    "shot": "03",
+    "world": 4,
+    "commit": "eff0ec4a446657bf6550822ff8adb2ae9664fe80",
+    "scene": "res://Scenes/Mundo4/nivel_3_kraken.tscn",
+    "target": "Jefe",
+    "actions": [
+      "restore"
+    ],
+    "reset": false,
+    "approach": false
+  }
+]

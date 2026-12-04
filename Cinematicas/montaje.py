@@ -38,17 +38,21 @@ def verify(path, duration):
     assert abs(float(data['format']['duration'])-duration)<.2, path
     return {'duration':float(data['format']['duration']),'bytes':path.stat().st_size,'sha256':hashlib.sha256(path.read_bytes()).hexdigest()}
 
-def render(entry,data,args):
-    out=ROOT/'Exportados';out.mkdir(exist_ok=True)
-    name=entry['id']+('_BORRADOR' if args.draft else '')
-    dest=out/f'{name}.mp4'; receipt=out/f'{name}.json'
+def production_signature(entry,data,encoder):
     digest=hashlib.sha256(json.dumps(entry,sort_keys=True).encode()+pathlib.Path(__file__).read_bytes())
     for shot in entry['shots']:
         for key in ('image','voice','effects'):
             p=ROOT/shot[key];digest.update(p.read_bytes() if p.exists() else b'MISSING')
     music=ROOT.parent/data['official_music'];digest.update(music.read_bytes())
-    digest.update(args.encoder.encode())
-    signature=digest.hexdigest();duration=sum(s['seconds'] for s in entry['shots'])
+    digest.update(encoder.encode())
+    return digest.hexdigest()
+
+def render(entry,data,args):
+    out=ROOT/'Exportados';out.mkdir(exist_ok=True)
+    name=entry['id']+('_BORRADOR' if args.draft else '')
+    dest=out/f'{name}.mp4'; receipt=out/f'{name}.json'
+    signature=production_signature(entry,data,args.encoder);duration=sum(s['seconds'] for s in entry['shots'])
+    music=ROOT.parent/data['official_music']
     if not args.force and dest.exists() and receipt.exists() and json.loads(receipt.read_text()).get('signature')==signature:
         verify(dest,duration); print('Sin cambios:',name,flush=True);return
     with tempfile.TemporaryDirectory(prefix='guardian-comic-') as directory:
@@ -74,11 +78,9 @@ def render(entry,data,args):
             cmd=['ffmpeg','-hide_banner','-loglevel','error','-y','-threads','2','-i',ROOT/shot['image']]
             for key in ('voice','effects'):
                 p=ROOT/shot[key];cmd+=['-i',p] if p.exists() else ['-f','lavfi','-i','anullsrc=r=48000:cl=stereo']
-            cmd+=['-stream_loop','-1','-i',music]
             mix=('[1:a]aresample=48000,loudnorm=I=-17:TP=-2:LRA=7,adelay=300:all=1,apad[v];'
                  '[2:a]aresample=48000,volume=.25,adelay=500:all=1,apad[e];'
-                 '[3:a]aresample=48000,volume=0.045,afade=t=in:d=0.4[m];'
-                 '[v][e][m]amix=inputs=3:duration=first:normalize=0,alimiter=limit=.89[a]')
+                 '[v][e]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89:level=0[a]')
             codec=['-c:v','h264_qsv','-global_quality','20','-preset','medium','-look_ahead','0'] if args.encoder=='h264_qsv' else ['-c:v','libx264','-preset','veryfast','-crf','20','-threads','4']
             cmd+=['-filter_complex_threads','1','-filter_complex',mix,'-vf',vf,'-map','0:v','-map','[a]','-t',sec]+codec+['-c:a','aac','-b:a','192k','-ar','48000','-ac','2',tmp/f'{i:03}.mp4']
             run(cmd,cwd=tmp)
@@ -86,9 +88,10 @@ def render(entry,data,args):
         (tmp/'list.txt').write_text(''.join(f"file '{i:03}.mp4'\n" for i in range(len(entry['shots']))),encoding='utf-8')
         srt(out/f'{name}.srt',subtitles)
         staging=tmp/'complete.mp4'
-        run(['ffmpeg','-hide_banner','-loglevel','error','-y','-f','concat','-safe','0','-i',tmp/'list.txt','-c','copy','-movflags','+faststart',staging])
+        bed=f'[1:a]aresample=48000,volume=0.045,afade=t=in:d=0.4,afade=t=out:st={duration-.5}:d=0.5[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89:level=0[a]'
+        run(['ffmpeg','-hide_banner','-loglevel','error','-y','-f','concat','-safe','0','-i',tmp/'list.txt','-stream_loop','-1','-i',music,'-filter_complex',bed,'-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-ac','2','-movflags','+faststart',staging])
         result=verify(staging,duration);shutil.copy2(staging,dest)
-        receipt.write_text(json.dumps({**result,'signature':signature,'encoder':args.encoder,'draft':args.draft,'subtitles':'burned + SRT','editorial_review':'pending'},indent=2),encoding='utf-8')
+        receipt.write_text(json.dumps({**result,'signature':signature,'encoder':args.encoder,'draft':args.draft,'audio_recipe':'continuous_music_1','subtitles':'burned + SRT','editorial_review':'pending'},indent=2),encoding='utf-8')
         print('Renderizado:',name,result['duration'],'s',flush=True)
 
 def main():

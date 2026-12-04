@@ -1,0 +1,18 @@
+1
+00:00:00,300 --> 00:00:04,978
+Desde la costa, selecciona Red con Q o con el
+botón de herramientas.
+
+2
+00:00:06,300 --> 00:00:13,112
+Apunta al residuo acuático y utiliza clic
+izquierdo o J. La red lo incorpora al
+
+3
+00:00:13,112 --> 00:00:14,060
+inventario.
+
+4
+00:00:15,300 --> 00:00:22,341
+Clasifica los residuos antes de llenar la
+mochila. Mantente sobre una superficie segura.

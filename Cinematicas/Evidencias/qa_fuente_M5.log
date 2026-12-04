@@ -1,0 +1,115 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+PASS M5 | carga res://Scenes/Mundo5/nivel_1_vuelo.tscn
+PASS M5 | 5-1 identificador
+PASS M5 | 5-1 tres EcoDatos
+PASS M5 | 5-1 salida inicialmente bloqueada
+PASS M5 | 5-1 recarga
+PASS M5 | 5-1 checkpoint
+PASS M5 | 5-1 rechazo modo N01
+PASS M5 | 5-1 N01 Estabilizador
+PASS M5 | 5-1 rechazo modo N02
+PASS M5 | 5-1 N02 Estabilizador
+PASS M5 | 5-1 rechazo modo N03
+PASS M5 | 5-1 N03 Estabilizador
+PASS M5 | 5-1 rechazo modo N04
+PASS M5 | 5-1 N04 Estabilizador
+PASS M5 | 5-1 rechazo modo E01
+PASS M5 | 5-1 E01 Estabilizador
+PASS M5 | 5-1 rechazo modo E01
+PASS M5 | 5-1 E01 Desarmador
+PASS M5 | 5-1 objetivos obligatorios terminados
+PASS M5 | 5-1 denominador estable
+PASS M5 | 5-1 salida habilitada
+PASS M5 | 5-1 resultado persistente
+PASS M5 | carga res://Scenes/Mundo5/nivel_2_escudos.tscn
+PASS M5 | 5-2 identificador
+PASS M5 | 5-2 tres EcoDatos
+PASS M5 | 5-2 salida inicialmente bloqueada
+PASS M5 | 5-2 recarga
+PASS M5 | 5-2 checkpoint
+PASS M5 | 5-2 rechazo modo S01
+PASS M5 | 5-2 S01 Estabilizador
+PASS M5 | 5-2 rechazo modo N01
+PASS M5 | 5-2 N01 Estabilizador
+PASS M5 | 5-2 rechazo modo S01
+PASS M5 | 5-2 S01 Estabilizador
+PASS M5 | 5-2 rechazo modo S02
+PASS M5 | 5-2 S02 Estabilizador
+PASS M5 | 5-2 rechazo modo E01
+PASS M5 | 5-2 E01 Estabilizador
+PASS M5 | 5-2 rechazo modo S03
+PASS M5 | 5-2 S03 Estabilizador
+PASS M5 | 5-2 rechazo modo S02
+PASS M5 | 5-2 S02 Estabilizador
+PASS M5 | 5-2 rechazo modo E01
+PASS M5 | 5-2 E01 Desarmador
+PASS M5 | 5-2 rechazo modo S03
+PASS M5 | 5-2 S03 Estabilizador
+PASS M5 | 5-2 objetivos obligatorios terminados
+PASS M5 | 5-2 denominador estable
+PASS M5 | 5-2 salida habilitada
+PASS M5 | 5-2 resultado persistente
+PASS M5 | carga res://Scenes/Mundo5/nivel_3_solaris.tscn
+PASS M5 | 5-3 identificador
+PASS M5 | 5-3 tres EcoDatos
+PASS M5 | 5-3 salida inicialmente bloqueada
+PASS M5 | 5-3 recarga
+PASS M5 | 5-3 checkpoint
+PASS M5 | 5-3 rechazo modo R01
+PASS M5 | 5-3 R01 Limpieza
+PASS M5 | 5-3 rechazo modo R02
+PASS M5 | 5-3 R02 Limpieza
+PASS M5 | 5-3 rechazo modo R03
+PASS M5 | 5-3 R03 Limpieza
+PASS M5 | 5-3 rechazo modo R01
+PASS M5 | 5-3 R01 Red
+PASS M5 | 5-3 rechazo modo R02
+PASS M5 | 5-3 R02 Red
+PASS M5 | 5-3 rechazo modo R03
+PASS M5 | 5-3 R03 Red
+PASS M5 | 5-3 fase guardada
+PASS M5 | carga res://Scenes/Mundo5/nivel_3_solaris.tscn
+PASS M5 | 5-3 fase restaurada
+PASS M5 | 5-3 XP sin duplicación
+PASS M5 | 5-3 rechazo modo P01
+PASS M5 | 5-3 P01 Sembrador
+PASS M5 | 5-3 rechazo modo P02
+PASS M5 | 5-3 P02 Sembrador
+PASS M5 | 5-3 rechazo modo P01
+PASS M5 | 5-3 P01 Riego
+PASS M5 | 5-3 rechazo modo P02
+PASS M5 | 5-3 P02 Riego
+PASS M5 | 5-3 rechazo modo N01
+PASS M5 | 5-3 N01 Estabilizador
+PASS M5 | 5-3 fase guardada
+PASS M5 | carga res://Scenes/Mundo5/nivel_3_solaris.tscn
+PASS M5 | 5-3 fase restaurada
+PASS M5 | 5-3 XP sin duplicación
+PASS M5 | 5-3 rechazo modo A01
+PASS M5 | 5-3 A01 Purificador
+PASS M5 | 5-3 rechazo modo A02
+PASS M5 | 5-3 A02 Purificador
+PASS M5 | 5-3 rechazo modo W01
+PASS M5 | 5-3 W01 Red
+PASS M5 | 5-3 rechazo modo W02
+PASS M5 | 5-3 W02 Red
+PASS M5 | 5-3 rechazo modo A02
+PASS M5 | 5-3 A02 Desarmador
+PASS M5 | 5-3 fase guardada
+PASS M5 | carga res://Scenes/Mundo5/nivel_3_solaris.tscn
+PASS M5 | 5-3 fase restaurada
+PASS M5 | 5-3 XP sin duplicación
+PASS M5 | 5-3 rechazo modo N02
+PASS M5 | 5-3 N02 Estabilizador
+PASS M5 | 5-3 rechazo modo N03
+PASS M5 | 5-3 N03 Estabilizador
+PASS M5 | 5-3 rechazo modo S01
+PASS M5 | 5-3 S01 Estabilizador
+PASS M5 | 5-3 rechazo modo S01
+PASS M5 | 5-3 S01 Estabilizador
+PASS M5 | 5-3 objetivos obligatorios terminados
+PASS M5 | 5-3 denominador estable
+PASS M5 | 5-3 salida habilitada
+PASS M5 | 5-3 resultado persistente
+RESULTADO M5: 112/112 PASS; fallos=0

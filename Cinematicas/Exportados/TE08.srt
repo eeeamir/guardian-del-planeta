@@ -1,0 +1,22 @@
+1
+00:00:00,300 --> 00:00:05,320
+El agua no limpia el aire. Cambia al
+Purificador con Q.
+
+2
+00:00:06,300 --> 00:00:13,332
+Apunta a la nube y dispara para absorber el
+smog. Vigila el filtro: también se consume
+
+3
+00:00:13,332 --> 00:00:14,722
+al respirar humo.
+
+4
+00:00:15,500 --> 00:00:20,886
+Recarga el filtro en una estación de filtrado
+y recupera visibilidad para seguir
+
+5
+00:00:20,886 --> 00:00:21,559
+avanzando.
