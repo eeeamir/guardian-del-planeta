@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo3/emisor_smog.gd" id="1_v3tyl"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Contaminacion/N33_Emisor_de_smog_grande.fbx" id="2_42uvq"]
+
+[node name="EmisorGrande" type="Node3D" unique_id=1762897562]
+script = ExtResource("1_v3tyl")
+modelo_emisor = "grande"
+tamano = 6.5
+
+[node name="Modelo" type="Node3D" parent="." unique_id=259512830]
+transform = Transform3D(2.941875, 0, 0, 0, 2.941875, 0, 0, 0, 2.9418752, -0.8522563, 1.3151205e-07, -0.06472121)
+
+[node name="N33_Emisor_de_smog_grande" parent="Modelo" unique_id=1644368931 instance=ExtResource("2_42uvq")]

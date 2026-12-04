@@ -1,0 +1,1077 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo3/nivel_3_1_ciudad_humo.gd" id="1_b1mar"]
+[ext_resource type="Texture2D" path="res://Assets/Mundo 1/SkyBox.png" id="2_admw3"]
+[ext_resource type="PackedScene" path="res://Scenes/Personajes/guardian.tscn" id="3_1mxyr"]
+[ext_resource type="PackedScene" path="res://Scenes/Interfaz/hud_nivel.tscn" id="4_4laer"]
+[ext_resource type="AudioStream" path="res://Audio/musica_menu.wav" id="5_m82vh"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Pisos modulares/N10_Hormigon_limpio.fbx" id="6_p70ui"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Pisos modulares/N11_Suelo_manchas_smog.fbx" id="7_qw68x"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Pisos modulares/N08_Plataforma_hormigon.fbx" id="8_f7ily"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Pisos modulares/N12_Suelo_contaminado_danado.fbx" id="9_bpjc4"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Obstaculos/N48_Barrera_de_hormigon.fbx" id="10_baihv"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Funcionales/O09_Farola_industrial_contaminada.fbx" id="11_7nw32"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Obstaculos/N45_Barril_industrial.fbx" id="12_pt14g"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Obstaculos/N44_Caja_industrial.fbx" id="13_ya6qy"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Obstaculos/N47_Cerca_industrial.fbx" id="14_sxrnd"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Funcionales/N20_Tuberia_elevada.fbx" id="15_m2dqd"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Funcionales/O10_Aire_acondicionado_industrial.fbx" id="16_fxiek"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Obstaculos/N49_Escombros_industriales.fbx" id="17_wbysw"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Obstaculos/N46_Deposito_quimico.fbx" id="18_2nbds"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Funcionales/O07_Tuberia_en_arco_con_valvula.fbx" id="19_t73ds"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Edificios/N25_Tanque_silo.fbx" id="20_js2t8"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Funcionales/O08_Medidor_de_emisiones.fbx" id="21_rmpe3"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Edificios/O03_Edificio_urbano_pisos.fbx" id="22_lcov2"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Edificios/N23_Edificio_urbano_contaminado.fbx" id="23_puwp4"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Edificios/N24_Almacen_industrial.fbx" id="24_0bj12"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Edificios/N21_Fabrica_alternativa1.fbx" id="25_f0xck"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Edificios/O02_Fabrica_chimeneas_tuberias.fbx" id="26_pvmng"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Edificios/N22_Fabrica_alternativa2.fbx" id="27_l054s"]
+[ext_resource type="PackedScene" path="res://Scenes/Mundo3/Objetos/nube_smog_media.tscn" id="28_lnuy7"]
+[ext_resource type="PackedScene" path="res://Scenes/Mundo3/Objetos/cubo_oxigeno.tscn" id="29_s3c7x"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/ecodato.tscn" id="30_2m18j"]
+[ext_resource type="PackedScene" path="res://Scenes/Mundo3/Objetos/dispensador_filtros.tscn" id="31_8cn0v"]
+[ext_resource type="PackedScene" path="res://Scenes/Mundo3/Objetos/estacion_filtrado.tscn" id="32_bqk2h"]
+[ext_resource type="PackedScene" path="res://Scenes/Mundo3/Objetos/nube_smog_densa.tscn" id="33_m23hg"]
+[ext_resource type="PackedScene" path="res://Scenes/Mundo3/Objetos/filtro_suelto.tscn" id="34_jg4pt"]
+[ext_resource type="PackedScene" path="res://Scenes/Mundo3/Objetos/emisor_chimenea.tscn" id="35_ceatk"]
+[ext_resource type="PackedScene" path="res://Scenes/Mundo3/Objetos/robot_emisor.tscn" id="36_lm1d2"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/capsula_reparacion.tscn" id="37_n6eie"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/baliza.tscn" id="38_nak22"]
+[ext_resource type="PackedScene" path="res://Scenes/Mundo3/Objetos/emisor_grande.tscn" id="39_udxll"]
+[ext_resource type="PackedScene" path="res://Scenes/Mundo3/Objetos/emisor_pequeno.tscn" id="40_crf6g"]
+[ext_resource type="PackedScene" path="res://Scenes/Mundo3/Objetos/nube_smog_ligera.tscn" id="41_njydi"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/salida_nivel.tscn" id="42_pk0jb"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_y6dob"]
+panorama = ExtResource("2_admw3")
+energy_multiplier = 2.0
+
+[sub_resource type="Sky" id="Sky_kb62i"]
+sky_material = SubResource("PanoramaSkyMaterial_y6dob")
+
+[sub_resource type="Environment" id="Environment_ri4r8"]
+background_mode = 2
+background_energy_multiplier = 0.67
+sky = SubResource("Sky_kb62i")
+fog_enabled = true
+fog_light_color = Color(0.55, 0.5, 0.6, 1)
+fog_density = 0.02
+adjustment_enabled = true
+adjustment_saturation = 0.6
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8kvp2"]
+albedo_color = Color(0.27, 0.27, 0.3, 1)
+roughness = 0.95
+
+[sub_resource type="BoxMesh" id="BoxMesh_srojt"]
+material = SubResource("StandardMaterial3D_8kvp2")
+size = Vector3(10, 0.1, 110)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a0tie"]
+albedo_color = Color(0.95, 0.85, 0.35, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_sewfy"]
+material = SubResource("StandardMaterial3D_a0tie")
+size = Vector3(0.3, 0.04, 2.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ymngg"]
+material = SubResource("StandardMaterial3D_a0tie")
+size = Vector3(0.3, 0.04, 2.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bwvnu"]
+material = SubResource("StandardMaterial3D_a0tie")
+size = Vector3(0.3, 0.04, 2.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_k5xr1"]
+material = SubResource("StandardMaterial3D_a0tie")
+size = Vector3(0.3, 0.04, 2.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4gwst"]
+material = SubResource("StandardMaterial3D_a0tie")
+size = Vector3(0.3, 0.04, 2.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_oflsn"]
+material = SubResource("StandardMaterial3D_a0tie")
+size = Vector3(0.3, 0.04, 2.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_kjikp"]
+material = SubResource("StandardMaterial3D_a0tie")
+size = Vector3(0.3, 0.04, 2.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_vg2p8"]
+material = SubResource("StandardMaterial3D_a0tie")
+size = Vector3(0.3, 0.04, 2.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_abxa7"]
+material = SubResource("StandardMaterial3D_a0tie")
+size = Vector3(0.3, 0.04, 2.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8ccyp"]
+material = SubResource("StandardMaterial3D_a0tie")
+size = Vector3(0.3, 0.04, 2.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_j0pub"]
+material = SubResource("StandardMaterial3D_a0tie")
+size = Vector3(0.3, 0.04, 2.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_pfueo"]
+material = SubResource("StandardMaterial3D_a0tie")
+size = Vector3(0.3, 0.04, 2.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_76sfl"]
+material = SubResource("StandardMaterial3D_a0tie")
+size = Vector3(0.3, 0.04, 2.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8bhv4"]
+material = SubResource("StandardMaterial3D_a0tie")
+size = Vector3(0.3, 0.04, 2.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_crn8x"]
+material = SubResource("StandardMaterial3D_a0tie")
+size = Vector3(0.3, 0.04, 2.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_22vob"]
+material = SubResource("StandardMaterial3D_a0tie")
+size = Vector3(0.3, 0.04, 2.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_hnbv4"]
+material = SubResource("StandardMaterial3D_a0tie")
+size = Vector3(0.3, 0.04, 2.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_lmftc"]
+material = SubResource("StandardMaterial3D_a0tie")
+size = Vector3(0.3, 0.04, 2.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8ydb4"]
+size = Vector3(60, 1, 130)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lichg"]
+size = Vector3(1, 8, 130)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u7oud"]
+size = Vector3(1, 8, 130)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lrabu"]
+size = Vector3(32, 8, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k1t67"]
+size = Vector3(32, 8, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ofb53"]
+size = Vector3(2.3659396, 6.2723746, 1.0691999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ctwkl"]
+size = Vector3(2.3659396, 6.2723746, 1.0691999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1xgso"]
+size = Vector3(2.3659396, 6.2723746, 1.0691999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j5tgm"]
+size = Vector3(2.3659396, 6.2723746, 1.0691999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xuq0l"]
+size = Vector3(2.3659396, 6.2723746, 1.0691999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7lxek"]
+size = Vector3(2.3659396, 6.2723746, 1.0691999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o662o"]
+size = Vector3(2.3659396, 6.2723746, 1.0691999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6jn38"]
+size = Vector3(0.98784, 1.2832, 0.98784)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2oi50"]
+size = Vector3(0.98784, 1.2832, 0.98784)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1bmon"]
+size = Vector3(1.4742, 1.3860002, 1.2797999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_r5j6t"]
+size = Vector3(4.3362, 3.0359998, 0.55439997)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vhgfo"]
+size = Vector3(4.38048, 2.9399998, 1.3823998)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yq1k1"]
+size = Vector3(3.33, 1.6830001, 1.8899997)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fxf50"]
+size = Vector3(1.11132, 1.737, 1.11132)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bwfwg"]
+size = Vector3(0.98784, 1.2832, 0.98784)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lcboa"]
+size = Vector3(3.8016002, 2.6928, 1.1087999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oj0jb"]
+size = Vector3(3.3532197, 5.1480002, 2.7986403)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t0fcc"]
+size = Vector3(1.4742, 1.3860002, 1.2797999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n8vte"]
+size = Vector3(5.4, 2.1000001, 1.7684227)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ck0oo"]
+size = Vector3(1.26, 4.0299997, 1.1141999)
+
+[node name="Nivel31CiudadHumo" type="Node3D" unique_id=1714658378]
+script = ExtResource("1_b1mar")
+
+[node name="Ambiente" type="WorldEnvironment" parent="." unique_id=329607904]
+environment = SubResource("Environment_ri4r8")
+
+[node name="Sol" type="DirectionalLight3D" parent="." unique_id=1288262257]
+transform = Transform3D(0.91553736, -0.12037784, 0.38379753, -0.22885612, 0.628777, 0.74314487, -0.33078125, -0.7682113, 0.54811966, 0, 3.9071436, 0)
+light_energy = 0.55
+light_indirect_energy = 0.5
+light_volumetric_fog_energy = 1.475
+shadow_enabled = true
+shadow_bias = 0.0
+shadow_normal_bias = 0.0
+shadow_reverse_cull_face = true
+shadow_opacity = 0.79
+shadow_blur = 2.188
+
+[node name="JugadorGuia" parent="." unique_id=763210029 instance=ExtResource("3_1mxyr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 1)
+
+[node name="HUD" parent="." unique_id=474500078 instance=ExtResource("4_4laer")]
+
+[node name="MusicaNivel" type="AudioStreamPlayer" parent="." unique_id=286011212]
+editor_description = "Provisional: reemplazar por la música del Mundo 3."
+stream = ExtResource("5_m82vh")
+volume_db = -10.0
+bus = &"Musica"
+
+[node name="01_Escenario" type="Node3D" parent="." unique_id=671070749]
+
+[node name="Pisos" type="Node3D" parent="01_Escenario" unique_id=1876856580]
+
+[node name="Asfalto" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=1681956323]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.04, -50)
+mesh = SubResource("BoxMesh_srojt")
+
+[node name="Raya_0" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=1111119994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 3)
+mesh = SubResource("BoxMesh_sewfy")
+
+[node name="Raya_1" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=684957011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -3)
+mesh = SubResource("BoxMesh_ymngg")
+
+[node name="Raya_2" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=942717862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -9)
+mesh = SubResource("BoxMesh_bwvnu")
+
+[node name="Raya_3" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=1266233730]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -15)
+mesh = SubResource("BoxMesh_k5xr1")
+
+[node name="Raya_4" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=177495593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -21)
+mesh = SubResource("BoxMesh_4gwst")
+
+[node name="Raya_5" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=259615738]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -27)
+mesh = SubResource("BoxMesh_oflsn")
+
+[node name="Raya_6" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=1073945738]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -33)
+mesh = SubResource("BoxMesh_kjikp")
+
+[node name="Raya_7" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=358663037]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -39)
+mesh = SubResource("BoxMesh_vg2p8")
+
+[node name="Raya_8" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=580904295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -45)
+mesh = SubResource("BoxMesh_abxa7")
+
+[node name="Raya_9" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=675721444]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -51)
+mesh = SubResource("BoxMesh_8ccyp")
+
+[node name="Raya_10" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=451567020]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -57)
+mesh = SubResource("BoxMesh_j0pub")
+
+[node name="Raya_11" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=2111433582]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -63)
+mesh = SubResource("BoxMesh_pfueo")
+
+[node name="Raya_12" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=668052422]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -69)
+mesh = SubResource("BoxMesh_76sfl")
+
+[node name="Raya_13" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=1831124165]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -75)
+mesh = SubResource("BoxMesh_8bhv4")
+
+[node name="Raya_14" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=2064035482]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -81)
+mesh = SubResource("BoxMesh_crn8x")
+
+[node name="Raya_15" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=1537893548]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -87)
+mesh = SubResource("BoxMesh_22vob")
+
+[node name="Raya_16" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=1149396358]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -93)
+mesh = SubResource("BoxMesh_hnbv4")
+
+[node name="Raya_17" type="MeshInstance3D" parent="01_Escenario/Pisos" unique_id=1638086626]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -99)
+mesh = SubResource("BoxMesh_lmftc")
+
+[node name="N10_-10_0" type="Node3D" parent="01_Escenario/Pisos" unique_id=467248871]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -1.2000011, 0)
+
+[node name="N10_Hormigon_limpio" parent="01_Escenario/Pisos/N10_-10_0" unique_id=708990208 instance=ExtResource("6_p70ui")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N10_10_0" type="Node3D" parent="01_Escenario/Pisos" unique_id=1446357890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -1.2000011, 0)
+
+[node name="N10_Hormigon_limpio" parent="01_Escenario/Pisos/N10_10_0" unique_id=244152352 instance=ExtResource("6_p70ui")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N11_-10_-10" type="Node3D" parent="01_Escenario/Pisos" unique_id=105254478]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -1.2700008, -10)
+
+[node name="N11_Suelo_manchas_smog" parent="01_Escenario/Pisos/N11_-10_-10" unique_id=1861412663 instance=ExtResource("7_qw68x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N08_10_-10" type="Node3D" parent="01_Escenario/Pisos" unique_id=556594304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -1.2000011, -10)
+
+[node name="N08_Plataforma_hormigon" parent="01_Escenario/Pisos/N08_10_-10" unique_id=1688248264 instance=ExtResource("8_f7ily")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N11_-10_-20" type="Node3D" parent="01_Escenario/Pisos" unique_id=1655174106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -1.2700008, -20)
+
+[node name="N11_Suelo_manchas_smog" parent="01_Escenario/Pisos/N11_-10_-20" unique_id=946894612 instance=ExtResource("7_qw68x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N10_10_-20" type="Node3D" parent="01_Escenario/Pisos" unique_id=1929181451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -1.2000011, -20)
+
+[node name="N10_Hormigon_limpio" parent="01_Escenario/Pisos/N10_10_-20" unique_id=113067295 instance=ExtResource("6_p70ui")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N12_-10_-30" type="Node3D" parent="01_Escenario/Pisos" unique_id=906738056]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -1.5491681, -30)
+
+[node name="N12_Suelo_contaminado_danado" parent="01_Escenario/Pisos/N12_-10_-30" unique_id=1114599225 instance=ExtResource("9_bpjc4")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N11_10_-30" type="Node3D" parent="01_Escenario/Pisos" unique_id=1878729948]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -1.2700008, -30)
+
+[node name="N11_Suelo_manchas_smog" parent="01_Escenario/Pisos/N11_10_-30" unique_id=1372768022 instance=ExtResource("7_qw68x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N10_-10_-40" type="Node3D" parent="01_Escenario/Pisos" unique_id=1609011661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -1.2000011, -40)
+
+[node name="N10_Hormigon_limpio" parent="01_Escenario/Pisos/N10_-10_-40" unique_id=47797641 instance=ExtResource("6_p70ui")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N11_10_-40" type="Node3D" parent="01_Escenario/Pisos" unique_id=1739942018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -1.2700008, -40)
+
+[node name="N11_Suelo_manchas_smog" parent="01_Escenario/Pisos/N11_10_-40" unique_id=1107887831 instance=ExtResource("7_qw68x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N10_-10_-50" type="Node3D" parent="01_Escenario/Pisos" unique_id=251843185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -1.2000011, -50)
+
+[node name="N10_Hormigon_limpio" parent="01_Escenario/Pisos/N10_-10_-50" unique_id=1912462369 instance=ExtResource("6_p70ui")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N12_10_-50" type="Node3D" parent="01_Escenario/Pisos" unique_id=2063633682]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -1.5491681, -50)
+
+[node name="N12_Suelo_contaminado_danado" parent="01_Escenario/Pisos/N12_10_-50" unique_id=2132185210 instance=ExtResource("9_bpjc4")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N12_-10_-60" type="Node3D" parent="01_Escenario/Pisos" unique_id=126948215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -1.5491681, -60)
+
+[node name="N12_Suelo_contaminado_danado" parent="01_Escenario/Pisos/N12_-10_-60" unique_id=2145216542 instance=ExtResource("9_bpjc4")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N10_10_-60" type="Node3D" parent="01_Escenario/Pisos" unique_id=358145142]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -1.2000011, -60)
+
+[node name="N10_Hormigon_limpio" parent="01_Escenario/Pisos/N10_10_-60" unique_id=1660767456 instance=ExtResource("6_p70ui")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N11_-10_-70" type="Node3D" parent="01_Escenario/Pisos" unique_id=1828311565]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -1.2700008, -70)
+
+[node name="N11_Suelo_manchas_smog" parent="01_Escenario/Pisos/N11_-10_-70" unique_id=22950452 instance=ExtResource("7_qw68x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N08_10_-70" type="Node3D" parent="01_Escenario/Pisos" unique_id=1901361203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -1.2000011, -70)
+
+[node name="N08_Plataforma_hormigon" parent="01_Escenario/Pisos/N08_10_-70" unique_id=746312139 instance=ExtResource("8_f7ily")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N11_-10_-80" type="Node3D" parent="01_Escenario/Pisos" unique_id=511343746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -1.2700008, -80)
+
+[node name="N11_Suelo_manchas_smog" parent="01_Escenario/Pisos/N11_-10_-80" unique_id=1510855589 instance=ExtResource("7_qw68x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N12_10_-80" type="Node3D" parent="01_Escenario/Pisos" unique_id=2003889933]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -1.5491681, -80)
+
+[node name="N12_Suelo_contaminado_danado" parent="01_Escenario/Pisos/N12_10_-80" unique_id=713429535 instance=ExtResource("9_bpjc4")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N12_-10_-90" type="Node3D" parent="01_Escenario/Pisos" unique_id=1481896856]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -1.5491681, -90)
+
+[node name="N12_Suelo_contaminado_danado" parent="01_Escenario/Pisos/N12_-10_-90" unique_id=1524115606 instance=ExtResource("9_bpjc4")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N11_10_-90" type="Node3D" parent="01_Escenario/Pisos" unique_id=82841625]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -1.2700008, -90)
+
+[node name="N11_Suelo_manchas_smog" parent="01_Escenario/Pisos/N11_10_-90" unique_id=1395237399 instance=ExtResource("7_qw68x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N08_-10_-100" type="Node3D" parent="01_Escenario/Pisos" unique_id=1315086157]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -1.2000011, -100)
+
+[node name="N08_Plataforma_hormigon" parent="01_Escenario/Pisos/N08_-10_-100" unique_id=1313972973 instance=ExtResource("8_f7ily")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="N11_10_-100" type="Node3D" parent="01_Escenario/Pisos" unique_id=779785466]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -1.2700008, -100)
+
+[node name="N11_Suelo_manchas_smog" parent="01_Escenario/Pisos/N11_10_-100" unique_id=278799861 instance=ExtResource("7_qw68x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 1.2000005, 0)
+
+[node name="Suelo" type="StaticBody3D" parent="01_Escenario" unique_id=1099025559 groups=["no_transparentar"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, -50)
+
+[node name="@CollisionShape3D@12" type="CollisionShape3D" parent="01_Escenario/Suelo" unique_id=1886857033]
+shape = SubResource("BoxShape3D_8ydb4")
+
+[node name="LimiteOeste" type="StaticBody3D" parent="01_Escenario" unique_id=219130771 groups=["no_transparentar"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.5, 3, -50)
+
+[node name="@CollisionShape3D@13" type="CollisionShape3D" parent="01_Escenario/LimiteOeste" unique_id=415669133]
+shape = SubResource("BoxShape3D_lichg")
+
+[node name="LimiteEste" type="StaticBody3D" parent="01_Escenario" unique_id=253167093 groups=["no_transparentar"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.5, 3, -50)
+
+[node name="@CollisionShape3D@14" type="CollisionShape3D" parent="01_Escenario/LimiteEste" unique_id=1597892501]
+shape = SubResource("BoxShape3D_u7oud")
+
+[node name="LimiteSur" type="StaticBody3D" parent="01_Escenario" unique_id=1148307776 groups=["no_transparentar"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 5.5)
+
+[node name="@CollisionShape3D@15" type="CollisionShape3D" parent="01_Escenario/LimiteSur" unique_id=296532465]
+shape = SubResource("BoxShape3D_lrabu")
+
+[node name="LimiteNorte" type="StaticBody3D" parent="01_Escenario" unique_id=1477608467 groups=["no_transparentar"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -105.5)
+
+[node name="@CollisionShape3D@16" type="CollisionShape3D" parent="01_Escenario/LimiteNorte" unique_id=1742381215]
+shape = SubResource("BoxShape3D_k1t67")
+
+[node name="BarreraNorte_-12" type="Node3D" parent="01_Escenario" unique_id=288385568]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -12, 0, -105.6)
+
+[node name="N48_Barrera_de_hormigon" parent="01_Escenario/BarreraNorte_-12" unique_id=2045845358 instance=ExtResource("10_baihv")]
+transform = Transform3D(2.8, 0, 0, 0, 2.8, 0, 0, 0, 2.8, 0, 1.0931013e-07, 8.34465e-08)
+
+[node name="BarreraNorte_-6" type="Node3D" parent="01_Escenario" unique_id=1572048380]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -6, 0, -105.6)
+
+[node name="N48_Barrera_de_hormigon" parent="01_Escenario/BarreraNorte_-6" unique_id=304824400 instance=ExtResource("10_baihv")]
+transform = Transform3D(2.8, 0, 0, 0, 2.8, 0, 0, 0, 2.8, 0, 1.0931013e-07, 8.34465e-08)
+
+[node name="BarreraNorte_0" type="Node3D" parent="01_Escenario" unique_id=1545902305]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -105.6)
+
+[node name="N48_Barrera_de_hormigon" parent="01_Escenario/BarreraNorte_0" unique_id=989729237 instance=ExtResource("10_baihv")]
+transform = Transform3D(2.8, 0, 0, 0, 2.8, 0, 0, 0, 2.8, 0, 1.0931013e-07, 8.34465e-08)
+
+[node name="BarreraNorte_6" type="Node3D" parent="01_Escenario" unique_id=635010672]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 6, 0, -105.6)
+
+[node name="N48_Barrera_de_hormigon" parent="01_Escenario/BarreraNorte_6" unique_id=353096039 instance=ExtResource("10_baihv")]
+transform = Transform3D(2.8, 0, 0, 0, 2.8, 0, 0, 0, 2.8, 0, 1.0931013e-07, 8.34465e-08)
+
+[node name="BarreraNorte_12" type="Node3D" parent="01_Escenario" unique_id=78087326]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12, 0, -105.6)
+
+[node name="N48_Barrera_de_hormigon" parent="01_Escenario/BarreraNorte_12" unique_id=868677694 instance=ExtResource("10_baihv")]
+transform = Transform3D(2.8, 0, 0, 0, 2.8, 0, 0, 0, 2.8, 0, 1.0931013e-07, 8.34465e-08)
+
+[node name="Farolas" type="Node3D" parent="01_Escenario" unique_id=1957890654]
+
+[node name="Farola_0" type="Node3D" parent="01_Escenario/Farolas" unique_id=146131332]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.6, 0, -4)
+
+[node name="O09_Farola_industrial_contaminada" parent="01_Escenario/Farolas/Farola_0" unique_id=705700046 instance=ExtResource("11_7nw32")]
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, -0.7204109, 6.556511e-08, 0)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Farolas/Farola_0" unique_id=1112198890]
+
+[node name="@CollisionShape3D@17" type="CollisionShape3D" parent="01_Escenario/Farolas/Farola_0/CuerpoPrincipal" unique_id=2034233133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1361873, 0)
+shape = SubResource("BoxShape3D_ofb53")
+
+[node name="@OmniLight3D@18" type="OmniLight3D" parent="01_Escenario/Farolas/Farola_0" unique_id=213584213]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.8, 0)
+light_color = Color(1, 0.85, 0.55, 1)
+light_energy = 0.8
+omni_range = 7.0
+
+[node name="Farola_1" type="Node3D" parent="01_Escenario/Farolas" unique_id=1306622990]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 5.6, 0, -18)
+
+[node name="O09_Farola_industrial_contaminada" parent="01_Escenario/Farolas/Farola_1" unique_id=2016618412 instance=ExtResource("11_7nw32")]
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, -0.7204109, 6.556511e-08, 0)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Farolas/Farola_1" unique_id=1983124091]
+
+[node name="@CollisionShape3D@19" type="CollisionShape3D" parent="01_Escenario/Farolas/Farola_1/CuerpoPrincipal" unique_id=1742029941]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1361873, 0)
+shape = SubResource("BoxShape3D_ctwkl")
+
+[node name="@OmniLight3D@20" type="OmniLight3D" parent="01_Escenario/Farolas/Farola_1" unique_id=1210245412]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.8, 0)
+light_color = Color(1, 0.85, 0.55, 1)
+light_energy = 0.8
+omni_range = 7.0
+
+[node name="Farola_2" type="Node3D" parent="01_Escenario/Farolas" unique_id=525381556]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.6, 0, -32)
+
+[node name="O09_Farola_industrial_contaminada" parent="01_Escenario/Farolas/Farola_2" unique_id=1416091528 instance=ExtResource("11_7nw32")]
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, -0.7204109, 6.556511e-08, 0)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Farolas/Farola_2" unique_id=737112898]
+
+[node name="@CollisionShape3D@21" type="CollisionShape3D" parent="01_Escenario/Farolas/Farola_2/CuerpoPrincipal" unique_id=2134285465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1361873, 0)
+shape = SubResource("BoxShape3D_1xgso")
+
+[node name="@OmniLight3D@22" type="OmniLight3D" parent="01_Escenario/Farolas/Farola_2" unique_id=1387796618]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.8, 0)
+light_color = Color(1, 0.85, 0.55, 1)
+light_energy = 0.8
+omni_range = 7.0
+
+[node name="Farola_3" type="Node3D" parent="01_Escenario/Farolas" unique_id=965535784]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 5.6, 0, -46)
+
+[node name="O09_Farola_industrial_contaminada" parent="01_Escenario/Farolas/Farola_3" unique_id=1104164291 instance=ExtResource("11_7nw32")]
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, -0.7204109, 6.556511e-08, 0)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Farolas/Farola_3" unique_id=461748270]
+
+[node name="@CollisionShape3D@23" type="CollisionShape3D" parent="01_Escenario/Farolas/Farola_3/CuerpoPrincipal" unique_id=1359552278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1361873, 0)
+shape = SubResource("BoxShape3D_j5tgm")
+
+[node name="@OmniLight3D@24" type="OmniLight3D" parent="01_Escenario/Farolas/Farola_3" unique_id=210076338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.8, 0)
+light_color = Color(1, 0.85, 0.55, 1)
+light_energy = 0.8
+omni_range = 7.0
+
+[node name="Farola_4" type="Node3D" parent="01_Escenario/Farolas" unique_id=1846255316]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.6, 0, -60)
+
+[node name="O09_Farola_industrial_contaminada" parent="01_Escenario/Farolas/Farola_4" unique_id=1052832640 instance=ExtResource("11_7nw32")]
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, -0.7204109, 6.556511e-08, 0)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Farolas/Farola_4" unique_id=1840921954]
+
+[node name="@CollisionShape3D@25" type="CollisionShape3D" parent="01_Escenario/Farolas/Farola_4/CuerpoPrincipal" unique_id=2005975943]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1361873, 0)
+shape = SubResource("BoxShape3D_xuq0l")
+
+[node name="@OmniLight3D@26" type="OmniLight3D" parent="01_Escenario/Farolas/Farola_4" unique_id=1763636201]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.8, 0)
+light_color = Color(1, 0.85, 0.55, 1)
+light_energy = 0.8
+omni_range = 7.0
+
+[node name="Farola_5" type="Node3D" parent="01_Escenario/Farolas" unique_id=2010830916]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 5.6, 0, -74)
+
+[node name="O09_Farola_industrial_contaminada" parent="01_Escenario/Farolas/Farola_5" unique_id=609757933 instance=ExtResource("11_7nw32")]
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, -0.7204109, 6.556511e-08, 0)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Farolas/Farola_5" unique_id=1661793521]
+
+[node name="@CollisionShape3D@27" type="CollisionShape3D" parent="01_Escenario/Farolas/Farola_5/CuerpoPrincipal" unique_id=2147080061]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1361873, 0)
+shape = SubResource("BoxShape3D_7lxek")
+
+[node name="@OmniLight3D@28" type="OmniLight3D" parent="01_Escenario/Farolas/Farola_5" unique_id=620285182]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.8, 0)
+light_color = Color(1, 0.85, 0.55, 1)
+light_energy = 0.8
+omni_range = 7.0
+
+[node name="Farola_6" type="Node3D" parent="01_Escenario/Farolas" unique_id=1556322083]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.6, 0, -88)
+
+[node name="O09_Farola_industrial_contaminada" parent="01_Escenario/Farolas/Farola_6" unique_id=485105313 instance=ExtResource("11_7nw32")]
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, -0.7204109, 6.556511e-08, 0)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Farolas/Farola_6" unique_id=999378323]
+
+[node name="@CollisionShape3D@29" type="CollisionShape3D" parent="01_Escenario/Farolas/Farola_6/CuerpoPrincipal" unique_id=895694829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1361873, 0)
+shape = SubResource("BoxShape3D_o662o")
+
+[node name="@OmniLight3D@30" type="OmniLight3D" parent="01_Escenario/Farolas/Farola_6" unique_id=1883159769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.8, 0)
+light_color = Color(1, 0.85, 0.55, 1)
+light_energy = 0.8
+omni_range = 7.0
+
+[node name="Decoracion" type="Node3D" parent="01_Escenario" unique_id=530707729]
+
+[node name="N45_0" type="Node3D" parent="01_Escenario/Decoracion" unique_id=486363796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.5, 0, -3)
+
+[node name="N45_Barril_industrial" parent="01_Escenario/Decoracion/N45_0" unique_id=2119206934 instance=ExtResource("12_pt14g")]
+transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, 0, 5.912781e-08, 9.536743e-08)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Decoracion/N45_0" unique_id=861416766]
+
+[node name="@CollisionShape3D@31" type="CollisionShape3D" parent="01_Escenario/Decoracion/N45_0/CuerpoPrincipal" unique_id=1727495228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6416, 0)
+shape = SubResource("BoxShape3D_6jn38")
+
+[node name="N45_1" type="Node3D" parent="01_Escenario/Decoracion" unique_id=959968022]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.4, 0, -4.2)
+
+[node name="N45_Barril_industrial" parent="01_Escenario/Decoracion/N45_1" unique_id=1155575264 instance=ExtResource("12_pt14g")]
+transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, 0, 5.912781e-08, 9.536743e-08)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Decoracion/N45_1" unique_id=213281894]
+
+[node name="@CollisionShape3D@32" type="CollisionShape3D" parent="01_Escenario/Decoracion/N45_1/CuerpoPrincipal" unique_id=1776275956]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6416, 0)
+shape = SubResource("BoxShape3D_2oi50")
+
+[node name="N44_2" type="Node3D" parent="01_Escenario/Decoracion" unique_id=949873086]
+transform = Transform3D(0.9553365, 0, 0.29552022, 0, 1, 0, -0.29552022, 0, 0.9553365, 12, 0, -6)
+
+[node name="N44_Caja_industrial" parent="01_Escenario/Decoracion/N44_2" unique_id=2107212896 instance=ExtResource("13_ya6qy")]
+transform = Transform3D(1.8, 0, 0, 0, 1.8, 0, 0, 0, 1.8, 0, 5.364418e-08, -0.04499985)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Decoracion/N44_2" unique_id=1301969561]
+
+[node name="@CollisionShape3D@33" type="CollisionShape3D" parent="01_Escenario/Decoracion/N44_2/CuerpoPrincipal" unique_id=1268565526]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6930001, 0)
+shape = SubResource("BoxShape3D_1bmon")
+
+[node name="N47_3" type="Node3D" parent="01_Escenario/Decoracion" unique_id=967585897]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -12, 0, -16)
+
+[node name="N47_Cerca_industrial" parent="01_Escenario/Decoracion/N47_3" unique_id=1658757746 instance=ExtResource("14_sxrnd")]
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, 0, 3.2782555e-08, 0)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Decoracion/N47_3" unique_id=261806249]
+
+[node name="@CollisionShape3D@34" type="CollisionShape3D" parent="01_Escenario/Decoracion/N47_3/CuerpoPrincipal" unique_id=404280018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5179999, 0)
+shape = SubResource("BoxShape3D_r5j6t")
+
+[node name="N20_4" type="Node3D" parent="01_Escenario/Decoracion" unique_id=356155276]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12.5, 0, -20)
+
+[node name="N20_Tuberia_elevada" parent="01_Escenario/Decoracion/N20_4" unique_id=249604990 instance=ExtResource("15_m2dqd")]
+transform = Transform3D(2.4, 0, 0, 0, 2.4, 0, 0, 0, 2.4, 0, 8.940697e-08, 0)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Decoracion/N20_4" unique_id=1465972909]
+
+[node name="@CollisionShape3D@35" type="CollisionShape3D" parent="01_Escenario/Decoracion/N20_4/CuerpoPrincipal" unique_id=1078930423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4699999, 0)
+shape = SubResource("BoxShape3D_vhgfo")
+
+[node name="O10_5" type="Node3D" parent="01_Escenario/Decoracion" unique_id=1923157666]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -12.5, 0, -38)
+
+[node name="O10_Aire_acondicionado_industrial" parent="01_Escenario/Decoracion/O10_5" unique_id=1272177424 instance=ExtResource("16_fxiek")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.19999993, 1.1920929e-07, 0)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Decoracion/O10_5" unique_id=279447491]
+
+[node name="@CollisionShape3D@36" type="CollisionShape3D" parent="01_Escenario/Decoracion/O10_5/CuerpoPrincipal" unique_id=1963885815]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.84150004, 0)
+shape = SubResource("BoxShape3D_yq1k1")
+
+[node name="N49_6" type="Node3D" parent="01_Escenario/Decoracion" unique_id=1725818371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -44)
+
+[node name="N49_Escombros_industriales" parent="01_Escenario/Decoracion/N49_6" unique_id=1795155407 instance=ExtResource("17_wbysw")]
+transform = Transform3D(1.8, 0, 0, 0, 1.8, 0, 0, 0, 1.8, -0.18715124, -0.057534643, 0.030939655)
+
+[node name="N46_7" type="Node3D" parent="01_Escenario/Decoracion" unique_id=532985317]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.5, 0, -46)
+
+[node name="N46_Deposito_quimico" parent="01_Escenario/Decoracion/N46_7" unique_id=1382998428 instance=ExtResource("18_2nbds")]
+transform = Transform3D(1.8, 0, 0, 0, 1.8, 0, 0, 0, 1.8, 0, 6.866455e-08, 1.0728836e-07)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Decoracion/N46_7" unique_id=1814596006]
+
+[node name="@CollisionShape3D@37" type="CollisionShape3D" parent="01_Escenario/Decoracion/N46_7/CuerpoPrincipal" unique_id=420736802]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8685, 0)
+shape = SubResource("BoxShape3D_fxf50")
+
+[node name="N45_8" type="Node3D" parent="01_Escenario/Decoracion" unique_id=1968469018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, -58)
+
+[node name="N45_Barril_industrial" parent="01_Escenario/Decoracion/N45_8" unique_id=476509176 instance=ExtResource("12_pt14g")]
+transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, 0, 5.912781e-08, 9.536743e-08)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Decoracion/N45_8" unique_id=734469052]
+
+[node name="@CollisionShape3D@38" type="CollisionShape3D" parent="01_Escenario/Decoracion/N45_8/CuerpoPrincipal" unique_id=1610888061]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6416, 0)
+shape = SubResource("BoxShape3D_bwfwg")
+
+[node name="O07_9" type="Node3D" parent="01_Escenario/Decoracion" unique_id=2114634547]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -12.6, 0, -60)
+
+[node name="O07_Tuberia_en_arco_con_valvula" parent="01_Escenario/Decoracion/O07_9" unique_id=507707147 instance=ExtResource("19_t73ds")]
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, 0, 6.556511e-08, 0)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Decoracion/O07_9" unique_id=1255938592]
+
+[node name="@CollisionShape3D@39" type="CollisionShape3D" parent="01_Escenario/Decoracion/O07_9/CuerpoPrincipal" unique_id=20400570]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3464, 0)
+shape = SubResource("BoxShape3D_lcboa")
+
+[node name="N25_10" type="Node3D" parent="01_Escenario/Decoracion" unique_id=914461428]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.5, 0, -70)
+
+[node name="N25_Tanque_silo" parent="01_Escenario/Decoracion/N25_10" unique_id=1642755991 instance=ExtResource("20_js2t8")]
+transform = Transform3D(2.6, 0, 0, 0, 2.6, 0, 0, 0, 2.6, 0.30810013, 1.8286704e-07, 1.5497207e-07)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Decoracion/N25_10" unique_id=754029562]
+
+[node name="@CollisionShape3D@40" type="CollisionShape3D" parent="01_Escenario/Decoracion/N25_10/CuerpoPrincipal" unique_id=864924400]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5740001, 0)
+shape = SubResource("BoxShape3D_oj0jb")
+
+[node name="N44_11" type="Node3D" parent="01_Escenario/Decoracion" unique_id=1537830857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.8, 0, -90)
+
+[node name="N44_Caja_industrial" parent="01_Escenario/Decoracion/N44_11" unique_id=544503214 instance=ExtResource("13_ya6qy")]
+transform = Transform3D(1.8, 0, 0, 0, 1.8, 0, 0, 0, 1.8, 0, 5.364418e-08, -0.04499985)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Decoracion/N44_11" unique_id=1934165837]
+
+[node name="@CollisionShape3D@41" type="CollisionShape3D" parent="01_Escenario/Decoracion/N44_11/CuerpoPrincipal" unique_id=1216998676]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6930001, 0)
+shape = SubResource("BoxShape3D_t0fcc")
+
+[node name="N48_12" type="Node3D" parent="01_Escenario/Decoracion" unique_id=1238088823]
+transform = Transform3D(0.9800666, 0, 0.19866933, 0, 1, 0, -0.19866933, 0, 0.9800666, -6, 0, -97)
+
+[node name="N48_Barrera_de_hormigon" parent="01_Escenario/Decoracion/N48_12" unique_id=1717013434 instance=ExtResource("10_baihv")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 1.1711799e-07, 8.940697e-08)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Decoracion/N48_12" unique_id=263726140]
+
+[node name="@CollisionShape3D@42" type="CollisionShape3D" parent="01_Escenario/Decoracion/N48_12/CuerpoPrincipal" unique_id=991212265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0500001, 0)
+shape = SubResource("BoxShape3D_n8vte")
+
+[node name="O08_13" type="Node3D" parent="01_Escenario/Decoracion" unique_id=1424827368]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 5.8, 0, -8)
+
+[node name="O08_Medidor_de_emisiones" parent="01_Escenario/Decoracion/O08_13" unique_id=99516882 instance=ExtResource("21_rmpe3")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 7.4505806e-08, -0.039000034)
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="01_Escenario/Decoracion/O08_13" unique_id=1092936833]
+
+[node name="@CollisionShape3D@43" type="CollisionShape3D" parent="01_Escenario/Decoracion/O08_13/CuerpoPrincipal" unique_id=1445425303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0149999, 0)
+shape = SubResource("BoxShape3D_ck0oo")
+
+[node name="05_Edificios" type="Node3D" parent="." unique_id=940027726]
+
+[node name="Edificio_O_-2" type="Node3D" parent="05_Edificios" unique_id=438260814]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -19.577686, 0, 2)
+
+[node name="O03_Edificio_urbano_pisos" parent="05_Edificios/Edificio_O_-2" unique_id=1694233675 instance=ExtResource("22_lcov2")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.28425014, 3.3527613e-07, -0.49768603)
+
+[node name="Edificio_E_-2" type="Node3D" parent="05_Edificios" unique_id=1073785780]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 19.272, 0, 2)
+
+[node name="N23_Edificio_urbano_contaminado" parent="05_Edificios/Edificio_E_-2" unique_id=1258917568 instance=ExtResource("23_puwp4")]
+transform = Transform3D(3.2, 0, 0, 0, 3.2, 0, 0, 0, 3.2, -0.30320016, 3.5762787e-07, 0)
+
+[node name="Edificio_O_9" type="Node3D" parent="05_Edificios" unique_id=1565597820]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -19.5711, 0, -9)
+
+[node name="N24_Almacen_industrial" parent="05_Edificios/Edificio_O_9" unique_id=1144537832 instance=ExtResource("24_0bj12")]
+transform = Transform3D(3.4, 0, 0, 0, 3.4, 0, 0, 0, 3.4, 0, 4.053116e-07, -0.05609938)
+
+[node name="Edificio_E_9" type="Node3D" parent="05_Edificios" unique_id=1237755972]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 19.8, 0, -9)
+
+[node name="N21_Fabrica_alternativa1" parent="05_Edificios/Edificio_E_9" unique_id=927084376 instance=ExtResource("25_f0xck")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.11250007, 4.246831e-07, 0)
+
+[node name="Edificio_O_20" type="Node3D" parent="05_Edificios" unique_id=2147104604]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -19.8, 0, -20)
+
+[node name="O02_Fabrica_chimeneas_tuberias" parent="05_Edificios/Edificio_O_20" unique_id=2100485406 instance=ExtResource("26_pvmng")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.11250007, 4.246831e-07, 0)
+
+[node name="Edificio_E_20" type="Node3D" parent="05_Edificios" unique_id=694234558]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 19.4215, 0, -20)
+
+[node name="N22_Fabrica_alternativa2" parent="05_Edificios/Edificio_E_20" unique_id=1378814998 instance=ExtResource("27_l054s")]
+transform = Transform3D(3.4, 0, 0, 0, 3.4, 0, 0, 0, 3.4, -0.15979977, 3.799796e-07, -0.110499896)
+
+[node name="Edificio_O_31" type="Node3D" parent="05_Edificios" unique_id=912271197]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -19.272, 0, -31)
+
+[node name="N23_Edificio_urbano_contaminado" parent="05_Edificios/Edificio_O_31" unique_id=2005360773 instance=ExtResource("23_puwp4")]
+transform = Transform3D(3.2, 0, 0, 0, 3.2, 0, 0, 0, 3.2, -0.30320016, 3.5762787e-07, 0)
+
+[node name="Edificio_E_31" type="Node3D" parent="05_Edificios" unique_id=189230537]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 19.577686, 0, -31)
+
+[node name="O03_Edificio_urbano_pisos" parent="05_Edificios/Edificio_E_31" unique_id=865691498 instance=ExtResource("22_lcov2")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.28425014, 3.3527613e-07, -0.49768603)
+
+[node name="Edificio_O_42" type="Node3D" parent="05_Edificios" unique_id=97405921]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -19.8, 0, -42)
+
+[node name="N21_Fabrica_alternativa1" parent="05_Edificios/Edificio_O_42" unique_id=413605722 instance=ExtResource("25_f0xck")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.11250007, 4.246831e-07, 0)
+
+[node name="Edificio_E_42" type="Node3D" parent="05_Edificios" unique_id=2117267764]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 19.5711, 0, -42)
+
+[node name="N24_Almacen_industrial" parent="05_Edificios/Edificio_E_42" unique_id=56822696 instance=ExtResource("24_0bj12")]
+transform = Transform3D(3.4, 0, 0, 0, 3.4, 0, 0, 0, 3.4, 0, 4.053116e-07, -0.05609938)
+
+[node name="Edificio_O_53" type="Node3D" parent="05_Edificios" unique_id=1885768736]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -19.4215, 0, -53)
+
+[node name="N22_Fabrica_alternativa2" parent="05_Edificios/Edificio_O_53" unique_id=917073388 instance=ExtResource("27_l054s")]
+transform = Transform3D(3.4, 0, 0, 0, 3.4, 0, 0, 0, 3.4, -0.15979977, 3.799796e-07, -0.110499896)
+
+[node name="Edificio_E_53" type="Node3D" parent="05_Edificios" unique_id=2060247150]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 19.8, 0, -53)
+
+[node name="O02_Fabrica_chimeneas_tuberias" parent="05_Edificios/Edificio_E_53" unique_id=247948688 instance=ExtResource("26_pvmng")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.11250007, 4.246831e-07, 0)
+
+[node name="Edificio_O_64" type="Node3D" parent="05_Edificios" unique_id=1471497136]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -19.577686, 0, -64)
+
+[node name="O03_Edificio_urbano_pisos" parent="05_Edificios/Edificio_O_64" unique_id=1063501372 instance=ExtResource("22_lcov2")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.28425014, 3.3527613e-07, -0.49768603)
+
+[node name="Edificio_E_64" type="Node3D" parent="05_Edificios" unique_id=600958449]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 19.272, 0, -64)
+
+[node name="N23_Edificio_urbano_contaminado" parent="05_Edificios/Edificio_E_64" unique_id=1150189172 instance=ExtResource("23_puwp4")]
+transform = Transform3D(3.2, 0, 0, 0, 3.2, 0, 0, 0, 3.2, -0.30320016, 3.5762787e-07, 0)
+
+[node name="Edificio_O_75" type="Node3D" parent="05_Edificios" unique_id=942532386]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -19.5711, 0, -75)
+
+[node name="N24_Almacen_industrial" parent="05_Edificios/Edificio_O_75" unique_id=298927663 instance=ExtResource("24_0bj12")]
+transform = Transform3D(3.4, 0, 0, 0, 3.4, 0, 0, 0, 3.4, 0, 4.053116e-07, -0.05609938)
+
+[node name="Edificio_E_75" type="Node3D" parent="05_Edificios" unique_id=1324913368]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 19.8, 0, -75)
+
+[node name="N21_Fabrica_alternativa1" parent="05_Edificios/Edificio_E_75" unique_id=1210577589 instance=ExtResource("25_f0xck")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.11250007, 4.246831e-07, 0)
+
+[node name="Edificio_O_86" type="Node3D" parent="05_Edificios" unique_id=258293982]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -19.8, 0, -86)
+
+[node name="O02_Fabrica_chimeneas_tuberias" parent="05_Edificios/Edificio_O_86" unique_id=1415171408 instance=ExtResource("26_pvmng")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.11250007, 4.246831e-07, 0)
+
+[node name="Edificio_E_86" type="Node3D" parent="05_Edificios" unique_id=1368809718]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 19.4215, 0, -86)
+
+[node name="N22_Fabrica_alternativa2" parent="05_Edificios/Edificio_E_86" unique_id=1122868883 instance=ExtResource("27_l054s")]
+transform = Transform3D(3.4, 0, 0, 0, 3.4, 0, 0, 0, 3.4, -0.15979977, 3.799796e-07, -0.110499896)
+
+[node name="Edificio_O_97" type="Node3D" parent="05_Edificios" unique_id=1166127612]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -19.272, 0, -97)
+
+[node name="N23_Edificio_urbano_contaminado" parent="05_Edificios/Edificio_O_97" unique_id=1011648256 instance=ExtResource("23_puwp4")]
+transform = Transform3D(3.2, 0, 0, 0, 3.2, 0, 0, 0, 3.2, -0.30320016, 3.5762787e-07, 0)
+
+[node name="Edificio_E_97" type="Node3D" parent="05_Edificios" unique_id=1910655539]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 19.577686, 0, -97)
+
+[node name="O03_Edificio_urbano_pisos" parent="05_Edificios/Edificio_E_97" unique_id=1041480801 instance=ExtResource("22_lcov2")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.28425014, 3.3527613e-07, -0.49768603)
+
+[node name="07_Juego" type="Node3D" parent="." unique_id=1984811889]
+
+[node name="SectorA_Entrada" type="Node3D" parent="07_Juego" unique_id=1012828881]
+
+[node name="Nube_A1" parent="07_Juego/SectorA_Entrada" unique_id=127312681 instance=ExtResource("28_lnuy7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12)
+id_foco = "A1"
+
+[node name="Oxigeno_01" parent="07_Juego/SectorA_Entrada" unique_id=1628005885 instance=ExtResource("29_s3c7x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -6)
+id_objeto = "3-1/O01"
+
+[node name="Oxigeno_02" parent="07_Juego/SectorA_Entrada" unique_id=1775798704 instance=ExtResource("29_s3c7x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 0, -15)
+id_objeto = "3-1/O02"
+
+[node name="EcoDato_1" parent="07_Juego/SectorA_Entrada" unique_id=1894464837 instance=ExtResource("30_2m18j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, -12)
+id_objeto = "3-1/ED1"
+titulo = "El smog"
+texto = "El smog es una mezcla de humo y gases que flota sobre las ciudades. Hace que el cielo se vea gris y cuesta respirar."
+
+[node name="SectorB_PlazaFiltros" type="Node3D" parent="07_Juego" unique_id=790813686]
+
+[node name="Dispensador_DF1" parent="07_Juego/SectorB_PlazaFiltros" unique_id=327409842 instance=ExtResource("31_8cn0v")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 8.5, 0, -24)
+id_maquina = "DF1"
+
+[node name="Estacion_EF1" parent="07_Juego/SectorB_PlazaFiltros" unique_id=652025816 instance=ExtResource("32_bqk2h")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -8.5, 0, -24)
+id_maquina = "EF1"
+
+[node name="Nube_B1" parent="07_Juego/SectorB_PlazaFiltros" unique_id=1160493655 instance=ExtResource("33_m23hg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -33)
+id_foco = "B1"
+
+[node name="Nube_B2" parent="07_Juego/SectorB_PlazaFiltros" unique_id=1826592556 instance=ExtResource("28_lnuy7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -38)
+id_foco = "B2"
+
+[node name="Filtro_F1" parent="07_Juego/SectorB_PlazaFiltros" unique_id=558056729 instance=ExtResource("34_jg4pt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, -34)
+id_objeto = "3-1/F1"
+
+[node name="Oxigeno_03" parent="07_Juego/SectorB_PlazaFiltros" unique_id=675435712 instance=ExtResource("29_s3c7x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -32)
+id_objeto = "3-1/O03"
+
+[node name="SectorC_Emisor" type="Node3D" parent="07_Juego" unique_id=875599387]
+
+[node name="Emisor_E1" parent="07_Juego/SectorC_Emisor" unique_id=1051541572 instance=ExtResource("35_ceatk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.5, 0, -50)
+posicion_terminal = Vector3(4, 0, 1.5)
+
+[node name="RobotEmisor_RE1" parent="07_Juego/SectorC_Emisor" unique_id=1694944919 instance=ExtResource("36_lm1d2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.1, -56)
+
+[node name="Oxigeno_04" parent="07_Juego/SectorC_Emisor" unique_id=131190495 instance=ExtResource("29_s3c7x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, -52)
+id_objeto = "3-1/O04"
+
+[node name="EcoDato_2" parent="07_Juego/SectorC_Emisor" unique_id=1370603085 instance=ExtResource("30_2m18j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -44)
+id_objeto = "3-1/ED2"
+titulo = "Chimeneas y salud"
+texto = "El humo de las fábricas lleva partículas muy pequeñas que entran a los pulmones. Por eso se usan filtros en las chimeneas."
+
+[node name="Capsula_1" parent="07_Juego/SectorC_Emisor" unique_id=10974587 instance=ExtResource("37_n6eie")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -61)
+id_objeto = "3-1/CR1"
+
+[node name="SectorD_Principal" type="Node3D" parent="07_Juego" unique_id=2009239472]
+
+[node name="Baliza_P01" parent="07_Juego/SectorD_Principal" unique_id=1089005569 instance=ExtResource("38_nak22")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 0, -64)
+
+[node name="Estacion_EF2" parent="07_Juego/SectorD_Principal" unique_id=1899205687 instance=ExtResource("32_bqk2h")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9, 0, -66)
+id_maquina = "EF2"
+
+[node name="Dispensador_DF2" parent="07_Juego/SectorD_Principal" unique_id=135115259 instance=ExtResource("31_8cn0v")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9, 0, -71)
+id_maquina = "DF2"
+
+[node name="Emisor_E2" parent="07_Juego/SectorD_Principal" unique_id=1693659268 instance=ExtResource("39_udxll")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.5, 0, -78)
+id_emisor = "E2"
+posicion_terminal = Vector3(-3.4, 0, 1.5)
+
+[node name="Emisor_E3" parent="07_Juego/SectorD_Principal" unique_id=1198258242 instance=ExtResource("40_crf6g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.5, 0, -86)
+id_emisor = "E3"
+posicion_terminal = Vector3(3.2, 0, 1.2)
+
+[node name="RobotEmisor_RE2" parent="07_Juego/SectorD_Principal" unique_id=791565921 instance=ExtResource("36_lm1d2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, -82)
+id_robot = "RE2"
+puntos_patrulla = Array[Vector3]([Vector3(0, 0, -4), Vector3(0, 0, 5)])
+
+[node name="Nube_D1" parent="07_Juego/SectorD_Principal" unique_id=2060970193 instance=ExtResource("28_lnuy7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -74)
+id_foco = "D1"
+
+[node name="Nube_D2" parent="07_Juego/SectorD_Principal" unique_id=846948888 instance=ExtResource("33_m23hg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -90)
+id_foco = "D2"
+
+[node name="Nube_D3" parent="07_Juego/SectorD_Principal" unique_id=496447566 instance=ExtResource("28_lnuy7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -95)
+id_foco = "D3"
+
+[node name="Nube_Opcional" parent="07_Juego/SectorD_Principal" unique_id=817807218 instance=ExtResource("41_njydi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, -95)
+id_foco = "OP1"
+es_opcional = true
+
+[node name="Filtro_F2" parent="07_Juego/SectorD_Principal" unique_id=1654576951 instance=ExtResource("34_jg4pt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, -84)
+id_objeto = "3-1/F2"
+
+[node name="Oxigeno_05" parent="07_Juego/SectorD_Principal" unique_id=1994945697 instance=ExtResource("29_s3c7x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -68)
+id_objeto = "3-1/O05"
+
+[node name="Oxigeno_06" parent="07_Juego/SectorD_Principal" unique_id=20289064 instance=ExtResource("29_s3c7x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -68)
+id_objeto = "3-1/O06"
+
+[node name="Oxigeno_07" parent="07_Juego/SectorD_Principal" unique_id=1736599462 instance=ExtResource("29_s3c7x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -68)
+id_objeto = "3-1/O07"
+
+[node name="EcoDato_3" parent="07_Juego/SectorD_Principal" unique_id=116080469 instance=ExtResource("30_2m18j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -95)
+id_objeto = "3-1/ED3"
+titulo = "Menos humo"
+texto = "Caminar, ir en bici o compartir el transporte hace que salga menos humo de los carros y el aire de la ciudad mejora."
+
+[node name="SectorE_Salida" type="Node3D" parent="07_Juego" unique_id=633243752]
+
+[node name="Salida" parent="07_Juego/SectorE_Salida" unique_id=918783530 instance=ExtResource("42_pk0jb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, -102)

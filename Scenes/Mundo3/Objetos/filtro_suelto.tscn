@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo3/filtro_suelto.gd" id="1_3jdr5"]
+
+[node name="FiltroSuelto" type="Node3D" unique_id=1228662943]
+script = ExtResource("1_3jdr5")
