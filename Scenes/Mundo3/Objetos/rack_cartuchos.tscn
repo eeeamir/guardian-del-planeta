@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo3/rack_cartuchos.gd" id="1_vjird"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Funcionales/N28_Rack_de_cartuchos.fbx" id="2_ihkq6"]
+
+[node name="RackCartuchos" type="Node3D" unique_id=917300652]
+script = ExtResource("1_vjird")
+saboteable = true
+tamano = 2.2
+
+[node name="Modelo" type="Node3D" parent="." unique_id=156135917]
+transform = Transform3D(1.8965518, 0, 0, 0, 1.8965517, 0, 0, 0, 1.8965517, 0, 7.065206e-08, 0)
+
+[node name="N28_Rack_de_cartuchos" parent="Modelo" unique_id=1341088991 instance=ExtResource("2_ihkq6")]

@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo3/estacion_filtrado.gd" id="1_k8gv7"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Funcionales/N27_Estacion_de_filtrado.fbx" id="2_wrpay"]
+
+[node name="EstacionFiltrado" type="Node3D" unique_id=2029679464]
+script = ExtResource("1_k8gv7")
+tamano = 2.4
+
+[node name="Modelo" type="Node3D" parent="." unique_id=1601574988]
+transform = Transform3D(1.904762, 0, 0, 0, 1.9047619, 0, 0, 0, 1.9047619, 0, 9.934107e-08, -0.05714286)
+
+[node name="N27_Estacion_de_filtrado" parent="Modelo" unique_id=622164650 instance=ExtResource("2_wrpay")]

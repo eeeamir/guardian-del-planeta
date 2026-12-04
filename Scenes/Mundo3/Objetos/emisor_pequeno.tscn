@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo3/emisor_smog.gd" id="1_2o0m1"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Contaminacion/N32_Emisor_de_smog_pequeno.fbx" id="2_aw6qo"]
+
+[node name="EmisorPequeno" type="Node3D" unique_id=1629415198]
+script = ExtResource("1_2o0m1")
+modelo_emisor = "pequeno"
+posicion_terminal = Vector3(2.4, 0, 1.4)
+tamano = 4.0
+
+[node name="Modelo" type="Node3D" parent="." unique_id=262419229]
+transform = Transform3D(2.8583746, 0, 0, 0, 2.8583746, 0, 0, 0, 2.8583746, -0.82806635, 1.277793e-07, -0.0628842)
+
+[node name="N32_Emisor_de_smog_pequeno" parent="Modelo" unique_id=1047903808 instance=ExtResource("2_aw6qo")]

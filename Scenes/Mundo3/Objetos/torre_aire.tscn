@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo3/torre_aire.gd" id="1_rtdlw"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Funcionales/N50_Purificador_de_arena.fbx" id="2_svb2s"]
+
+[node name="TorreAire" type="Node3D" unique_id=317256172]
+script = ExtResource("1_rtdlw")
+tamano = 5.0
+
+[node name="Modelo" type="Node3D" parent="." unique_id=1289923415]
+transform = Transform3D(2.912056, 0, 0, 0, 2.912056, 0, 0, 0, 2.912056, 0, 2.1696508e-07, 0)
+
+[node name="N50_Purificador_de_arena" parent="Modelo" unique_id=401275218 instance=ExtResource("2_svb2s")]

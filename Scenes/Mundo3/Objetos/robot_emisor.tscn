@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo3/robot_emisor.gd" id="1_tkwwg"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Enemigos/O16_Robot_emisor_terrestre.fbx" id="2_1mtup"]
+
+[node name="RobotEmisor" type="CharacterBody3D" unique_id=8842842]
+script = ExtResource("1_tkwwg")
+
+[node name="Cuerpo" type="Node3D" parent="." unique_id=1561823866]
+
+[node name="Modelo" type="Node3D" parent="Cuerpo" unique_id=197920892]
+transform = Transform3D(1.236362, 0, 0, 0, 1.236362, 0, 0, 0, 1.236362, -0.29171762, 0.004288449, -0.007128463)
+
+[node name="O16_Robot_emisor_terrestre" parent="Cuerpo/Modelo" unique_id=884809995 instance=ExtResource("2_1mtup")]

@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo3/niebla_zona.gd" id="1_1q00e"]
+
+[node name="NieblaZona" type="Node3D" unique_id=454511354]
+script = ExtResource("1_1q00e")

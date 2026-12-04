@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo3/emisor_smog.gd" id="1_daeod"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Contaminacion/O04_Chimenea_contaminante.fbx" id="2_nr8s8"]
+
+[node name="EmisorChimenea" type="Node3D" unique_id=1118679911]
+script = ExtResource("1_daeod")
+tamano = 6.0
+
+[node name="Modelo" type="Node3D" parent="." unique_id=281163633]
+transform = Transform3D(2.429666, 0, 0, 0, 2.429666, 0, 0, 0, 2.429666, -0.7889084, 1.08614536e-07, -0.053452615)
+
+[node name="O04_Chimenea_contaminante" parent="Modelo" unique_id=1398947224 instance=ExtResource("2_nr8s8")]

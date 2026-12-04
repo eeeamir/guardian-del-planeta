@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo3/purificador_calle.gd" id="1_6o6t3"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Funcionales/O12_Purificador_de_aire.fbx" id="2_t0utn"]
+
+[node name="PurificadorCalle" type="Node3D" unique_id=1681524080]
+script = ExtResource("1_6o6t3")
+saboteable = true
+tamano = 3.0
+
+[node name="Modelo" type="Node3D" parent="." unique_id=1395889624]
+transform = Transform3D(1.7441863, 0, 0, 0, 1.7441863, 0, 0, 0, 1.7441863, -0.000898956, 1.03961604e-07, -0.000898852)
+
+[node name="O12_Purificador_de_aire" parent="Modelo" unique_id=1586858232 instance=ExtResource("2_t0utn")]
