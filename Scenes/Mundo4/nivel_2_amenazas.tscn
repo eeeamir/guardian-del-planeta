@@ -1,0 +1,833 @@
+[gd_scene load_steps=48 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo4/nivel.gd" id="level"]
+[ext_resource type="Script" path="res://Scripts/Mundo4/guardian_avanzado.gd" id="player"]
+[ext_resource type="PackedScene" path="res://Scenes/Personajes/guardian.tscn" id="guardian"]
+[ext_resource type="PackedScene" path="res://Scenes/Interfaz/hud_nivel.tscn" id="hud"]
+[ext_resource type="Script" path="res://Scripts/Mundo4/decoracion.gd" id="decor"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Terreno/N01_Arena_recta.fbx" id="a_land"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Pisos modulares/N14_Plataforma_amplia_muelle.fbx" id="a_dock"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Obstaculos/O06_Boya_marina.fbx" id="a_buoy"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Vegetacion/N31_Coral_contaminado.fbx" id="a_coral"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Vegetacion/N32_Coral_recuperado.fbx" id="a_coral2"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Vegetacion/N35_Alga_marina.fbx" id="a_algae"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Obstaculos/N46_Faro_pequeno.fbx" id="a_lighthouse"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Funcionales/O10_Red_recolectora.fbx" id="a_collect"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Funcionales/O11_Botas_criogenicas.fbx" id="a_boots"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Funcionales/N39_Estacion_reciclaje_ampliada.fbx" id="a_recycle"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Funcionales/O14_Checkpoint_acuatico.fbx" id="a_checkpoint"]
+[ext_resource type="Script" path="res://Scripts/Mundo4/baliza.gd" id="cp"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/baliza.tscn" id="s_baliza"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/estacion_reciclaje.tscn" id="s_estacion_reciclaje"]
+[ext_resource type="Script" path="res://Scripts/Mundo4/dispensador.gd" id="supply"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Funcionales/N41_Panel_control_activacion.fbx" id="a_supply"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/capsula_reparacion.tscn" id="s_capsula_reparacion"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/moneda_nitrogeno.tscn" id="s_moneda_nitrogeno"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/ecodato.tscn" id="s_ecodato"]
+[ext_resource type="Script" path="res://Scripts/Mundo4/objetivo.gd" id="obj"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Pisos modulares/N19_Activacion_hielo.fbx" id="a_ice"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Funcionales/O13_Estacion_flotante_reciclaje.fbx" id="a_floatStation"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Fauna/N27_Tortuga_atrapada.fbx" id="a_turtle"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Fauna/N28_Tortuga_liberada.fbx" id="a_freed"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Contaminacion/N23_Red_enredada.fbx" id="a_net"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Enemigos/O16_Maquina_submarina_contaminante.fbx" id="a_sub"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Contaminacion/N20_Botella_plastica.fbx" id="a_bottle"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Contaminacion/N21_Lata.fbx" id="a_can"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/salida_nivel.tscn" id="s_salida_nivel"]
+
+[ext_resource type="Script" path="res://Scripts/Mundo4/riesgo_ambiental.gd" id="riesgo"]
+
+[sub_resource type="Environment" id="env"]
+background_mode = 1
+background_color = Color(0.38, 0.63, 0.73, 1)
+ambient_light_source = 3
+ambient_light_color = Color(0.85, 0.92, 1, 1)
+ambient_light_energy = 0.9
+
+[sub_resource type="StandardMaterial3D" id="mat_Costa"]
+albedo_color = Color(0.55, 0.45, 0.30, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="mesh_Costa"]
+material = SubResource("mat_Costa")
+size = Vector3(16, 0.84, 17)
+
+[sub_resource type="BoxShape3D" id="col_Costa"]
+size = Vector3(16, 0.84, 17)
+
+[sub_resource type="StandardMaterial3D" id="mat_IslaCentral"]
+albedo_color = Color(0.55, 0.45, 0.30, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="mesh_IslaCentral"]
+material = SubResource("mat_IslaCentral")
+size = Vector3(16, 0.84, 11)
+
+[sub_resource type="BoxShape3D" id="col_IslaCentral"]
+size = Vector3(16, 0.84, 11)
+
+[sub_resource type="StandardMaterial3D" id="mat_EstacionFlotante"]
+albedo_color = Color(0.55, 0.45, 0.30, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="mesh_EstacionFlotante"]
+material = SubResource("mat_EstacionFlotante")
+size = Vector3(16, 0.84, 12)
+
+[sub_resource type="BoxShape3D" id="col_EstacionFlotante"]
+size = Vector3(16, 0.84, 12)
+
+[sub_resource type="StandardMaterial3D" id="water_mat"]
+albedo_color = Color(0.19, 0.40, 0.41, 1)
+roughness = 0.38
+
+[sub_resource type="BoxMesh" id="water_mesh"]
+size = Vector3(55, 0.15, 65)
+
+[node name="Nivel" type="Node3D"]
+script = ExtResource("level")
+numero = 2
+fase_final = 2
+
+[node name="Ambiente" type="WorldEnvironment" parent="."]
+environment = SubResource("env")
+
+[node name="Sol" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-52, -35, 0)
+light_energy = 1.3
+shadow_enabled = true
+
+[node name="JugadorGuia" parent="." instance=ExtResource("guardian")]
+position = Vector3(0, 1.12, 2)
+script = ExtResource("player")
+collision_mask = 1
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+
+[node name="Decoracion" type="Node3D" parent="."]
+
+[node name="Restaurado" type="Node3D" parent="Decoracion"]
+visible = false
+
+[node name="07_Juego" type="Node3D" parent="."]
+
+[node name="Objetivos" type="Node3D" parent="07_Juego"]
+
+[node name="Costa" type="StaticBody3D" parent="Decoracion"]
+position = Vector3(0, -0.42, -4)
+
+[node name="Malla" type="MeshInstance3D" parent="Decoracion/Costa"]
+mesh = SubResource("mesh_Costa")
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/Costa"]
+shape = SubResource("col_Costa")
+
+[node name="Superficie" type="Node3D" parent="Decoracion/Costa"]
+position = Vector3(0, 0.4, 0)
+script = ExtResource("decor")
+recurso = ExtResource("a_land")
+dimensiones = Vector3(16, 0.12, 17)
+exacto = true
+colision = false
+caja_colision = Vector3(1.2, 0.12, 1.2)
+
+[node name="IslaCentral" type="StaticBody3D" parent="Decoracion"]
+position = Vector3(0, -0.42, -22)
+
+[node name="Malla" type="MeshInstance3D" parent="Decoracion/IslaCentral"]
+mesh = SubResource("mesh_IslaCentral")
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/IslaCentral"]
+shape = SubResource("col_IslaCentral")
+
+[node name="Superficie" type="Node3D" parent="Decoracion/IslaCentral"]
+position = Vector3(0, 0.4, 0)
+script = ExtResource("decor")
+recurso = ExtResource("a_dock")
+dimensiones = Vector3(16, 0.12, 11)
+exacto = true
+colision = false
+caja_colision = Vector3(1.2, 0.12, 1.2)
+
+[node name="EstacionFlotante" type="StaticBody3D" parent="Decoracion"]
+position = Vector3(0, -0.42, -39)
+
+[node name="Malla" type="MeshInstance3D" parent="Decoracion/EstacionFlotante"]
+mesh = SubResource("mesh_EstacionFlotante")
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/EstacionFlotante"]
+shape = SubResource("col_EstacionFlotante")
+
+[node name="Superficie" type="Node3D" parent="Decoracion/EstacionFlotante"]
+position = Vector3(0, 0.4, 0)
+script = ExtResource("decor")
+recurso = ExtResource("a_dock")
+dimensiones = Vector3(16, 0.12, 12)
+exacto = true
+colision = false
+caja_colision = Vector3(1.2, 0.12, 1.2)
+
+[node name="AmbienteVisual" type="MeshInstance3D" parent="."]
+position = Vector3(0, -0.6, -20)
+mesh = SubResource("water_mesh")
+material_override = SubResource("water_mat")
+
+[node name="BoyaO0" type="Node3D" parent="Decoracion"]
+position = Vector3(-10, -0.5, 1)
+script = ExtResource("decor")
+recurso = ExtResource("a_buoy")
+dimensiones = Vector3(0.8, 1.6, 0.8)
+exacto = false
+colision = false
+caja_colision = Vector3(0.8, 1.6, 0.8)
+
+[node name="BoyaE0" type="Node3D" parent="Decoracion"]
+position = Vector3(10, -0.5, 1)
+script = ExtResource("decor")
+recurso = ExtResource("a_buoy")
+dimensiones = Vector3(0.8, 1.6, 0.8)
+exacto = false
+colision = false
+caja_colision = Vector3(0.8, 1.6, 0.8)
+
+[node name="Coral0" type="Node3D" parent="Decoracion"]
+position = Vector3(12, -0.5, 0)
+script = ExtResource("decor")
+recurso = ExtResource("a_coral")
+dimensiones = Vector3(2, 1.3, 2)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.3, 1.2)
+
+[node name="CoralSano0" type="Node3D" parent="Decoracion/Restaurado"]
+position = Vector3(14, -0.5, 0)
+script = ExtResource("decor")
+recurso = ExtResource("a_coral2")
+dimensiones = Vector3(2, 1.3, 2)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.3, 1.2)
+
+[node name="Alga0" type="Node3D" parent="Decoracion"]
+position = Vector3(-12, -0.5, 1)
+script = ExtResource("decor")
+recurso = ExtResource("a_algae")
+dimensiones = Vector3(1.4, 1, 1.4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1, 1.2)
+
+[node name="BoyaO1" type="Node3D" parent="Decoracion"]
+position = Vector3(-10, -0.5, -6)
+script = ExtResource("decor")
+recurso = ExtResource("a_buoy")
+dimensiones = Vector3(0.8, 1.6, 0.8)
+exacto = false
+colision = false
+caja_colision = Vector3(0.8, 1.6, 0.8)
+
+[node name="BoyaE1" type="Node3D" parent="Decoracion"]
+position = Vector3(10, -0.5, -6)
+script = ExtResource("decor")
+recurso = ExtResource("a_buoy")
+dimensiones = Vector3(0.8, 1.6, 0.8)
+exacto = false
+colision = false
+caja_colision = Vector3(0.8, 1.6, 0.8)
+
+[node name="Coral1" type="Node3D" parent="Decoracion"]
+position = Vector3(-12, -0.5, -7)
+script = ExtResource("decor")
+recurso = ExtResource("a_coral")
+dimensiones = Vector3(2, 1.3, 2)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.3, 1.2)
+
+[node name="CoralSano1" type="Node3D" parent="Decoracion/Restaurado"]
+position = Vector3(-14, -0.5, -7)
+script = ExtResource("decor")
+recurso = ExtResource("a_coral2")
+dimensiones = Vector3(2, 1.3, 2)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.3, 1.2)
+
+[node name="Alga1" type="Node3D" parent="Decoracion"]
+position = Vector3(12, -0.5, -6)
+script = ExtResource("decor")
+recurso = ExtResource("a_algae")
+dimensiones = Vector3(1.4, 1, 1.4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1, 1.2)
+
+[node name="BoyaO2" type="Node3D" parent="Decoracion"]
+position = Vector3(-10, -0.5, -13)
+script = ExtResource("decor")
+recurso = ExtResource("a_buoy")
+dimensiones = Vector3(0.8, 1.6, 0.8)
+exacto = false
+colision = false
+caja_colision = Vector3(0.8, 1.6, 0.8)
+
+[node name="BoyaE2" type="Node3D" parent="Decoracion"]
+position = Vector3(10, -0.5, -13)
+script = ExtResource("decor")
+recurso = ExtResource("a_buoy")
+dimensiones = Vector3(0.8, 1.6, 0.8)
+exacto = false
+colision = false
+caja_colision = Vector3(0.8, 1.6, 0.8)
+
+[node name="Coral2" type="Node3D" parent="Decoracion"]
+position = Vector3(12, -0.5, -14)
+script = ExtResource("decor")
+recurso = ExtResource("a_coral")
+dimensiones = Vector3(2, 1.3, 2)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.3, 1.2)
+
+[node name="CoralSano2" type="Node3D" parent="Decoracion/Restaurado"]
+position = Vector3(14, -0.5, -14)
+script = ExtResource("decor")
+recurso = ExtResource("a_coral2")
+dimensiones = Vector3(2, 1.3, 2)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.3, 1.2)
+
+[node name="Alga2" type="Node3D" parent="Decoracion"]
+position = Vector3(-12, -0.5, -13)
+script = ExtResource("decor")
+recurso = ExtResource("a_algae")
+dimensiones = Vector3(1.4, 1, 1.4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1, 1.2)
+
+[node name="BoyaO3" type="Node3D" parent="Decoracion"]
+position = Vector3(-10, -0.5, -20)
+script = ExtResource("decor")
+recurso = ExtResource("a_buoy")
+dimensiones = Vector3(0.8, 1.6, 0.8)
+exacto = false
+colision = false
+caja_colision = Vector3(0.8, 1.6, 0.8)
+
+[node name="BoyaE3" type="Node3D" parent="Decoracion"]
+position = Vector3(10, -0.5, -20)
+script = ExtResource("decor")
+recurso = ExtResource("a_buoy")
+dimensiones = Vector3(0.8, 1.6, 0.8)
+exacto = false
+colision = false
+caja_colision = Vector3(0.8, 1.6, 0.8)
+
+[node name="Coral3" type="Node3D" parent="Decoracion"]
+position = Vector3(-12, -0.5, -21)
+script = ExtResource("decor")
+recurso = ExtResource("a_coral")
+dimensiones = Vector3(2, 1.3, 2)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.3, 1.2)
+
+[node name="CoralSano3" type="Node3D" parent="Decoracion/Restaurado"]
+position = Vector3(-14, -0.5, -21)
+script = ExtResource("decor")
+recurso = ExtResource("a_coral2")
+dimensiones = Vector3(2, 1.3, 2)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.3, 1.2)
+
+[node name="Alga3" type="Node3D" parent="Decoracion"]
+position = Vector3(12, -0.5, -20)
+script = ExtResource("decor")
+recurso = ExtResource("a_algae")
+dimensiones = Vector3(1.4, 1, 1.4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1, 1.2)
+
+[node name="BoyaO4" type="Node3D" parent="Decoracion"]
+position = Vector3(-10, -0.5, -27)
+script = ExtResource("decor")
+recurso = ExtResource("a_buoy")
+dimensiones = Vector3(0.8, 1.6, 0.8)
+exacto = false
+colision = false
+caja_colision = Vector3(0.8, 1.6, 0.8)
+
+[node name="BoyaE4" type="Node3D" parent="Decoracion"]
+position = Vector3(10, -0.5, -27)
+script = ExtResource("decor")
+recurso = ExtResource("a_buoy")
+dimensiones = Vector3(0.8, 1.6, 0.8)
+exacto = false
+colision = false
+caja_colision = Vector3(0.8, 1.6, 0.8)
+
+[node name="Coral4" type="Node3D" parent="Decoracion"]
+position = Vector3(12, -0.5, -28)
+script = ExtResource("decor")
+recurso = ExtResource("a_coral")
+dimensiones = Vector3(2, 1.3, 2)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.3, 1.2)
+
+[node name="CoralSano4" type="Node3D" parent="Decoracion/Restaurado"]
+position = Vector3(14, -0.5, -28)
+script = ExtResource("decor")
+recurso = ExtResource("a_coral2")
+dimensiones = Vector3(2, 1.3, 2)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.3, 1.2)
+
+[node name="Alga4" type="Node3D" parent="Decoracion"]
+position = Vector3(-12, -0.5, -27)
+script = ExtResource("decor")
+recurso = ExtResource("a_algae")
+dimensiones = Vector3(1.4, 1, 1.4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1, 1.2)
+
+[node name="BoyaO5" type="Node3D" parent="Decoracion"]
+position = Vector3(-10, -0.5, -34)
+script = ExtResource("decor")
+recurso = ExtResource("a_buoy")
+dimensiones = Vector3(0.8, 1.6, 0.8)
+exacto = false
+colision = false
+caja_colision = Vector3(0.8, 1.6, 0.8)
+
+[node name="BoyaE5" type="Node3D" parent="Decoracion"]
+position = Vector3(10, -0.5, -34)
+script = ExtResource("decor")
+recurso = ExtResource("a_buoy")
+dimensiones = Vector3(0.8, 1.6, 0.8)
+exacto = false
+colision = false
+caja_colision = Vector3(0.8, 1.6, 0.8)
+
+[node name="Coral5" type="Node3D" parent="Decoracion"]
+position = Vector3(-12, -0.5, -35)
+script = ExtResource("decor")
+recurso = ExtResource("a_coral")
+dimensiones = Vector3(2, 1.3, 2)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.3, 1.2)
+
+[node name="CoralSano5" type="Node3D" parent="Decoracion/Restaurado"]
+position = Vector3(-14, -0.5, -35)
+script = ExtResource("decor")
+recurso = ExtResource("a_coral2")
+dimensiones = Vector3(2, 1.3, 2)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.3, 1.2)
+
+[node name="Alga5" type="Node3D" parent="Decoracion"]
+position = Vector3(12, -0.5, -34)
+script = ExtResource("decor")
+recurso = ExtResource("a_algae")
+dimensiones = Vector3(1.4, 1, 1.4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1, 1.2)
+
+[node name="BoyaO6" type="Node3D" parent="Decoracion"]
+position = Vector3(-10, -0.5, -41)
+script = ExtResource("decor")
+recurso = ExtResource("a_buoy")
+dimensiones = Vector3(0.8, 1.6, 0.8)
+exacto = false
+colision = false
+caja_colision = Vector3(0.8, 1.6, 0.8)
+
+[node name="BoyaE6" type="Node3D" parent="Decoracion"]
+position = Vector3(10, -0.5, -41)
+script = ExtResource("decor")
+recurso = ExtResource("a_buoy")
+dimensiones = Vector3(0.8, 1.6, 0.8)
+exacto = false
+colision = false
+caja_colision = Vector3(0.8, 1.6, 0.8)
+
+[node name="Coral6" type="Node3D" parent="Decoracion"]
+position = Vector3(12, -0.5, -42)
+script = ExtResource("decor")
+recurso = ExtResource("a_coral")
+dimensiones = Vector3(2, 1.3, 2)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.3, 1.2)
+
+[node name="CoralSano6" type="Node3D" parent="Decoracion/Restaurado"]
+position = Vector3(14, -0.5, -42)
+script = ExtResource("decor")
+recurso = ExtResource("a_coral2")
+dimensiones = Vector3(2, 1.3, 2)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.3, 1.2)
+
+[node name="Alga6" type="Node3D" parent="Decoracion"]
+position = Vector3(-12, -0.5, -41)
+script = ExtResource("decor")
+recurso = ExtResource("a_algae")
+dimensiones = Vector3(1.4, 1, 1.4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1, 1.2)
+
+[node name="Faro" type="Node3D" parent="Decoracion"]
+position = Vector3(-6, 0, 3)
+script = ExtResource("decor")
+recurso = ExtResource("a_lighthouse")
+dimensiones = Vector3(1.8, 3.6, 1.8)
+exacto = false
+colision = true
+caja_colision = Vector3(1.2, 3.6, 1.2)
+
+[node name="RedExhibicion" type="Node3D" parent="Decoracion"]
+position = Vector3(4, 0, 3)
+script = ExtResource("decor")
+recurso = ExtResource("a_collect")
+dimensiones = Vector3(1.3, 1.4, 1.3)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.4, 1.2)
+
+[node name="BotasExhibicion" type="Node3D" parent="Decoracion"]
+position = Vector3(6, 0, 3)
+script = ExtResource("decor")
+recurso = ExtResource("a_boots")
+dimensiones = Vector3(1.3, 1.2, 1.3)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.2, 1.2)
+
+[node name="PuestoReciclaje" type="Node3D" parent="Decoracion"]
+position = Vector3(6.2, 0, -3)
+script = ExtResource("decor")
+recurso = ExtResource("a_recycle")
+dimensiones = Vector3(1.4, 1.9, 1.4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.9, 1.2)
+
+[node name="PuestoBaliza" type="Node3D" parent="Decoracion"]
+position = Vector3(-6.2, 0, -3)
+script = ExtResource("decor")
+recurso = ExtResource("a_checkpoint")
+dimensiones = Vector3(1.2, 1.9, 1.2)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.9, 1.2)
+
+[node name="Inicio" type="Label3D" parent="Decoracion"]
+position = Vector3(0, 3, 3)
+billboard = 1
+font_size = 48
+pixel_size = 0.006
+outline_size = 10
+text = "COSTA · Q: herramientas"
+
+[node name="BalizaEntrada" parent="07_Juego" instance=ExtResource("s_baliza")]
+position = Vector3(-4, 0, 1)
+script = ExtResource("cp")
+id_baliza = "CP01"
+
+[node name="ReciclajeEntrada" parent="07_Juego" instance=ExtResource("s_estacion_reciclaje")]
+position = Vector3(4, 0, -1)
+id_estacion = "RC01"
+
+[node name="Dispensador" type="Node3D" parent="07_Juego"]
+position = Vector3(6, 0, -5)
+script = ExtResource("supply")
+
+[node name="Equipo_Dispensador" type="Node3D" parent="Decoracion"]
+position = Vector3(6, 0, -5)
+script = ExtResource("decor")
+recurso = ExtResource("a_supply")
+dimensiones = Vector3(1.3, 1.7, 1.3)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.7, 1.2)
+
+[node name="Rotulo_Dispensador" type="Label3D" parent="Decoracion"]
+position = Vector3(6, 2.1, -5)
+billboard = 1
+font_size = 48
+pixel_size = 0.006
+outline_size = 10
+text = "E · Canje de suministros"
+
+[node name="CapsulaEntrada" parent="07_Juego" instance=ExtResource("s_capsula_reparacion")]
+position = Vector3(-6, 0, -5)
+id_objeto = "4-2/vida/1"
+
+[node name="Ficha1" parent="07_Juego" instance=ExtResource("s_moneda_nitrogeno")]
+position = Vector3(-2, 0, -2)
+tipo_moneda = "calor"
+id_objeto = "4-2/moneda/1"
+
+[node name="Ficha2" parent="07_Juego" instance=ExtResource("s_moneda_nitrogeno")]
+position = Vector3(2, 0, -4)
+tipo_moneda = "calor"
+id_objeto = "4-2/moneda/2"
+
+[node name="Ficha3" parent="07_Juego" instance=ExtResource("s_moneda_nitrogeno")]
+position = Vector3(-3, 0, -8)
+tipo_moneda = "oxigeno"
+id_objeto = "4-2/moneda/3"
+
+[node name="EcoDato1" parent="07_Juego" instance=ExtResource("s_ecodato")]
+position = Vector3(-6, 0, -1)
+id_objeto = "4-2/ed/1"
+titulo = "Residuos marinos"
+texto = "Las redes y bolsas abandonadas pueden atrapar fauna marina."
+
+[node name="H01" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(0, 0, -11)
+script = ExtResource("obj")
+codigo = "H01"
+tipo = "hielo"
+fase = 1
+opcional = false
+transito = true
+dependencias = Array[String]([])
+tamano = Vector3(1.55, 1.6, 1.55)
+modelo = ExtResource("a_ice")
+centro_hielo = Vector3(0, -0.14, -3.5)
+longitud_hielo = 7
+
+[node name="H02" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(0, 0, -25.5)
+script = ExtResource("obj")
+codigo = "H02"
+tipo = "hielo"
+fase = 1
+opcional = false
+transito = true
+dependencias = Array[String]([])
+tamano = Vector3(1.55, 1.6, 1.55)
+modelo = ExtResource("a_ice")
+centro_hielo = Vector3(0, -0.14, -5.25)
+longitud_hielo = 8
+
+[node name="H01R" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(2, 0, -18)
+script = ExtResource("obj")
+codigo = "H01R"
+tipo = "hielo"
+fase = 1
+opcional = false
+transito = true
+dependencias = Array[String]([])
+tamano = Vector3(1.55, 1.6, 1.55)
+modelo = ExtResource("a_ice")
+centro_hielo = Vector3(-2, -0.14, 3.5)
+longitud_hielo = 7
+
+[node name="H02R" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(2, 0, -35)
+script = ExtResource("obj")
+codigo = "H02R"
+tipo = "hielo"
+fase = 1
+opcional = false
+transito = true
+dependencias = Array[String]([])
+tamano = Vector3(1.55, 1.6, 1.55)
+modelo = ExtResource("a_ice")
+centro_hielo = Vector3(-2, -0.14, 4.25)
+longitud_hielo = 8
+
+[node name="BalizaArena" parent="07_Juego" instance=ExtResource("s_baliza")]
+position = Vector3(5, 0, -20)
+script = ExtResource("cp")
+id_baliza = "CP02"
+
+[node name="ReciclajeFlotante" parent="07_Juego" instance=ExtResource("s_estacion_reciclaje")]
+position = Vector3(4, 0, -39)
+id_estacion = "RC02"
+
+[node name="DispensadorMar" type="Node3D" parent="07_Juego"]
+position = Vector3(-5, 0, -22)
+script = ExtResource("supply")
+
+[node name="Equipo_DispensadorMar" type="Node3D" parent="Decoracion"]
+position = Vector3(-5, 0, -22)
+script = ExtResource("decor")
+recurso = ExtResource("a_supply")
+dimensiones = Vector3(1.3, 1.7, 1.3)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.7, 1.2)
+
+[node name="Rotulo_DispensadorMar" type="Label3D" parent="Decoracion"]
+position = Vector3(-5, 2.1, -22)
+billboard = 1
+font_size = 48
+pixel_size = 0.006
+outline_size = 10
+text = "E · Canje de suministros"
+
+[node name="EcoDato2" parent="07_Juego" instance=ExtResource("s_ecodato")]
+position = Vector3(-5, 0, -21)
+id_objeto = "4-2/ed/2"
+titulo = "Fauna marina"
+texto = "Las tortugas deben liberarse sin dañar a los animales."
+
+[node name="EcoDato3" parent="07_Juego" instance=ExtResource("s_ecodato")]
+position = Vector3(-5, 0, -40)
+id_objeto = "4-2/ed/3"
+titulo = "Hielo temporal"
+texto = "Las placas de hielo son una mecánica ficticia; no una solución real a la contaminación."
+
+[node name="Ficha4" parent="07_Juego" instance=ExtResource("s_moneda_nitrogeno")]
+position = Vector3(4, 0, -19)
+tipo_moneda = "calor"
+id_objeto = "4-2/moneda/4"
+
+[node name="Ficha5" parent="07_Juego" instance=ExtResource("s_moneda_nitrogeno")]
+position = Vector3(-4, 0, -37)
+tipo_moneda = "calor"
+id_objeto = "4-2/moneda/5"
+
+[node name="CapsulaMar" parent="07_Juego" instance=ExtResource("s_capsula_reparacion")]
+position = Vector3(5, 0, -24)
+id_objeto = "4-2/vida/2"
+
+[node name="EstacionFlotanteVisual" type="Node3D" parent="Decoracion"]
+position = Vector3(6.2, 0, -40)
+script = ExtResource("decor")
+recurso = ExtResource("a_floatStation")
+dimensiones = Vector3(2.1, 2.3, 2.2)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 2.3, 1.2)
+
+[node name="Cruce" type="Label3D" parent="Decoracion"]
+position = Vector3(0, 3, -10)
+billboard = 1
+font_size = 48
+pixel_size = 0.006
+outline_size = 10
+text = "HIELO · crea y renueva el puente"
+
+[node name="F01" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(-3, 0, -7)
+script = ExtResource("obj")
+codigo = "F01"
+tipo = "fauna"
+fase = 1
+opcional = false
+transito = false
+dependencias = Array[String]([])
+tamano = Vector3(1.55, 1.6, 1.55)
+modelo = ExtResource("a_turtle")
+modelo_restaurado = ExtResource("a_freed")
+
+[node name="R01" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(3, 0, -8)
+script = ExtResource("obj")
+codigo = "R01"
+tipo = "residuo"
+fase = 1
+opcional = false
+transito = false
+dependencias = Array[String]([])
+tamano = Vector3(1.55, 1.6, 1.55)
+modelo = ExtResource("a_net")
+residuo_tipo = "bolsa_plastico"
+
+[node name="F02" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(-4, 0, -23)
+script = ExtResource("obj")
+codigo = "F02"
+tipo = "fauna"
+fase = 2
+opcional = false
+transito = false
+dependencias = Array[String]([])
+tamano = Vector3(1.55, 1.6, 1.55)
+modelo = ExtResource("a_turtle")
+modelo_restaurado = ExtResource("a_freed")
+
+[node name="S01" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(8.8, -0.25, -22)
+script = ExtResource("obj")
+codigo = "S01"
+tipo = "submarino"
+fase = 2
+opcional = false
+transito = false
+dependencias = Array[String]([])
+tamano = Vector3(2.8, 2, 2.8)
+modelo = ExtResource("a_sub")
+residuo_tipo = "tapa_metal"
+intervalo = 5.8
+
+[node name="R02" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(-4, 0, -38)
+script = ExtResource("obj")
+codigo = "R02"
+tipo = "residuo"
+fase = 2
+opcional = false
+transito = false
+dependencias = Array[String]([])
+tamano = Vector3(1.55, 1.6, 1.55)
+modelo = ExtResource("a_bottle")
+residuo_tipo = "botella_plastico"
+
+[node name="R03" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(2, 0, -40)
+script = ExtResource("obj")
+codigo = "R03"
+tipo = "residuo"
+fase = 2
+opcional = false
+transito = false
+dependencias = Array[String]([])
+tamano = Vector3(1.55, 1.6, 1.55)
+modelo = ExtResource("a_can")
+residuo_tipo = "lata"
+
+[node name="F03" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(-4, 0, -42)
+script = ExtResource("obj")
+codigo = "F03"
+tipo = "fauna"
+fase = 2
+opcional = true
+transito = false
+dependencias = Array[String]([])
+tamano = Vector3(1.55, 1.6, 1.55)
+modelo = ExtResource("a_turtle")
+modelo_restaurado = ExtResource("a_freed")
+
+[node name="Salida" parent="07_Juego" instance=ExtResource("s_salida_nivel")]
+position = Vector3(0, 0, -43)
+
+[node name="BalizaFinal" parent="07_Juego" instance=ExtResource("s_baliza")]
+position = Vector3(-4, 0, -38)
+script = ExtResource("cp")
+id_baliza = "CP03"
+
+[node name="OleajeCruce" type="Node3D" parent="07_Juego"]
+position = Vector3(0, 0, -15)
+script = ExtResource("riesgo")
+tipo = "oleaje"
+fase_desde = 1
+intervalo = 9.0
+desactivar_con = Array[String](["S01"])
