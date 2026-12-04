@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo3/nube_smog.gd" id="1_lqg8e"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Contaminacion/O05_Nube_de_smog.fbx" id="2_v03ji"]
+
+[node name="NubeSmogMedia" type="Node3D" unique_id=2069006149]
+script = ExtResource("1_lqg8e")
+
+[node name="Cuerpo" type="Node3D" parent="." unique_id=1823486711]
+
+[node name="Modelo" type="Node3D" parent="Cuerpo" unique_id=1103795204]
+transform = Transform3D(1.7950665, 0, 0, 0, 1.7950665, 0, 0, 0, 1.7950665, -0.105260886, -1.3250512, 0.07425779)
+
+[node name="O05_Nube_de_smog" parent="Cuerpo/Modelo" unique_id=1498878335 instance=ExtResource("2_v03ji")]

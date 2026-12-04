@@ -1,0 +1,12 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo3/generador_jefe.gd" id="1_hfhcd"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Funcionales/N52_Generador_de_smog_del_jefe.fbx" id="2_oehvp"]
+
+[node name="GeneradorJefe" type="Node3D" unique_id=648282352]
+script = ExtResource("1_hfhcd")
+
+[node name="Modelo" type="Node3D" parent="." unique_id=1661856966]
+transform = Transform3D(2.0117626, 0, 0, 0, 2.0117626, 0, 0, 0, 2.0117626, -0.3665397, 1.199104e-07, -0.0100588035)
+
+[node name="N52_Generador_de_smog_del_jefe" parent="Modelo" unique_id=490287545 instance=ExtResource("2_oehvp")]

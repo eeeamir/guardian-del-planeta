@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo3/nube_smog.gd" id="1_y1q3t"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Contaminacion/N35_Nube_smog_ligera.fbx" id="2_71sn8"]
+
+[node name="NubeSmogLigera" type="Node3D" unique_id=1939936036]
+script = ExtResource("1_y1q3t")
+tipo = "ligera"
+radio = 3.0
+
+[node name="Cuerpo" type="Node3D" parent="." unique_id=700221655]
+
+[node name="Modelo" type="Node3D" parent="Cuerpo" unique_id=80677400]
+transform = Transform3D(1.9616703, 0, 0, 0, 1.9616703, 0, 0, 0, 1.9616704, 0.029499156, -1.18889, 0.028927162)
+
+[node name="N35_Nube_smog_ligera" parent="Cuerpo/Modelo" unique_id=745182351 instance=ExtResource("2_71sn8")]

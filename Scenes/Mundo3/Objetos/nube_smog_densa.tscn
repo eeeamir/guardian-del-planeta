@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo3/nube_smog.gd" id="1_jvj5m"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Contaminacion/N34_Nube_smog_densa.fbx" id="2_br275"]
+
+[node name="NubeSmogDensa" type="Node3D" unique_id=1629096956]
+script = ExtResource("1_jvj5m")
+tipo = "densa"
+golpes_necesarios = 4
+radio = 4.5
+altura_nube = 3.2
+
+[node name="Cuerpo" type="Node3D" parent="." unique_id=1570219853]
+
+[node name="Modelo" type="Node3D" parent="Cuerpo" unique_id=824895367]
+transform = Transform3D(1.9377146, 0, 0, 0, 1.9377146, 0, 0, 0, 1.9377146, -0.016271649, -1.5947429, 0.0735964)
+
+[node name="N34_Nube_smog_densa" parent="Cuerpo/Modelo" unique_id=42932556 instance=ExtResource("2_br275")]
