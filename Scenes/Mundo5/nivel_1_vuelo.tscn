@@ -1,0 +1,747 @@
+[gd_scene load_steps=48 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo5/nivel.gd" id="level"]
+[ext_resource type="Script" path="res://Scripts/Mundo5/guardian_avanzado.gd" id="player"]
+[ext_resource type="PackedScene" path="res://Scenes/Personajes/guardian.tscn" id="guardian"]
+[ext_resource type="PackedScene" path="res://Scenes/Interfaz/hud_nivel.tscn" id="hud"]
+[ext_resource type="Script" path="res://Scripts/Mundo5/decoracion.gd" id="decor"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Pisos modulares/N05_Plataforma_amplia_operativa.fbx" id="a_land"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Pisos modulares/O03_Plataforma_tecnologica_rectangular.fbx" id="a_dock"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Decoracion/N13_Nube_grande.fbx" id="a_cloud2"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Decoracion/N11_Nube_pequena.fbx" id="a_cloud"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Edificios/N22_Torre_comunicaciones_extendida.fbx" id="a_tower"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Edificios/N23_Antena_parabolica_grande.fbx" id="a_antenna"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Funcionales/O12_Propulsor_avanzado.fbx" id="a_propulsor"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Funcionales/O14_Herramienta_estabilizacion.fbx" id="a_stabilizer"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Pisos modulares/N30_Estacion_recarga_propulsor.fbx" id="a_recharge"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Edificios/N25_Laboratorio_atmosferico.fbx" id="a_lab"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Edificios/N24_Centro_control.fbx" id="a_control"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Decoracion/N49_Pantalla_informativa_holografica.fbx" id="a_screen"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Decoracion/N48_Jardinera_tecnologica.fbx" id="a_jardin"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Decoracion/N47_Bandera_programa_ambiental.fbx" id="a_banner"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Funcionales/N56_Cobertura_modular.fbx" id="a_cover"]
+[ext_resource type="Script" path="res://Scripts/Mundo5/baliza.gd" id="cp"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/baliza.tscn" id="s_baliza"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/estacion_reciclaje.tscn" id="s_estacion_reciclaje"]
+[ext_resource type="Script" path="res://Scripts/Mundo5/dispensador.gd" id="supply"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Funcionales/N38_Dispensador_energia.fbx" id="a_supply"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/moneda_nitrogeno.tscn" id="s_moneda_nitrogeno"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/capsula_reparacion.tscn" id="s_capsula_reparacion"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/ecodato.tscn" id="s_ecodato"]
+[ext_resource type="Script" path="res://Scripts/Mundo5/objetivo.gd" id="obj"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Pisos modulares/N28_Plataforma_despegue.fbx" id="a_launch"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Pisos modulares/N29_Plataforma_aterrizaje.fbx" id="a_landing"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Pisos modulares/N31_Anillo_impulso_aereo.fbx" id="a_ring"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Funcionales/N16_Nodo_inestable.fbx" id="a_node"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Funcionales/N18_Nodo_estabilizado.fbx" id="a_node2"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Enemigos/O17_Enemigo_volador_atmosferico.fbx" id="a_enemy"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/salida_nivel.tscn" id="s_salida_nivel"]
+
+[ext_resource type="Script" path="res://Scripts/Mundo5/riesgo_ambiental.gd" id="riesgo"]
+
+[sub_resource type="Environment" id="env"]
+background_mode = 1
+background_color = Color(0.24, 0.40, 0.62, 1)
+ambient_light_source = 3
+ambient_light_color = Color(0.85, 0.92, 1, 1)
+ambient_light_energy = 0.9
+
+[sub_resource type="StandardMaterial3D" id="mat_IslaEntrada"]
+albedo_color = Color(0.22, 0.34, 0.46, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="mesh_IslaEntrada"]
+material = SubResource("mat_IslaEntrada")
+size = Vector3(16, 0.84, 16)
+
+[sub_resource type="BoxShape3D" id="col_IslaEntrada"]
+size = Vector3(16, 0.84, 16)
+
+[sub_resource type="StandardMaterial3D" id="mat_IslaCentral"]
+albedo_color = Color(0.22, 0.34, 0.46, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="mesh_IslaCentral"]
+material = SubResource("mat_IslaCentral")
+size = Vector3(16, 0.84, 13)
+
+[sub_resource type="BoxShape3D" id="col_IslaCentral"]
+size = Vector3(16, 0.84, 13)
+
+[sub_resource type="StandardMaterial3D" id="mat_IslaFinal"]
+albedo_color = Color(0.22, 0.34, 0.46, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="mesh_IslaFinal"]
+material = SubResource("mat_IslaFinal")
+size = Vector3(16, 0.84, 14)
+
+[sub_resource type="BoxShape3D" id="col_IslaFinal"]
+size = Vector3(16, 0.84, 14)
+
+[node name="Nivel" type="Node3D"]
+script = ExtResource("level")
+numero = 1
+fase_final = 2
+
+[node name="Ambiente" type="WorldEnvironment" parent="."]
+environment = SubResource("env")
+
+[node name="Sol" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-52, -35, 0)
+light_energy = 1.3
+shadow_enabled = true
+
+[node name="JugadorGuia" parent="." instance=ExtResource("guardian")]
+position = Vector3(0, 1.12, 2)
+script = ExtResource("player")
+collision_mask = 1
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+
+[node name="Decoracion" type="Node3D" parent="."]
+
+[node name="Restaurado" type="Node3D" parent="Decoracion"]
+visible = false
+
+[node name="07_Juego" type="Node3D" parent="."]
+
+[node name="Objetivos" type="Node3D" parent="07_Juego"]
+
+[node name="IslaEntrada" type="StaticBody3D" parent="Decoracion"]
+position = Vector3(0, -0.42, -3)
+
+[node name="Malla" type="MeshInstance3D" parent="Decoracion/IslaEntrada"]
+mesh = SubResource("mesh_IslaEntrada")
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/IslaEntrada"]
+shape = SubResource("col_IslaEntrada")
+
+[node name="Superficie" type="Node3D" parent="Decoracion/IslaEntrada"]
+position = Vector3(0, 0.4, 0)
+script = ExtResource("decor")
+recurso = ExtResource("a_land")
+dimensiones = Vector3(16, 0.12, 16)
+exacto = true
+colision = false
+caja_colision = Vector3(1.2, 0.12, 1.2)
+
+[node name="IslaCentral" type="StaticBody3D" parent="Decoracion"]
+position = Vector3(0, -0.42, -23)
+
+[node name="Malla" type="MeshInstance3D" parent="Decoracion/IslaCentral"]
+mesh = SubResource("mesh_IslaCentral")
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/IslaCentral"]
+shape = SubResource("col_IslaCentral")
+
+[node name="Superficie" type="Node3D" parent="Decoracion/IslaCentral"]
+position = Vector3(0, 0.4, 0)
+script = ExtResource("decor")
+recurso = ExtResource("a_dock")
+dimensiones = Vector3(16, 0.12, 13)
+exacto = true
+colision = false
+caja_colision = Vector3(1.2, 0.12, 1.2)
+
+[node name="IslaFinal" type="StaticBody3D" parent="Decoracion"]
+position = Vector3(0, -0.42, -43)
+
+[node name="Malla" type="MeshInstance3D" parent="Decoracion/IslaFinal"]
+mesh = SubResource("mesh_IslaFinal")
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/IslaFinal"]
+shape = SubResource("col_IslaFinal")
+
+[node name="Superficie" type="Node3D" parent="Decoracion/IslaFinal"]
+position = Vector3(0, 0.4, 0)
+script = ExtResource("decor")
+recurso = ExtResource("a_land")
+dimensiones = Vector3(16, 0.12, 14)
+exacto = true
+colision = false
+caja_colision = Vector3(1.2, 0.12, 1.2)
+
+[node name="NubeO0" type="Node3D" parent="Decoracion"]
+position = Vector3(-13, -3, 2)
+script = ExtResource("decor")
+recurso = ExtResource("a_cloud2")
+dimensiones = Vector3(6, 2.4, 4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 2.4, 1.2)
+
+[node name="NubeE0" type="Node3D" parent="Decoracion"]
+position = Vector3(13, -4, 2)
+script = ExtResource("decor")
+recurso = ExtResource("a_cloud")
+dimensiones = Vector3(5, 2, 4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 2, 1.2)
+
+[node name="NubeO1" type="Node3D" parent="Decoracion"]
+position = Vector3(-13, -4, -6)
+script = ExtResource("decor")
+recurso = ExtResource("a_cloud")
+dimensiones = Vector3(6, 2.4, 4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 2.4, 1.2)
+
+[node name="NubeE1" type="Node3D" parent="Decoracion"]
+position = Vector3(13, -3, -6)
+script = ExtResource("decor")
+recurso = ExtResource("a_cloud2")
+dimensiones = Vector3(5, 2, 4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 2, 1.2)
+
+[node name="NubeO2" type="Node3D" parent="Decoracion"]
+position = Vector3(-13, -5, -14)
+script = ExtResource("decor")
+recurso = ExtResource("a_cloud2")
+dimensiones = Vector3(6, 2.4, 4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 2.4, 1.2)
+
+[node name="NubeE2" type="Node3D" parent="Decoracion"]
+position = Vector3(13, -2, -14)
+script = ExtResource("decor")
+recurso = ExtResource("a_cloud")
+dimensiones = Vector3(5, 2, 4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 2, 1.2)
+
+[node name="NubeO3" type="Node3D" parent="Decoracion"]
+position = Vector3(-13, -3, -22)
+script = ExtResource("decor")
+recurso = ExtResource("a_cloud")
+dimensiones = Vector3(6, 2.4, 4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 2.4, 1.2)
+
+[node name="NubeE3" type="Node3D" parent="Decoracion"]
+position = Vector3(13, -4, -22)
+script = ExtResource("decor")
+recurso = ExtResource("a_cloud2")
+dimensiones = Vector3(5, 2, 4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 2, 1.2)
+
+[node name="NubeO4" type="Node3D" parent="Decoracion"]
+position = Vector3(-13, -4, -30)
+script = ExtResource("decor")
+recurso = ExtResource("a_cloud2")
+dimensiones = Vector3(6, 2.4, 4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 2.4, 1.2)
+
+[node name="NubeE4" type="Node3D" parent="Decoracion"]
+position = Vector3(13, -3, -30)
+script = ExtResource("decor")
+recurso = ExtResource("a_cloud")
+dimensiones = Vector3(5, 2, 4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 2, 1.2)
+
+[node name="NubeO5" type="Node3D" parent="Decoracion"]
+position = Vector3(-13, -5, -38)
+script = ExtResource("decor")
+recurso = ExtResource("a_cloud")
+dimensiones = Vector3(6, 2.4, 4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 2.4, 1.2)
+
+[node name="NubeE5" type="Node3D" parent="Decoracion"]
+position = Vector3(13, -2, -38)
+script = ExtResource("decor")
+recurso = ExtResource("a_cloud2")
+dimensiones = Vector3(5, 2, 4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 2, 1.2)
+
+[node name="NubeO6" type="Node3D" parent="Decoracion"]
+position = Vector3(-13, -3, -46)
+script = ExtResource("decor")
+recurso = ExtResource("a_cloud2")
+dimensiones = Vector3(6, 2.4, 4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 2.4, 1.2)
+
+[node name="NubeE6" type="Node3D" parent="Decoracion"]
+position = Vector3(13, -4, -46)
+script = ExtResource("decor")
+recurso = ExtResource("a_cloud")
+dimensiones = Vector3(5, 2, 4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 2, 1.2)
+
+[node name="Torre" type="Node3D" parent="Decoracion"]
+position = Vector3(-6, 0, 2)
+script = ExtResource("decor")
+recurso = ExtResource("a_tower")
+dimensiones = Vector3(2.4, 4.2, 2.4)
+exacto = false
+colision = true
+caja_colision = Vector3(1.2, 4.2, 1.2)
+
+[node name="Antena" type="Node3D" parent="Decoracion"]
+position = Vector3(6, 0, 2)
+script = ExtResource("decor")
+recurso = ExtResource("a_antenna")
+dimensiones = Vector3(2, 3.5, 2)
+exacto = false
+colision = true
+caja_colision = Vector3(1.2, 3.5, 1.2)
+
+[node name="Propulsor" type="Node3D" parent="Decoracion"]
+position = Vector3(-4, 0, 4)
+script = ExtResource("decor")
+recurso = ExtResource("a_propulsor")
+dimensiones = Vector3(1.3, 1.4, 1.3)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.4, 1.2)
+
+[node name="Estabilizador" type="Node3D" parent="Decoracion"]
+position = Vector3(4, 0, 4)
+script = ExtResource("decor")
+recurso = ExtResource("a_stabilizer")
+dimensiones = Vector3(1.4, 1.5, 1.4)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.5, 1.2)
+
+[node name="PuestoRecarga" type="Node3D" parent="Decoracion"]
+position = Vector3(6, 0, -4)
+script = ExtResource("decor")
+recurso = ExtResource("a_recharge")
+dimensiones = Vector3(1.5, 1.2, 1.5)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.2, 1.2)
+
+[node name="Laboratorio" type="Node3D" parent="Decoracion"]
+position = Vector3(-6, 0, -25)
+script = ExtResource("decor")
+recurso = ExtResource("a_lab")
+dimensiones = Vector3(2.3, 3.6, 2.3)
+exacto = false
+colision = true
+caja_colision = Vector3(1.2, 3.6, 1.2)
+
+[node name="CentroControl" type="Node3D" parent="Decoracion"]
+position = Vector3(6, 0, -42)
+script = ExtResource("decor")
+recurso = ExtResource("a_control")
+dimensiones = Vector3(2.4, 3.5, 2.4)
+exacto = false
+colision = true
+caja_colision = Vector3(1.2, 3.5, 1.2)
+
+[node name="Pantalla0" type="Node3D" parent="Decoracion"]
+position = Vector3(-7, 0, -4)
+script = ExtResource("decor")
+recurso = ExtResource("a_screen")
+dimensiones = Vector3(1, 2, 1)
+exacto = false
+colision = false
+caja_colision = Vector3(1, 2, 1)
+
+[node name="Jardin0" type="Node3D" parent="Decoracion"]
+position = Vector3(7, 0, -4)
+script = ExtResource("decor")
+recurso = ExtResource("a_jardin")
+dimensiones = Vector3(1, 1.1, 1)
+exacto = false
+colision = false
+caja_colision = Vector3(1, 1.1, 1)
+
+[node name="Bandera0" type="Node3D" parent="Decoracion"]
+position = Vector3(-7, 0, -2)
+script = ExtResource("decor")
+recurso = ExtResource("a_banner")
+dimensiones = Vector3(1, 2.2, 1)
+exacto = false
+colision = false
+caja_colision = Vector3(1, 2.2, 1)
+
+[node name="Cobertura0" type="Node3D" parent="Decoracion"]
+position = Vector3(6.5, 0, -1)
+script = ExtResource("decor")
+recurso = ExtResource("a_cover")
+dimensiones = Vector3(1.6, 2, 1.6)
+exacto = false
+colision = true
+caja_colision = Vector3(1.2, 2, 1.2)
+
+[node name="Pantalla1" type="Node3D" parent="Decoracion"]
+position = Vector3(-7, 0, -23)
+script = ExtResource("decor")
+recurso = ExtResource("a_screen")
+dimensiones = Vector3(1, 2, 1)
+exacto = false
+colision = false
+caja_colision = Vector3(1, 2, 1)
+
+[node name="Jardin1" type="Node3D" parent="Decoracion"]
+position = Vector3(7, 0, -23)
+script = ExtResource("decor")
+recurso = ExtResource("a_jardin")
+dimensiones = Vector3(1, 1.1, 1)
+exacto = false
+colision = false
+caja_colision = Vector3(1, 1.1, 1)
+
+[node name="Bandera1" type="Node3D" parent="Decoracion"]
+position = Vector3(-7, 0, -21)
+script = ExtResource("decor")
+recurso = ExtResource("a_banner")
+dimensiones = Vector3(1, 2.2, 1)
+exacto = false
+colision = false
+caja_colision = Vector3(1, 2.2, 1)
+
+[node name="Cobertura1" type="Node3D" parent="Decoracion"]
+position = Vector3(6.5, 0, -20)
+script = ExtResource("decor")
+recurso = ExtResource("a_cover")
+dimensiones = Vector3(1.6, 2, 1.6)
+exacto = false
+colision = true
+caja_colision = Vector3(1.2, 2, 1.2)
+
+[node name="Pantalla2" type="Node3D" parent="Decoracion"]
+position = Vector3(-7, 0, -43)
+script = ExtResource("decor")
+recurso = ExtResource("a_screen")
+dimensiones = Vector3(1, 2, 1)
+exacto = false
+colision = false
+caja_colision = Vector3(1, 2, 1)
+
+[node name="Jardin2" type="Node3D" parent="Decoracion"]
+position = Vector3(7, 0, -43)
+script = ExtResource("decor")
+recurso = ExtResource("a_jardin")
+dimensiones = Vector3(1, 1.1, 1)
+exacto = false
+colision = false
+caja_colision = Vector3(1, 1.1, 1)
+
+[node name="Bandera2" type="Node3D" parent="Decoracion"]
+position = Vector3(-7, 0, -41)
+script = ExtResource("decor")
+recurso = ExtResource("a_banner")
+dimensiones = Vector3(1, 2.2, 1)
+exacto = false
+colision = false
+caja_colision = Vector3(1, 2.2, 1)
+
+[node name="Cobertura2" type="Node3D" parent="Decoracion"]
+position = Vector3(6.5, 0, -40)
+script = ExtResource("decor")
+recurso = ExtResource("a_cover")
+dimensiones = Vector3(1.6, 2, 1.6)
+exacto = false
+colision = true
+caja_colision = Vector3(1.2, 2, 1.2)
+
+[node name="BalizaEntrada" parent="07_Juego" instance=ExtResource("s_baliza")]
+position = Vector3(-4, 0, 0)
+script = ExtResource("cp")
+id_baliza = "CP01"
+
+[node name="BalizaArena" parent="07_Juego" instance=ExtResource("s_baliza")]
+position = Vector3(5, 0, -21)
+script = ExtResource("cp")
+id_baliza = "CP02"
+
+[node name="ReciclajeEntrada" parent="07_Juego" instance=ExtResource("s_estacion_reciclaje")]
+position = Vector3(4, 0, -1)
+id_estacion = "RC01"
+
+[node name="ReciclajeFinal" parent="07_Juego" instance=ExtResource("s_estacion_reciclaje")]
+position = Vector3(4, 0, -43)
+id_estacion = "RC02"
+
+[node name="SuministrosEntrada" type="Node3D" parent="07_Juego"]
+position = Vector3(6, 0, -6)
+script = ExtResource("supply")
+
+[node name="Equipo_SuministrosEntrada" type="Node3D" parent="Decoracion"]
+position = Vector3(6, 0, -6)
+script = ExtResource("decor")
+recurso = ExtResource("a_supply")
+dimensiones = Vector3(1.3, 1.7, 1.3)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.7, 1.2)
+
+[node name="Rotulo_SuministrosEntrada" type="Label3D" parent="Decoracion"]
+position = Vector3(6, 2.1, -6)
+billboard = 1
+font_size = 48
+pixel_size = 0.006
+outline_size = 10
+text = "E · Canje de suministros"
+
+[node name="SuministrosCentro" type="Node3D" parent="07_Juego"]
+position = Vector3(-5, 0, -23)
+script = ExtResource("supply")
+
+[node name="Equipo_SuministrosCentro" type="Node3D" parent="Decoracion"]
+position = Vector3(-5, 0, -23)
+script = ExtResource("decor")
+recurso = ExtResource("a_supply")
+dimensiones = Vector3(1.3, 1.7, 1.3)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 1.7, 1.2)
+
+[node name="Rotulo_SuministrosCentro" type="Label3D" parent="Decoracion"]
+position = Vector3(-5, 2.1, -23)
+billboard = 1
+font_size = 48
+pixel_size = 0.006
+outline_size = 10
+text = "E · Canje de suministros"
+
+[node name="Ficha1" parent="07_Juego" instance=ExtResource("s_moneda_nitrogeno")]
+position = Vector3(-2, 0, -2)
+tipo_moneda = "oxigeno"
+id_objeto = "5-1/moneda/1"
+
+[node name="Ficha2" parent="07_Juego" instance=ExtResource("s_moneda_nitrogeno")]
+position = Vector3(2, 0, -4)
+tipo_moneda = "oxigeno"
+id_objeto = "5-1/moneda/2"
+
+[node name="Ficha3" parent="07_Juego" instance=ExtResource("s_moneda_nitrogeno")]
+position = Vector3(-3, 0, -7)
+tipo_moneda = "calor"
+id_objeto = "5-1/moneda/3"
+
+[node name="Ficha4" parent="07_Juego" instance=ExtResource("s_moneda_nitrogeno")]
+position = Vector3(4, 0, -24)
+tipo_moneda = "oxigeno"
+id_objeto = "5-1/moneda/4"
+
+[node name="Ficha5" parent="07_Juego" instance=ExtResource("s_moneda_nitrogeno")]
+position = Vector3(-4, 0, -44)
+tipo_moneda = "calor"
+id_objeto = "5-1/moneda/5"
+
+[node name="Capsula1" parent="07_Juego" instance=ExtResource("s_capsula_reparacion")]
+position = Vector3(-6, 0, -6)
+id_objeto = "5-1/vida/1"
+
+[node name="Capsula2" parent="07_Juego" instance=ExtResource("s_capsula_reparacion")]
+position = Vector3(5, 0, -25)
+id_objeto = "5-1/vida/2"
+
+[node name="EcoDato1" parent="07_Juego" instance=ExtResource("s_ecodato")]
+position = Vector3(-6, 0, -1)
+id_objeto = "5-1/ed/1"
+titulo = "Capa de ozono"
+texto = "La capa de ozono absorbe gran parte de la radiación ultravioleta del Sol."
+
+[node name="EcoDato2" parent="07_Juego" instance=ExtResource("s_ecodato")]
+position = Vector3(-5, 0, -20)
+id_objeto = "5-1/ed/2"
+titulo = "Clima"
+texto = "El calentamiento global actual está relacionado principalmente con gases de efecto invernadero."
+
+[node name="EcoDato3" parent="07_Juego" instance=ExtResource("s_ecodato")]
+position = Vector3(-5, 0, -44)
+id_objeto = "5-1/ed/3"
+titulo = "Energía y restauración"
+texto = "El Sol no es el enemigo: protege los ecosistemas y reduce emisiones."
+
+[node name="V01" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(0, 0, -9)
+script = ExtResource("obj")
+codigo = "V01"
+tipo = "vuelo"
+fase = 1
+opcional = false
+transito = false
+dependencias = Array[String]([])
+tamano = Vector3(2.2, 0.25, 2.2)
+modelo = ExtResource("a_launch")
+destino = Vector3(0, 1.2, -18)
+
+[node name="V01R" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(-2, 0, -18)
+script = ExtResource("obj")
+codigo = "V01R"
+tipo = "vuelo"
+fase = 1
+opcional = false
+transito = true
+dependencias = Array[String]([])
+tamano = Vector3(1.8, 0.25, 1.8)
+modelo = ExtResource("a_landing")
+destino = Vector3(0, 1.2, -8)
+
+[node name="V02" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(0, 0, -28)
+script = ExtResource("obj")
+codigo = "V02"
+tipo = "vuelo"
+fase = 2
+opcional = false
+transito = false
+dependencias = Array[String]([])
+tamano = Vector3(2.2, 0.25, 2.2)
+modelo = ExtResource("a_launch")
+destino = Vector3(0, 1.2, -37)
+
+[node name="V02R" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(-2, 0, -37)
+script = ExtResource("obj")
+codigo = "V02R"
+tipo = "vuelo"
+fase = 1
+opcional = false
+transito = true
+dependencias = Array[String]([])
+tamano = Vector3(1.8, 0.25, 1.8)
+modelo = ExtResource("a_landing")
+destino = Vector3(0, 1.2, -27)
+
+[node name="Anillo1" type="Node3D" parent="Decoracion"]
+position = Vector3(0, 1.5, -14)
+script = ExtResource("decor")
+recurso = ExtResource("a_ring")
+dimensiones = Vector3(2.3, 3.5, 1.2)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 3.5, 1.2)
+
+[node name="Anillo2" type="Node3D" parent="Decoracion"]
+position = Vector3(0, 1.5, -33)
+script = ExtResource("decor")
+recurso = ExtResource("a_ring")
+dimensiones = Vector3(2.3, 3.5, 1.2)
+exacto = false
+colision = false
+caja_colision = Vector3(1.2, 3.5, 1.2)
+
+[node name="Inicio" type="Label3D" parent="Decoracion"]
+position = Vector3(0, 3, 3)
+billboard = 1
+font_size = 48
+pixel_size = 0.006
+outline_size = 10
+text = "VUELO · E en plataforma de despegue"
+
+[node name="N01" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(-3, 0, -5)
+script = ExtResource("obj")
+codigo = "N01"
+tipo = "nodo"
+fase = 1
+opcional = false
+transito = false
+dependencias = Array[String]([])
+tamano = Vector3(1.55, 1.6, 1.55)
+modelo = ExtResource("a_node")
+modelo_restaurado = ExtResource("a_node2")
+
+[node name="N02" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(-4, 0, -21)
+script = ExtResource("obj")
+codigo = "N02"
+tipo = "nodo"
+fase = 1
+opcional = false
+transito = false
+dependencias = Array[String](["V01"])
+tamano = Vector3(1.55, 1.6, 1.55)
+modelo = ExtResource("a_node")
+modelo_restaurado = ExtResource("a_node2")
+
+[node name="N03" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(4, 0, -25)
+script = ExtResource("obj")
+codigo = "N03"
+tipo = "nodo"
+fase = 2
+opcional = false
+transito = false
+dependencias = Array[String]([])
+tamano = Vector3(1.55, 1.6, 1.55)
+modelo = ExtResource("a_node")
+modelo_restaurado = ExtResource("a_node2")
+
+[node name="N04" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(-4, 0, -42)
+script = ExtResource("obj")
+codigo = "N04"
+tipo = "nodo"
+fase = 2
+opcional = false
+transito = false
+dependencias = Array[String](["V02"])
+tamano = Vector3(1.55, 1.6, 1.55)
+modelo = ExtResource("a_node")
+modelo_restaurado = ExtResource("a_node2")
+
+[node name="E01" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(2, 1.3, -44)
+script = ExtResource("obj")
+codigo = "E01"
+tipo = "volador"
+fase = 2
+opcional = false
+transito = false
+dependencias = Array[String]([])
+tamano = Vector3(1.8, 1.5, 1.8)
+modelo = ExtResource("a_enemy")
+residuo_tipo = "tapa_metal"
+
+[node name="N05" type="Node3D" parent="07_Juego/Objetivos"]
+position = Vector3(-3, 0, -46)
+script = ExtResource("obj")
+codigo = "N05"
+tipo = "nodo"
+fase = 2
+opcional = true
+transito = false
+dependencias = Array[String]([])
+tamano = Vector3(1.55, 1.6, 1.55)
+modelo = ExtResource("a_node")
+modelo_restaurado = ExtResource("a_node2")
+
+[node name="Salida" parent="07_Juego" instance=ExtResource("s_salida_nivel")]
+position = Vector3(0, 0, -48)
+
+[node name="BalizaFinal" parent="07_Juego" instance=ExtResource("s_baliza")]
+position = Vector3(-4, 0, -39)
+script = ExtResource("cp")
+id_baliza = "CP03"
+
+[node name="ReciclajeCentral" parent="07_Juego" instance=ExtResource("s_estacion_reciclaje")]
+position = Vector3(5, 0, -25)
+id_estacion = "RC03"
+
+[node name="PulsoNodo" type="Node3D" parent="07_Juego"]
+position = Vector3(0, 0, -25)
+script = ExtResource("riesgo")
+tipo = "pulso"
+fase_desde = 2
+intervalo = 9.0
+desactivar_con = Array[String](["N03"])
