@@ -302,6 +302,12 @@ func terminar_nivel(xp_cierre: int = -1) -> void:
 		"xp_faltante": 0,
 		"hay_siguiente": siguiente != "",
 	})
+	# El HUD común dice "Mundo 2 en preparación" cuando no hay siguiente
+	# nivel; al final del Mundo 3 corresponde el Mundo 4.
+	if siguiente == "":
+		var b: Button = hud.get_node_or_null("%Siguiente") as Button
+		if b != null:
+			b.text = "Mundo 4 en preparación"
 
 
 func _ir_siguiente() -> void:

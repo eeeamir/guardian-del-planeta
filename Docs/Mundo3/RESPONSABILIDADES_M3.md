@@ -19,7 +19,7 @@ El instructivo asigna el Mundo 3 a Madeleine (escenarios) e Ismael (mecánicas).
 
 | Quién | Qué |
 |---|---|
-| **Daniel** | Aprobar el contrato propuesto y los parámetros; decidir si aplica el parche de `seleccion_mundos.gd` (CONTRATO §7); revisar que nada choque con los sistemas comunes. |
+| **Daniel** | Aprobar el contrato propuesto y los parámetros; revisar el cambio en `seleccion_mundos.gd` (CONTRATO §7); revisar que nada choque con los sistemas comunes. |
 | **Daniel / Edgar** | Mundo 2. Al integrarlo: registrar `"sembrador"` en `Progreso.datos["herramientas"]` y cambiar el requisito de 3-1 a `2-3`. |
 | **Abdiel** | Revisión de QA y recepción de los SHA de cada candidato. |
 | **Modelado** | FBX definitivo de Señor Smog (M3 O18) y, si se quiere, música/sonidos propios. |

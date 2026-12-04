@@ -4,7 +4,9 @@
 
 ## 1. Archivos compartidos que NO se tocaron
 
-`project.godot`, `Scripts/guardian_guia_nivel1.gd`, `Scripts/Sistemas/progreso.gd`, `Scripts/Nivel/nivel_base.gd`, `Scripts/Interfaz/hud_nivel.gd`, `Scenes/Interfaz/hud_nivel.tscn`, `Scripts/seleccion_mundos.gd` / `.tscn`, configuración, sonidos, inventario. Tampoco `Scripts/Mundo2/` ni `Assets/Mundo 2/`.
+`project.godot`, `Scripts/guardian_guia_nivel1.gd`, `Scripts/Sistemas/progreso.gd`, `Scripts/Nivel/nivel_base.gd`, `Scripts/Interfaz/hud_nivel.gd`, `Scenes/Interfaz/hud_nivel.tscn`, `seleccion_mundos.tscn`, configuración, sonidos, inventario. Tampoco `Scripts/Mundo2/` ni `Assets/Mundo 2/`.
+
+**Excepción:** `Scripts/seleccion_mundos.gd` se modificó (ver §7) para que la tarjeta del Mundo 3 abra su mapa. Pendiente de revisión de Daniel en el PR.
 
 Todo el Mundo 3 vive en `Scripts/Mundo3/`, `Scenes/Mundo3/` y `Docs/Mundo3/`.
 
@@ -77,7 +79,7 @@ Las recompensas usan IDs (`dar_xp("emisor/E1", …)`), así que restaurar no las
 
 `Scenes/Mundo3/Desarrollo/prueba_mundo3.tscn` (abrir con **F6** en el editor). Lanza cualquier nivel o su baliza, hace una copia del guardado real antes de tocar nada y permite restaurarla. Solo funciona en compilaciones de depuración y no está enlazada desde la campaña.
 
-## 7. Propuesta de cambio para `seleccion_mundos.gd` (archivo de Daniel, NO aplicado)
+## 7. Cambio en `seleccion_mundos.gd` (archivo de Daniel, APLICADO, pendiente de su revisión)
 
 Para que la tarjeta del Mundo 3 abra su mapa:
 
@@ -94,4 +96,4 @@ func _abrir_mundo_3() -> void:
     get_tree().change_scene_to_file("res://Scenes/Mundo3/niveles_mundo_3.tscn")
 ```
 
-Mientras no se aplique, el Mundo 3 se abre desde la escena de desarrollo.
+También cambia el aviso de "Próximamente" a "Por ahora puedes entrar a los Mundos 1 y 3". Si Daniel prefiere otra forma, se revierte en un commit.

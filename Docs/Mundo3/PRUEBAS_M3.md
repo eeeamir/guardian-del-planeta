@@ -12,7 +12,7 @@ GODOT=/ruta/godot Docs/Mundo3/herramientas/correr_prueba.sh prueba_m3_1.gd
 
 **Ojo:** la prueba borra el guardado local del proyecto al empezar.
 
-Además se corrió una regresión (`regresion`): todos los scripts de `Scripts/`, `Scripts/Nivel/`, `Scripts/Sistemas/`, `Scripts/Interfaz/` y `Scripts/Mundo3/` compilan (0 errores) y se abren sin errores el menú principal, la selección de mundos, el mapa del Mundo 1, sus tres niveles, el mapa del Mundo 3 y la escena de desarrollo. `git status` confirma que **ningún archivo existente del repo fue modificado**.
+Además se corrió una regresión (`regresion`): todos los scripts de `Scripts/`, `Scripts/Nivel/`, `Scripts/Sistemas/`, `Scripts/Interfaz/` y `Scripts/Mundo3/` compilan (0 errores) y se abren sin errores el menú principal, la selección de mundos, el mapa del Mundo 1, sus tres niveles, el mapa del Mundo 3 y la escena de desarrollo. El único archivo existente modificado es `Scripts/seleccion_mundos.gd`.
 
 ## Resumen
 
@@ -41,9 +41,17 @@ Casos exigidos por el instructivo y dónde se cubren:
 | Salida solo tras obligatorios | 3-1 y 3-2; 3-3 cierra al derrotar al jefe |
 | Victoria registrada una vez | 3-3 |
 
+## Menú
+
+| Criterio | Resultado |
+|---|---|
+| Selección de mundos → Jugar en Mundo 3 abre el mapa del Mundo 3 | OK |
+| Volver desde el mapa del Mundo 3 regresa a Selección de mundos | OK |
+| Mundo 2 sigue mostrando "Próximamente" | OK |
+| Victoria del 3-3: el botón dice "Mundo 4 en preparación" | OK |
+
 ## No probado (pendiente)
 
-- Partida completa desde el menú principal (la tarjeta del Mundo 3 no está enlazada; ver CONTRATO §7).
 - Exportación web y rendimiento en una PC real (el entorno de prueba no tiene GPU).
 - Prueba con jugadores: duración y dificultad reales no se midieron.
 

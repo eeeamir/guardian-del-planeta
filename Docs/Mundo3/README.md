@@ -16,7 +16,7 @@ Entrega de Ismael Ramos (mecánicas + escenarios) en la rama `trabajo/m3-ismael`
 
 Controles nuevos: **Q** cambia de herramienta (Limpieza ↔ Purificador; Red y Estabilizador aparecen bloqueadas), **E** usa terminales y máquinas. El purificador gasta **filtro** (barra en el panel de vida), no carga del EcoBláster.
 
-En la campaña, la tarjeta del Mundo 3 todavía no abre su mapa porque `seleccion_mundos.gd` es un archivo compartido. El cambio propuesto está en `CONTRATO_M3.md` §7.
+En la campaña: **Jugar → Mundo 3** abre el mapa del Mundo 3. El nivel 3-1 se desbloquea al completar el 1-3 (Rey Basurón).
 
 ## Documentos
 
@@ -43,4 +43,4 @@ Scenes/Mundo3/Desarrollo/    prueba_mundo3.tscn (solo desarrollo)
 Docs/Mundo3/                 esta documentación
 ```
 
-Ningún archivo existente del repositorio fue modificado.
+Único archivo compartido modificado: `Scripts/seleccion_mundos.gd` (la tarjeta del Mundo 3 abre su mapa; +6 líneas). Debe revisarlo Daniel.

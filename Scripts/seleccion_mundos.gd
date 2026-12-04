@@ -1,5 +1,5 @@
 extends Control
-## Mantiene las cinco tarjetas originales; solo Mundo 1 abre niveles.
+## Mantiene las cinco tarjetas originales; Mundo 1 y Mundo 3 abren niveles.
 
 func _ready() -> void:
     $Volver.pressed.connect(_volver)
@@ -7,6 +7,8 @@ func _ready() -> void:
         var boton: Button = get_node("ContenedorMundos/Mundo%d/Margen/VBoxContainer/Jugar" % numero)
         if numero == 1:
             boton.pressed.connect(_abrir_mundo_1)
+        elif numero == 3:
+            boton.pressed.connect(_abrir_mundo_3)
         else:
             boton.pressed.connect(_proximamente.bind(numero))
     if $MusicaMenu.stream is AudioStreamWAV:
@@ -15,9 +17,12 @@ func _ready() -> void:
 func _abrir_mundo_1() -> void:
     get_tree().change_scene_to_file("res://Scenes/niveles_mundo_1.tscn")
 
+func _abrir_mundo_3() -> void:
+    get_tree().change_scene_to_file("res://Scenes/Mundo3/niveles_mundo_3.tscn")
+
 func _proximamente(numero: int) -> void:
     $SonidoBotones.play()
-    $AvisoProximamente.dialog_text = "Mundo %d: todavía no hay niveles disponibles.\nPor ahora puedes entrar al Mundo 1." % numero
+    $AvisoProximamente.dialog_text = "Mundo %d: todavía no hay niveles disponibles.\nPor ahora puedes entrar a los Mundos 1 y 3." % numero
     $AvisoProximamente.popup_centered()
 
 func _volver() -> void:
