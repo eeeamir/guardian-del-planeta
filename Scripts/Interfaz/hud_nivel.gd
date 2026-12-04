@@ -42,6 +42,18 @@ var _datos_mision: Dictionary = {}
 
 
 func _ready() -> void:
+	var videos := Button.new()
+	videos.text = "Ver cinemáticas y tutoriales"
+	videos.pressed.connect(func(): Cinematicas.open_help())
+	%SubAyuda.add_child(videos)
+	var automaticos := CheckButton.new()
+	automaticos.text = "Tutoriales audiovisuales automáticos"
+	automaticos.button_pressed = Cinematicas.tutorials_enabled
+	automaticos.toggled.connect(func(enabled: bool): Cinematicas.set_automatic_tutorials(enabled))
+	%SubAyuda.add_child(automaticos)
+	pausa_cambiada.connect(func(active: bool):
+		if active and Cinematicas.tutorials_enabled:Cinematicas.play("TG10")
+	)
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	%MenuPausa.visible = false
 	%Clasificacion.visible = false
@@ -95,6 +107,8 @@ func _process(delta: float) -> void:
 
 
 func _unhandled_input(event: InputEvent) -> void:
+	if Cinematicas.is_playing():
+		return
 	if %PanelMision.visible:
 		if event.is_action_pressed("pausa") or event.is_action_pressed("ui_accept") or event.is_action_pressed("interactuar"):
 			cerrar_mision()

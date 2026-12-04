@@ -3,6 +3,10 @@ extends Control
 signal finished(id: String)
 const MANIFEST := "res://Cinematicas/manifest.json"
 @export var sequence_id: String = "C01"
+@export var catalog_mode: bool = true
+var closed := false
+var audio_started := false
+var effects_started := false
 var entries: Array = []
 var entry: Dictionary = {}
 var index := 0
@@ -43,6 +47,7 @@ func _ready() -> void:
 	for e in entries:
 		picker.add_item(str(e["id"]) + " — " + str(e["title"]))
 	picker.item_selected.connect(_select)
+	picker.visible = catalog_mode
 	_button(bar, "Anterior", _previous)
 	pause_button = _button(bar, "Pausa", _pause)
 	_button(bar, "Siguiente", _next)
@@ -83,10 +88,10 @@ func _ready() -> void:
 	voice.bus = &"Efectos"
 	effects.bus = &"Efectos"
 	music.bus = &"Musica"
-	music.volume_db = -20
-	effects.volume_db = -9
+	music.volume_db = -28
+	effects.volume_db = -12
 	if ResourceLoader.exists("res://Audio/musica_menu.wav"):
-		music.stream = load("res://Audio/musica_menu.wav") as AudioStream
+		music.stream = (load("res://Audio/musica_menu.wav") as AudioStream).duplicate()
 		if music.stream is AudioStreamWAV:
 			music.stream.loop_mode = AudioStreamWAV.LOOP_FORWARD
 	if entries.is_empty():
@@ -107,6 +112,7 @@ func _button(parent: HBoxContainer, label: String, callback: Callable) -> Button
 	return b
 
 func _select(i: int) -> void:
+	closed = false
 	entry = entries[i]
 	sequence_id = str(entry["id"])
 	index = 0
@@ -115,6 +121,7 @@ func _select(i: int) -> void:
 func _restart() -> void:
 	if entry.is_empty():
 		return
+	closed = false
 	index = 0
 	if music.stream != null:
 		music.play()
@@ -126,12 +133,20 @@ func _show() -> void:
 		return
 	var shot: Dictionary = shots[index]
 	elapsed = 0
+	audio_started = false
+	effects_started = false
 	voice.stop()
 	effects.stop()
+	voice.stream_paused = false
+	effects.stream_paused = false
+	voice.stream = null
+	effects.stream = null
 	texture.texture = null
 	texture.scale = Vector2.ONE
 	texture.position = Vector2.ZERO
 	title_label.text = sequence_id + " — " + str(entry["title"])
+	if entry.get("art_status", "official") == "provisional":
+		title_label.text += " — Vista de desarrollo"
 	caption.text = str(shot["narration"])
 	var image_path := "res://Cinematicas/" + str(shot["image"])
 	var voice_path := "res://Cinematicas/" + str(shot["voice"])
@@ -145,10 +160,8 @@ func _show() -> void:
 	texture.texture = load(image_path) as Texture2D
 	if ResourceLoader.exists(voice_path, "AudioStream"):
 		voice.stream = load(voice_path) as AudioStream
-		voice.play()
 	if ResourceLoader.exists(effects_path, "AudioStream"):
 		effects.stream = load(effects_path) as AudioStream
-		effects.play()
 	if music.stream != null and not music.playing:
 		music.play()
 	music.stream_paused = false
@@ -163,18 +176,31 @@ func _process(delta: float) -> void:
 		return
 	var shot: Dictionary = entry["shots"][index]
 	elapsed += delta
+	if not audio_started and elapsed >= 0.3:
+		audio_started = true
+		if voice.stream != null:voice.play()
+	if not effects_started and elapsed >= 0.5:
+		effects_started = true
+		if effects.stream != null:effects.play()
 	var duration := float(shot["seconds"])
 	var p := clampf(elapsed / duration, 0, 1)
 	var z := 1.0 + 0.08 * p
 	if shot["camera"] == "pull_out":
 		z = 1.08 - 0.08 * p
-	elif shot["camera"] == "pan_right":
+	elif shot["camera"] in ["pan_right", "pan_up"]:
 		z = 1.08
+	if str(entry.get("kind", "")).begins_with("tutorial"):
+		z = 1.0
 	texture.pivot_offset = texture.size / 2.0
 	texture.scale = Vector2.ONE * z
-	texture.position.x = (0.5 - p) * texture.size.x * 0.08 if shot["camera"] == "pan_right" else 0.0
+	texture.position.x = (0.5 - p) * texture.size.x * 0.08 if shot["camera"] == "pan_right" and z > 1.0 else 0.0
+	texture.position.y = (p - 0.5) * texture.size.y * 0.08 if shot["camera"] == "pan_up" and z > 1.0 else 0.0
 	var fade := minf(clampf(elapsed / 0.3, 0, 1), clampf((duration - elapsed) / 0.3, 0, 1))
-	texture.modulate = Color(fade, fade, fade, 1)
+	var impact := false
+	for action in shot.get("capture_source", {}).get("actions", []):
+		if str(action) in ["shot", "clean"] or str(action).begins_with("tool:"):impact = true
+	var light := 1.12 if impact and elapsed >= 0.5 and elapsed < 0.57 else 1.0
+	texture.modulate = Color(fade * light, fade * light, fade * light, 1)
 	if elapsed >= duration:
 		_next()
 
@@ -202,9 +228,16 @@ func _next() -> void:
 		_show()
 
 func _finish() -> void:
+	if closed:return
+	closed = true
 	playing = false
 	voice.stop()
 	effects.stop()
 	music.stop()
 	status.text = "Secuencia finalizada."
 	finished.emit(sequence_id)
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("pausa"):
+		_pause()
+		get_viewport().set_input_as_handled()

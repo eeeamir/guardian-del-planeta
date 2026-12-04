@@ -1,3 +1,7 @@
 # Godot 4+ specific ignores
 .godot/
+Cinematicas/Exportados/*.mp4
+Cinematicas/Exportados/*.json
+Cinematicas/__pycache__/
+Cinematicas/Evidencias/prueba_qsv.mp4
 /android/

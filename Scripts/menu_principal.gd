@@ -22,6 +22,9 @@ func _restaurar_volumen_guardado() -> void:
     Configuracion.aplicar_audio()
 
 func _jugar() -> void:
+    var continuar := func(): get_tree().change_scene_to_file("res://Scenes/seleccion_mundos.tscn")
+    if Cinematicas.play("C01", true, continuar):
+        return
     get_tree().change_scene_to_file("res://Scenes/seleccion_mundos.tscn")
 
 func _opciones() -> void:
