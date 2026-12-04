@@ -1,0 +1,1824 @@
+{
+  "schema": 1,
+  "language": "es-PA",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "policy": "Solo capturas originales de escenas y assets oficiales, sin rediseño. Verificar controles y fases contra ramas jugables. Referencias de menú son solo referencia, no sustituyen capturas.",
+  "official_logo": "Img/Logo/Guardian del Planeta Logo.png",
+  "official_music": "Audio/musica_menu.wav",
+  "official_click": "Audio/clic_menu.wav",
+  "entries": [
+    {
+      "id": "C01",
+      "kind": "historia",
+      "world": 1,
+      "title": "El origen del Guardián",
+      "trigger": "Antes de la primera misión; omitir y volver a ver",
+      "official_reference": "Img/World Selection/Mundo 1.png",
+      "scene_hint": "Scenes/Mundo1/nivel_1_comunidad.tscn",
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 8,
+          "frame": "Plano general nocturno: azotea y cielo; utilizar escenario urbano y modelo oficial, sin inventar variante de rostro.",
+          "narration": "Desde pequeño, soñaba con explorar el espacio. Como universitario, diseñaba tecnología para viajar a otros mundos.",
+          "camera": "push_in",
+          "sound": "viento suave",
+          "image": "Capturas/C01/01.png",
+          "voice": "Voces/C01/01.wav",
+          "effects": "Efectos/C01/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 8,
+          "frame": "Telescopio y planos: detalle del protagonista observando el cielo; si no existe telescopio, composición con plano de estrellas y texto, sin inventar personaje.",
+          "narration": "Aquella noche, desde la azotea de su casa, observaba las estrellas con su telescopio.",
+          "camera": "pan_right",
+          "sound": "ambiente nocturno",
+          "image": "Capturas/C01/02.png",
+          "voice": "Voces/C01/02.wav",
+          "effects": "Efectos/C01/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 9,
+          "frame": "Ciudad contaminada: residuos, humo y árboles; utilizar geometría y efectos oficiales.",
+          "narration": "Pero al mirar hacia la ciudad, descubrió basura en las calles, humo en el aire y árboles dañados.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C01/03.png",
+          "voice": "Voces/C01/03.wav",
+          "effects": "Efectos/C01/03.wav"
+        },
+        {
+          "id": "04",
+          "seconds": 8,
+          "frame": "Primer plano del Guardián; ciudad al fondo. Respetar silueta y materiales.",
+          "narration": "¿De qué serviría explorar otros mundos si no aprendemos a cuidar el nuestro?",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C01/04.png",
+          "voice": "Voces/C01/04.wav",
+          "effects": "Efectos/C01/04.wav"
+        },
+        {
+          "id": "05",
+          "seconds": 9,
+          "frame": "Detalle de herramientas oficiales, mochila, botas y EcoBláster; mesa o encuadre de inventario.",
+          "narration": "Adaptó sus inventos: un traje protector, botas propulsoras y una herramienta de limpieza llamada EcoBláster.",
+          "camera": "pan_right",
+          "sound": "sonido tecnológico",
+          "image": "Capturas/C01/05.png",
+          "voice": "Voces/C01/05.wav",
+          "effects": "Efectos/C01/05.wav"
+        },
+        {
+          "id": "06",
+          "seconds": 8,
+          "frame": "Plano heroico del modelo oficial con su equipo, no rediseñar ni cambiar paleta.",
+          "narration": "Su ingenio y la tecnología ayudarían a recuperar el planeta.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C01/06.png",
+          "voice": "Voces/C01/06.wav",
+          "effects": "Efectos/C01/06.wav"
+        },
+        {
+          "id": "07",
+          "seconds": 10,
+          "frame": "Mapa oficial de los cinco mundos; encuadre completo de selección de mundos.",
+          "narration": "Residuos, bosque, aire, agua y atmósfera. La aventura comienza en su propia comunidad.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C01/07.png",
+          "voice": "Voces/C01/07.wav",
+          "effects": "Efectos/C01/07.wav"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "kind": "transicion",
+      "world": 2,
+      "title": "El bosque en peligro",
+      "trigger": "Después de vencer a Rey Basurón",
+      "official_reference": "Img/World Selection/Mundo 2.png",
+      "scene_hint": null,
+      "official_asset_hints": [
+        "Assets/Mundo 2/Decoracion/O05_Tocon_arbol.fbx",
+        "Assets/Mundo 2/Vegetacion/O04_Arbol_quemado.fbx",
+        "Assets/Mundo 2/Contaminacion/N27_Arbol_llamas.fbx",
+        "Assets/Mundo 2/Funcionales/O11_Dispositivo_sembrador.fbx",
+        "Assets/Mundo 2/Funcionales/O12_Estacion_restauracion.fbx",
+        "Assets/Mundo 2/Vegetacion/N06_Arbol_joven_etapa1.fbx"
+      ],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 8,
+          "frame": "Plaza restaurada del Mundo 1; captura de estado real.",
+          "narration": "La comunidad recuperó su color, pero el trabajo apenas comenzaba.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C02/01.png",
+          "voice": "Voces/C02/01.wav",
+          "effects": "Efectos/C02/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 8,
+          "frame": "Bosque con tocones y árboles quemados oficiales.",
+          "narration": "En el bosque, máquinas amenazaban árboles y propagaban incendios.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C02/02.png",
+          "voice": "Voces/C02/02.wav",
+          "effects": "Efectos/C02/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 8,
+          "frame": "Sembrador, estación de restauración y brotes oficiales.",
+          "narration": "Con nuevas herramientas podremos apagar el fuego y devolver la vida a la arboleda.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C02/03.png",
+          "voice": "Voces/C02/03.wav",
+          "effects": "Efectos/C02/03.wav"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "kind": "transicion",
+      "world": 3,
+      "title": "Ciudad sin aire",
+      "trigger": "Después de vencer a Tronchador",
+      "official_reference": "Img/World Selection/Mundo 3.png",
+      "scene_hint": null,
+      "official_asset_hints": [
+        "Assets/Mundo 3/Contaminacion/N32_Emisor_de_smog_pequeno.fbx",
+        "Assets/Mundo 3/Contaminacion/O05_Nube_de_smog.fbx",
+        "Assets/Mundo 3/Funcionales/O11_Filtro_de_aire_portatil.fbx",
+        "Assets/Mundo 3/Funcionales/O12_Purificador_de_aire.fbx"
+      ],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 8,
+          "frame": "Bosque restaurado y árboles sanos.",
+          "narration": "Los árboles vuelven a crecer. Ahora otra ciudad necesita ayuda.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C03/01.png",
+          "voice": "Voces/C03/01.wav",
+          "effects": "Efectos/C03/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 8,
+          "frame": "Ciudad industrial, nubes de smog y emisor oficial.",
+          "narration": "El humo de las máquinas dificulta respirar y reduce la visibilidad.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C03/02.png",
+          "voice": "Voces/C03/02.wav",
+          "effects": "Efectos/C03/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 8,
+          "frame": "Filtro y purificador oficiales; Guardián con equipo existente.",
+          "narration": "Es hora de purificar el aire y detener las fuentes de contaminación.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C03/03.png",
+          "voice": "Voces/C03/03.wav",
+          "effects": "Efectos/C03/03.wav"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "kind": "transicion",
+      "world": 4,
+      "title": "Océanos en peligro",
+      "trigger": "Después de vencer a Señor Smog",
+      "official_reference": "Img/World Selection/Mundo 4.png",
+      "scene_hint": null,
+      "official_asset_hints": [
+        "Assets/Mundo 4/Enemigos/O15_Barco_contaminante.fbx",
+        "Assets/Mundo 4/Fauna/N27_Tortuga_atrapada.fbx",
+        "Assets/Mundo 4/Pisos modulares/O12_Plataforma_hielo.fbx",
+        "Assets/Mundo 4/Fauna/N28_Tortuga_liberada.fbx"
+      ],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 8,
+          "frame": "Ciudad despejada; captura del resultado real.",
+          "narration": "La ciudad vuelve a respirar, pero los residuos han llegado al agua.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C04/01.png",
+          "voice": "Voces/C04/01.wav",
+          "effects": "Efectos/C04/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 8,
+          "frame": "Costa contaminada, barco y tortuga atrapada oficiales.",
+          "narration": "Las redes y los plásticos ponen en peligro a los animales marinos.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C04/02.png",
+          "voice": "Voces/C04/02.wav",
+          "effects": "Efectos/C04/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 8,
+          "frame": "Plataforma de hielo y fauna oficial.",
+          "narration": "Con la red y las botas criogénicas podremos limpiar y rescatar sin dañar la fauna.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C04/03.png",
+          "voice": "Voces/C04/03.wav",
+          "effects": "Efectos/C04/03.wav"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "kind": "transicion",
+      "world": 5,
+      "title": "Crisis atmosférica",
+      "trigger": "Después de vencer a Kraken Plástico",
+      "official_reference": "Img/World Selection/Mundo 5.png",
+      "scene_hint": null,
+      "official_asset_hints": [
+        "Assets/Mundo 5/Funcionales/N16_Nodo_inestable.fbx",
+        "Assets/Mundo 5/Funcionales/O11_Estabilizador_nucleo_violeta.fbx",
+        "Assets/Mundo 5/Funcionales/O14_Herramienta_estabilizacion.fbx",
+        "Assets/Mundo 5/Funcionales/N18_Nodo_estabilizado.fbx"
+      ],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 8,
+          "frame": "Costa restaurada, tortuga liberada.",
+          "narration": "El agua vuelve a ser un hogar para la vida.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C05/01.png",
+          "voice": "Voces/C05/01.wav",
+          "effects": "Efectos/C05/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 8,
+          "frame": "Nodos inestables y plataformas oficiales del Mundo 5.",
+          "narration": "Una última crisis amenaza el equilibrio de los sistemas ambientales.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C05/02.png",
+          "voice": "Voces/C05/02.wav",
+          "effects": "Efectos/C05/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 8,
+          "frame": "Estabilizador y nodo reparado; propulsores oficiales.",
+          "narration": "Con lo aprendido y el vuelo avanzado, estabilizaremos los nodos.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C05/03.png",
+          "voice": "Voces/C05/03.wav",
+          "effects": "Efectos/C05/03.wav"
+        }
+      ]
+    },
+    {
+      "id": "J01",
+      "kind": "jefe",
+      "world": 1,
+      "title": "Rey Basurón",
+      "trigger": "Antes de entrar a arena del nivel 1-3",
+      "official_reference": "Img/World Selection/Mundo 1.png",
+      "scene_hint": "Scenes/Mundo1/nivel_3_rey_basuron.tscn",
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 7,
+          "frame": "Arena y silueta del jefe real; cámara baja.",
+          "narration": "Rey Basurón reúne los residuos de toda la zona.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/J01/01.png",
+          "voice": "Voces/J01/01.wav",
+          "effects": "Efectos/J01/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 7,
+          "frame": "Detalle de armadura y escudo reales.",
+          "narration": "Limpia su armadura, esquiva sus ataques y clasifica los materiales para romper su protección.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/J01/02.png",
+          "voice": "Voces/J01/02.wav",
+          "effects": "Efectos/J01/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 7,
+          "frame": "Compactadoras y núcleo del jefe real.",
+          "narration": "Completa los ciclos de reciclaje. La victoria será restaurar, no destruir.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/J01/03.png",
+          "voice": "Voces/J01/03.wav",
+          "effects": "Efectos/J01/03.wav"
+        }
+      ]
+    },
+    {
+      "id": "J02",
+      "kind": "jefe",
+      "world": 2,
+      "title": "Tronchador",
+      "trigger": "Antes del jefe 2-3",
+      "official_reference": "Img/World Selection/Mundo 2.png",
+      "scene_hint": null,
+      "official_asset_hints": [
+        "Assets/Mundo 2/Contaminacion/N27_Arbol_llamas.fbx",
+        "Assets/Mundo 2/Funcionales/N34_Punto_plantacion.fbx",
+        "Assets/Mundo 2/Funcionales/O10_Maquina_riego_enfriamiento.fbx",
+        "Assets/Mundo 2/Funcionales/N51_Punto_restauracion_arena.fbx"
+      ],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 7,
+          "frame": "Arena forestal, máquina oficial; si falta modelo definitivo, usar escena de jefe implementada y registrar origen.",
+          "narration": "Tronchador amenaza los árboles con sus sierras y sus incendios.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/J02/01.png",
+          "voice": "Voces/J02/01.wav",
+          "effects": "Efectos/J02/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 7,
+          "frame": "Brazos cortadores y focos de fuego reales.",
+          "narration": "Protege los árboles y enfría el fuego antes de desarmar sus mecanismos.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/J02/02.png",
+          "voice": "Voces/J02/02.wav",
+          "effects": "Efectos/J02/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 7,
+          "frame": "Puntos de plantación y riego alrededor de la arena.",
+          "narration": "Restaura la vegetación para dejar expuesto su núcleo.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/J02/03.png",
+          "voice": "Voces/J02/03.wav",
+          "effects": "Efectos/J02/03.wav"
+        }
+      ]
+    },
+    {
+      "id": "J03",
+      "kind": "jefe",
+      "world": 3,
+      "title": "Señor Smog",
+      "trigger": "Antes del jefe 3-3",
+      "official_reference": "Img/World Selection/Mundo 3.png",
+      "scene_hint": null,
+      "official_asset_hints": [
+        "Assets/Mundo 3/Contaminacion/O05_Nube_de_smog.fbx",
+        "Assets/Mundo 3/Funcionales/N52_Generador_de_smog_del_jefe.fbx",
+        "Assets/Mundo 3/Funcionales/N50_Purificador_de_arena.fbx",
+        "Assets/Mundo 3/Funcionales/O11_Filtro_de_aire_portatil.fbx"
+      ],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 7,
+          "frame": "Arena con torbellino y fuentes de emisión reales.",
+          "narration": "Señor Smog se alimenta de las emisiones que oscurecen la ciudad.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/J03/01.png",
+          "voice": "Voces/J03/01.wav",
+          "effects": "Efectos/J03/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 7,
+          "frame": "Filtro y emisores de la arena.",
+          "narration": "Purifica las nubes y desactiva las fuentes de humo.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/J03/02.png",
+          "voice": "Voces/J03/02.wav",
+          "effects": "Efectos/J03/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 7,
+          "frame": "Torres de aire limpio y jefe en fase final.",
+          "narration": "Activa las torres para recuperar la visibilidad y purificar el núcleo.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/J03/03.png",
+          "voice": "Voces/J03/03.wav",
+          "effects": "Efectos/J03/03.wav"
+        }
+      ]
+    },
+    {
+      "id": "J04",
+      "kind": "jefe",
+      "world": 4,
+      "title": "Kraken Plástico",
+      "trigger": "Antes del jefe 4-3",
+      "official_reference": "Img/World Selection/Mundo 4.png",
+      "scene_hint": null,
+      "official_asset_hints": [
+        "Assets/Mundo 4/Pisos modulares/O12_Plataforma_hielo.fbx",
+        "Assets/Mundo 4/Fauna/N27_Tortuga_atrapada.fbx",
+        "Assets/Mundo 4/Fauna/N28_Tortuga_liberada.fbx"
+      ],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 7,
+          "frame": "Arena acuática y modelo oficial del jefe; no representar animal real herido.",
+          "narration": "Kraken Plástico es una masa de residuos que domina la costa.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/J04/01.png",
+          "voice": "Voces/J04/01.wav",
+          "effects": "Efectos/J04/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 7,
+          "frame": "Brazos contaminados y fauna atrapada del escenario.",
+          "narration": "Retira los residuos y libera a los animales mientras esquivas sus ataques.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/J04/02.png",
+          "voice": "Voces/J04/02.wav",
+          "effects": "Efectos/J04/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 7,
+          "frame": "Ruta de hielo y estación flotante reales.",
+          "narration": "Usa la red y una ruta segura para retirar y clasificar el núcleo.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/J04/03.png",
+          "voice": "Voces/J04/03.wav",
+          "effects": "Efectos/J04/03.wav"
+        }
+      ]
+    },
+    {
+      "id": "J05",
+      "kind": "jefe",
+      "world": 5,
+      "title": "Solaris",
+      "trigger": "Antes del jefe 5-3",
+      "official_reference": "Img/World Selection/Mundo 5.png",
+      "scene_hint": null,
+      "official_asset_hints": [
+        "Assets/Mundo 5/Funcionales/N16_Nodo_inestable.fbx",
+        "Assets/Mundo 5/Funcionales/N18_Nodo_estabilizado.fbx",
+        "Assets/Mundo 5/Funcionales/O14_Herramienta_estabilizacion.fbx",
+        "Assets/Mundo 5/Funcionales/O16_Nodo_con_anillos_energeticos.fbx"
+      ],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 7,
+          "frame": "Arena atmosférica y entidad oficial o representación documentada del juego.",
+          "narration": "Solaris representa el desequilibrio ambiental, no al Sol como enemigo.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/J05/01.png",
+          "voice": "Voces/J05/01.wav",
+          "effects": "Efectos/J05/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 7,
+          "frame": "Nodos y escudos oficiales; recursos de restauración.",
+          "narration": "Recupera los sistemas mediante las herramientas que has aprendido a utilizar.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/J05/02.png",
+          "voice": "Voces/J05/02.wav",
+          "effects": "Efectos/J05/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 7,
+          "frame": "Nodo inestable y estabilizador oficiales.",
+          "narration": "Vuela, evita los pulsos y estabiliza los últimos nodos.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/J05/03.png",
+          "voice": "Voces/J05/03.wav",
+          "effects": "Efectos/J05/03.wav"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "kind": "final",
+      "world": 5,
+      "title": "Un planeta que cuidar",
+      "trigger": "Después de vencer a Solaris",
+      "official_reference": "Img/World Selection/Mundo 5.png",
+      "scene_hint": null,
+      "official_asset_hints": [
+        "Assets/Mundo 5/Funcionales/N18_Nodo_estabilizado.fbx"
+      ],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Plaza del Mundo 1 restaurada.",
+          "narration": "La comunidad recuperó sus espacios.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C06/01.png",
+          "voice": "Voces/C06/01.wav",
+          "effects": "Efectos/C06/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 6,
+          "frame": "Bosque restaurado del Mundo 2.",
+          "narration": "Los árboles vuelven a crecer.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C06/02.png",
+          "voice": "Voces/C06/02.wav",
+          "effects": "Efectos/C06/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Ciudad despejada del Mundo 3.",
+          "narration": "El aire limpio devuelve la visibilidad.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C06/03.png",
+          "voice": "Voces/C06/03.wav",
+          "effects": "Efectos/C06/03.wav"
+        },
+        {
+          "id": "04",
+          "seconds": 6,
+          "frame": "Costa restaurada y fauna liberada del Mundo 4.",
+          "narration": "Los océanos recuperan su vida.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C06/04.png",
+          "voice": "Voces/C06/04.wav",
+          "effects": "Efectos/C06/04.wav"
+        },
+        {
+          "id": "05",
+          "seconds": 6,
+          "frame": "Nodos estabilizados del Mundo 5.",
+          "narration": "Los sistemas vuelven a funcionar.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C06/05.png",
+          "voice": "Voces/C06/05.wav",
+          "effects": "Efectos/C06/05.wav"
+        },
+        {
+          "id": "06",
+          "seconds": 8,
+          "frame": "Guardián oficial con mapa de cinco mundos, logo oficial y paisaje restaurado.",
+          "narration": "Cuidar el planeta es una tarea de todos. El futuro está en nuestras manos.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/C06/06.png",
+          "voice": "Voces/C06/06.wav",
+          "effects": "Efectos/C06/06.wav"
+        }
+      ]
+    },
+    {
+      "id": "TG01",
+      "kind": "tutorial_general",
+      "world": 1,
+      "title": "Movimiento y cámara",
+      "trigger": "1-1, primer área segura",
+      "official_reference": "Img/World Selection/Mundo 1.png",
+      "scene_hint": "Scenes/Mundo1/nivel_1_comunidad.tscn",
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Muestra la ruta con la cámara de juego, sin enemigos.",
+          "narration": "Aprende: movimiento y cámara.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG01/01.png",
+          "voice": "Voces/TG01/01.wav",
+          "effects": "Efectos/TG01/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; WASD o flechas; confirma dirección real de cámara.",
+          "narration": "Mantén pulsada una dirección para desplazarte. Observa cómo responde el Guardián.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG01/02.png",
+          "voice": "Voces/TG01/02.wav",
+          "effects": "Efectos/TG01/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Muestra la ruta con la cámara de juego, sin enemigos.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG01/03.png",
+          "voice": "Voces/TG01/03.wav",
+          "effects": "Efectos/TG01/03.wav"
+        }
+      ],
+      "control_verification": "WASD o flechas; confirma dirección real de cámara"
+    },
+    {
+      "id": "TG02",
+      "kind": "tutorial_general",
+      "world": 1,
+      "title": "Carrera y resistencia",
+      "trigger": "1-1, tras movimiento",
+      "official_reference": "Img/World Selection/Mundo 1.png",
+      "scene_hint": "Scenes/Mundo1/nivel_1_comunidad.tscn",
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura al correr y después al recuperar resistencia.",
+          "narration": "Aprende: carrera y resistencia.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG02/01.png",
+          "voice": "Voces/TG02/01.wav",
+          "effects": "Efectos/TG02/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Mayús y barra real de resistencia.",
+          "narration": "Corre con Mayús; deja que la resistencia se recupere cuando sea necesario.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG02/02.png",
+          "voice": "Voces/TG02/02.wav",
+          "effects": "Efectos/TG02/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura al correr y después al recuperar resistencia.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG02/03.png",
+          "voice": "Voces/TG02/03.wav",
+          "effects": "Efectos/TG02/03.wav"
+        }
+      ],
+      "control_verification": "Mayús y barra real de resistencia"
+    },
+    {
+      "id": "TG03",
+      "kind": "tutorial_general",
+      "world": 1,
+      "title": "Salto, doble salto y frenado",
+      "trigger": "1-1, primer desnivel seguro",
+      "official_reference": "Img/World Selection/Mundo 1.png",
+      "scene_hint": "Scenes/Mundo1/nivel_1_comunidad.tscn",
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura salto normal, impulso y frenado real; separar momentos.",
+          "narration": "Aprende: salto, doble salto y frenado.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG03/01.png",
+          "voice": "Voces/TG03/01.wav",
+          "effects": "Efectos/TG03/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Espacio; segundo toque; mantener durante descenso si la implementación lo permite.",
+          "narration": "Usa el salto para superar obstáculos. Las botas te ayudan con un segundo impulso y a frenar la caída.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG03/02.png",
+          "voice": "Voces/TG03/02.wav",
+          "effects": "Efectos/TG03/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura salto normal, impulso y frenado real; separar momentos.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG03/03.png",
+          "voice": "Voces/TG03/03.wav",
+          "effects": "Efectos/TG03/03.wav"
+        }
+      ],
+      "control_verification": "Espacio; segundo toque; mantener durante descenso si la implementación lo permite"
+    },
+    {
+      "id": "TG04",
+      "kind": "tutorial_general",
+      "world": 1,
+      "title": "EcoBláster y apuntado",
+      "trigger": "1-1, primer foco",
+      "official_reference": "Img/World Selection/Mundo 1.png",
+      "scene_hint": "Scenes/Mundo1/nivel_1_comunidad.tscn",
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura objetivo antes, disparo oficial y resultado.",
+          "narration": "Aprende: ecobláster y apuntado.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG04/01.png",
+          "voice": "Voces/TG04/01.wav",
+          "effects": "Efectos/TG04/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Clic izquierdo o J; apuntado real y barra de carga.",
+          "narration": "Apunta al foco y utiliza el EcoBláster para limpiarlo. Vigila la carga.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG04/02.png",
+          "voice": "Voces/TG04/02.wav",
+          "effects": "Efectos/TG04/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura objetivo antes, disparo oficial y resultado.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG04/03.png",
+          "voice": "Voces/TG04/03.wav",
+          "effects": "Efectos/TG04/03.wav"
+        }
+      ],
+      "control_verification": "Clic izquierdo o J; apuntado real y barra de carga"
+    },
+    {
+      "id": "TG05",
+      "kind": "tutorial_general",
+      "world": 1,
+      "title": "Recoger residuos e inventario",
+      "trigger": "1-1, primer residuo",
+      "official_reference": "Img/World Selection/Mundo 1.png",
+      "scene_hint": "Scenes/Mundo1/nivel_1_comunidad.tscn",
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura residuo, recogida y HUD real.",
+          "narration": "Aprende: recoger residuos e inventario.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG05/01.png",
+          "voice": "Voces/TG05/01.wav",
+          "effects": "Efectos/TG05/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Recogida y capacidad real; verificar tecla/automático.",
+          "narration": "Recoge los materiales que quedan tras limpiar. Consulta tu inventario para saber cuándo clasificar.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG05/02.png",
+          "voice": "Voces/TG05/02.wav",
+          "effects": "Efectos/TG05/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura residuo, recogida y HUD real.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG05/03.png",
+          "voice": "Voces/TG05/03.wav",
+          "effects": "Efectos/TG05/03.wav"
+        }
+      ],
+      "control_verification": "Recogida y capacidad real; verificar tecla/automático"
+    },
+    {
+      "id": "TG06",
+      "kind": "tutorial_general",
+      "world": 1,
+      "title": "Clasificación y reciclaje",
+      "trigger": "1-1, primera estación",
+      "official_reference": "Img/World Selection/Mundo 1.png",
+      "scene_hint": "Scenes/Mundo1/nivel_1_comunidad.tscn",
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura estación, interfaz de clasificación y confirmación correcta.",
+          "narration": "Aprende: clasificación y reciclaje.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG06/01.png",
+          "voice": "Voces/TG06/01.wav",
+          "effects": "Efectos/TG06/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; E y selección de categorías reales.",
+          "narration": "Acércate a la estación y clasifica cada material por su tipo. Los iconos ayudan a elegir.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG06/02.png",
+          "voice": "Voces/TG06/02.wav",
+          "effects": "Efectos/TG06/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura estación, interfaz de clasificación y confirmación correcta.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG06/03.png",
+          "voice": "Voces/TG06/03.wav",
+          "effects": "Efectos/TG06/03.wav"
+        }
+      ],
+      "control_verification": "E y selección de categorías reales"
+    },
+    {
+      "id": "TG07",
+      "kind": "tutorial_general",
+      "world": 1,
+      "title": "Vida, daño y recuperación",
+      "trigger": "1-1, zona segura con ejemplo controlado",
+      "official_reference": "Img/World Selection/Mundo 1.png",
+      "scene_hint": "Scenes/Mundo1/nivel_1_comunidad.tscn",
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura daño no gráfico y recuperación efectiva.",
+          "narration": "Aprende: vida, daño y recuperación.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG07/01.png",
+          "voice": "Voces/TG07/01.wav",
+          "effects": "Efectos/TG07/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; HUD real, cápsula y recuperación.",
+          "narration": "Vigila tu vida, evita amenazas y utiliza cápsulas de reparación cuando las necesites.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG07/02.png",
+          "voice": "Voces/TG07/02.wav",
+          "effects": "Efectos/TG07/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura daño no gráfico y recuperación efectiva.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG07/03.png",
+          "voice": "Voces/TG07/03.wav",
+          "effects": "Efectos/TG07/03.wav"
+        }
+      ],
+      "control_verification": "HUD real, cápsula y recuperación"
+    },
+    {
+      "id": "TG08",
+      "kind": "tutorial_general",
+      "world": 1,
+      "title": "Balizas y reaparición",
+      "trigger": "1-1, primera baliza",
+      "official_reference": "Img/World Selection/Mundo 1.png",
+      "scene_hint": "Scenes/Mundo1/nivel_1_comunidad.tscn",
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura baliza antes y después, y retorno real.",
+          "narration": "Aprende: balizas y reaparición.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG08/01.png",
+          "voice": "Voces/TG08/01.wav",
+          "effects": "Efectos/TG08/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Activación y reintento real; usar partida de prueba.",
+          "narration": "Activa una baliza para guardar el avance. Si fallas, podrás volver al punto de control.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG08/02.png",
+          "voice": "Voces/TG08/02.wav",
+          "effects": "Efectos/TG08/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura baliza antes y después, y retorno real.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG08/03.png",
+          "voice": "Voces/TG08/03.wav",
+          "effects": "Efectos/TG08/03.wav"
+        }
+      ],
+      "control_verification": "Activación y reintento real; usar partida de prueba"
+    },
+    {
+      "id": "TG09",
+      "kind": "tutorial_general",
+      "world": 1,
+      "title": "XP, EcoMedallas y recursos",
+      "trigger": "1-1, primer resultado",
+      "official_reference": "Img/World Selection/Mundo 1.png",
+      "scene_hint": "Scenes/Mundo1/nivel_1_comunidad.tscn",
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura recompensa, resultado y tarjeta de nivel; no simular cifras.",
+          "narration": "Aprende: xp, ecomedallas y recursos.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG09/01.png",
+          "voice": "Voces/TG09/01.wav",
+          "effects": "Efectos/TG09/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; HUD, monedas, resultados y desbloqueo reales.",
+          "narration": "Completa objetivos para obtener experiencia. Los recursos ayudan a recargar herramientas y las EcoMedallas registran logros.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG09/02.png",
+          "voice": "Voces/TG09/02.wav",
+          "effects": "Efectos/TG09/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura recompensa, resultado y tarjeta de nivel; no simular cifras.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG09/03.png",
+          "voice": "Voces/TG09/03.wav",
+          "effects": "Efectos/TG09/03.wav"
+        }
+      ],
+      "control_verification": "HUD, monedas, resultados y desbloqueo reales"
+    },
+    {
+      "id": "TG10",
+      "kind": "tutorial_general",
+      "world": 1,
+      "title": "Menú, pausa, Ayuda y cambio de herramienta",
+      "trigger": "1-1, ayuda inicial",
+      "official_reference": "Img/World Selection/Mundo 1.png",
+      "scene_hint": "Scenes/Mundo1/nivel_1_comunidad.tscn",
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura menús reales y modo activo; no mostrar acciones inexistentes.",
+          "narration": "Aprende: menú, pausa, ayuda y cambio de herramienta.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG10/01.png",
+          "voice": "Voces/TG10/01.wav",
+          "effects": "Efectos/TG10/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Esc/P, H y Q según InputMap y disponibilidad.",
+          "narration": "Puedes pausar, revisar la ayuda y cambiar entre las herramientas que tengas desbloqueadas.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG10/02.png",
+          "voice": "Voces/TG10/02.wav",
+          "effects": "Efectos/TG10/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura menús reales y modo activo; no mostrar acciones inexistentes.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TG10/03.png",
+          "voice": "Voces/TG10/03.wav",
+          "effects": "Efectos/TG10/03.wav"
+        }
+      ],
+      "control_verification": "Esc/P, H y Q según InputMap y disponibilidad"
+    },
+    {
+      "id": "TE01",
+      "kind": "tutorial_especifico",
+      "world": 1,
+      "title": "Mugrín: limpiar y esquivar",
+      "trigger": "1-1, primera amenaza",
+      "official_reference": "Img/World Selection/Mundo 1.png",
+      "scene_hint": "Scenes/Mundo1/nivel_1_comunidad.tscn",
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura Mugrín oficial, esquiva y residuos resultantes.",
+          "narration": "Aprende: mugrín: limpiar y esquivar.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE01/01.png",
+          "voice": "Voces/TE01/01.wav",
+          "effects": "Efectos/TE01/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; EcoBláster, aviso y ataque real.",
+          "narration": "Espera el aviso, evita el ataque y limpia al Mugrín hasta convertirlo en materiales reciclables.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE01/02.png",
+          "voice": "Voces/TE01/02.wav",
+          "effects": "Efectos/TE01/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura Mugrín oficial, esquiva y residuos resultantes.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE01/03.png",
+          "voice": "Voces/TE01/03.wav",
+          "effects": "Efectos/TE01/03.wav"
+        }
+      ],
+      "control_verification": "EcoBláster, aviso y ataque real"
+    },
+    {
+      "id": "TE02",
+      "kind": "tutorial_especifico",
+      "world": 1,
+      "title": "Ala-Sucia: amenazas aéreas",
+      "trigger": "1-2, primer enemigo volador",
+      "official_reference": "Img/World Selection/Mundo 1.png",
+      "scene_hint": "Scenes/Mundo1/nivel_2_aire.tscn",
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura aviso de picada, esquiva y neutralización.",
+          "narration": "Aprende: ala-sucia: amenazas aéreas.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE02/01.png",
+          "voice": "Voces/TE02/01.wav",
+          "effects": "Efectos/TE02/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Movimiento, apuntado y salto real.",
+          "narration": "Observa al enemigo volador. Muévete cuando avise y aprovecha el momento en que puedas limpiarlo.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE02/02.png",
+          "voice": "Voces/TE02/02.wav",
+          "effects": "Efectos/TE02/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura aviso de picada, esquiva y neutralización.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE02/03.png",
+          "voice": "Voces/TE02/03.wav",
+          "effects": "Efectos/TE02/03.wav"
+        }
+      ],
+      "control_verification": "Movimiento, apuntado y salto real"
+    },
+    {
+      "id": "TE03",
+      "kind": "tutorial_especifico",
+      "world": 1,
+      "title": "Rey Basurón: armadura, escudo y núcleo",
+      "trigger": "1-3, entrada de arena",
+      "official_reference": "Img/World Selection/Mundo 1.png",
+      "scene_hint": "Scenes/Mundo1/nivel_3_rey_basuron.tscn",
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura las tres fases y estado restaurado; ampliar a cuatro viñetas si hace falta.",
+          "narration": "Aprende: rey basurón: armadura, escudo y núcleo.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE03/01.png",
+          "voice": "Voces/TE03/01.wav",
+          "effects": "Efectos/TE03/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Fases reales, clasificación y compactadoras.",
+          "narration": "Limpia la armadura, clasifica residuos para desactivar el escudo y completa los ciclos finales.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE03/02.png",
+          "voice": "Voces/TE03/02.wav",
+          "effects": "Efectos/TE03/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura las tres fases y estado restaurado; ampliar a cuatro viñetas si hace falta.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE03/03.png",
+          "voice": "Voces/TE03/03.wav",
+          "effects": "Efectos/TE03/03.wav"
+        }
+      ],
+      "control_verification": "Fases reales, clasificación y compactadoras"
+    },
+    {
+      "id": "TE04",
+      "kind": "tutorial_especifico",
+      "world": 2,
+      "title": "Sembrar y regar",
+      "trigger": "2-1, parcela segura",
+      "official_reference": "Img/World Selection/Mundo 2.png",
+      "scene_hint": null,
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura parcela, semilla y árbol creciendo.",
+          "narration": "Aprende: sembrar y regar.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE04/01.png",
+          "voice": "Voces/TE04/01.wav",
+          "effects": "Efectos/TE04/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Modo y controles de siembra y riego reales.",
+          "narration": "Siembra en los puntos indicados y riega para recuperar la vegetación.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE04/02.png",
+          "voice": "Voces/TE04/02.wav",
+          "effects": "Efectos/TE04/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura parcela, semilla y árbol creciendo.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE04/03.png",
+          "voice": "Voces/TE04/03.wav",
+          "effects": "Efectos/TE04/03.wav"
+        }
+      ],
+      "control_verification": "Modo y controles de siembra y riego reales"
+    },
+    {
+      "id": "TE05",
+      "kind": "tutorial_especifico",
+      "world": 2,
+      "title": "Desactivar máquinas cortadoras",
+      "trigger": "2-1, primera cortadora",
+      "official_reference": "Img/World Selection/Mundo 2.png",
+      "scene_hint": null,
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura máquina oficial, interacción y estado inactivo.",
+          "narration": "Aprende: desactivar máquinas cortadoras.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE05/01.png",
+          "voice": "Voces/TE05/01.wav",
+          "effects": "Efectos/TE05/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Herramienta de desarmado real.",
+          "narration": "Protege los árboles: utiliza la herramienta adecuada para desactivar la máquina.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE05/02.png",
+          "voice": "Voces/TE05/02.wav",
+          "effects": "Efectos/TE05/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura máquina oficial, interacción y estado inactivo.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE05/03.png",
+          "voice": "Voces/TE05/03.wav",
+          "effects": "Efectos/TE05/03.wav"
+        }
+      ],
+      "control_verification": "Herramienta de desarmado real"
+    },
+    {
+      "id": "TE06",
+      "kind": "tutorial_especifico",
+      "world": 2,
+      "title": "Apagar incendios y desarmar incendiarias",
+      "trigger": "2-2, foco seguro",
+      "official_reference": "Img/World Selection/Mundo 2.png",
+      "scene_hint": null,
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura llamas, enfriamiento y máquina desactivada.",
+          "narration": "Aprende: apagar incendios y desarmar incendiarias.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE06/01.png",
+          "voice": "Voces/TE06/01.wav",
+          "effects": "Efectos/TE06/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Riego/enfriamiento y desarmador reales.",
+          "narration": "Apaga el fuego y enfría la máquina antes de desarmarla.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE06/02.png",
+          "voice": "Voces/TE06/02.wav",
+          "effects": "Efectos/TE06/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura llamas, enfriamiento y máquina desactivada.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE06/03.png",
+          "voice": "Voces/TE06/03.wav",
+          "effects": "Efectos/TE06/03.wav"
+        }
+      ],
+      "control_verification": "Riego/enfriamiento y desarmador reales"
+    },
+    {
+      "id": "TE07",
+      "kind": "tutorial_especifico",
+      "world": 2,
+      "title": "Tronchador: restauración de la arena",
+      "trigger": "2-3, arena",
+      "official_reference": "Img/World Selection/Mundo 2.png",
+      "scene_hint": null,
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura estados de la batalla oficial.",
+          "narration": "Aprende: tronchador: restauración de la arena.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE07/01.png",
+          "voice": "Voces/TE07/01.wav",
+          "effects": "Efectos/TE07/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Cortadores, fuego, plantación y núcleo reales.",
+          "narration": "Protege los árboles, apaga los focos y restaura la vegetación para exponer el núcleo.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE07/02.png",
+          "voice": "Voces/TE07/02.wav",
+          "effects": "Efectos/TE07/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura estados de la batalla oficial.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE07/03.png",
+          "voice": "Voces/TE07/03.wav",
+          "effects": "Efectos/TE07/03.wav"
+        }
+      ],
+      "control_verification": "Cortadores, fuego, plantación y núcleo reales"
+    },
+    {
+      "id": "TE08",
+      "kind": "tutorial_especifico",
+      "world": 3,
+      "title": "Purificar smog y usar filtros",
+      "trigger": "3-1, área segura",
+      "official_reference": "Img/World Selection/Mundo 3.png",
+      "scene_hint": null,
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura nube, uso del purificador, consumo y recarga real.",
+          "narration": "Aprende: purificar smog y usar filtros.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE08/01.png",
+          "voice": "Voces/TE08/01.wav",
+          "effects": "Efectos/TE08/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Modo purificación y medidor real.",
+          "narration": "Absorbe el smog y revisa el filtro para mantener disponible tu herramienta.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE08/02.png",
+          "voice": "Voces/TE08/02.wav",
+          "effects": "Efectos/TE08/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura nube, uso del purificador, consumo y recarga real.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE08/03.png",
+          "voice": "Voces/TE08/03.wav",
+          "effects": "Efectos/TE08/03.wav"
+        }
+      ],
+      "control_verification": "Modo purificación y medidor real"
+    },
+    {
+      "id": "TE09",
+      "kind": "tutorial_especifico",
+      "world": 3,
+      "title": "Desactivar emisores y saboteadores",
+      "trigger": "3-2, primer desafío seguro",
+      "official_reference": "Img/World Selection/Mundo 3.png",
+      "scene_hint": null,
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura robot oficial y fuente desactivada.",
+          "narration": "Aprende: desactivar emisores y saboteadores.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE09/01.png",
+          "voice": "Voces/TE09/01.wav",
+          "effects": "Efectos/TE09/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Fuentes de emisión y protección de filtros reales.",
+          "narration": "Detén las emisiones y protege los filtros de los saboteadores.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE09/02.png",
+          "voice": "Voces/TE09/02.wav",
+          "effects": "Efectos/TE09/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura robot oficial y fuente desactivada.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE09/03.png",
+          "voice": "Voces/TE09/03.wav",
+          "effects": "Efectos/TE09/03.wav"
+        }
+      ],
+      "control_verification": "Fuentes de emisión y protección de filtros reales"
+    },
+    {
+      "id": "TE10",
+      "kind": "tutorial_especifico",
+      "world": 3,
+      "title": "Señor Smog: torres de aire limpio",
+      "trigger": "3-3, arena",
+      "official_reference": "Img/World Selection/Mundo 3.png",
+      "scene_hint": null,
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura fases reales y visibilidad recuperada.",
+          "narration": "Aprende: señor smog: torres de aire limpio.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE10/01.png",
+          "voice": "Voces/TE10/01.wav",
+          "effects": "Efectos/TE10/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Purificar, desactivar y activar torres reales.",
+          "narration": "Purifica las nubes, corta las fuentes de humo y activa las torres de aire limpio.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE10/02.png",
+          "voice": "Voces/TE10/02.wav",
+          "effects": "Efectos/TE10/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura fases reales y visibilidad recuperada.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE10/03.png",
+          "voice": "Voces/TE10/03.wav",
+          "effects": "Efectos/TE10/03.wav"
+        }
+      ],
+      "control_verification": "Purificar, desactivar y activar torres reales"
+    },
+    {
+      "id": "TE11",
+      "kind": "tutorial_especifico",
+      "world": 4,
+      "title": "Red y recolección acuática",
+      "trigger": "4-1, costa",
+      "official_reference": "Img/World Selection/Mundo 4.png",
+      "scene_hint": null,
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura residuos en costa, uso de red y recogida.",
+          "narration": "Aprende: red y recolección acuática.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE11/01.png",
+          "voice": "Voces/TE11/01.wav",
+          "effects": "Efectos/TE11/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Red y controles reales; no enseñar natación.",
+          "narration": "Utiliza la red para retirar los residuos del agua desde una posición segura.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE11/02.png",
+          "voice": "Voces/TE11/02.wav",
+          "effects": "Efectos/TE11/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura residuos en costa, uso de red y recogida.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE11/03.png",
+          "voice": "Voces/TE11/03.wav",
+          "effects": "Efectos/TE11/03.wav"
+        }
+      ],
+      "control_verification": "Red y controles reales; no enseñar natación"
+    },
+    {
+      "id": "TE12",
+      "kind": "tutorial_especifico",
+      "world": 4,
+      "title": "Botas criogénicas y rescate de fauna",
+      "trigger": "4-2, ruta segura",
+      "official_reference": "Img/World Selection/Mundo 4.png",
+      "scene_hint": null,
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura creación del hielo, cruce y tortuga liberada.",
+          "narration": "Aprende: botas criogénicas y rescate de fauna.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE12/01.png",
+          "voice": "Voces/TE12/01.wav",
+          "effects": "Efectos/TE12/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Hielo temporal y rescate reales.",
+          "narration": "Crea una ruta de hielo para llegar a la fauna atrapada y liberarla sin daño.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE12/02.png",
+          "voice": "Voces/TE12/02.wav",
+          "effects": "Efectos/TE12/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura creación del hielo, cruce y tortuga liberada.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE12/03.png",
+          "voice": "Voces/TE12/03.wav",
+          "effects": "Efectos/TE12/03.wav"
+        }
+      ],
+      "control_verification": "Hielo temporal y rescate reales"
+    },
+    {
+      "id": "TE13",
+      "kind": "tutorial_especifico",
+      "world": 4,
+      "title": "Kraken Plástico: rescate y núcleo",
+      "trigger": "4-3, arena",
+      "official_reference": "Img/World Selection/Mundo 4.png",
+      "scene_hint": null,
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura brazos, fauna, red y clasificación.",
+          "narration": "Aprende: kraken plástico: rescate y núcleo.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE13/01.png",
+          "voice": "Voces/TE13/01.wav",
+          "effects": "Efectos/TE13/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Fases y estación flotante reales.",
+          "narration": "Retira los residuos, rescata animales y usa la ruta segura para clasificar el núcleo.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE13/02.png",
+          "voice": "Voces/TE13/02.wav",
+          "effects": "Efectos/TE13/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura brazos, fauna, red y clasificación.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE13/03.png",
+          "voice": "Voces/TE13/03.wav",
+          "effects": "Efectos/TE13/03.wav"
+        }
+      ],
+      "control_verification": "Fases y estación flotante reales"
+    },
+    {
+      "id": "TE14",
+      "kind": "tutorial_especifico",
+      "world": 5,
+      "title": "Vuelo avanzado y energía",
+      "trigger": "5-1, plataforma segura",
+      "official_reference": "Img/World Selection/Mundo 5.png",
+      "scene_hint": null,
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura ascenso, trayecto y aterrizaje seguro.",
+          "narration": "Aprende: vuelo avanzado y energía.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE14/01.png",
+          "voice": "Voces/TE14/01.wav",
+          "effects": "Efectos/TE14/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Controles de vuelo y recarga reales.",
+          "narration": "Vuela entre plataformas y controla la energía para alcanzar una zona segura.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE14/02.png",
+          "voice": "Voces/TE14/02.wav",
+          "effects": "Efectos/TE14/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura ascenso, trayecto y aterrizaje seguro.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE14/03.png",
+          "voice": "Voces/TE14/03.wav",
+          "effects": "Efectos/TE14/03.wav"
+        }
+      ],
+      "control_verification": "Controles de vuelo y recarga reales"
+    },
+    {
+      "id": "TE15",
+      "kind": "tutorial_especifico",
+      "world": 5,
+      "title": "Estabilización de nodos y escudos",
+      "trigger": "5-2, nodo seguro",
+      "official_reference": "Img/World Selection/Mundo 5.png",
+      "scene_hint": null,
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura nodo inestable, activación y estado estable.",
+          "narration": "Aprende: estabilización de nodos y escudos.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE15/01.png",
+          "voice": "Voces/TE15/01.wav",
+          "effects": "Efectos/TE15/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Secuencia y modo de estabilizador reales.",
+          "narration": "Utiliza el estabilizador en los nodos indicados y evita los pulsos.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE15/02.png",
+          "voice": "Voces/TE15/02.wav",
+          "effects": "Efectos/TE15/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura nodo inestable, activación y estado estable.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE15/03.png",
+          "voice": "Voces/TE15/03.wav",
+          "effects": "Efectos/TE15/03.wav"
+        }
+      ],
+      "control_verification": "Secuencia y modo de estabilizador reales"
+    },
+    {
+      "id": "TE16",
+      "kind": "tutorial_especifico",
+      "world": 5,
+      "title": "Solaris: combinación de herramientas",
+      "trigger": "5-3, arena",
+      "official_reference": "Img/World Selection/Mundo 5.png",
+      "scene_hint": null,
+      "official_asset_hints": [],
+      "shots": [
+        {
+          "id": "01",
+          "seconds": 6,
+          "frame": "Situación inicial real: Captura herramientas sucesivas, nodos y victoria.",
+          "narration": "Aprende: solaris: combinación de herramientas.",
+          "camera": "push_in",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE16/01.png",
+          "voice": "Voces/TE16/01.wav",
+          "effects": "Efectos/TE16/01.wav"
+        },
+        {
+          "id": "02",
+          "seconds": 9,
+          "frame": "Demostración de acción y HUD; Fases efectivas de combate ambiental.",
+          "narration": "Combina las herramientas de limpieza, restauración y vuelo para estabilizar los últimos nodos.",
+          "camera": "pan_right",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE16/02.png",
+          "voice": "Voces/TE16/02.wav",
+          "effects": "Efectos/TE16/02.wav"
+        },
+        {
+          "id": "03",
+          "seconds": 6,
+          "frame": "Resultado verificable y control real en pantalla; Captura herramientas sucesivas, nodos y victoria.",
+          "narration": "Observa el resultado y practica esta acción en una zona segura.",
+          "camera": "pull_out",
+          "sound": "ambiente del escenario",
+          "image": "Capturas/TE16/03.png",
+          "voice": "Voces/TE16/03.wav",
+          "effects": "Efectos/TE16/03.wav"
+        }
+      ],
+      "control_verification": "Fases efectivas de combate ambiental"
+    }
+  ]
+}
