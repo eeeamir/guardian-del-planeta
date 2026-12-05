@@ -8,7 +8,6 @@
 [ext_resource type="PackedScene" uid="uid://dfapijkpn1iis" path="res://Assets/Mundo 2/Contaminacion/N31_Suelo_quemado_extenso.fbx" id="charred"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/moneda_nitrogeno.tscn" id="coin"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/baliza.tscn" id="cp"]
-[ext_resource type="Script" uid="uid://sy1fyndkmco8" path="res://Scripts/Mundo2/decoracion_bosque.gd" id="decor"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/ecodato.tscn" id="ed"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/salida_nivel.tscn" id="exit"]
 [ext_resource type="PackedScene" uid="uid://cxoe4cwgyvr81" path="res://Assets/Mundo 2/Vegetacion/N10_Helecho.fbx" id="fern"]
@@ -24,7 +23,6 @@
 [ext_resource type="PackedScene" path="res://Scenes/Mundo2/Objetos/FocoIncendio.tscn" id="obj_fuego"]
 [ext_resource type="PackedScene" path="res://Scenes/Mundo2/Objetos/Incendiaria.tscn" id="obj_incendiaria"]
 [ext_resource type="PackedScene" path="res://Scenes/Mundo2/Objetos/PuntoPlantacion.tscn" id="obj_plantar"]
-[ext_resource type="Script" uid="uid://ckigfn5xcmf0k" path="res://Scripts/Mundo2/pasarela_bosque.gd" id="pasarela"]
 [ext_resource type="PackedScene" uid="uid://ki6k4f2s0tvh" path="res://Assets/Mundo 2/Pisos modulares/N01_Sendero_recto.fbx" id="path"]
 [ext_resource type="Script" uid="uid://bwugajkc6k08w" path="res://Scripts/Mundo2/guardian_bosque.gd" id="player"]
 [ext_resource type="PackedScene" uid="uid://78pn7pf3fyg1" path="res://Assets/Mundo 2/Pisos modulares/N17_Rampa_natural.fbx" id="ramp"]
@@ -38,6 +36,8 @@
 
 [ext_resource type="Texture2D" path="res://Assets/Mundo 1/SkyBox.png" id="cielo_remodelado"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 1/Decoracion/Valla de Metal.fbx" id="valla_remodelada"]
+
+[ext_resource type="Script" path="res://Scripts/Sistemas/decoracion_editable.gd" id="decor_edit"]
 
 [sub_resource type="PanoramaSkyMaterial" id="panorama_remodelado"]
 panorama = ExtResource("cielo_remodelado")
@@ -76,6 +76,63 @@ size = Vector3(0.7, 8, 40)
 
 [sub_resource type="BoxShape3D" id="limite_horizontal_remodelado"]
 size = Vector3(26, 8, 0.7)
+
+[sub_resource type="StandardMaterial3D" id="pasarela_madera"]
+albedo_color = Color(0.43, 0.29, 0.17, 1)
+roughness = 0.95
+
+[sub_resource type="BoxShape3D" id="col_BasePasarela2"]
+size = Vector3(3.8, 0.8, 4)
+
+[sub_resource type="BoxMesh" id="mesh_BasePasarela2"]
+material = SubResource("pasarela_madera")
+size = Vector3(3.8, 0.8, 4)
+
+[sub_resource type="BoxShape3D" id="col_RampaFisica2"]
+size = Vector3(3.8, 0.2, 3.104834939252005)
+
+[sub_resource type="BoxMesh" id="mesh_RampaFisica2"]
+material = SubResource("pasarela_madera")
+size = Vector3(3.8, 0.2, 3.104834939252005)
+
+[sub_resource type="BoxShape3D" id="decor_col_2_2"]
+size = Vector3(0.9, 4.8, 0.9)
+
+[sub_resource type="BoxShape3D" id="decor_col_2_3"]
+size = Vector3(0.9, 4.1, 0.9)
+
+[sub_resource type="BoxShape3D" id="decor_col_2_4"]
+size = Vector3(0.9, 5, 0.9)
+
+[sub_resource type="BoxShape3D" id="decor_col_2_5"]
+size = Vector3(0.9, 4, 0.9)
+
+[sub_resource type="BoxShape3D" id="decor_col_2_6"]
+size = Vector3(0.9, 5, 0.9)
+
+[sub_resource type="BoxShape3D" id="decor_col_2_7"]
+size = Vector3(0.9, 4.7, 0.9)
+
+[sub_resource type="BoxShape3D" id="decor_col_2_8"]
+size = Vector3(0.9, 4.6, 0.9)
+
+[sub_resource type="BoxShape3D" id="decor_col_2_9"]
+size = Vector3(0.9, 4, 0.9)
+
+[sub_resource type="BoxShape3D" id="decor_col_2_10"]
+size = Vector3(0.9, 5.3, 0.9)
+
+[sub_resource type="BoxShape3D" id="decor_col_2_11"]
+size = Vector3(0.9, 4.7, 0.9)
+
+[sub_resource type="BoxShape3D" id="decor_col_2_12"]
+size = Vector3(0.9, 4.4, 0.9)
+
+[sub_resource type="BoxShape3D" id="decor_col_2_13"]
+size = Vector3(0.9, 3.5, 0.9)
+
+[sub_resource type="BoxShape3D" id="decor_col_2_14"]
+size = Vector3(0.9, 3.8, 0.9)
 
 [node name="NivelBosque" type="Node3D" unique_id=882187239]
 script = ExtResource("level")
@@ -124,39 +181,278 @@ position = Vector3(0, 0.94, 2.5)
 [node name="RestauracionEntrada" type="Node3D" parent="Decoracion" unique_id=1219431536]
 script = ExtResource("sector")
 objetivos = Array[String](["F01", "I01"])
-suelo_danado = ExtResource("charred")
-suelo_sano = ExtResource("grass")
-arbol_danado = ExtResource("stump2")
-arbol_sano = ExtResource("fern")
-dimensiones = Vector3(4.6, 0.1, 5.2)
 position = Vector3(-3.5, 0.015, -4)
+
+[node name="Danado" type="Node3D" parent="Decoracion/RestauracionEntrada"]
+
+
+[node name="Suelo" type="Node3D" parent="Decoracion/RestauracionEntrada/Danado"]
+position = Vector3(0, 0, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(4.6, 0.1, 5.2)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/RestauracionEntrada/Danado/Suelo"]
+
+
+[node name="Asset" parent="Decoracion/RestauracionEntrada/Danado/Suelo/ModeloAsset" instance=ExtResource("charred")]
+
+[node name="Vegetacion0" type="Node3D" parent="Decoracion/RestauracionEntrada/Danado"]
+position = Vector3(-1.2, 0, -0.8)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.6, 0.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/RestauracionEntrada/Danado/Vegetacion0"]
+
+
+[node name="Asset" parent="Decoracion/RestauracionEntrada/Danado/Vegetacion0/ModeloAsset" instance=ExtResource("stump2")]
+
+[node name="Vegetacion1" type="Node3D" parent="Decoracion/RestauracionEntrada/Danado"]
+position = Vector3(1.2, 0, -0.8)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.6, 0.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/RestauracionEntrada/Danado/Vegetacion1"]
+
+
+[node name="Asset" parent="Decoracion/RestauracionEntrada/Danado/Vegetacion1/ModeloAsset" instance=ExtResource("stump2")]
+
+[node name="Restaurado" type="Node3D" parent="Decoracion/RestauracionEntrada"]
+visible = false
+
+[node name="Suelo" type="Node3D" parent="Decoracion/RestauracionEntrada/Restaurado"]
+position = Vector3(0, 0, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(4.6, 0.1, 5.2)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/RestauracionEntrada/Restaurado/Suelo"]
+
+
+[node name="Asset" parent="Decoracion/RestauracionEntrada/Restaurado/Suelo/ModeloAsset" instance=ExtResource("grass")]
+
+[node name="Vegetacion0" type="Node3D" parent="Decoracion/RestauracionEntrada/Restaurado"]
+position = Vector3(-1.2, 0, -0.8)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.6, 0.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/RestauracionEntrada/Restaurado/Vegetacion0"]
+
+
+[node name="Asset" parent="Decoracion/RestauracionEntrada/Restaurado/Vegetacion0/ModeloAsset" instance=ExtResource("fern")]
+
+[node name="Vegetacion1" type="Node3D" parent="Decoracion/RestauracionEntrada/Restaurado"]
+position = Vector3(1.2, 0, -0.8)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.6, 0.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/RestauracionEntrada/Restaurado/Vegetacion1"]
+
+
+[node name="Asset" parent="Decoracion/RestauracionEntrada/Restaurado/Vegetacion1/ModeloAsset" instance=ExtResource("fern")]
 
 [node name="RestauracionOeste" type="Node3D" parent="Decoracion" unique_id=1629494096]
 script = ExtResource("sector")
 objetivos = Array[String](["F02", "P01"])
-suelo_danado = ExtResource("charred")
-suelo_sano = ExtResource("grass")
-arbol_danado = ExtResource("stump2")
-arbol_sano = ExtResource("fern")
-dimensiones = Vector3(4.6, 0.1, 5.2)
 position = Vector3(-5, 0.015, -21)
+
+[node name="Danado" type="Node3D" parent="Decoracion/RestauracionOeste"]
+
+
+[node name="Suelo" type="Node3D" parent="Decoracion/RestauracionOeste/Danado"]
+position = Vector3(0, 0, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(4.6, 0.1, 5.2)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/RestauracionOeste/Danado/Suelo"]
+
+
+[node name="Asset" parent="Decoracion/RestauracionOeste/Danado/Suelo/ModeloAsset" instance=ExtResource("charred")]
+
+[node name="Vegetacion0" type="Node3D" parent="Decoracion/RestauracionOeste/Danado"]
+position = Vector3(-1.2, 0, -0.8)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.6, 0.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/RestauracionOeste/Danado/Vegetacion0"]
+
+
+[node name="Asset" parent="Decoracion/RestauracionOeste/Danado/Vegetacion0/ModeloAsset" instance=ExtResource("stump2")]
+
+[node name="Vegetacion1" type="Node3D" parent="Decoracion/RestauracionOeste/Danado"]
+position = Vector3(1.2, 0, -0.8)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.6, 0.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/RestauracionOeste/Danado/Vegetacion1"]
+
+
+[node name="Asset" parent="Decoracion/RestauracionOeste/Danado/Vegetacion1/ModeloAsset" instance=ExtResource("stump2")]
+
+[node name="Restaurado" type="Node3D" parent="Decoracion/RestauracionOeste"]
+visible = false
+
+[node name="Suelo" type="Node3D" parent="Decoracion/RestauracionOeste/Restaurado"]
+position = Vector3(0, 0, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(4.6, 0.1, 5.2)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/RestauracionOeste/Restaurado/Suelo"]
+
+
+[node name="Asset" parent="Decoracion/RestauracionOeste/Restaurado/Suelo/ModeloAsset" instance=ExtResource("grass")]
+
+[node name="Vegetacion0" type="Node3D" parent="Decoracion/RestauracionOeste/Restaurado"]
+position = Vector3(-1.2, 0, -0.8)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.6, 0.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/RestauracionOeste/Restaurado/Vegetacion0"]
+
+
+[node name="Asset" parent="Decoracion/RestauracionOeste/Restaurado/Vegetacion0/ModeloAsset" instance=ExtResource("fern")]
+
+[node name="Vegetacion1" type="Node3D" parent="Decoracion/RestauracionOeste/Restaurado"]
+position = Vector3(1.2, 0, -0.8)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.6, 0.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/RestauracionOeste/Restaurado/Vegetacion1"]
+
+
+[node name="Asset" parent="Decoracion/RestauracionOeste/Restaurado/Vegetacion1/ModeloAsset" instance=ExtResource("fern")]
 
 [node name="RestauracionEste" type="Node3D" parent="Decoracion" unique_id=1971616142]
 script = ExtResource("sector")
 objetivos = Array[String](["F03", "I02", "P02"])
-suelo_danado = ExtResource("charred")
-suelo_sano = ExtResource("grass")
-arbol_danado = ExtResource("stump2")
-arbol_sano = ExtResource("fern")
-dimensiones = Vector3(4.6, 0.1, 5.2)
 position = Vector3(5.5, 0.015, -25)
+
+[node name="Danado" type="Node3D" parent="Decoracion/RestauracionEste"]
+
+
+[node name="Suelo" type="Node3D" parent="Decoracion/RestauracionEste/Danado"]
+position = Vector3(0, 0, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(4.6, 0.1, 5.2)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/RestauracionEste/Danado/Suelo"]
+
+
+[node name="Asset" parent="Decoracion/RestauracionEste/Danado/Suelo/ModeloAsset" instance=ExtResource("charred")]
+
+[node name="Vegetacion0" type="Node3D" parent="Decoracion/RestauracionEste/Danado"]
+position = Vector3(-1.2, 0, -0.8)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.6, 0.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/RestauracionEste/Danado/Vegetacion0"]
+
+
+[node name="Asset" parent="Decoracion/RestauracionEste/Danado/Vegetacion0/ModeloAsset" instance=ExtResource("stump2")]
+
+[node name="Vegetacion1" type="Node3D" parent="Decoracion/RestauracionEste/Danado"]
+position = Vector3(1.2, 0, -0.8)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.6, 0.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/RestauracionEste/Danado/Vegetacion1"]
+
+
+[node name="Asset" parent="Decoracion/RestauracionEste/Danado/Vegetacion1/ModeloAsset" instance=ExtResource("stump2")]
+
+[node name="Restaurado" type="Node3D" parent="Decoracion/RestauracionEste"]
+visible = false
+
+[node name="Suelo" type="Node3D" parent="Decoracion/RestauracionEste/Restaurado"]
+position = Vector3(0, 0, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(4.6, 0.1, 5.2)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/RestauracionEste/Restaurado/Suelo"]
+
+
+[node name="Asset" parent="Decoracion/RestauracionEste/Restaurado/Suelo/ModeloAsset" instance=ExtResource("grass")]
+
+[node name="Vegetacion0" type="Node3D" parent="Decoracion/RestauracionEste/Restaurado"]
+position = Vector3(-1.2, 0, -0.8)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.6, 0.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/RestauracionEste/Restaurado/Vegetacion0"]
+
+
+[node name="Asset" parent="Decoracion/RestauracionEste/Restaurado/Vegetacion0/ModeloAsset" instance=ExtResource("fern")]
+
+[node name="Vegetacion1" type="Node3D" parent="Decoracion/RestauracionEste/Restaurado"]
+position = Vector3(1.2, 0, -0.8)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.6, 0.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/RestauracionEste/Restaurado/Vegetacion1"]
+
+
+[node name="Asset" parent="Decoracion/RestauracionEste/Restaurado/Vegetacion1/ModeloAsset" instance=ExtResource("fern")]
 
 [node name="PasarelaSobreSueloQuemado" type="Node3D" parent="Decoracion" unique_id=266715141]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.7, 0, -29)
-script = ExtResource("pasarela")
-plataforma = ExtResource("bridge")
-rampa = ExtResource("ramp")
-ancho = 3.8
+
+[node name="BasePasarela2" type="StaticBody3D" parent="Decoracion/PasarelaSobreSueloQuemado" groups=["no_transparentar"]]
+position = Vector3(0, 0.4, 0)
+rotation = Vector3(0, 0, 0)
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/PasarelaSobreSueloQuemado/BasePasarela2"]
+shape = SubResource("col_BasePasarela2")
+
+[node name="Malla" type="MeshInstance3D" parent="Decoracion/PasarelaSobreSueloQuemado/BasePasarela2"]
+mesh = SubResource("mesh_BasePasarela2")
+
+[node name="RampaFisica2" type="StaticBody3D" parent="Decoracion/PasarelaSobreSueloQuemado" groups=["no_transparentar"]]
+position = Vector3(0, 0.30000000000000004, 3.5)
+rotation = Vector3(0.260602391747341, 0, 0)
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/PasarelaSobreSueloQuemado/RampaFisica2"]
+shape = SubResource("col_RampaFisica2")
+
+[node name="Malla" type="MeshInstance3D" parent="Decoracion/PasarelaSobreSueloQuemado/RampaFisica2"]
+mesh = SubResource("mesh_RampaFisica2")
+
+[node name="PlataformaVisual" type="Node3D" parent="Decoracion/PasarelaSobreSueloQuemado"]
+position = Vector3(0, 0.76, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(3.8, 0.13, 4)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/PasarelaSobreSueloQuemado/PlataformaVisual"]
+
+
+[node name="Asset" parent="Decoracion/PasarelaSobreSueloQuemado/PlataformaVisual/ModeloAsset" instance=ExtResource("bridge")]
+
+[node name="RampaVisual" type="Node3D" parent="Decoracion/PasarelaSobreSueloQuemado/RampaFisica2"]
+position = Vector3(0, 0.09, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(3.8, 0.12, 3.104834939252005)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/PasarelaSobreSueloQuemado/RampaFisica2/RampaVisual"]
+
+
+[node name="Asset" parent="Decoracion/PasarelaSobreSueloQuemado/RampaFisica2/RampaVisual/ModeloAsset" instance=ExtResource("ramp")]
 
 [node name="07_Juego" type="Node3D" parent="." unique_id=1512425387]
 
@@ -292,343 +588,538 @@ position = Vector3(0, 0, -33)
 [node name="ArbolRemodelado0" type="Node3D" parent="Decoracion"]
 position = Vector3(-10.7, 0, 1)
 rotation_degrees = Vector3(0, 0, 0)
-script = ExtResource("decor")
-recurso = ExtResource("tree")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(2.8, 4.8, 2.8)
-colision = true
-ancho_colision = 0.9
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/ArbolRemodelado0"]
+
+
+[node name="Asset" parent="Decoracion/ArbolRemodelado0/ModeloAsset" instance=ExtResource("tree")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/ArbolRemodelado0"]
+
+
+[node name="Forma" type="CollisionShape3D" parent="Decoracion/ArbolRemodelado0/CuerpoPrincipal"]
+position = Vector3(0, 2.4, 0)
+shape = SubResource("decor_col_2_2")
 
 [node name="ArbolRemodelado1" type="Node3D" parent="Decoracion"]
 position = Vector3(-10.8, 0, -5)
 rotation_degrees = Vector3(0, 43, 0)
-script = ExtResource("decor")
-recurso = ExtResource("burnt")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(2.8, 4.1, 2.8)
-colision = true
-ancho_colision = 0.9
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/ArbolRemodelado1"]
+
+
+[node name="Asset" parent="Decoracion/ArbolRemodelado1/ModeloAsset" instance=ExtResource("burnt")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/ArbolRemodelado1"]
+
+
+[node name="Forma" type="CollisionShape3D" parent="Decoracion/ArbolRemodelado1/CuerpoPrincipal"]
+position = Vector3(0, 2.05, 0)
+shape = SubResource("decor_col_2_3")
 
 [node name="ArbolRemodelado2" type="Node3D" parent="Decoracion"]
 position = Vector3(10.8, 0, 1)
 rotation_degrees = Vector3(0, 86, 0)
-script = ExtResource("decor")
-recurso = ExtResource("tree")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(2.8, 5, 2.8)
-colision = true
-ancho_colision = 0.9
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/ArbolRemodelado2"]
+
+
+[node name="Asset" parent="Decoracion/ArbolRemodelado2/ModeloAsset" instance=ExtResource("tree")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/ArbolRemodelado2"]
+
+
+[node name="Forma" type="CollisionShape3D" parent="Decoracion/ArbolRemodelado2/CuerpoPrincipal"]
+position = Vector3(0, 2.5, 0)
+shape = SubResource("decor_col_2_4")
 
 [node name="ArbolRemodelado3" type="Node3D" parent="Decoracion"]
 position = Vector3(10.9, 0, -5)
 rotation_degrees = Vector3(0, 129, 0)
-script = ExtResource("decor")
-recurso = ExtResource("tree")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(2.8, 4, 2.8)
-colision = true
-ancho_colision = 0.9
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/ArbolRemodelado3"]
+
+
+[node name="Asset" parent="Decoracion/ArbolRemodelado3/ModeloAsset" instance=ExtResource("tree")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/ArbolRemodelado3"]
+
+
+[node name="Forma" type="CollisionShape3D" parent="Decoracion/ArbolRemodelado3/CuerpoPrincipal"]
+position = Vector3(0, 2, 0)
+shape = SubResource("decor_col_2_5")
 
 [node name="ArbolRemodelado4" type="Node3D" parent="Decoracion"]
 position = Vector3(-10.5, 0, -12)
 rotation_degrees = Vector3(0, 172, 0)
-script = ExtResource("decor")
-recurso = ExtResource("tree")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(2.8, 5, 2.8)
-colision = true
-ancho_colision = 0.9
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/ArbolRemodelado4"]
+
+
+[node name="Asset" parent="Decoracion/ArbolRemodelado4/ModeloAsset" instance=ExtResource("tree")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/ArbolRemodelado4"]
+
+
+[node name="Forma" type="CollisionShape3D" parent="Decoracion/ArbolRemodelado4/CuerpoPrincipal"]
+position = Vector3(0, 2.5, 0)
+shape = SubResource("decor_col_2_6")
 
 [node name="ArbolRemodelado5" type="Node3D" parent="Decoracion"]
 position = Vector3(11, 0, -11)
 rotation_degrees = Vector3(0, 35, 0)
-script = ExtResource("decor")
-recurso = ExtResource("tree")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(2.8, 4.7, 2.8)
-colision = true
-ancho_colision = 0.9
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/ArbolRemodelado5"]
+
+
+[node name="Asset" parent="Decoracion/ArbolRemodelado5/ModeloAsset" instance=ExtResource("tree")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/ArbolRemodelado5"]
+
+
+[node name="Forma" type="CollisionShape3D" parent="Decoracion/ArbolRemodelado5/CuerpoPrincipal"]
+position = Vector3(0, 2.35, 0)
+shape = SubResource("decor_col_2_7")
 
 [node name="ArbolRemodelado6" type="Node3D" parent="Decoracion"]
 position = Vector3(-11, 0, -19)
 rotation_degrees = Vector3(0, 78, 0)
-script = ExtResource("decor")
-recurso = ExtResource("burnt")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(2.8, 4.6, 2.8)
-colision = true
-ancho_colision = 0.9
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/ArbolRemodelado6"]
+
+
+[node name="Asset" parent="Decoracion/ArbolRemodelado6/ModeloAsset" instance=ExtResource("burnt")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/ArbolRemodelado6"]
+
+
+[node name="Forma" type="CollisionShape3D" parent="Decoracion/ArbolRemodelado6/CuerpoPrincipal"]
+position = Vector3(0, 2.3, 0)
+shape = SubResource("decor_col_2_8")
 
 [node name="ArbolRemodelado7" type="Node3D" parent="Decoracion"]
 position = Vector3(10.8, 0, -19)
 rotation_degrees = Vector3(0, 121, 0)
-script = ExtResource("decor")
-recurso = ExtResource("burnt")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(2.8, 4, 2.8)
-colision = true
-ancho_colision = 0.9
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/ArbolRemodelado7"]
+
+
+[node name="Asset" parent="Decoracion/ArbolRemodelado7/ModeloAsset" instance=ExtResource("burnt")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/ArbolRemodelado7"]
+
+
+[node name="Forma" type="CollisionShape3D" parent="Decoracion/ArbolRemodelado7/CuerpoPrincipal"]
+position = Vector3(0, 2, 0)
+shape = SubResource("decor_col_2_9")
 
 [node name="ArbolRemodelado8" type="Node3D" parent="Decoracion"]
 position = Vector3(11, 0, -27)
 rotation_degrees = Vector3(0, 164, 0)
-script = ExtResource("decor")
-recurso = ExtResource("burnt")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(2.8, 5.3, 2.8)
-colision = true
-ancho_colision = 0.9
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/ArbolRemodelado8"]
+
+
+[node name="Asset" parent="Decoracion/ArbolRemodelado8/ModeloAsset" instance=ExtResource("burnt")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/ArbolRemodelado8"]
+
+
+[node name="Forma" type="CollisionShape3D" parent="Decoracion/ArbolRemodelado8/CuerpoPrincipal"]
+position = Vector3(0, 2.65, 0)
+shape = SubResource("decor_col_2_10")
 
 [node name="ArbolRemodelado9" type="Node3D" parent="Decoracion"]
 position = Vector3(-11, 0, -34)
 rotation_degrees = Vector3(0, 27, 0)
-script = ExtResource("decor")
-recurso = ExtResource("tree")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(2.8, 4.7, 2.8)
-colision = true
-ancho_colision = 0.9
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/ArbolRemodelado9"]
+
+
+[node name="Asset" parent="Decoracion/ArbolRemodelado9/ModeloAsset" instance=ExtResource("tree")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/ArbolRemodelado9"]
+
+
+[node name="Forma" type="CollisionShape3D" parent="Decoracion/ArbolRemodelado9/CuerpoPrincipal"]
+position = Vector3(0, 2.35, 0)
+shape = SubResource("decor_col_2_11")
 
 [node name="ArbolRemodelado10" type="Node3D" parent="Decoracion"]
 position = Vector3(10.5, 0, -34)
 rotation_degrees = Vector3(0, 70, 0)
-script = ExtResource("decor")
-recurso = ExtResource("tree")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(2.8, 4.4, 2.8)
-colision = true
-ancho_colision = 0.9
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/ArbolRemodelado10"]
+
+
+[node name="Asset" parent="Decoracion/ArbolRemodelado10/ModeloAsset" instance=ExtResource("tree")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/ArbolRemodelado10"]
+
+
+[node name="Forma" type="CollisionShape3D" parent="Decoracion/ArbolRemodelado10/CuerpoPrincipal"]
+position = Vector3(0, 2.2, 0)
+shape = SubResource("decor_col_2_12")
 
 [node name="ArbolRemodelado11" type="Node3D" parent="Decoracion"]
 position = Vector3(-5.8, 0, -34)
 rotation_degrees = Vector3(0, 113, 0)
-script = ExtResource("decor")
-recurso = ExtResource("burnt")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(2.8, 3.5, 2.8)
-colision = true
-ancho_colision = 0.9
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/ArbolRemodelado11"]
+
+
+[node name="Asset" parent="Decoracion/ArbolRemodelado11/ModeloAsset" instance=ExtResource("burnt")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/ArbolRemodelado11"]
+
+
+[node name="Forma" type="CollisionShape3D" parent="Decoracion/ArbolRemodelado11/CuerpoPrincipal"]
+position = Vector3(0, 1.75, 0)
+shape = SubResource("decor_col_2_13")
 
 [node name="ArbolRemodelado12" type="Node3D" parent="Decoracion"]
 position = Vector3(5.2, 0, -34.5)
 rotation_degrees = Vector3(0, 156, 0)
-script = ExtResource("decor")
-recurso = ExtResource("tree")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(2.8, 3.8, 2.8)
-colision = true
-ancho_colision = 0.9
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/ArbolRemodelado12"]
+
+
+[node name="Asset" parent="Decoracion/ArbolRemodelado12/ModeloAsset" instance=ExtResource("tree")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/ArbolRemodelado12"]
+
+
+[node name="Forma" type="CollisionShape3D" parent="Decoracion/ArbolRemodelado12/CuerpoPrincipal"]
+position = Vector3(0, 1.9, 0)
+shape = SubResource("decor_col_2_14")
 
 [node name="CaminoRemodelado0" type="Node3D" parent="Decoracion"]
-position = Vector3(0, -0.095, 0)
+position = Vector3(0, -0.015, 0)
 rotation_degrees = Vector3(0, 0, 0)
-script = ExtResource("decor")
-recurso = ExtResource("path")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(4.8, 0.12, 6)
-colision = false
 ajuste_exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/CaminoRemodelado0"]
+
+
+[node name="Asset" parent="Decoracion/CaminoRemodelado0/ModeloAsset" instance=ExtResource("path")]
 
 [node name="CaminoRemodelado1" type="Node3D" parent="Decoracion"]
-position = Vector3(0, -0.095, -5)
+position = Vector3(0, -0.015, -5)
 rotation_degrees = Vector3(0, 0, 0)
-script = ExtResource("decor")
-recurso = ExtResource("path")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(4.8, 0.12, 4.8)
-colision = false
 ajuste_exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/CaminoRemodelado1"]
+
+
+[node name="Asset" parent="Decoracion/CaminoRemodelado1/ModeloAsset" instance=ExtResource("path")]
 
 [node name="CaminoRemodelado2" type="Node3D" parent="Decoracion"]
-position = Vector3(0, -0.095, -10)
+position = Vector3(0, -0.015, -10)
 rotation_degrees = Vector3(0, 0, 0)
-script = ExtResource("decor")
-recurso = ExtResource("path")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(4.8, 0.12, 5)
-colision = false
 ajuste_exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/CaminoRemodelado2"]
+
+
+[node name="Asset" parent="Decoracion/CaminoRemodelado2/ModeloAsset" instance=ExtResource("path")]
 
 [node name="CaminoRemodelado3" type="Node3D" parent="Decoracion"]
-position = Vector3(0, -0.095, -15)
+position = Vector3(0, -0.015, -15)
 rotation_degrees = Vector3(0, 0, 0)
-script = ExtResource("decor")
-recurso = ExtResource("path")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(5.5, 0.12, 5)
-colision = false
 ajuste_exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/CaminoRemodelado3"]
+
+
+[node name="Asset" parent="Decoracion/CaminoRemodelado3/ModeloAsset" instance=ExtResource("path")]
 
 [node name="CaminoRemodelado4" type="Node3D" parent="Decoracion"]
-position = Vector3(-3, -0.095, -19)
+position = Vector3(-3, -0.015, -19)
 rotation_degrees = Vector3(0, 0, 0)
-script = ExtResource("decor")
-recurso = ExtResource("path")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(10.5, 0.12, 3.6)
-colision = false
 ajuste_exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/CaminoRemodelado4"]
+
+
+[node name="Asset" parent="Decoracion/CaminoRemodelado4/ModeloAsset" instance=ExtResource("path")]
 
 [node name="CaminoRemodelado5" type="Node3D" parent="Decoracion"]
-position = Vector3(3, -0.095, -23)
+position = Vector3(3, -0.015, -23)
 rotation_degrees = Vector3(0, 0, 0)
-script = ExtResource("decor")
-recurso = ExtResource("path")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(9.5, 0.12, 3.6)
-colision = false
 ajuste_exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/CaminoRemodelado5"]
+
+
+[node name="Asset" parent="Decoracion/CaminoRemodelado5/ModeloAsset" instance=ExtResource("path")]
 
 [node name="CaminoRemodelado6" type="Node3D" parent="Decoracion"]
-position = Vector3(0, -0.095, -28)
+position = Vector3(0, -0.015, -28)
 rotation_degrees = Vector3(0, 0, 0)
-script = ExtResource("decor")
-recurso = ExtResource("path")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(5.3, 0.12, 6)
-colision = false
 ajuste_exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/CaminoRemodelado6"]
+
+
+[node name="Asset" parent="Decoracion/CaminoRemodelado6/ModeloAsset" instance=ExtResource("path")]
 
 [node name="CaminoRemodelado7" type="Node3D" parent="Decoracion"]
-position = Vector3(0, -0.095, -33)
+position = Vector3(0, -0.015, -33)
 rotation_degrees = Vector3(0, 0, 0)
-script = ExtResource("decor")
-recurso = ExtResource("path")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(5, 0.12, 4)
-colision = false
 ajuste_exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/CaminoRemodelado7"]
+
+
+[node name="Asset" parent="Decoracion/CaminoRemodelado7/ModeloAsset" instance=ExtResource("path")]
 
 [node name="TerrenoRemodelado0" type="Node3D" parent="Decoracion"]
-position = Vector3(-8, -0.09, 0)
+position = Vector3(-8, -0.015, 0)
 rotation_degrees = Vector3(0, 0, 0)
-script = ExtResource("decor")
-recurso = ExtResource("grass")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(7, 0.1, 7)
-colision = false
 ajuste_exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/TerrenoRemodelado0"]
+
+
+[node name="Asset" parent="Decoracion/TerrenoRemodelado0/ModeloAsset" instance=ExtResource("grass")]
 
 [node name="TerrenoRemodelado1" type="Node3D" parent="Decoracion"]
-position = Vector3(8, -0.09, 0)
+position = Vector3(8, -0.015, 0)
 rotation_degrees = Vector3(0, 0, 0)
-script = ExtResource("decor")
-recurso = ExtResource("grass")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(7, 0.1, 7)
-colision = false
 ajuste_exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/TerrenoRemodelado1"]
+
+
+[node name="Asset" parent="Decoracion/TerrenoRemodelado1/ModeloAsset" instance=ExtResource("grass")]
 
 [node name="TerrenoRemodelado2" type="Node3D" parent="Decoracion"]
-position = Vector3(-8, -0.09, -11)
+position = Vector3(-8, -0.015, -11)
 rotation_degrees = Vector3(0, 0, 0)
-script = ExtResource("decor")
-recurso = ExtResource("grass")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(7, 0.1, 8)
-colision = false
 ajuste_exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/TerrenoRemodelado2"]
+
+
+[node name="Asset" parent="Decoracion/TerrenoRemodelado2/ModeloAsset" instance=ExtResource("grass")]
 
 [node name="TerrenoRemodelado3" type="Node3D" parent="Decoracion"]
-position = Vector3(8, -0.09, -11)
+position = Vector3(8, -0.015, -11)
 rotation_degrees = Vector3(0, 0, 0)
-script = ExtResource("decor")
-recurso = ExtResource("grass")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(7, 0.1, 8)
-colision = false
 ajuste_exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/TerrenoRemodelado3"]
+
+
+[node name="Asset" parent="Decoracion/TerrenoRemodelado3/ModeloAsset" instance=ExtResource("grass")]
 
 [node name="TerrenoRemodelado4" type="Node3D" parent="Decoracion"]
-position = Vector3(-9, -0.09, -18)
+position = Vector3(-9, -0.015, -18)
 rotation_degrees = Vector3(0, 0, 0)
-script = ExtResource("decor")
-recurso = ExtResource("charred")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(6, 0.1, 7)
-colision = false
 ajuste_exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/TerrenoRemodelado4"]
+
+
+[node name="Asset" parent="Decoracion/TerrenoRemodelado4/ModeloAsset" instance=ExtResource("charred")]
 
 [node name="TerrenoRemodelado5" type="Node3D" parent="Decoracion"]
-position = Vector3(9, -0.09, -21)
+position = Vector3(9, -0.015, -21)
 rotation_degrees = Vector3(0, 0, 0)
-script = ExtResource("decor")
-recurso = ExtResource("charred")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(6, 0.1, 8)
-colision = false
 ajuste_exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/TerrenoRemodelado5"]
+
+
+[node name="Asset" parent="Decoracion/TerrenoRemodelado5/ModeloAsset" instance=ExtResource("charred")]
 
 [node name="TerrenoRemodelado6" type="Node3D" parent="Decoracion"]
-position = Vector3(-8, -0.09, -32)
+position = Vector3(-8, -0.015, -32)
 rotation_degrees = Vector3(0, 0, 0)
-script = ExtResource("decor")
-recurso = ExtResource("grass")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(6, 0.1, 6)
-colision = false
 ajuste_exacto = true
 
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/TerrenoRemodelado6"]
+
+
+[node name="Asset" parent="Decoracion/TerrenoRemodelado6/ModeloAsset" instance=ExtResource("grass")]
+
 [node name="TerrenoRemodelado7" type="Node3D" parent="Decoracion"]
-position = Vector3(8, -0.09, -32)
+position = Vector3(8, -0.015, -32)
 rotation_degrees = Vector3(0, 0, 0)
-script = ExtResource("decor")
-recurso = ExtResource("grass")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(6, 0.1, 6)
-colision = false
 ajuste_exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/TerrenoRemodelado7"]
+
+
+[node name="Asset" parent="Decoracion/TerrenoRemodelado7/ModeloAsset" instance=ExtResource("grass")]
 
 [node name="DetalleRemodelado0" type="Node3D" parent="Decoracion"]
 position = Vector3(-10, 0, 2)
 rotation_degrees = Vector3(0, 0, 0)
-script = ExtResource("decor")
-recurso = ExtResource("bush")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(1.6, 0.75, 1.4)
-colision = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/DetalleRemodelado0"]
+
+
+[node name="Asset" parent="Decoracion/DetalleRemodelado0/ModeloAsset" instance=ExtResource("bush")]
 
 [node name="DetalleRemodelado1" type="Node3D" parent="Decoracion"]
 position = Vector3(10, 0, -3)
 rotation_degrees = Vector3(0, 37, 0)
-script = ExtResource("decor")
-recurso = ExtResource("fern")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(1.6, 0.75, 1.4)
-colision = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/DetalleRemodelado1"]
+
+
+[node name="Asset" parent="Decoracion/DetalleRemodelado1/ModeloAsset" instance=ExtResource("fern")]
 
 [node name="DetalleRemodelado2" type="Node3D" parent="Decoracion"]
 position = Vector3(-10, 0, -8)
 rotation_degrees = Vector3(0, 74, 0)
-script = ExtResource("decor")
-recurso = ExtResource("stump")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(1.6, 0.75, 1.4)
-colision = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/DetalleRemodelado2"]
+
+
+[node name="Asset" parent="Decoracion/DetalleRemodelado2/ModeloAsset" instance=ExtResource("stump")]
 
 [node name="DetalleRemodelado3" type="Node3D" parent="Decoracion"]
 position = Vector3(10, 0, -8)
 rotation_degrees = Vector3(0, 111, 0)
-script = ExtResource("decor")
-recurso = ExtResource("bush")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(1.6, 0.75, 1.4)
-colision = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/DetalleRemodelado3"]
+
+
+[node name="Asset" parent="Decoracion/DetalleRemodelado3/ModeloAsset" instance=ExtResource("bush")]
 
 [node name="DetalleRemodelado4" type="Node3D" parent="Decoracion"]
 position = Vector3(-10, 0, -16)
 rotation_degrees = Vector3(0, 148, 0)
-script = ExtResource("decor")
-recurso = ExtResource("rock2")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(1.6, 1, 1.4)
-colision = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/DetalleRemodelado4"]
+
+
+[node name="Asset" parent="Decoracion/DetalleRemodelado4/ModeloAsset" instance=ExtResource("rock2")]
 
 [node name="DetalleRemodelado5" type="Node3D" parent="Decoracion"]
 position = Vector3(10, 0, -17)
 rotation_degrees = Vector3(0, 5, 0)
-script = ExtResource("decor")
-recurso = ExtResource("branches")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(1.6, 0.75, 1.4)
-colision = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/DetalleRemodelado5"]
+
+
+[node name="Asset" parent="Decoracion/DetalleRemodelado5/ModeloAsset" instance=ExtResource("branches")]
 
 [node name="DetalleRemodelado6" type="Node3D" parent="Decoracion"]
 position = Vector3(-10, 0, -23)
 rotation_degrees = Vector3(0, 42, 0)
-script = ExtResource("decor")
-recurso = ExtResource("stump")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(1.6, 0.75, 1.4)
-colision = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/DetalleRemodelado6"]
+
+
+[node name="Asset" parent="Decoracion/DetalleRemodelado6/ModeloAsset" instance=ExtResource("stump")]
 
 [node name="DetalleRemodelado7" type="Node3D" parent="Decoracion"]
 position = Vector3(10, 0, -25)
 rotation_degrees = Vector3(0, 79, 0)
-script = ExtResource("decor")
-recurso = ExtResource("log")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(1.6, 0.75, 1.4)
-colision = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/DetalleRemodelado7"]
+
+
+[node name="Asset" parent="Decoracion/DetalleRemodelado7/ModeloAsset" instance=ExtResource("log")]
 
 [node name="DetalleRemodelado8" type="Node3D" parent="Decoracion"]
 position = Vector3(-10, 0, -33)
 rotation_degrees = Vector3(0, 116, 0)
-script = ExtResource("decor")
-recurso = ExtResource("fern")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(1.6, 0.75, 1.4)
-colision = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/DetalleRemodelado8"]
+
+
+[node name="Asset" parent="Decoracion/DetalleRemodelado8/ModeloAsset" instance=ExtResource("fern")]
 
 [node name="DetalleRemodelado9" type="Node3D" parent="Decoracion"]
 position = Vector3(10, 0, -34)
 rotation_degrees = Vector3(0, 153, 0)
-script = ExtResource("decor")
-recurso = ExtResource("bush")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(1.6, 0.75, 1.4)
-colision = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/DetalleRemodelado9"]
+
+
+[node name="Asset" parent="Decoracion/DetalleRemodelado9/ModeloAsset" instance=ExtResource("bush")]
 
 [node name="EntradaGuia" type="Label3D" parent="Decoracion"]
 position = Vector3(0, 3.2, 1)
@@ -826,3 +1317,4 @@ scale = Vector3(2.2, 2.2, 2.2)
 [node name="Valla30" parent="LimitesVisuales" instance=ExtResource("valla_remodelada")]
 position = Vector3(10, 1.2, -35.65)
 scale = Vector3(2.2, 2.2, 2.2)
+

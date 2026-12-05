@@ -150,6 +150,7 @@ func _ready() -> void:
 		_empezar()
 
 func _empezar() -> void:
+	CinematicasReservadas.entrada_nivel(id_nivel())
 	_empezo = true
 	hud.titulo_inicio(titulo_nivel(), subtitulo_nivel())
 

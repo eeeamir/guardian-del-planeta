@@ -180,6 +180,8 @@ func _aplicar_fase() -> void:
 	var cuerpo := get_node_or_null("07_Juego/CuerpoTronchador") as Node3D
 	if cuerpo != null:
 		cuerpo.visible = fase > 0
+		if cuerpo.has_method("actualizar_estado"):
+			cuerpo.call("actualizar_estado", fase, _obligatorios_cumplidos())
 		var colision := cuerpo.get_node_or_null("CuerpoFisico/Forma") as CollisionShape3D
 		if colision != null:
 			colision.set_deferred("disabled", fase == 0)
@@ -194,6 +196,9 @@ func _fase_lista() -> bool:
 	return true
 
 func _al_cambiar_bosque(obj: Node3D, completado: bool) -> void:
+	var jefe_visual := get_node_or_null("07_Juego/CuerpoTronchador")
+	if jefe_visual != null and jefe_visual.has_method("impacto") and String(obj.get("tipo")) in ["brazo", "lanzador", "nucleo"]:
+		jefe_visual.call("impacto")
 	if completado:
 		var id: String = String(obj.get("codigo"))
 		dar_xp("bosque/" + id, 10 if bool(obj.get("opcional")) else 15)
@@ -259,7 +264,9 @@ func _actualizar_fase() -> void:
 		if numero == 3 and arena != null:
 			Sonidos.reproducir("rugido_basuron", -10.0, 0.75)
 			baliza_actual = arena
-			arena.call("encender", false)
+			if not bool(arena.get("activa")):
+				arena.call("encender", false)
+				jugador.call("recargar_todo")
 			guardar_checkpoint()
 			hud.mostrar_mensaje("Fase %d: progreso guardado." % fase, 3.0)
 		else:
@@ -343,13 +350,6 @@ func _secundarios_cumplidos() -> bool:
 	return _ecodatos_encontrados() >= ecodatos.size() and clasificados >= _residuos_extra_totales()
 
 func _texto_progreso() -> String:
-	var hechos: int = 0
-	var total: int = 0
-	for obj in objetivos_bosque:
-		if not bool(obj.get("opcional")):
-			total += 1
-			if bool(obj.call("completo")):
-				hechos += 1
 	return "Bosque %d/%d · Metal %d/%d · EcoDatos %d/%d · %d %%" % [int(_tareas_extra()[0]) - _ecodatos_encontrados(), objetivos_bosque.size(), clasificados, _residuos_extra_totales(), _ecodatos_encontrados(), ecodatos.size(), _porcentaje_restauracion()]
 
 func _lista_objetivos() -> Array:
@@ -605,6 +605,9 @@ func _actualizar_sectores() -> void:
 		s.call("set_restaurado", completo)
 
 func _actualizar_escudo() -> void:
+	var cuerpo := get_node_or_null("07_Juego/CuerpoTronchador")
+	if cuerpo != null and cuerpo.has_method("actualizar_estado"):
+		cuerpo.call("actualizar_estado", fase, _obligatorios_cumplidos())
 	var escudo := get_node_or_null("07_Juego/CuerpoTronchador/Escudo") as Node3D
 	if escudo == null:
 		return
@@ -617,7 +620,7 @@ func _actualizar_escudo() -> void:
 			rotulo_nucleo.text = "Escudo cerrado: reforesta" if protegido else "Núcleo expuesto: mojar"
 
 func _al_activar_baliza(b: Node3D) -> void:
-	if numero == 3 and fase > 0 and arena != null and b != arena:
+	if numero == 3 and fase > 0 and arena != null and b != arena and baliza_actual != null:
 		guardar_checkpoint()
 		hud.mostrar_mensaje("Baliza activada. La baliza de la arena conserva la fase.")
 		return

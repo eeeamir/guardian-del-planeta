@@ -305,6 +305,11 @@ func _physics_process(delta: float) -> void:
 		rotulo.text = "¡Sierra! Muévete a un lado" if tipo == "cortadora" else "¡Aléjate! Ataque próximo"
 		blanco_sierra = jugador.global_position + Vector3.UP * 0.3
 		Sonidos.reproducir("aviso_mugrin", -12.0, 0.8)
+		if tipo in ["brazo", "lanzador"]:
+			var nivel := get_parent().get_parent().get_parent()
+			var jefe_visual := nivel.get_node_or_null("07_Juego/CuerpoTronchador")
+			if jefe_visual != null and jefe_visual.has_method("anticipar"):
+				jefe_visual.call("anticipar")
 	if ataque > 0.0:
 		return
 	retroceso = 0.30
@@ -385,6 +390,10 @@ func _destruir_talador() -> void:
 	rotulo.hide()
 	if humo != null:
 		humo.emitting = false
+	var chispas := _particulas(Color(1.0, 0.56, 0.15, 0.9), 14, 2.0, 0.12, 0.5)
+	chispas.one_shot = true
+	chispas.emitting = true
+	Sonidos.reproducir("mugrin_desarmado", -8.0)
 	destruccion = create_tween().set_parallel(true)
 	destruccion.tween_property(visual, "rotation:z", 0.85, 0.38)
 	destruccion.tween_property(visual, "scale", Vector3.ONE * 0.01, 0.45)
