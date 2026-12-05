@@ -77,8 +77,14 @@ func _ready() -> void:
 	_aplicar_fase()
 	if numero == 1:
 		_colisiones_mapa_remodelado()
-		_preparar_ids_coleccionables()
+	else:
+		var suelo := get_node_or_null("Suelo") as StaticBody3D
+		if suelo != null:
+			suelo.collision_layer |= CAPA_SUELO_M2
+	_preparar_ids_coleccionables()
 	super._ready()
+	# En 2 y 3 los coleccionables se colocan sobre el suelo plano en el editor;
+	# no proyectar los de las pasarelas al suelo inferior.
 	if numero == 1:
 		_ajustar_coleccionables_suelo()
 	jugador.connect("semillas_cambiadas", hud.set_semillas)
@@ -92,9 +98,10 @@ func datos_mision() -> Dictionary:
 	var objetivos: Array = []
 	match numero:
 		1: objetivos = ["Siembra y riega las parcelas.", "Destruye los taladores con tres impactos de agua.", "Recicla el metal y recoge los EcoDatos para alcanzar el 100 %."]
-		2: objetivos = ["Apaga incendios con agua.", "Moja las máquinas hasta desactivarlas.", "Reforesta y alcanza la salida."]
-		3: objetivos = ["Protege árboles jóvenes e inutiliza módulos de corte.", "Apaga incendios y desactiva módulos incendiarios con agua.", "Planta y riega para exponer el núcleo."]
-	return {"titulo": titulo_nivel(), "subtitulo": subtitulo_nivel(), "historia": "Detén las máquinas y devuelve vida al bosque.", "objetivos": objetivos, "consejo": "Q cambia el modo; clic usa la herramienta; E activa balizas, el dispensador y el semillero. Sigue la guía amarilla."}
+		2: objetivos = ["Apaga los incendios y destruye las máquinas incendiarias.", "Avanza por el cortafuegos, detén al Talador y reforesta.", "Recicla el metal y recoge los EcoDatos para completar la restauración."]
+		3: objetivos = ["Prepara la entrada; protege árboles jóvenes e inutiliza los módulos de corte.", "Apaga incendios y destruye módulos incendiarios con agua.", "Siembra y riega para exponer el núcleo; derrota a Tronchador y recupera el bosque."]
+	var historia: String = ["Detén las máquinas y devuelve vida al bosque.", "Los taladores han dejado focos de incendio. Protege el cortafuegos y recupera la arboleda.", "La maquinaria central amenaza los últimos árboles. Desactiva sus módulos y restaura el bosque."][numero - 1]
+	return {"titulo": titulo_nivel(), "subtitulo": subtitulo_nivel(), "historia": historia, "objetivos": objetivos, "consejo": "Q cambia el modo; clic usa la herramienta; E activa balizas, el dispensador y el semillero. Sigue la guía amarilla."}
 
 func _crear_selector_modos() -> void:
 	# Reutiliza las tarjetas del HUD compartido. No crear una segunda barra.
@@ -264,8 +271,7 @@ func _actualizar_fase() -> void:
 
 func _definir_pasos() -> Array:
 	var lista: Array = [{"id":"bosque", "objetivo":"Restaura el bosque", "indicacion":"Q cambia de modo. Apunta y usa clic.", "cumplido":_obligatorios_cumplidos, "guia":_guia_bosque}]
-	if numero == 1:
-		lista.append({"id":"restauracion", "objetivo":"Completa la restauración", "indicacion":"Recicla el metal, recupera la parcela opcional y recoge los EcoDatos. La salida ya está disponible.", "cumplido":_secundarios_cumplidos, "guia":_guia_restauracion})
+	lista.append({"id":"restauracion", "objetivo":"Completa la restauración", "indicacion":"Recicla el metal, recupera la parcela opcional y recoge los EcoDatos. La salida ya está disponible.", "cumplido":_secundarios_cumplidos, "guia":_guia_restauracion})
 	lista.append({"id":"salida", "objetivo":"Alcanza la salida", "indicacion":"Sigue la bandera verde.", "cumplido":func(): return terminado, "guia":func(): return salida})
 	return lista
 
@@ -299,7 +305,12 @@ func _guia_recarga(objetivo: Node3D) -> Node3D:
 	if objetivo != null:
 		var modo_requerido: String = REGLAS.herramienta(String(objetivo.get("tipo")), int(objetivo.get("estado")))
 		if modo_requerido == REGLAS.SEMBRADOR and int(jugador.get("semillas")) <= 0:
-			return mas_cercano(get_tree().get_nodes_in_group("recarga_semillas"))
+			var semilleros: Array = get_tree().get_nodes_in_group("recarga_semillas")
+			if Progreso.monedas("nitrogeno") < 3:
+				var gratuitos: Array = semilleros.filter(func(n): return int(n.get("costo_nitrogeno")) == 0)
+				if not gratuitos.is_empty():
+					return mas_cercano(gratuitos)
+			return mas_cercano(semilleros)
 		if modo_requerido == REGLAS.AGUA and float(jugador.get("carga")) < float(jugador.get("costo_disparo")):
 			if Progreso.monedas("nitrogeno") < 3:
 				var libres: Array = balizas.filter(func(b): return not bool(b.get("activa")))
@@ -310,10 +321,12 @@ func _guia_recarga(objetivo: Node3D) -> Node3D:
 				var residuos: Array = residuos_en_suelo()
 				if not residuos.is_empty():
 					return mas_cercano(residuos)
-				if numero == 1:
-					var monedas_libres: Array = _monedas_nivel().filter(func(m): return not bool(m.get("tomado")))
-					if not monedas_libres.is_empty():
-						return mas_cercano(monedas_libres)
+				var gratuitas: Array = get_tree().get_nodes_in_group("recarga_limpiador").filter(func(n): return int(n.get("costo_nitrogeno")) == 0)
+				if not gratuitas.is_empty():
+					return mas_cercano(gratuitas)
+				var monedas_libres: Array = _monedas_nivel().filter(func(m): return not bool(m.get("tomado")))
+				if not monedas_libres.is_empty():
+					return mas_cercano(monedas_libres)
 			return mas_cercano(get_tree().get_nodes_in_group("recarga_limpiador"))
 	return objetivo
 
@@ -327,12 +340,7 @@ func _secundarios_cumplidos() -> bool:
 	for obj in objetivos_bosque:
 		if bool(obj.get("opcional")) and not bool(obj.call("completo")):
 			return false
-	if numero == 1:
-		return _ecodatos_encontrados() >= ecodatos.size() and clasificados >= _residuos_extra_totales()
-	for ed in ecodatos:
-		if not Progreso.tiene_ecodato(String(ed.get("id_objeto"))):
-			return false
-	return clasificados >= _residuos_extra_totales()
+	return _ecodatos_encontrados() >= ecodatos.size() and clasificados >= _residuos_extra_totales()
 
 func _texto_progreso() -> String:
 	var hechos: int = 0
@@ -342,9 +350,7 @@ func _texto_progreso() -> String:
 			total += 1
 			if bool(obj.call("completo")):
 				hechos += 1
-	if numero == 1:
-		return "Bosque %d/%d · Metal %d/%d · EcoDatos %d/%d · %d %%" % [int(_tareas_extra()[0]) - _ecodatos_encontrados(), objetivos_bosque.size(), clasificados, _residuos_extra_totales(), _ecodatos_encontrados(), ecodatos.size(), _porcentaje_restauracion()]
-	return "Objetivos %d/%d · Sector %d/%d" % [hechos, total, maxi(1, fase), fase_maxima]
+	return "Bosque %d/%d · Metal %d/%d · EcoDatos %d/%d · %d %%" % [int(_tareas_extra()[0]) - _ecodatos_encontrados(), objetivos_bosque.size(), clasificados, _residuos_extra_totales(), _ecodatos_encontrados(), ecodatos.size(), _porcentaje_restauracion()]
 
 func _lista_objetivos() -> Array:
 	var lista: Array = []
@@ -355,9 +361,8 @@ func _lista_objetivos() -> Array:
 		var texto: String = {"plantar":"Sembrar y regar", "joven":"Proteger árbol", "fuego":"Apagar fuego", "cortadora":"Destruir talador con agua", "incendiaria":"Desactivar máquina incendiaria con agua", "brazo":"Inutilizar módulo de corte", "lanzador":"Desactivar módulo incendiario con agua", "nucleo":"Desactivar núcleo"}.get(tipo, tipo)
 		lista.append([texto + " · " + String(obj.get("codigo")) + (" (opcional)" if bool(obj.get("opcional")) else ""), bool(obj.call("completo"))])
 	lista.append(["Clasificar materiales recuperados (%d/%d)" % [clasificados, _residuos_extra_totales()], clasificados >= _residuos_extra_totales()])
-	if numero == 1:
-		lista.append(["EcoDatos (%d/%d)" % [_ecodatos_encontrados(), ecodatos.size()], _ecodatos_encontrados() >= ecodatos.size()])
-		lista.append(["Monedas de nitrógeno (%d/%d) · recursos" % [_monedas_nivel().filter(func(m): return bool(m.get("tomado"))).size(), _monedas_nivel().size()], _monedas_nivel().filter(func(m): return bool(m.get("tomado"))).size() >= _monedas_nivel().size()])
+	lista.append(["EcoDatos (%d/%d)" % [_ecodatos_encontrados(), ecodatos.size()], _ecodatos_encontrados() >= ecodatos.size()])
+	lista.append(["Monedas de nitrógeno (%d/%d) · recursos" % [_monedas_nivel().filter(func(m): return bool(m.get("tomado"))).size(), _monedas_nivel().size()], _monedas_nivel().filter(func(m): return bool(m.get("tomado"))).size() >= _monedas_nivel().size()])
 	return lista
 
 func _tareas_extra() -> Array:
@@ -365,9 +370,7 @@ func _tareas_extra() -> Array:
 	for obj in objetivos_bosque:
 		if bool(obj.call("completo")):
 			hechas += 1
-	if numero == 1:
-		return [hechas + _ecodatos_encontrados(), objetivos_bosque.size() + ecodatos.size()]
-	return [hechas, objetivos_bosque.size()]
+	return [hechas + _ecodatos_encontrados(), objetivos_bosque.size() + ecodatos.size()]
 
 func _residuos_extra_totales() -> int:
 	var total: int = 0
@@ -408,17 +411,15 @@ func _estado_extra() -> Dictionary:
 		estados[String(obj.get("codigo"))] = int(obj.get("estado"))
 		danos[String(obj.get("codigo"))] = bool(obj.get("arbol_danado"))
 	var datos_recogidos: Array = []
-	if numero == 1:
-		for ed in ecodatos:
-			if bool(ed.get("tomado")):
-				datos_recogidos.append(String(ed.get("id_objeto")))
+	for ed in ecodatos:
+		if bool(ed.get("tomado")):
+			datos_recogidos.append(String(ed.get("id_objeto")))
 	return {"ecodatos_partida": datos_recogidos, "version_bosque": 2, "fase_bosque": fase, "objetivos_bosque": estados, "danos_bosque": danos, "modo_forestal": int(jugador.get("modo_forestal")), "semillas": int(jugador.get("semillas")), "limpiador": float(jugador.get("carga"))}
 
 func _restaurar_extra(estado: Dictionary) -> void:
-	if numero == 1:
-		for ed in ecodatos:
-			if String(ed.get("id_objeto")) in estado.get("ecodatos_partida", []):
-				ed.call("retirar", false)
+	for ed in ecodatos:
+		if String(ed.get("id_objeto")) in estado.get("ecodatos_partida", []):
+			ed.call("retirar", false)
 	fase = clampi(int(estado.get("fase_bosque", 0 if numero == 3 else 1)), 0 if numero == 3 else 1, fase_maxima)
 	var estados: Dictionary = estado.get("objetivos_bosque", {})
 	var danos: Dictionary = estado.get("danos_bosque", {})
@@ -456,18 +457,15 @@ func _preparar_ids_coleccionables() -> void:
 
 func _preparar_ecodatos() -> void:
 	var monedas_previas: Array = Progreso.datos.get("m2_monedas_recogidas", [])
-	if numero == 1:
-		# Los EcoDatos vuelven a aparecer por intento, sin duplicar el álbum global.
-		# Las monedas vuelven en un intento nuevo; no al cargar una baliza.
-		if not Progreso.reanudar_desde_baliza or Progreso.checkpoint_de(id_nivel()).is_empty():
-			var ids_nivel: Array = _monedas_nivel().map(func(m): return String(m.get("id_objeto")))
-			monedas_previas = monedas_previas.filter(func(id): return not (id in ids_nivel or String(id).begins_with("2-1/")))
-			Progreso.datos["m2_monedas_recogidas"] = monedas_previas
-			Progreso.guardar()
-	else:
-		super._preparar_ecodatos()
-	for r in get_tree().get_nodes_in_group("moneda"):
-		if is_ancestor_of(r) and String(r.get("id_objeto")) in monedas_previas:
+	# Nuevo intento: los coleccionables reaparecen, sin duplicar el álbum.
+	# Reanudar: respetar el checkpoint y las monedas ya acreditadas.
+	if not Progreso.reanudar_desde_baliza or Progreso.checkpoint_de(id_nivel()).is_empty():
+		var ids_nivel: Array = _monedas_nivel().map(func(m): return String(m.get("id_objeto")))
+		monedas_previas = monedas_previas.filter(func(id): return not (id in ids_nivel or String(id).begins_with(id_nivel() + "/")))
+		Progreso.datos["m2_monedas_recogidas"] = monedas_previas
+		Progreso.guardar()
+	for r in _monedas_nivel():
+		if String(r.get("id_objeto")) in monedas_previas:
 			r.call("retirar", false)
 
 func _al_recolectar(obj: Node3D) -> void:
@@ -543,7 +541,7 @@ func _refrescar_indicacion() -> void:
 	if terminado:
 		return
 	var principales := _obligatorios_cumplidos()
-	if principales and (numero != 1 or _secundarios_cumplidos()):
+	if principales and _secundarios_cumplidos():
 		return
 	var n: Node3D = _guia_restauracion() if principales else _guia_bosque()
 	if n == null:
@@ -667,9 +665,7 @@ func _ajustar_objeto_suelo(obj: Node3D) -> void:
 # Registrar sus mallas reales para el mismo sistema de transparencia de cámara.
 func _registrar_altos_sin_colision() -> void:
 	super._registrar_altos_sin_colision()
-	if numero != 1:
-		return
-	for ruta in ["Decoracion", "Limite Norte", "Limite Sur", "Limite Este", "Limite Oeste", "Funcionales"]:
+	for ruta in ["Decoracion", "Limite Norte", "Limite Sur", "Limite Este", "Limite Oeste", "Funcionales", "LimitesVisuales"]:
 		var carpeta := get_node_or_null(ruta)
 		if carpeta == null:
 			continue

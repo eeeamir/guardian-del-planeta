@@ -35,7 +35,7 @@ static func aplicar(tipo: String, estado: int, modo: String, activo: bool, depen
 	if tipo == "cortadora":
 		texto = "¡Talador destruido! Recoge el metal." if completo(tipo, nuevo) else "Talador: %d/3 de vida." % (3 - nuevo)
 	elif tipo in ["incendiaria", "brazo", "lanzador"]:
-		texto = "¡Máquina desactivada!" if completo(tipo, nuevo) else "Máquina enfriada. Otro chorro de agua la desactivará."
+		texto = "¡Máquina destruida! Recoge el metal." if completo(tipo, nuevo) else "Máquina enfriada. Otro chorro de agua la destruirá."
 	elif tipo == "nucleo":
 		texto = "¡Núcleo desactivado!"
 	elif tipo == "plantar" and not completo(tipo, nuevo):

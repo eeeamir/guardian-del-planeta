@@ -7,7 +7,10 @@
 [node name="Cortadora" type="Node3D" unique_id=814009420]
 script = ExtResource("1")
 tipo = "cortadora"
-alcance_sierra = 10.0
+radio_ataque = 2.2
+intervalo_sierra = 2.2
+aviso_sierra = 1.2
+alcance_sierra = 16.0
 
 [node name="EditorVista" type="Node3D" parent="." unique_id=751541884]
 

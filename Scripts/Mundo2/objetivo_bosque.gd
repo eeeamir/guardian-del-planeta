@@ -148,7 +148,7 @@ func recibir_herramienta(modo: String) -> Dictionary:
 	if tipo != "cortadora" or completo():
 		aviso = false
 		ataque = _intervalo_real()
-	if tipo == "cortadora" and completo():
+	if tipo in ["cortadora", "incendiaria", "brazo", "lanzador"] and completo():
 		_destruir_talador()
 	else:
 		refrescar()
@@ -212,7 +212,7 @@ func refrescar() -> void:
 	visual.scale = Vector3.ONE
 	rotulo.show()
 	var listo: bool = completo()
-	if tipo == "cortadora" and listo:
+	if tipo in ["cortadora", "incendiaria", "brazo", "lanzador"] and listo:
 		hide()
 		forma.set_deferred("disabled", true)
 		return
