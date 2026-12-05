@@ -1,0 +1,15 @@
+{
+  "instrumentation_sha256": "ab009a3007ce9a2399dba921089a8b44feb1062859ef144ea9c5bc3d452dddbc",
+  "resolution": [
+    1280,
+    720
+  ],
+  "warmup_frames": 45,
+  "samples_per_repeat": 90,
+  "repetitions": 2,
+  "seed": 20261204,
+  "sequential_runs": true,
+  "m3_remeasured_after_restoring_geometry_derived_collisions": true,
+  "frozen_m4": "Diagnostico adicional con simulacion detenida; no reemplaza mediciones activas",
+  "frozen_m3": "Diagnostico previo; sustituido por benchmark_m3.json"
+}

@@ -13,6 +13,7 @@ MODE, PROJECT, BASE = sys.argv[sys.argv.index('--')+1:]
 PROJECT, BASE = Path(PROJECT), Path(BASE)
 OUT = PROJECT/'Docs/Optimizacion'; OUT.mkdir(parents=True, exist_ok=True)
 PILOT = {2:{'N08','O04','N01','O01','O10'},3:{'O16','O17','O03','N32','O12'},4:{'O15','O09','N16','N33'},5:{'O14','O17','N01','O16'}}
+COLLISION_BOUNDS_M3={'N27','N28','N32','N33','N50','N52','O04','O12','O13'}
 SOURCES = {str(p.relative_to(BASE)).replace('\\','/'): p.read_text(encoding='utf-8', errors='replace') for folder in ['Scripts','Scenes','Tests'] for p in (BASE/folder).rglob('*') if p.suffix in {'.gd','.tscn'}}
 TEXT = '\n'.join(SOURCES.values())
 
@@ -72,10 +73,24 @@ def optimize_mesh(o, target):
         failed=o.data;o.data=original;bpy.data.meshes.remove(failed)
     o.data=original
     return 'preserved_quality'
+def bounding_contributors():
+    """Keep extremal pieces intact: both actual vertices and transformed mesh AABBs
+    feed UtilM3's normalization, collision size, and interaction radius."""
+    records=[]
+    for o in bpy.context.scene.objects:
+        if o.type!='MESH' or not o.data.vertices:continue
+        sets=[[o.matrix_world@v.co for v in o.data.vertices],[o.matrix_world@Vector(c) for c in o.bound_box]]
+        records.append((o.name,[[[min(v[i] for v in points) for i in range(3)],[max(v[i] for v in points) for i in range(3)]] for points in sets]))
+    protected=set()
+    for kind in range(2):
+        bounds=[[min(r[1][kind][0][i] for r in records) for i in range(3)],[max(r[1][kind][1][i] for r in records) for i in range(3)]]
+        for name,boxes in records:
+            if any(abs(boxes[kind][side][i]-bounds[side][i])<1e-5 for side in range(2) for i in range(3)):protected.add(name)
+    return protected
 def consolidate(p):
     # Only static leaf siblings, never interactive/dynamic categories. No referenced node removed.
     if p.parent.name not in {'Vegetacion','Edificios','Terreno','Pisos modulares','Decoracion'}:return []
-    if any(x in p.stem.lower() for x in ['puerta','activable','temporal','movil','giratori']):return []
+    if any(x in p.stem.lower() for x in ['puerta','abrible','activable','temporal','movil','giratori']):return []
     groups=collections.defaultdict(list)
     for o in list(bpy.context.scene.objects):
         if o.type=='MESH' and not o.children and not o.modifiers and not o.vertex_groups and not o.animation_data and not o.data.shape_keys and o.name not in TEXT:
@@ -105,6 +120,7 @@ def verify(before,after,removed):
 def main():
     paths=sorted((BASE/'Assets').rglob('*.fbx')); rows=[]
     if MODE!='audit':paths=[p for p in paths if p.relative_to(BASE).parts[1] in {f'Mundo {i}' for i in range(2,6)}]
+    if MODE=='bounds_m3':paths=[p for p in paths if p.relative_to(BASE).parts[1]=='Mundo 3' and p.stem[:3] in COLLISION_BOUNDS_M3]
     for p in paths:
         rel=p.relative_to(BASE);world=int(rel.parts[1][-1]) if rel.parts[1].startswith('Mundo ') else 0
         if MODE=='pilot' and p.stem[:3] not in PILOT.get(world,set()):continue
@@ -112,10 +128,21 @@ def main():
             load(p); before=stats(); row=dict(path=rel.as_posix(),world=world,code=p.stem[:3],category=p.parent.name,sha256=sha(p),bytes_original=p.stat().st_size,original=before,dependencies=[name for name,text in SOURCES.items() if rel.as_posix() in text])
             if MODE!='audit':
                 methods=collections.Counter(); removed=[]
-                if before['armatures'] or before['actions'] or before['shape_keys']:row.update(status='conservado_animado',final=before,bytes_final=p.stat().st_size)
+                if world==2 and row['code']=='N14':
+                    (PROJECT/rel).write_bytes(p.read_bytes());methods['preservado_por_capas_coplanares']=before['meshes']
+                    row.update(status='revertido_calidad_visual',final=before,bytes_final=p.stat().st_size,visual_note='La consolidacion altera la visibilidad del cesped coplanar. Original conservado tras revisar la hoja de contacto completa.')
+                elif world==5 and row['code']=='N51':
+                    (PROJECT/rel).write_bytes(p.read_bytes());methods['preservado_caja_abrible']=before['meshes']
+                    row.update(status='conservado_articulacion_futura',final=before,bytes_final=p.stat().st_size,visual_note='Conservar las piezas de la caja abrible para su futura apertura; recurso pequeno, sin consolidacion destructiva.')
+                elif world==3 and row['code'] in {'N21','N22','N23','N24','O02','O03'}:
+                    (PROJECT/rel).write_bytes(p.read_bytes());methods['preservado_colision_derivada']=before['meshes']
+                    row.update(status='revertido_colision_derivada',final=before,bytes_final=p.stat().st_size,visual_note='El Mundo 3 ya fusiona estos edificios al cargar y deriva sus colisiones de la geometria. Se conserva el original para mantener exactamente la fisica existente.')
+                elif before['armatures'] or before['actions'] or before['shape_keys']:row.update(status='conservado_animado',final=before,bytes_final=p.stat().st_size)
                 else:
+                    protected=bounding_contributors() if world==3 and row['code'] in COLLISION_BOUNDS_M3 else set()
+                    row['protected_collision_bounds']=sorted(protected)
                     for o in list(bpy.context.scene.objects):
-                        if o.type=='MESH':methods[optimize_mesh(o,ratio(p))]+=1
+                        if o.type=='MESH':methods['preserved_collision_bounds' if o.name in protected else optimize_mesh(o,ratio(p))]+=1
                     removed=consolidate(p); expected=stats();dest=PROJECT/rel;temp=dest.with_suffix('.optimized.fbx')
                     bpy.ops.object.select_all(action='SELECT')
                     bpy.ops.export_scene.fbx(filepath=str(temp),use_selection=True,object_types={'EMPTY','MESH','ARMATURE'},global_scale=1.,apply_unit_scale=True,apply_scale_options='FBX_SCALE_UNITS',axis_forward='-Z',axis_up='Y',use_space_transform=True,bake_space_transform=False,mesh_smooth_type='FACE',use_tspace=True,add_leaf_bones=False,bake_anim=False,use_custom_props=True,path_mode='AUTO')

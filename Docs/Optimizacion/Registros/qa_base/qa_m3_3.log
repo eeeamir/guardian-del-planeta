@@ -1,0 +1,103 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Your video card drivers are known to have low quality OpenGL 3.3 support, switching to ANGLE.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8229)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: aaebda1c5a40) - Compatibility - Using Device: Google Inc. (Intel) - ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)
+
+  OK   se muestra la misión del nivel 3-3
+   generadores 3, torres 3, emisores 1, focos obl 2, ecodatos 3
+  OK   jefe, 3 fuentes de smog y 3 torres (A, B, C)
+  OK   3 EcoDatos
+  OK   paso 1: repaso (repaso)
+  OK   una torre no se enciende antes de la fase 3
+  OK   con la calle sin despejar el jefe no empieza
+  OK   el muro de humo impide entrar a la arena (z -32.1)
+== A. Repaso y baliza
+   Nube_A1 limpio true golpes 2 filtro 68.0
+   Nube_A2 limpio false golpes 0 filtro 68.0
+  FALLA calle de repaso despejada (Smog 1/2 - Emisores 0/1)
+  FALLA paso 2: baliza (repaso)
+  FALLA al despejar la calle se abre el muro de humo
+  FALLA baliza P01 activada antes de la arena
+  FALLA paso 3: arena (repaso)
+== B. Fase 1
+  FALLA al entrar a la arena empieza la fase 1 y se ve la barra de contaminación
+  FALLA el inicio de la fase 1 se guarda en la baliza
+  FALLA purificar al jefe antes de tiempo no funciona
+  OK   la estación de la arena recarga el filtro (68)
+  FALLA 8 nubes absorbidas: pasa a la fase 2 (intentos 0)
+== C. Fase 2
+  FALLA el inicio de la fase 2 se guarda
+  FALLA paso: fase 2 (repaso)
+  FALLA aparecen 2 robots emisores de refuerzo
+  OK   en la fase 2 las torres siguen sin energía
+  OK   con el escudo activo la consola no apaga la fuente
+  OK   el agua no absorbe el escudo de smog
+  FALLA escudo absorbido + E: fuente G1 apagada
+  FALLA al reaparecer en la fase 2 la fuente apagada no se reactiva
+  OK   reaparecer no duplica XP
+  FALLA 3 fuentes apagadas: pasa a la fase 3
+== D. Fase 3 y reapertura desde la baliza
+  FALLA el inicio de la fase 3 se guarda
+  FALLA reabrir desde la baliza retoma la fase 3
+  FALLA las fuentes apagadas no reaparecen
+  FALLA la calle de repaso sigue despejada
+  OK   reabrir no duplica XP
+  FALLA paso: fase 3 (repaso)
+  OK   sin las tres torres el núcleo no se puede purificar
+  OK   sin 30 %% de filtro la torre no se enciende
+  FALLA torre A encendida (gasta 30 %% de filtro)
+  OK   activar la torre dos veces no da XP de nuevo
+  FALLA torres B y C encendidas
+  FALLA con las 3 torres se expone el núcleo (repaso)
+== E. Núcleo y cierre
+  OK   el agua no purifica el núcleo
+  FALLA 6 purificaciones del núcleo derrotan al Señor Smog
+  FALLA el nivel termina al despejar el cielo
+  FALLA pantalla de victoria
+  FALLA victoria registrada
+  FALLA la victoria se registra una sola vez
+   XP del nivel: 60   restauración 0 %
+
+==== RESULTADO NIVEL 3-3: 28 fallas
+  - calle de repaso despejada (Smog 1/2 - Emisores 0/1)
+  - paso 2: baliza (repaso)
+  - al despejar la calle se abre el muro de humo
+  - baliza P01 activada antes de la arena
+  - paso 3: arena (repaso)
+  - al entrar a la arena empieza la fase 1 y se ve la barra de contaminación
+  - el inicio de la fase 1 se guarda en la baliza
+  - purificar al jefe antes de tiempo no funciona
+  - 8 nubes absorbidas: pasa a la fase 2 (intentos 0)
+  - el inicio de la fase 2 se guarda
+  - paso: fase 2 (repaso)
+  - aparecen 2 robots emisores de refuerzo
+  - escudo absorbido + E: fuente G1 apagada
+  - al reaparecer en la fase 2 la fuente apagada no se reactiva
+  - 3 fuentes apagadas: pasa a la fase 3
+  - el inicio de la fase 3 se guarda
+  - reabrir desde la baliza retoma la fase 3
+  - las fuentes apagadas no reaparecen
+  - la calle de repaso sigue despejada
+  - paso: fase 3 (repaso)
+  - torre A encendida (gasta 30 %% de filtro)
+  - torres B y C encendidas
+  - con las 3 torres se expone el núcleo (repaso)
+  - 6 purificaciones del núcleo derrotan al Señor Smog
+  - el nivel termina al despejar el cielo
+  - pantalla de victoria
+  - victoria registrada
+  - la victoria se registra una sola vez

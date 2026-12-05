@@ -1,0 +1,22 @@
+{
+  "command": [
+    "C:/Users/allan/OneDrive/Documents/GODOT/Godot_v4.7.2-stable_mono_win64_console.exe",
+    "--path",
+    "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\guardian-optimizacion-base",
+    "--rendering-method",
+    "gl_compatibility",
+    "--rendering-driver",
+    "opengl3",
+    "--resolution",
+    "1280x720",
+    "--disable-vsync",
+    "--max-fps",
+    "0",
+    "--script",
+    "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\guardian-optimizacion\\Docs\\Optimizacion\\Herramientas\\validar_assets.gd",
+    "--",
+    "benchmark_frozen",
+    "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Optimizacion_Trabajo\\base\\benchmark_frozen.json"
+  ],
+  "exit_code": 0
+}

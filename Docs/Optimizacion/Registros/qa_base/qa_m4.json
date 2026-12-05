@@ -1,0 +1,14 @@
+{
+  "label": "qa_m4",
+  "command": [
+    "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Godot_v4.7.2-stable_mono_win64_console.exe",
+    "--path",
+    "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\guardian-optimizacion-base",
+    "--headless",
+    "res://Tests/Mundo4/qa.tscn"
+  ],
+  "exit_code": 0,
+  "errors": [
+    "RESULTADO M4: 86/86 PASS; fallos=0"
+  ]
+}

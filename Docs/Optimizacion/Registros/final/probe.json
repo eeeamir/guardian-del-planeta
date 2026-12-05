@@ -1,0 +1,23 @@
+[
+  {
+    "candidate": "/root/Nivel31CiudadHumo/07_Juego/SectorC_Emisor/Emisor_E1/Terminal",
+    "emitter_shutdown": true,
+    "expected_terminal": "/root/Nivel31CiudadHumo/07_Juego/SectorC_Emisor/Emisor_E1/Terminal",
+    "offset": "(0.0, 1.1, 1.5)",
+    "status": "PASS"
+  },
+  {
+    "candidate": "/root/Nivel31CiudadHumo/07_Juego/SectorC_Emisor/Emisor_E1/Terminal",
+    "emitter_shutdown": true,
+    "expected_terminal": "/root/Nivel31CiudadHumo/07_Juego/SectorC_Emisor/Emisor_E1/Terminal",
+    "offset": "(1.5, 1.1, 0.0)",
+    "status": "PASS"
+  },
+  {
+    "candidate": "/root/Nivel31CiudadHumo/07_Juego/SectorC_Emisor/Emisor_E1/Terminal",
+    "emitter_shutdown": true,
+    "expected_terminal": "/root/Nivel31CiudadHumo/07_Juego/SectorC_Emisor/Emisor_E1/Terminal",
+    "offset": "(0.0, 1.1, -1.5)",
+    "status": "PASS"
+  }
+]

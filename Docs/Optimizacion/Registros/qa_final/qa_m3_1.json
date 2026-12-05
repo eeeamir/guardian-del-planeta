@@ -1,0 +1,39 @@
+{
+  "label": "qa_m3_1",
+  "command": [
+    "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Godot_v4.7.2-stable_mono_win64_console.exe",
+    "--path",
+    "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\guardian-optimizacion",
+    "--rendering-method",
+    "gl_compatibility",
+    "--rendering-driver",
+    "opengl3",
+    "--resolution",
+    "1600x900",
+    "res://_optimizacion_qa/ejecutor.tscn"
+  ],
+  "exit_code": 0,
+  "errors": [
+    "  FALLA Enter cierra la misión",
+    "  FALLA Q cambia al purificador",
+    "  FALLA paso 2: absorber la nube (purificador)",
+    "  FALLA el purificador absorbe la nube A1",
+    "  FALLA el purificador gasta filtro (45 %)",
+    "  FALLA paso 3: oxígeno y dispensador (purificador)",
+    "  FALLA se recogen 2 cubos de oxígeno (0)",
+    "  FALLA dispensador: 2 oxígeno -> filtro 100 %%",
+    "  FALLA paso 4: plaza (purificador)",
+    "  FALLA respirar smog agota el filtro",
+    "  FALLA la estación de filtrado recarga gratis al 60 % (4)",
+    "  FALLA nubes B1 (densa) y B2 absorbidas",
+    "  FALLA paso 5: emisor (purificador)",
+    "  FALLA E en la terminal apaga el emisor E1",
+    "  FALLA el emisor apagado ya no crea nubes",
+    "  FALLA paso 6: robot (purificador)",
+    "  FALLA el purificador desactiva al robot RE1",
+    "  FALLA se restauran emisor E1 y robot RE1",
+    "  FALLA se restaura la nube A1 absorbida",
+    "  FALLA paso final: salida (filtro)",
+    "==== RESULTADO NIVEL 3-1: 20 fallas"
+  ]
+}

@@ -1,0 +1,75 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Your video card drivers are known to have low quality OpenGL 3.3 support, switching to ANGLE.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8229)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: aaebda1c5a40) - Compatibility - Using Device: Google Inc. (Intel) - ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)
+
+BENCH res://Scenes/Mundo1/nivel_1_comunidad.tscn repeat 0
+BENCH res://Scenes/Mundo1/nivel_1_comunidad.tscn repeat 1
+ERROR: Failed to correctly scale body 'Cuerpo:<StaticBody3D#168862681299>'. A scale of (1.240000, 1.000000, 1.000000) is not supported by Jolt Physics for this shape/body. The scale will instead be treated as (1.080000, 1.080000, 1.080000).
+   at: _try_build_shape (modules/jolt_physics/objects/jolt_shaped_object_3d.cpp:71)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://Scripts/Nivel/foco_contaminacion.gd:51)
+       [1] benchmark (res://Docs/Optimizacion/Herramientas/validar_assets.gd:127)
+ERROR: Failed to correctly scale body 'Cuerpo:<StaticBody3D#168862681299>'. A scale of (1.240000, 1.000000, 1.000000) is not supported by Jolt Physics for this shape/body. The scale will instead be treated as (1.080000, 1.080000, 1.080000).
+   at: _try_build_shape (modules/jolt_physics/objects/jolt_shaped_object_3d.cpp:71)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://Scripts/Nivel/foco_contaminacion.gd:51)
+       [1] benchmark (res://Docs/Optimizacion/Herramientas/validar_assets.gd:127)
+ERROR: Failed to correctly scale body 'Cuerpo:<StaticBody3D#168862681299>'. A scale of (1.240000, 1.000000, 1.000000) is not supported by Jolt Physics for this shape/body. The scale will instead be treated as (1.080000, 1.080000, 1.080000).
+   at: _try_build_shape (modules/jolt_physics/objects/jolt_shaped_object_3d.cpp:71)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://Scripts/Nivel/foco_contaminacion.gd:51)
+       [1] benchmark (res://Docs/Optimizacion/Herramientas/validar_assets.gd:127)
+BENCH res://Scenes/Mundo1/nivel_2_aire.tscn repeat 0
+ERROR: Failed to correctly scale body 'Cuerpo:<StaticBody3D#197048404155>'. A scale of (1.240000, 1.000000, 1.000000) is not supported by Jolt Physics for this shape/body. The scale will instead be treated as (1.080000, 1.080000, 1.080000).
+   at: _try_build_shape (modules/jolt_physics/objects/jolt_shaped_object_3d.cpp:71)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://Scripts/Nivel/foco_contaminacion.gd:51)
+       [1] benchmark (res://Docs/Optimizacion/Herramientas/validar_assets.gd:127)
+ERROR: Failed to correctly scale body 'Cuerpo:<StaticBody3D#197048404155>'. A scale of (1.240000, 1.000000, 1.000000) is not supported by Jolt Physics for this shape/body. The scale will instead be treated as (1.080000, 1.080000, 1.080000).
+   at: _try_build_shape (modules/jolt_physics/objects/jolt_shaped_object_3d.cpp:71)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://Scripts/Nivel/foco_contaminacion.gd:51)
+       [1] benchmark (res://Docs/Optimizacion/Herramientas/validar_assets.gd:127)
+ERROR: Failed to correctly scale body 'Cuerpo:<StaticBody3D#197048404155>'. A scale of (1.240000, 1.000000, 1.000000) is not supported by Jolt Physics for this shape/body. The scale will instead be treated as (1.080000, 1.080000, 1.080000).
+   at: _try_build_shape (modules/jolt_physics/objects/jolt_shaped_object_3d.cpp:71)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://Scripts/Nivel/foco_contaminacion.gd:51)
+       [1] benchmark (res://Docs/Optimizacion/Herramientas/validar_assets.gd:127)
+BENCH res://Scenes/Mundo1/nivel_2_aire.tscn repeat 1
+BENCH res://Scenes/Mundo1/nivel_3_rey_basuron.tscn repeat 0
+BENCH res://Scenes/Mundo1/nivel_3_rey_basuron.tscn repeat 1
+BENCH res://Scenes/Mundo2/nivel_1_raices.tscn repeat 0
+BENCH res://Scenes/Mundo2/nivel_1_raices.tscn repeat 1
+BENCH res://Scenes/Mundo2/nivel_2_incendios.tscn repeat 0
+BENCH res://Scenes/Mundo2/nivel_2_incendios.tscn repeat 1
+BENCH res://Scenes/Mundo2/nivel_3_tronchador.tscn repeat 0
+BENCH res://Scenes/Mundo2/nivel_3_tronchador.tscn repeat 1
+BENCH res://Scenes/Mundo3/nivel_3_1_ciudad_humo.tscn repeat 0
+BENCH res://Scenes/Mundo3/nivel_3_1_ciudad_humo.tscn repeat 1
+BENCH res://Scenes/Mundo3/nivel_3_2_filtros.tscn repeat 0
+BENCH res://Scenes/Mundo3/nivel_3_2_filtros.tscn repeat 1
+BENCH res://Scenes/Mundo3/nivel_3_3_senor_smog.tscn repeat 0
+BENCH res://Scenes/Mundo3/nivel_3_3_senor_smog.tscn repeat 1
+BENCH res://Scenes/Mundo4/nivel_1_costa.tscn repeat 0
+BENCH res://Scenes/Mundo4/nivel_1_costa.tscn repeat 1
+BENCH res://Scenes/Mundo4/nivel_2_amenazas.tscn repeat 0
+BENCH res://Scenes/Mundo4/nivel_2_amenazas.tscn repeat 1
+BENCH res://Scenes/Mundo4/nivel_3_kraken.tscn repeat 0
+BENCH res://Scenes/Mundo4/nivel_3_kraken.tscn repeat 1
+BENCH res://Scenes/Mundo5/nivel_1_vuelo.tscn repeat 0
+BENCH res://Scenes/Mundo5/nivel_1_vuelo.tscn repeat 1
+BENCH res://Scenes/Mundo5/nivel_2_escudos.tscn repeat 0
+BENCH res://Scenes/Mundo5/nivel_2_escudos.tscn repeat 1
+BENCH res://Scenes/Mundo5/nivel_3_solaris.tscn repeat 0
+BENCH res://Scenes/Mundo5/nivel_3_solaris.tscn repeat 1

@@ -1,0 +1,107 @@
+[
+  {
+    "path": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "collision_count": 113,
+    "serialized_collision_count": 34,
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "path": "res://Scenes/Mundo1/nivel_2_aire.tscn",
+    "collision_count": 78,
+    "serialized_collision_count": 34,
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "path": "res://Scenes/Mundo1/nivel_3_rey_basuron.tscn",
+    "collision_count": 119,
+    "serialized_collision_count": 37,
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "path": "res://Scenes/Mundo2/nivel_1_raices.tscn",
+    "collision_count": 48,
+    "serialized_collision_count": 19,
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "path": "res://Scenes/Mundo2/nivel_2_incendios.tscn",
+    "collision_count": 52,
+    "serialized_collision_count": 19,
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "path": "res://Scenes/Mundo2/nivel_3_tronchador.tscn",
+    "collision_count": 75,
+    "serialized_collision_count": 20,
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "path": "res://Scenes/Mundo3/nivel_3_1_ciudad_humo.tscn",
+    "collision_count": 80,
+    "serialized_collision_count": 39,
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "path": "res://Scenes/Mundo3/nivel_3_2_filtros.tscn",
+    "collision_count": 88,
+    "serialized_collision_count": 37,
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "path": "res://Scenes/Mundo3/nivel_3_3_senor_smog.tscn",
+    "collision_count": 67,
+    "serialized_collision_count": 31,
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "path": "res://Scenes/Mundo4/nivel_1_costa.tscn",
+    "collision_count": 24,
+    "serialized_collision_count": 16,
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "path": "res://Scenes/Mundo4/nivel_2_amenazas.tscn",
+    "collision_count": 36,
+    "serialized_collision_count": 20,
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "path": "res://Scenes/Mundo4/nivel_3_kraken.tscn",
+    "collision_count": 37,
+    "serialized_collision_count": 20,
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "path": "res://Scenes/Mundo5/nivel_1_vuelo.tscn",
+    "collision_count": 38,
+    "serialized_collision_count": 21,
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "path": "res://Scenes/Mundo5/nivel_2_escudos.tscn",
+    "collision_count": 38,
+    "serialized_collision_count": 21,
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "path": "res://Scenes/Mundo5/nivel_3_solaris.tscn",
+    "collision_count": 46,
+    "serialized_collision_count": 21,
+    "status": "PASS",
+    "errors": []
+  }
+]

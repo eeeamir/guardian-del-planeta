@@ -43,7 +43,7 @@ def integrity():
     for name,expected in base['blender_masters_sha256'].items():
         if hashlib.sha256(Path(name).read_bytes()).hexdigest()!=expected:errors.append(name)
     result=dict(status='PASS' if not errors else 'FAIL',changed_original_files=changes,unexpected_changes=errors,world1_intact=not any(x.startswith('Assets/Mundo 1/') for x in changes),base=base['base_commit'])
-    (OUT/'INTEGRIDAD_FINAL.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8');print('Integridad',result['status'],'FBX modificados',len(changes));return result
+    (OUT/'INTEGRIDAD_FINAL.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8');print('Integridad',result['status'],'FBX modificados',sum(n.endswith('.fbx') for n in changes));return result
 if __name__=='__main__':
     if VERSION=='integrity':integrity()
     else:assets()

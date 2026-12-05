@@ -1,0 +1,104 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Your video card drivers are known to have low quality OpenGL 3.3 support, switching to ANGLE.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8229)
+OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: aaebda1c5a40) - Compatibility - Using Device: Google Inc. (Intel) - ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)
+
+  OK   se muestra la misión del nivel 3-1
+  OK   Enter cierra la misión
+   focos 7, emisores 3, enemigos 2, estaciones filtro 4, ecodatos 3
+  OK   3 emisores y 2 robots emisores
+  OK   6 nubes obligatorias (+1 opcional)
+  OK   la máscara empieza al 45 %%
+  OK   paso 1: cambiar al purificador
+  OK   Purificador desbloqueado; Red bloqueada
+== A. Herramienta incorrecta y purificador
+  OK   el agua no absorbe el smog
+  OK   Q cambia al purificador
+  OK   paso 2: absorber la nube (nube)
+  FALLA el purificador absorbe la nube A1
+  OK   el purificador no gasta carga del EcoBláster (100 -> 100)
+  FALLA el purificador gasta filtro (45 %)
+  FALLA paso 3: oxígeno y dispensador (nube)
+== B. Oxígeno, dispensador y estación
+  OK   sin oxígeno el dispensador no entrega filtro ni deja saldo negativo
+  OK   se recogen 2 cubos de oxígeno (2)
+  OK   dispensador: 2 oxígeno -> filtro 100 %%
+  OK   el oxígeno no da XP
+  FALLA paso 4: plaza (nube)
+  OK   respirar smog agota el filtro
+  OK   sin filtro no se pierde vida
+  OK   sin filtro el Guardián camina más lento (3.9 m/s)
+  OK   con el filtro vacío el purificador no funciona
+  OK   la estación de filtrado recarga gratis al 60 % (60)
+  FALLA nubes B1 (densa) y B2 absorbidas
+  FALLA paso 5: emisor (nube)
+== C. Emisor y robot
+  OK   E en la terminal apaga el emisor E1
+  OK   el emisor apagado ya no crea nubes
+  FALLA paso 6: robot (nube)
+  OK   el agua no desactiva al robot emisor
+  FALLA el purificador desactiva al robot RE1
+== D. Baliza y resto
+  FALLA baliza P01 activada
+  FALLA checkpoint guardado
+== Baliza: restaurar
+  FALLA desde la baliza no se muestra la misión
+  FALLA se restauran emisor E1 y robot RE1
+  FALLA se restaura la nube A1 absorbida
+  FALLA empieza en la baliza
+  OK   restaurar no duplica XP
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   tarea Nube_A1 filtro 100.0 Smog 0/6 - Emisores 0/3 - Robots 0/2 modo limpieza bloq false acc false est <null> imp <null> pos (0.0, 0.0, -12.0)
+   Smog 0/6 - Emisores 0/3 - Robots 0/2
+  FALLA objetivos obligatorios cumplidos
+  FALLA la salida se activa
+  FALLA paso final: salida (purificador)
+  FALLA 3 EcoDatos
+== E. Salida
+  FALLA termina el nivel 3-1
+  FALLA pantalla de victoria
+  FALLA resultado guardado
+  FALLA se desbloquea el nivel 3-2
+   XP del nivel: 0   restauración 0 %
+
+==== RESULTADO NIVEL 3-1: 22 fallas
+  - el purificador absorbe la nube A1
+  - el purificador gasta filtro (45 %)
+  - paso 3: oxígeno y dispensador (nube)
+  - paso 4: plaza (nube)
+  - nubes B1 (densa) y B2 absorbidas
+  - paso 5: emisor (nube)
+  - paso 6: robot (nube)
+  - el purificador desactiva al robot RE1
+  - baliza P01 activada
+  - checkpoint guardado
+  - desde la baliza no se muestra la misión
+  - se restauran emisor E1 y robot RE1
+  - se restaura la nube A1 absorbida
+  - empieza en la baliza
+  - objetivos obligatorios cumplidos
+  - la salida se activa
+  - paso final: salida (purificador)
+  - 3 EcoDatos
+  - termina el nivel 3-1
+  - pantalla de victoria
+  - resultado guardado
+  - se desbloquea el nivel 3-2

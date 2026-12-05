@@ -1,0 +1,164 @@
+[
+  {
+    "label": "qa_m4",
+    "command": [
+      "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Godot_v4.7.2-stable_mono_win64_console.exe",
+      "--path",
+      "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\guardian-optimizacion",
+      "--headless",
+      "res://Tests/Mundo4/qa.tscn"
+    ],
+    "exit_code": 0,
+    "errors": [
+      "RESULTADO M4: 86/86 PASS; fallos=0"
+    ]
+  },
+  {
+    "label": "qa_m2",
+    "command": [
+      "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Godot_v4.7.2-stable_mono_win64_console.exe",
+      "--path",
+      "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\guardian-optimizacion",
+      "--headless",
+      "res://Tests/Mundo2/qa_bosque.tscn"
+    ],
+    "exit_code": 0,
+    "errors": [
+      "RESULTADO M2: 117/117 PASS; fallos=0"
+    ]
+  },
+  {
+    "label": "qa_m5",
+    "command": [
+      "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Godot_v4.7.2-stable_mono_win64_console.exe",
+      "--path",
+      "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\guardian-optimizacion",
+      "--headless",
+      "res://Tests/Mundo5/qa.tscn"
+    ],
+    "exit_code": 0,
+    "errors": [
+      "RESULTADO M5: 112/112 PASS; fallos=0"
+    ]
+  },
+  {
+    "label": "qa_m3_1",
+    "command": [
+      "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Godot_v4.7.2-stable_mono_win64_console.exe",
+      "--path",
+      "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\guardian-optimizacion",
+      "--rendering-method",
+      "gl_compatibility",
+      "--rendering-driver",
+      "opengl3",
+      "--resolution",
+      "1600x900",
+      "res://_optimizacion_qa/ejecutor.tscn"
+    ],
+    "exit_code": 0,
+    "errors": [
+      "  FALLA Enter cierra la misión",
+      "  FALLA Q cambia al purificador",
+      "  FALLA paso 2: absorber la nube (purificador)",
+      "  FALLA el purificador absorbe la nube A1",
+      "  FALLA el purificador gasta filtro (45 %)",
+      "  FALLA paso 3: oxígeno y dispensador (purificador)",
+      "  FALLA se recogen 2 cubos de oxígeno (0)",
+      "  FALLA dispensador: 2 oxígeno -> filtro 100 %%",
+      "  FALLA paso 4: plaza (purificador)",
+      "  FALLA respirar smog agota el filtro",
+      "  FALLA la estación de filtrado recarga gratis al 60 % (4)",
+      "  FALLA nubes B1 (densa) y B2 absorbidas",
+      "  FALLA paso 5: emisor (purificador)",
+      "  FALLA E en la terminal apaga el emisor E1",
+      "  FALLA el emisor apagado ya no crea nubes",
+      "  FALLA paso 6: robot (purificador)",
+      "  FALLA el purificador desactiva al robot RE1",
+      "  FALLA se restauran emisor E1 y robot RE1",
+      "  FALLA se restaura la nube A1 absorbida",
+      "  FALLA paso final: salida (filtro)",
+      "==== RESULTADO NIVEL 3-1: 20 fallas"
+    ]
+  },
+  {
+    "label": "qa_m3_2",
+    "command": [
+      "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Godot_v4.7.2-stable_mono_win64_console.exe",
+      "--path",
+      "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\guardian-optimizacion",
+      "--rendering-method",
+      "gl_compatibility",
+      "--rendering-driver",
+      "opengl3",
+      "--resolution",
+      "1600x900",
+      "res://_optimizacion_qa/ejecutor.tscn"
+    ],
+    "exit_code": 0,
+    "errors": [
+      "  FALLA el agua neutraliza al saboteador RS1",
+      "  FALLA neutralizarlo devuelve el dispensador",
+      "  FALLA paso 2: recuperar filtros (saboteador)",
+      "  FALLA dispensador recuperado: 2 oxígeno -> filtro 100 %%",
+      "  FALLA paso 3: cartucho (saboteador)",
+      "  FALLA paso 4: purificador (saboteador)",
+      "  FALLA paso 5: baliza (saboteador)",
+      "  FALLA se restauran RS1 y RS2 neutralizados",
+      "  FALLA paso 6: niebla (saboteador)",
+      "  FALLA paso 7: fábrica (saboteador)",
+      "  FALLA objetivos obligatorios cumplidos",
+      "  FALLA la salida se activa",
+      "  FALLA paso final: salida (saboteador)",
+      "  FALLA termina el nivel 3-2",
+      "  FALLA pantalla de victoria",
+      "  FALLA resultado guardado",
+      "  FALLA se desbloquea el nivel 3-3",
+      "==== RESULTADO NIVEL 3-2: 17 fallas"
+    ]
+  },
+  {
+    "label": "qa_m3_3",
+    "command": [
+      "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Godot_v4.7.2-stable_mono_win64_console.exe",
+      "--path",
+      "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\guardian-optimizacion",
+      "--rendering-method",
+      "gl_compatibility",
+      "--rendering-driver",
+      "opengl3",
+      "--resolution",
+      "1600x900",
+      "res://_optimizacion_qa/ejecutor.tscn"
+    ],
+    "exit_code": 0,
+    "errors": [
+      "  FALLA baliza P01 activada antes de la arena",
+      "  FALLA paso 3: arena (baliza)",
+      "  FALLA al entrar a la arena empieza la fase 1 y se ve la barra de contaminación",
+      "  FALLA el inicio de la fase 1 se guarda en la baliza",
+      "  FALLA purificar al jefe antes de tiempo no funciona",
+      "  FALLA la estación de la arena recarga el filtro (26)",
+      "  FALLA 8 nubes absorbidas: pasa a la fase 2 (intentos 0)",
+      "  FALLA el inicio de la fase 2 se guarda",
+      "  FALLA paso: fase 2 (baliza)",
+      "  FALLA aparecen 2 robots emisores de refuerzo",
+      "  FALLA escudo absorbido + E: fuente G1 apagada",
+      "  FALLA al reaparecer en la fase 2 la fuente apagada no se reactiva",
+      "  FALLA 3 fuentes apagadas: pasa a la fase 3",
+      "  FALLA el inicio de la fase 3 se guarda",
+      "  FALLA reabrir desde la baliza retoma la fase 3",
+      "  FALLA las fuentes apagadas no reaparecen",
+      "  FALLA la calle de repaso sigue despejada",
+      "  FALLA paso: fase 3 (repaso)",
+      "  FALLA torre A encendida (gasta 30 %% de filtro)",
+      "  FALLA torres B y C encendidas",
+      "  FALLA con las 3 torres se expone el núcleo (repaso)",
+      "  FALLA 6 purificaciones del núcleo derrotan al Señor Smog",
+      "  FALLA el nivel termina al despejar el cielo",
+      "  FALLA pantalla de victoria",
+      "  FALLA victoria registrada",
+      "  FALLA la victoria se registra una sola vez",
+      "==== RESULTADO NIVEL 3-3: 26 fallas"
+    ]
+  }
+]

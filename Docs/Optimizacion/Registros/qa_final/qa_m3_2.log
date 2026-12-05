@@ -1,0 +1,126 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Your video card drivers are known to have low quality OpenGL 3.3 support, switching to ANGLE.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8229)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+ERROR: Condition "err != OK" is true.
+   at: initialize (drivers/gles3/shader_gles3.cpp:802)
+OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: aaebda1c5a40) - Compatibility - Using Device: Google Inc. (Intel) - ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)
+
+  OK   se muestra la misión del nivel 3-2
+   focos obl 7, emisores 3, enemigos 4 (saboteadores 3), purificadores 3, racks 2, nieblas 1, ecodatos 3
+  OK   3 saboteadores y 1 robot emisor
+  OK   3 emisores, 3 purificadores de calle y 2 racks
+  OK   7 nubes obligatorias (+1 opcional) y 3 EcoDatos
+  OK   la máscara empieza al 50 %%
+  OK   paso 1: saboteador (saboteador)
+== A. Primer saboteador
+  OK   2 cubos de oxígeno recogidos
+  OK   el saboteador avisa, baja y sabotea
+  OK   la máquina saboteada es el dispensador DF1
+  OK   con el saboteador encima el dispensador no entrega filtro ni cobra oxígeno
+  OK   alternativa: la estación gratis sigue funcionando (60)
+  OK   la estación no salta el paso del saboteador
+  OK   el purificador no detiene al saboteador (herramienta incorrecta)
+  FALLA el agua neutraliza al saboteador RS1
+  FALLA neutralizarlo devuelve el dispensador
+  FALLA paso 2: recuperar filtros (saboteador)
+  FALLA dispensador recuperado: 2 oxígeno -> filtro 100 %%
+  FALLA paso 3: cartucho (saboteador)
+== B. Cartuchos y purificadores
+  OK   sin cartucho el purificador no se repara
+   (el rack ya estaba saboteado)
+  OK   el rack entrega un cartucho
+  OK   solo se lleva un cartucho a la vez
+  FALLA paso 4: purificador (saboteador)
+  OK   el cartucho repara el purificador PC1
+  OK   el purificador encendido absorbe la nube B1 solo
+  OK   si el saboteador se va, la máquina queda averiada (Rack_RC1)
+  OK   una máquina averiada se repara con E
+  OK   saboteador RS2 neutralizado
+  FALLA paso 5: baliza (saboteador)
+== C. Baliza y niebla
+  OK   baliza P01 guarda el progreso
+  OK   desde la baliza no se muestra la misión
+  FALLA se restauran RS1 y RS2 neutralizados
+  OK   se restauran PC1 reparado y DF1 funcionando
+  OK   restaurar no duplica XP
+  FALLA paso 6: niebla (saboteador)
+  OK   dentro de la niebla baja la visibilidad
+  OK   la flecha guía sigue apuntando dentro de la niebla
+  OK   al apagar E1 y E2 la niebla se despeja
+  OK   sin niebla se recupera la visibilidad
+  FALLA paso 7: fábrica (saboteador)
+== D. Resto del barrio
+   tarea RobotEmisor_RE1 | Saboteadores 1/3 - Purificadores 1/3 - Emisores 2/3 - Smog 1/7
+   tarea Nube_C1 | Saboteadores 1/3 - Purificadores 1/3 - Emisores 2/3 - Smog 1/7
+   tarea Nube_C1 | Saboteadores 1/3 - Purificadores 1/3 - Emisores 2/3 - Smog 1/7
+   tarea Nube_B2 | Saboteadores 1/3 - Purificadores 1/3 - Emisores 2/3 - Smog 2/7
+   tarea Rack_RC1 | Saboteadores 1/3 - Purificadores 1/3 - Emisores 2/3 - Smog 3/7
+   tarea Nube_A1 | Saboteadores 1/3 - Purificadores 1/3 - Emisores 2/3 - Smog 3/7
+   tarea Purificador_PC2 | Saboteadores 1/3 - Purificadores 1/3 - Emisores 2/3 - Smog 4/7
+   tarea Rack_RC1 | Saboteadores 1/3 - Purificadores 2/3 - Emisores 2/3 - Smog 4/7
+   tarea Nube_C2 | Saboteadores 1/3 - Purificadores 2/3 - Emisores 2/3 - Smog 4/7
+   tarea Nube_C2 | Saboteadores 1/3 - Purificadores 2/3 - Emisores 2/3 - Smog 4/7
+   tarea Nube_C2 | Saboteadores 1/3 - Purificadores 2/3 - Emisores 2/3 - Smog 4/7
+   tarea Nube_C2 | Saboteadores 1/3 - Purificadores 2/3 - Emisores 2/3 - Smog 4/7
+   tarea Nube_C2 | Saboteadores 1/3 - Purificadores 2/3 - Emisores 2/3 - Smog 4/7
+   tarea Purificador_PC3 | Saboteadores 1/3 - Purificadores 2/3 - Emisores 2/3 - Smog 5/7
+   tarea Nube_D2 | Saboteadores 1/3 - Purificadores 3/3 - Emisores 2/3 - Smog 6/7
+   tarea Saboteador_RS3 | Saboteadores 1/3 - Purificadores 3/3 - Emisores 2/3 - Smog 7/7
+   tarea Saboteador_RS3 | Saboteadores 1/3 - Purificadores 3/3 - Emisores 2/3 - Smog 7/7
+   tarea Terminal | Saboteadores 1/3 - Purificadores 3/3 - Emisores 2/3 - Smog 7/7
+   tarea Saboteador_RS3 | Saboteadores 1/3 - Purificadores 3/3 - Emisores 3/3 - Smog 7/7
+   tarea Saboteador_RS3 | Saboteadores 1/3 - Purificadores 3/3 - Emisores 3/3 - Smog 7/7
+   tarea Saboteador_RS3 | Saboteadores 1/3 - Purificadores 3/3 - Emisores 3/3 - Smog 7/7
+   tarea Saboteador_RS3 | Saboteadores 1/3 - Purificadores 3/3 - Emisores 3/3 - Smog 7/7
+   tarea Saboteador_RS3 | Saboteadores 1/3 - Purificadores 3/3 - Emisores 3/3 - Smog 7/7
+   tarea Saboteador_RS3 | Saboteadores 1/3 - Purificadores 3/3 - Emisores 3/3 - Smog 7/7
+   tarea Saboteador_RS3 | Saboteadores 1/3 - Purificadores 3/3 - Emisores 3/3 - Smog 7/7
+   tarea Saboteador_RS3 | Saboteadores 1/3 - Purificadores 3/3 - Emisores 3/3 - Smog 7/7
+   tarea Saboteador_RS3 | Saboteadores 1/3 - Purificadores 3/3 - Emisores 3/3 - Smog 7/7
+   tarea Saboteador_RS3 | Saboteadores 1/3 - Purificadores 3/3 - Emisores 3/3 - Smog 7/7
+   tarea Saboteador_RS3 | Saboteadores 1/3 - Purificadores 3/3 - Emisores 3/3 - Smog 7/7
+   tarea Saboteador_RS3 | Saboteadores 1/3 - Purificadores 3/3 - Emisores 3/3 - Smog 7/7
+   Saboteadores 1/3 - Purificadores 3/3 - Emisores 3/3 - Smog 7/7
+  FALLA objetivos obligatorios cumplidos
+  FALLA la salida se activa
+  FALLA paso final: salida (saboteador)
+  OK   3 EcoDatos
+== E. Salida
+  FALLA termina el nivel 3-2
+  FALLA pantalla de victoria
+  FALLA resultado guardado
+  FALLA se desbloquea el nivel 3-3
+   XP del nivel: 280   restauración 83 %
+
+==== RESULTADO NIVEL 3-2: 17 fallas
+  - el agua neutraliza al saboteador RS1
+  - neutralizarlo devuelve el dispensador
+  - paso 2: recuperar filtros (saboteador)
+  - dispensador recuperado: 2 oxígeno -> filtro 100 %%
+  - paso 3: cartucho (saboteador)
+  - paso 4: purificador (saboteador)
+  - paso 5: baliza (saboteador)
+  - se restauran RS1 y RS2 neutralizados
+  - paso 6: niebla (saboteador)
+  - paso 7: fábrica (saboteador)
+  - objetivos obligatorios cumplidos
+  - la salida se activa
+  - paso final: salida (saboteador)
+  - termina el nivel 3-2
+  - pantalla de victoria
+  - resultado guardado
+  - se desbloquea el nivel 3-3

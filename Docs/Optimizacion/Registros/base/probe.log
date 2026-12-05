@@ -1,0 +1,5 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+PROBE TERMINAL { "offset": "(0.0, 1.1, 1.5)", "candidate": "/root/Nivel31CiudadHumo/07_Juego/SectorC_Emisor/Emisor_E1/Terminal", "expected_terminal": "/root/Nivel31CiudadHumo/07_Juego/SectorC_Emisor/Emisor_E1/Terminal", "emitter_shutdown": true, "status": "PASS" }
+PROBE TERMINAL { "offset": "(1.5, 1.1, 0.0)", "candidate": "/root/Nivel31CiudadHumo/07_Juego/SectorC_Emisor/Emisor_E1/Terminal", "expected_terminal": "/root/Nivel31CiudadHumo/07_Juego/SectorC_Emisor/Emisor_E1/Terminal", "emitter_shutdown": true, "status": "PASS" }
+PROBE TERMINAL { "offset": "(0.0, 1.1, -1.5)", "candidate": "/root/Nivel31CiudadHumo/07_Juego/SectorC_Emisor/Emisor_E1/Terminal", "expected_terminal": "/root/Nivel31CiudadHumo/07_Juego/SectorC_Emisor/Emisor_E1/Terminal", "emitter_shutdown": true, "status": "PASS" }

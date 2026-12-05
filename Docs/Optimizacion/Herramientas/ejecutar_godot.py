@@ -10,10 +10,10 @@ SCRIPT=Path(__file__).with_name('validar_assets.gd').resolve()
 cmd=[GODOT,'--path',str(PROJECT),'--rendering-method','gl_compatibility']
 if MODE=='import':cmd+=['--headless','--editor','--import']
 else:
-    if MODE=='snapshot':cmd+=['--headless']
+    if MODE in {'snapshot','probe','runtime_collisions','box_contracts_m3'}:cmd+=['--headless']
     else:cmd+=['--rendering-driver','opengl3','--resolution','1280x720','--disable-vsync','--max-fps','0']
-    if MODE=='render':
-        destination=OUT/'renders';destination.mkdir(exist_ok=True)
+    if MODE in {'render','render_all'}:
+        destination=OUT/('renders' if MODE=='render' else 'renders_all');destination.mkdir(exist_ok=True)
     else:destination=OUT/(MODE+'.json')
     cmd+=['--script',str(SCRIPT),'--',MODE,str(destination),*[str(Path(s).resolve()) for s in sys.argv[4:]]]
 with (OUT/(MODE+'.log')).open('w',encoding='utf-8') as f:

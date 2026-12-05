@@ -8,7 +8,7 @@ Conservar juntos los FBX, sus .import y Materiales/*.tres. Los materiales nativo
 
 No hay rigs, acciones, animaciones nuevas, lógica, colisiones de juego o niveles nuevos. Las colisiones deberán diseñarse en la fase de niveles. Los enemigos y varias máquinas contienen piezas articulables independientes para animación posterior.
 
-La geometría base y las jerarquías se preservan. La cantidad de objetos puede ser elevada: medir coste de nodos y draw calls al construir niveles; no se fusionaron mallas ni se redujeron polígonos. Los LOD y shadow meshes generados por el motor son cachés de importación y no se incluyen en Git.
+Los modelos oficiales se optimizaron con reducción conservadora de geometría y consolidación de hojas estáticas no referenciadas. Se mantienen las piezas articulables, los pivotes y las jerarquías funcionales de enemigos, fauna y máquinas. Las fronteras de material y los patrones de color se protegen mediante simplificación planar cuando corresponde. Resultados, excepciones, comparaciones y pruebas en [Docs/Optimizacion](../Docs/Optimizacion/ESTADO_PARCIAL.md). Los LOD y shadow meshes generados por el motor son cachés de importación y no se incluyen en Git.
 
 Los pendientes artísticos permanecen fuera del repositorio: M2 O13/O14/O15; M3 O18; M4 O17; M5 N15/O18/O19. Los originales y maestros de Blender se conservan en la entrega artística externa. Mundo 1, escenas y scripts existentes no fueron modificados.
 

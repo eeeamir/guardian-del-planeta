@@ -1,0 +1,87 @@
+{
+  "worlds": [
+    {
+      "world": 1,
+      "assets": 32,
+      "before": {
+        "triangles": 30845,
+        "meshes": 32,
+        "surfaces": 194
+      },
+      "after": {
+        "triangles": 30845,
+        "meshes": 32,
+        "surfaces": 194
+      },
+      "reduction_percent": 0.0
+    },
+    {
+      "world": 2,
+      "assets": 65,
+      "before": {
+        "triangles": 140142,
+        "meshes": 2805,
+        "surfaces": 2948
+      },
+      "after": {
+        "triangles": 92374,
+        "meshes": 1232,
+        "surfaces": 1500
+      },
+      "reduction_percent": 34.085427637681775
+    },
+    {
+      "world": 3,
+      "assets": 71,
+      "before": {
+        "triangles": 120008,
+        "meshes": 2299,
+        "surfaces": 2300
+      },
+      "after": {
+        "triangles": 97638,
+        "meshes": 2066,
+        "surfaces": 2116
+      },
+      "reduction_percent": 18.64042397173522
+    },
+    {
+      "world": 4,
+      "assets": 72,
+      "before": {
+        "triangles": 98816,
+        "meshes": 1817,
+        "surfaces": 1827
+      },
+      "after": {
+        "triangles": 59694,
+        "meshes": 1014,
+        "surfaces": 1125
+      },
+      "reduction_percent": 39.59075453367875
+    },
+    {
+      "world": 5,
+      "assets": 73,
+      "before": {
+        "triangles": 95900,
+        "meshes": 1642,
+        "surfaces": 1642
+      },
+      "after": {
+        "triangles": 56146,
+        "meshes": 846,
+        "surfaces": 981
+      },
+      "reduction_percent": 41.45359749739311
+    }
+  ],
+  "statuses": {
+    "optimizado": 259,
+    "conservado_suficientemente_optimizado": 5,
+    "revertido_calidad_visual": 1,
+    "conservado_revision_m3": 9,
+    "revertido_colision_derivada": 6,
+    "conservado_articulacion_futura": 1
+  }
+}

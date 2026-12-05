@@ -1,0 +1,47 @@
+[
+  {
+    "path": "Assets/Mundo 3/Contaminacion/N32_Emisor_de_smog_pequeno.fbx",
+    "delta": 4.768371599794818e-07,
+    "status": "PASS"
+  },
+  {
+    "path": "Assets/Mundo 3/Contaminacion/N33_Emisor_de_smog_grande.fbx",
+    "delta": 1.1920928955013073e-07,
+    "status": "PASS"
+  },
+  {
+    "path": "Assets/Mundo 3/Contaminacion/O04_Chimenea_contaminante.fbx",
+    "delta": 0.0,
+    "status": "PASS"
+  },
+  {
+    "path": "Assets/Mundo 3/Funcionales/N27_Estacion_de_filtrado.fbx",
+    "delta": 0.0,
+    "status": "PASS"
+  },
+  {
+    "path": "Assets/Mundo 3/Funcionales/N28_Rack_de_cartuchos.fbx",
+    "delta": 0.0,
+    "status": "PASS"
+  },
+  {
+    "path": "Assets/Mundo 3/Funcionales/N50_Purificador_de_arena.fbx",
+    "delta": 0.0,
+    "status": "PASS"
+  },
+  {
+    "path": "Assets/Mundo 3/Funcionales/N52_Generador_de_smog_del_jefe.fbx",
+    "delta": 0.0,
+    "status": "PASS"
+  },
+  {
+    "path": "Assets/Mundo 3/Funcionales/O12_Purificador_de_aire.fbx",
+    "delta": 0.0,
+    "status": "PASS"
+  },
+  {
+    "path": "Assets/Mundo 3/Funcionales/O13_Dispensador_de_filtros.fbx",
+    "delta": 0.0,
+    "status": "PASS"
+  }
+]
