@@ -39,11 +39,11 @@
         "surfaces": 2300
       },
       "after": {
-        "triangles": 97638,
+        "triangles": 91394,
         "meshes": 2066,
         "surfaces": 2116
       },
-      "reduction_percent": 18.64042397173522
+      "reduction_percent": 23.843410439304048
     },
     {
       "world": 4,
@@ -77,10 +77,9 @@
     }
   ],
   "statuses": {
-    "optimizado": 259,
+    "optimizado": 268,
     "conservado_suficientemente_optimizado": 5,
     "revertido_calidad_visual": 1,
-    "conservado_revision_m3": 9,
     "revertido_colision_derivada": 6,
     "conservado_articulacion_futura": 1
   }
