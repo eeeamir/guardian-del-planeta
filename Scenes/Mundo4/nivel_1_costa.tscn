@@ -1,10 +1,9 @@
-[gd_scene load_steps=46 format=3]
+[gd_scene format=3]
 
 [ext_resource type="Script" path="res://Scripts/Mundo4/nivel.gd" id="level"]
 [ext_resource type="Script" path="res://Scripts/Mundo4/guardian_avanzado.gd" id="player"]
 [ext_resource type="PackedScene" path="res://Scenes/Personajes/guardian.tscn" id="guardian"]
 [ext_resource type="PackedScene" path="res://Scenes/Interfaz/hud_nivel.tscn" id="hud"]
-[ext_resource type="Script" path="res://Scripts/Mundo4/decoracion.gd" id="decor"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 4/Terreno/N01_Arena_recta.fbx" id="a_land"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 4/Pisos modulares/N14_Plataforma_amplia_muelle.fbx" id="a_dock"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 4/Obstaculos/O06_Boya_marina.fbx" id="a_buoy"]
@@ -12,10 +11,6 @@
 [ext_resource type="PackedScene" path="res://Assets/Mundo 4/Vegetacion/N32_Coral_recuperado.fbx" id="a_coral2"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 4/Vegetacion/N35_Alga_marina.fbx" id="a_algae"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 4/Obstaculos/N46_Faro_pequeno.fbx" id="a_lighthouse"]
-[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Funcionales/O10_Red_recolectora.fbx" id="a_collect"]
-[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Funcionales/O11_Botas_criogenicas.fbx" id="a_boots"]
-[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Funcionales/N39_Estacion_reciclaje_ampliada.fbx" id="a_recycle"]
-[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Funcionales/O14_Checkpoint_acuatico.fbx" id="a_checkpoint"]
 [ext_resource type="Script" path="res://Scripts/Mundo4/baliza.gd" id="cp"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/baliza.tscn" id="s_baliza"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/estacion_reciclaje.tscn" id="s_estacion_reciclaje"]
@@ -34,16 +29,25 @@
 [ext_resource type="PackedScene" path="res://Assets/Mundo 4/Fauna/N28_Tortuga_liberada.fbx" id="a_freed"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 4/Contaminacion/N25_Cajon_plastico.fbx" id="a_crate"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/salida_nivel.tscn" id="s_salida_nivel"]
-[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Funcionales/O13_Estacion_flotante_reciclaje.fbx" id="a_floatStation"]
 
 [ext_resource type="Script" path="res://Scripts/Mundo4/riesgo_ambiental.gd" id="riesgo"]
 
+[ext_resource type="Script" path="res://Scripts/Sistemas/decoracion_editable.gd" id="decor_edit"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Terreno/N34_Roca_costera_grande.fbx" id="rem_coastrock"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Terreno/N36_Arrecife_decorativo.fbx" id="rem_reef"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Terreno/N09_Borde_agua_rompiente.fbx" id="rem_waves"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Funcionales/N43_Grua_recolectora.fbx" id="rem_crane"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Fauna/N29_Peces_ambientacion.fbx" id="rem_fish"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Obstaculos/N48_Barrera_flotante_antirresiduos.fbx" id="rem_rope"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Obstaculos/N47_Senal_marina.fbx" id="rem_signal"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Funcionales/N44_Recuperacion_marina.fbx" id="rem_recovery"]
+
 [sub_resource type="Environment" id="env"]
 background_mode = 1
-background_color = Color(0.38, 0.63, 0.73, 1)
+background_color = Color(0.40, 0.68, 0.78, 1)
 ambient_light_source = 3
 ambient_light_color = Color(0.85, 0.92, 1, 1)
-ambient_light_energy = 0.9
+ambient_light_energy = 1.04
 
 [sub_resource type="StandardMaterial3D" id="mat_Playa"]
 albedo_color = Color(0.55, 0.45, 0.30, 1)
@@ -84,11 +88,11 @@ environment = SubResource("env")
 
 [node name="Sol" type="DirectionalLight3D" parent="."]
 rotation_degrees = Vector3(-52, -35, 0)
-light_energy = 1.3
+light_energy = 1.24
 shadow_enabled = true
 
 [node name="JugadorGuia" parent="." instance=ExtResource("guardian")]
-position = Vector3(0, 1.12, 2)
+position = Vector3(0, 0.94, 2)
 script = ExtResource("player")
 collision_mask = 1
 
@@ -103,7 +107,7 @@ visible = false
 
 [node name="Objetivos" type="Node3D" parent="07_Juego"]
 
-[node name="Playa" type="StaticBody3D" parent="Decoracion"]
+[node name="Playa" type="StaticBody3D" parent="Decoracion" groups=["no_transparentar"]]
 position = Vector3(0, -0.42, -8)
 
 [node name="Malla" type="MeshInstance3D" parent="Decoracion/Playa"]
@@ -114,14 +118,16 @@ shape = SubResource("col_Playa")
 
 [node name="Superficie" type="Node3D" parent="Decoracion/Playa"]
 position = Vector3(0, 0.4, 0)
-script = ExtResource("decor")
-recurso = ExtResource("a_land")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(17, 0.12, 25)
 exacto = true
-colision = false
-caja_colision = Vector3(1.2, 0.12, 1.2)
 
-[node name="Muelle" type="StaticBody3D" parent="Decoracion"]
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Playa/Superficie"]
+
+
+[node name="Asset" parent="Decoracion/Playa/Superficie/ModeloAsset" instance=ExtResource("a_land")]
+
+[node name="Muelle" type="StaticBody3D" parent="Decoracion" groups=["no_transparentar"]]
 position = Vector3(0, -0.42, -25)
 
 [node name="Malla" type="MeshInstance3D" parent="Decoracion/Muelle"]
@@ -132,377 +138,19 @@ shape = SubResource("col_Muelle")
 
 [node name="Superficie" type="Node3D" parent="Decoracion/Muelle"]
 position = Vector3(0, 0.4, 0)
-script = ExtResource("decor")
-recurso = ExtResource("a_dock")
+script = ExtResource("decor_edit")
 dimensiones = Vector3(12, 0.12, 9)
 exacto = true
-colision = false
-caja_colision = Vector3(1.2, 0.12, 1.2)
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Muelle/Superficie"]
+
+
+[node name="Asset" parent="Decoracion/Muelle/Superficie/ModeloAsset" instance=ExtResource("a_dock")]
 
 [node name="AmbienteVisual" type="MeshInstance3D" parent="."]
 position = Vector3(0, -0.6, -20)
 mesh = SubResource("water_mesh")
 material_override = SubResource("water_mat")
-
-[node name="BoyaO0" type="Node3D" parent="Decoracion"]
-position = Vector3(-10, -0.5, 1)
-script = ExtResource("decor")
-recurso = ExtResource("a_buoy")
-dimensiones = Vector3(0.8, 1.6, 0.8)
-exacto = false
-colision = false
-caja_colision = Vector3(0.8, 1.6, 0.8)
-
-[node name="BoyaE0" type="Node3D" parent="Decoracion"]
-position = Vector3(10, -0.5, 1)
-script = ExtResource("decor")
-recurso = ExtResource("a_buoy")
-dimensiones = Vector3(0.8, 1.6, 0.8)
-exacto = false
-colision = false
-caja_colision = Vector3(0.8, 1.6, 0.8)
-
-[node name="Coral0" type="Node3D" parent="Decoracion"]
-position = Vector3(12, -0.5, 0)
-script = ExtResource("decor")
-recurso = ExtResource("a_coral")
-dimensiones = Vector3(2, 1.3, 2)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.3, 1.2)
-
-[node name="CoralSano0" type="Node3D" parent="Decoracion/Restaurado"]
-position = Vector3(14, -0.5, 0)
-script = ExtResource("decor")
-recurso = ExtResource("a_coral2")
-dimensiones = Vector3(2, 1.3, 2)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.3, 1.2)
-
-[node name="Alga0" type="Node3D" parent="Decoracion"]
-position = Vector3(-12, -0.5, 1)
-script = ExtResource("decor")
-recurso = ExtResource("a_algae")
-dimensiones = Vector3(1.4, 1, 1.4)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1, 1.2)
-
-[node name="BoyaO1" type="Node3D" parent="Decoracion"]
-position = Vector3(-10, -0.5, -6)
-script = ExtResource("decor")
-recurso = ExtResource("a_buoy")
-dimensiones = Vector3(0.8, 1.6, 0.8)
-exacto = false
-colision = false
-caja_colision = Vector3(0.8, 1.6, 0.8)
-
-[node name="BoyaE1" type="Node3D" parent="Decoracion"]
-position = Vector3(10, -0.5, -6)
-script = ExtResource("decor")
-recurso = ExtResource("a_buoy")
-dimensiones = Vector3(0.8, 1.6, 0.8)
-exacto = false
-colision = false
-caja_colision = Vector3(0.8, 1.6, 0.8)
-
-[node name="Coral1" type="Node3D" parent="Decoracion"]
-position = Vector3(-12, -0.5, -7)
-script = ExtResource("decor")
-recurso = ExtResource("a_coral")
-dimensiones = Vector3(2, 1.3, 2)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.3, 1.2)
-
-[node name="CoralSano1" type="Node3D" parent="Decoracion/Restaurado"]
-position = Vector3(-14, -0.5, -7)
-script = ExtResource("decor")
-recurso = ExtResource("a_coral2")
-dimensiones = Vector3(2, 1.3, 2)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.3, 1.2)
-
-[node name="Alga1" type="Node3D" parent="Decoracion"]
-position = Vector3(12, -0.5, -6)
-script = ExtResource("decor")
-recurso = ExtResource("a_algae")
-dimensiones = Vector3(1.4, 1, 1.4)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1, 1.2)
-
-[node name="BoyaO2" type="Node3D" parent="Decoracion"]
-position = Vector3(-10, -0.5, -13)
-script = ExtResource("decor")
-recurso = ExtResource("a_buoy")
-dimensiones = Vector3(0.8, 1.6, 0.8)
-exacto = false
-colision = false
-caja_colision = Vector3(0.8, 1.6, 0.8)
-
-[node name="BoyaE2" type="Node3D" parent="Decoracion"]
-position = Vector3(10, -0.5, -13)
-script = ExtResource("decor")
-recurso = ExtResource("a_buoy")
-dimensiones = Vector3(0.8, 1.6, 0.8)
-exacto = false
-colision = false
-caja_colision = Vector3(0.8, 1.6, 0.8)
-
-[node name="Coral2" type="Node3D" parent="Decoracion"]
-position = Vector3(12, -0.5, -14)
-script = ExtResource("decor")
-recurso = ExtResource("a_coral")
-dimensiones = Vector3(2, 1.3, 2)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.3, 1.2)
-
-[node name="CoralSano2" type="Node3D" parent="Decoracion/Restaurado"]
-position = Vector3(14, -0.5, -14)
-script = ExtResource("decor")
-recurso = ExtResource("a_coral2")
-dimensiones = Vector3(2, 1.3, 2)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.3, 1.2)
-
-[node name="Alga2" type="Node3D" parent="Decoracion"]
-position = Vector3(-12, -0.5, -13)
-script = ExtResource("decor")
-recurso = ExtResource("a_algae")
-dimensiones = Vector3(1.4, 1, 1.4)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1, 1.2)
-
-[node name="BoyaO3" type="Node3D" parent="Decoracion"]
-position = Vector3(-10, -0.5, -20)
-script = ExtResource("decor")
-recurso = ExtResource("a_buoy")
-dimensiones = Vector3(0.8, 1.6, 0.8)
-exacto = false
-colision = false
-caja_colision = Vector3(0.8, 1.6, 0.8)
-
-[node name="BoyaE3" type="Node3D" parent="Decoracion"]
-position = Vector3(10, -0.5, -20)
-script = ExtResource("decor")
-recurso = ExtResource("a_buoy")
-dimensiones = Vector3(0.8, 1.6, 0.8)
-exacto = false
-colision = false
-caja_colision = Vector3(0.8, 1.6, 0.8)
-
-[node name="Coral3" type="Node3D" parent="Decoracion"]
-position = Vector3(-12, -0.5, -21)
-script = ExtResource("decor")
-recurso = ExtResource("a_coral")
-dimensiones = Vector3(2, 1.3, 2)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.3, 1.2)
-
-[node name="CoralSano3" type="Node3D" parent="Decoracion/Restaurado"]
-position = Vector3(-14, -0.5, -21)
-script = ExtResource("decor")
-recurso = ExtResource("a_coral2")
-dimensiones = Vector3(2, 1.3, 2)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.3, 1.2)
-
-[node name="Alga3" type="Node3D" parent="Decoracion"]
-position = Vector3(12, -0.5, -20)
-script = ExtResource("decor")
-recurso = ExtResource("a_algae")
-dimensiones = Vector3(1.4, 1, 1.4)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1, 1.2)
-
-[node name="BoyaO4" type="Node3D" parent="Decoracion"]
-position = Vector3(-10, -0.5, -27)
-script = ExtResource("decor")
-recurso = ExtResource("a_buoy")
-dimensiones = Vector3(0.8, 1.6, 0.8)
-exacto = false
-colision = false
-caja_colision = Vector3(0.8, 1.6, 0.8)
-
-[node name="BoyaE4" type="Node3D" parent="Decoracion"]
-position = Vector3(10, -0.5, -27)
-script = ExtResource("decor")
-recurso = ExtResource("a_buoy")
-dimensiones = Vector3(0.8, 1.6, 0.8)
-exacto = false
-colision = false
-caja_colision = Vector3(0.8, 1.6, 0.8)
-
-[node name="Coral4" type="Node3D" parent="Decoracion"]
-position = Vector3(12, -0.5, -28)
-script = ExtResource("decor")
-recurso = ExtResource("a_coral")
-dimensiones = Vector3(2, 1.3, 2)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.3, 1.2)
-
-[node name="CoralSano4" type="Node3D" parent="Decoracion/Restaurado"]
-position = Vector3(14, -0.5, -28)
-script = ExtResource("decor")
-recurso = ExtResource("a_coral2")
-dimensiones = Vector3(2, 1.3, 2)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.3, 1.2)
-
-[node name="Alga4" type="Node3D" parent="Decoracion"]
-position = Vector3(-12, -0.5, -27)
-script = ExtResource("decor")
-recurso = ExtResource("a_algae")
-dimensiones = Vector3(1.4, 1, 1.4)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1, 1.2)
-
-[node name="BoyaO5" type="Node3D" parent="Decoracion"]
-position = Vector3(-10, -0.5, -34)
-script = ExtResource("decor")
-recurso = ExtResource("a_buoy")
-dimensiones = Vector3(0.8, 1.6, 0.8)
-exacto = false
-colision = false
-caja_colision = Vector3(0.8, 1.6, 0.8)
-
-[node name="BoyaE5" type="Node3D" parent="Decoracion"]
-position = Vector3(10, -0.5, -34)
-script = ExtResource("decor")
-recurso = ExtResource("a_buoy")
-dimensiones = Vector3(0.8, 1.6, 0.8)
-exacto = false
-colision = false
-caja_colision = Vector3(0.8, 1.6, 0.8)
-
-[node name="Coral5" type="Node3D" parent="Decoracion"]
-position = Vector3(-12, -0.5, -35)
-script = ExtResource("decor")
-recurso = ExtResource("a_coral")
-dimensiones = Vector3(2, 1.3, 2)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.3, 1.2)
-
-[node name="CoralSano5" type="Node3D" parent="Decoracion/Restaurado"]
-position = Vector3(-14, -0.5, -35)
-script = ExtResource("decor")
-recurso = ExtResource("a_coral2")
-dimensiones = Vector3(2, 1.3, 2)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.3, 1.2)
-
-[node name="Alga5" type="Node3D" parent="Decoracion"]
-position = Vector3(12, -0.5, -34)
-script = ExtResource("decor")
-recurso = ExtResource("a_algae")
-dimensiones = Vector3(1.4, 1, 1.4)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1, 1.2)
-
-[node name="BoyaO6" type="Node3D" parent="Decoracion"]
-position = Vector3(-10, -0.5, -41)
-script = ExtResource("decor")
-recurso = ExtResource("a_buoy")
-dimensiones = Vector3(0.8, 1.6, 0.8)
-exacto = false
-colision = false
-caja_colision = Vector3(0.8, 1.6, 0.8)
-
-[node name="BoyaE6" type="Node3D" parent="Decoracion"]
-position = Vector3(10, -0.5, -41)
-script = ExtResource("decor")
-recurso = ExtResource("a_buoy")
-dimensiones = Vector3(0.8, 1.6, 0.8)
-exacto = false
-colision = false
-caja_colision = Vector3(0.8, 1.6, 0.8)
-
-[node name="Coral6" type="Node3D" parent="Decoracion"]
-position = Vector3(12, -0.5, -42)
-script = ExtResource("decor")
-recurso = ExtResource("a_coral")
-dimensiones = Vector3(2, 1.3, 2)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.3, 1.2)
-
-[node name="CoralSano6" type="Node3D" parent="Decoracion/Restaurado"]
-position = Vector3(14, -0.5, -42)
-script = ExtResource("decor")
-recurso = ExtResource("a_coral2")
-dimensiones = Vector3(2, 1.3, 2)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.3, 1.2)
-
-[node name="Alga6" type="Node3D" parent="Decoracion"]
-position = Vector3(-12, -0.5, -41)
-script = ExtResource("decor")
-recurso = ExtResource("a_algae")
-dimensiones = Vector3(1.4, 1, 1.4)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1, 1.2)
-
-[node name="Faro" type="Node3D" parent="Decoracion"]
-position = Vector3(-6, 0, 3)
-script = ExtResource("decor")
-recurso = ExtResource("a_lighthouse")
-dimensiones = Vector3(1.8, 3.6, 1.8)
-exacto = false
-colision = true
-caja_colision = Vector3(1.2, 3.6, 1.2)
-
-[node name="RedExhibicion" type="Node3D" parent="Decoracion"]
-position = Vector3(4, 0, 3)
-script = ExtResource("decor")
-recurso = ExtResource("a_collect")
-dimensiones = Vector3(1.3, 1.4, 1.3)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.4, 1.2)
-
-[node name="BotasExhibicion" type="Node3D" parent="Decoracion"]
-position = Vector3(6, 0, 3)
-script = ExtResource("decor")
-recurso = ExtResource("a_boots")
-dimensiones = Vector3(1.3, 1.2, 1.3)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.2, 1.2)
-
-[node name="PuestoReciclaje" type="Node3D" parent="Decoracion"]
-position = Vector3(6.2, 0, -3)
-script = ExtResource("decor")
-recurso = ExtResource("a_recycle")
-dimensiones = Vector3(1.4, 1.9, 1.4)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.9, 1.2)
-
-[node name="PuestoBaliza" type="Node3D" parent="Decoracion"]
-position = Vector3(-6.2, 0, -3)
-script = ExtResource("decor")
-recurso = ExtResource("a_checkpoint")
-dimensiones = Vector3(1.2, 1.9, 1.2)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.9, 1.2)
 
 [node name="Inicio" type="Label3D" parent="Decoracion"]
 position = Vector3(0, 3, 3)
@@ -525,14 +173,17 @@ id_estacion = "RC01"
 position = Vector3(6, 0, -5)
 script = ExtResource("supply")
 
-[node name="Equipo_Dispensador" type="Node3D" parent="Decoracion"]
-position = Vector3(6, 0, -5)
-script = ExtResource("decor")
-recurso = ExtResource("a_supply")
-dimensiones = Vector3(1.3, 1.7, 1.3)
+[node name="Equipo" type="Node3D" parent="07_Juego/Dispensador"]
+position = Vector3(0, 0, 0)
+rotation_degrees = Vector3(0, 0, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(1.5, 1.7, 1.5)
 exacto = false
-colision = false
-caja_colision = Vector3(1.2, 1.7, 1.2)
+
+[node name="ModeloAsset" type="Node3D" parent="07_Juego/Dispensador/Equipo"]
+
+
+[node name="Asset" parent="07_Juego/Dispensador/Equipo/ModeloAsset" instance=ExtResource("a_supply")]
 
 [node name="Rotulo_Dispensador" type="Label3D" parent="Decoracion"]
 position = Vector3(6, 2.1, -5)
@@ -562,7 +213,7 @@ tipo_moneda = "oxigeno"
 id_objeto = "4-1/moneda/3"
 
 [node name="EcoDato1" parent="07_Juego" instance=ExtResource("s_ecodato")]
-position = Vector3(-6, 0, -1)
+position = Vector3(-5.8, 0, 0)
 id_objeto = "4-1/ed/1"
 titulo = "Residuos marinos"
 texto = "Las redes y bolsas abandonadas pueden atrapar fauna marina."
@@ -669,13 +320,13 @@ position = Vector3(4, 0, -24)
 id_estacion = "RC02"
 
 [node name="EcoDato2" parent="07_Juego" instance=ExtResource("s_ecodato")]
-position = Vector3(5, 0, -11)
+position = Vector3(5.4, 0, -11)
 id_objeto = "4-1/ed/2"
 titulo = "Prevención"
 texto = "Reducir plásticos de un solo uso disminuye residuos."
 
 [node name="EcoDato3" parent="07_Juego" instance=ExtResource("s_ecodato")]
-position = Vector3(-4, 0, -24)
+position = Vector3(-4.5, 0, -25)
 id_objeto = "4-1/ed/3"
 titulo = "Reciclaje"
 texto = "Separa los residuos por material, no solo por color."
@@ -695,15 +346,6 @@ pixel_size = 0.006
 outline_size = 10
 text = "MUELLE · neutraliza el barco"
 
-[node name="EstacionMuelle" type="Node3D" parent="Decoracion"]
-position = Vector3(5.5, 0, -25)
-script = ExtResource("decor")
-recurso = ExtResource("a_floatStation")
-dimensiones = Vector3(2.3, 2.4, 2.3)
-exacto = false
-colision = false
-caja_colision = Vector3(1.2, 2.4, 1.2)
-
 [node name="OleajeMuelle" type="Node3D" parent="07_Juego"]
 position = Vector3(0, 0, -22)
 script = ExtResource("riesgo")
@@ -711,3 +353,599 @@ tipo = "oleaje"
 fase_desde = 2
 intervalo = 9.0
 desactivar_con = Array[String](["B01"])
+
+[node name="Composicion0" type="Node3D" parent="Decoracion"]
+position = Vector3(-7, 0, 3)
+rotation_degrees = Vector3(0, 0, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.3, 5, 2.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Composicion0"]
+
+
+[node name="Asset" parent="Decoracion/Composicion0/ModeloAsset" instance=ExtResource("a_lighthouse")]
+
+[node name="Composicion1" type="Node3D" parent="Decoracion"]
+position = Vector3(7, 0, -15)
+rotation_degrees = Vector3(0, 23, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.7, 3.5, 2.7)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Composicion1"]
+
+
+[node name="Asset" parent="Decoracion/Composicion1/ModeloAsset" instance=ExtResource("rem_crane")]
+
+[node name="Composicion2" type="Node3D" parent="Decoracion"]
+position = Vector3(-10, -0.4, 0)
+rotation_degrees = Vector3(0, 46, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(4, 1.7, 3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Composicion2"]
+
+
+[node name="Asset" parent="Decoracion/Composicion2/ModeloAsset" instance=ExtResource("rem_coastrock")]
+
+[node name="Composicion3" type="Node3D" parent="Decoracion"]
+position = Vector3(10, -0.4, -8)
+rotation_degrees = Vector3(0, 69, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(4.5, 1.8, 3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Composicion3"]
+
+
+[node name="Asset" parent="Decoracion/Composicion3/ModeloAsset" instance=ExtResource("rem_coastrock")]
+
+[node name="Composicion4" type="Node3D" parent="Decoracion"]
+position = Vector3(-9, -0.55, -15)
+rotation_degrees = Vector3(0, 2, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2, 0.25, 8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Composicion4"]
+
+
+[node name="Asset" parent="Decoracion/Composicion4/ModeloAsset" instance=ExtResource("rem_waves")]
+
+[node name="Composicion5" type="Node3D" parent="Decoracion"]
+position = Vector3(9, -0.45, -21)
+rotation_degrees = Vector3(0, 25, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2, 0.6, 6)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Composicion5"]
+
+
+[node name="Asset" parent="Decoracion/Composicion5/ModeloAsset" instance=ExtResource("rem_rope")]
+
+[node name="Composicion6" type="Node3D" parent="Decoracion"]
+position = Vector3(-6.8, 0, -19)
+rotation_degrees = Vector3(0, 48, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(1, 1.9, 1)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Composicion6"]
+
+
+[node name="Asset" parent="Decoracion/Composicion6/ModeloAsset" instance=ExtResource("rem_signal")]
+
+[node name="Composicion7" type="Node3D" parent="Decoracion"]
+position = Vector3(5, 0, -27)
+rotation_degrees = Vector3(0, 71, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(1.8, 1.4, 1.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Composicion7"]
+
+
+[node name="Asset" parent="Decoracion/Composicion7/ModeloAsset" instance=ExtResource("rem_recovery")]
+
+[node name="SenalSector0" type="Label3D" parent="Decoracion"]
+position = Vector3(0, 2.9, 3)
+billboard = 1
+font_size = 36
+outline_size = 9
+pixel_size = 0.006
+modulate = Color(0.82, 0.95, 1, 1)
+text = "BRIGADA COSTERA"
+
+[node name="SenalSector1" type="Label3D" parent="Decoracion"]
+position = Vector3(0, 2.9, -13)
+billboard = 1
+font_size = 36
+outline_size = 9
+pixel_size = 0.006
+modulate = Color(0.82, 0.95, 1, 1)
+text = "ZONA DE RESCATE"
+
+[node name="SenalSector2" type="Label3D" parent="Decoracion"]
+position = Vector3(0, 2.9, -26)
+billboard = 1
+font_size = 36
+outline_size = 9
+pixel_size = 0.006
+modulate = Color(0.82, 0.95, 1, 1)
+text = "MUELLE · RECICLAJE"
+
+[node name="Coral0" type="Node3D" parent="Decoracion"]
+position = Vector3(10, -0.5, -1)
+rotation_degrees = Vector3(0, 0, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.3, 1.6, 2.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Coral0"]
+
+
+[node name="Asset" parent="Decoracion/Coral0/ModeloAsset" instance=ExtResource("a_coral")]
+
+[node name="CoralSano0" type="Node3D" parent="Decoracion/Restaurado"]
+position = Vector3(10, -0.5, -1)
+rotation_degrees = Vector3(0, 0, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.3, 1.6, 2.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Restaurado/CoralSano0"]
+
+
+[node name="Asset" parent="Decoracion/Restaurado/CoralSano0/ModeloAsset" instance=ExtResource("a_coral2")]
+
+[node name="Arrecife0" type="Node3D" parent="Decoracion"]
+position = Vector3(11.7, -0.58, 0.19999999999999996)
+rotation_degrees = Vector3(0, 0, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(3.5, 0.8, 3.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Arrecife0"]
+
+
+[node name="Asset" parent="Decoracion/Arrecife0/ModeloAsset" instance=ExtResource("rem_reef")]
+
+[node name="Alga0" type="Node3D" parent="Decoracion"]
+position = Vector3(9.5, -0.55, -2.9)
+rotation_degrees = Vector3(0, 0, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(1.3, 1.2, 1.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Alga0"]
+
+
+[node name="Asset" parent="Decoracion/Alga0/ModeloAsset" instance=ExtResource("a_algae")]
+
+[node name="Peces0" type="Node3D" parent="Decoracion"]
+position = Vector3(10, -0.3, 1.2000000000000002)
+rotation_degrees = Vector3(0, 0, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.1, 0.8, 2.1)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Peces0"]
+
+
+[node name="Asset" parent="Decoracion/Peces0/ModeloAsset" instance=ExtResource("rem_fish")]
+
+[node name="Coral1" type="Node3D" parent="Decoracion"]
+position = Vector3(-11, -0.5, -6)
+rotation_degrees = Vector3(0, 31, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.6999999999999997, 1.6, 2.6999999999999997)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Coral1"]
+
+
+[node name="Asset" parent="Decoracion/Coral1/ModeloAsset" instance=ExtResource("a_coral")]
+
+[node name="CoralSano1" type="Node3D" parent="Decoracion/Restaurado"]
+position = Vector3(-11, -0.5, -6)
+rotation_degrees = Vector3(0, 31, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.6999999999999997, 1.6, 2.6999999999999997)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Restaurado/CoralSano1"]
+
+
+[node name="Asset" parent="Decoracion/Restaurado/CoralSano1/ModeloAsset" instance=ExtResource("a_coral2")]
+
+[node name="Arrecife1" type="Node3D" parent="Decoracion"]
+position = Vector3(-12.7, -0.58, -4.8)
+rotation_degrees = Vector3(0, 29, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(3.5, 0.8, 3.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Arrecife1"]
+
+
+[node name="Asset" parent="Decoracion/Arrecife1/ModeloAsset" instance=ExtResource("rem_reef")]
+
+[node name="Alga1" type="Node3D" parent="Decoracion"]
+position = Vector3(-10.5, -0.55, -7.9)
+rotation_degrees = Vector3(0, 19, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(1.3, 1.2, 1.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Alga1"]
+
+
+[node name="Asset" parent="Decoracion/Alga1/ModeloAsset" instance=ExtResource("a_algae")]
+
+[node name="Coral2" type="Node3D" parent="Decoracion"]
+position = Vector3(10, -0.5, -12)
+rotation_degrees = Vector3(0, 62, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(3.0999999999999996, 1.6, 3.0999999999999996)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Coral2"]
+
+
+[node name="Asset" parent="Decoracion/Coral2/ModeloAsset" instance=ExtResource("a_coral")]
+
+[node name="CoralSano2" type="Node3D" parent="Decoracion/Restaurado"]
+position = Vector3(10, -0.5, -12)
+rotation_degrees = Vector3(0, 62, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(3.0999999999999996, 1.6, 3.0999999999999996)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Restaurado/CoralSano2"]
+
+
+[node name="Asset" parent="Decoracion/Restaurado/CoralSano2/ModeloAsset" instance=ExtResource("a_coral2")]
+
+[node name="Arrecife2" type="Node3D" parent="Decoracion"]
+position = Vector3(11.7, -0.58, -10.8)
+rotation_degrees = Vector3(0, 58, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(3.5, 0.8, 3.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Arrecife2"]
+
+
+[node name="Asset" parent="Decoracion/Arrecife2/ModeloAsset" instance=ExtResource("rem_reef")]
+
+[node name="Alga2" type="Node3D" parent="Decoracion"]
+position = Vector3(9.5, -0.55, -13.9)
+rotation_degrees = Vector3(0, 38, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(1.3, 1.2, 1.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Alga2"]
+
+
+[node name="Asset" parent="Decoracion/Alga2/ModeloAsset" instance=ExtResource("a_algae")]
+
+[node name="Peces2" type="Node3D" parent="Decoracion"]
+position = Vector3(10, -0.3, -9.8)
+rotation_degrees = Vector3(0, 30, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.1, 0.8, 2.1)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Peces2"]
+
+
+[node name="Asset" parent="Decoracion/Peces2/ModeloAsset" instance=ExtResource("rem_fish")]
+
+[node name="Coral3" type="Node3D" parent="Decoracion"]
+position = Vector3(-10, -0.5, -17)
+rotation_degrees = Vector3(0, 93, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.3, 1.6, 2.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Coral3"]
+
+
+[node name="Asset" parent="Decoracion/Coral3/ModeloAsset" instance=ExtResource("a_coral")]
+
+[node name="CoralSano3" type="Node3D" parent="Decoracion/Restaurado"]
+position = Vector3(-10, -0.5, -17)
+rotation_degrees = Vector3(0, 93, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.3, 1.6, 2.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Restaurado/CoralSano3"]
+
+
+[node name="Asset" parent="Decoracion/Restaurado/CoralSano3/ModeloAsset" instance=ExtResource("a_coral2")]
+
+[node name="Arrecife3" type="Node3D" parent="Decoracion"]
+position = Vector3(-11.7, -0.58, -15.8)
+rotation_degrees = Vector3(0, 87, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(3.5, 0.8, 3.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Arrecife3"]
+
+
+[node name="Asset" parent="Decoracion/Arrecife3/ModeloAsset" instance=ExtResource("rem_reef")]
+
+[node name="Alga3" type="Node3D" parent="Decoracion"]
+position = Vector3(-9.5, -0.55, -18.9)
+rotation_degrees = Vector3(0, 57, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(1.3, 1.2, 1.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Alga3"]
+
+
+[node name="Asset" parent="Decoracion/Alga3/ModeloAsset" instance=ExtResource("a_algae")]
+
+[node name="Coral4" type="Node3D" parent="Decoracion"]
+position = Vector3(9, -0.5, -22)
+rotation_degrees = Vector3(0, 124, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.6999999999999997, 1.6, 2.6999999999999997)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Coral4"]
+
+
+[node name="Asset" parent="Decoracion/Coral4/ModeloAsset" instance=ExtResource("a_coral")]
+
+[node name="CoralSano4" type="Node3D" parent="Decoracion/Restaurado"]
+position = Vector3(9, -0.5, -22)
+rotation_degrees = Vector3(0, 124, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.6999999999999997, 1.6, 2.6999999999999997)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Restaurado/CoralSano4"]
+
+
+[node name="Asset" parent="Decoracion/Restaurado/CoralSano4/ModeloAsset" instance=ExtResource("a_coral2")]
+
+[node name="Arrecife4" type="Node3D" parent="Decoracion"]
+position = Vector3(10.7, -0.58, -20.8)
+rotation_degrees = Vector3(0, 116, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(3.5, 0.8, 3.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Arrecife4"]
+
+
+[node name="Asset" parent="Decoracion/Arrecife4/ModeloAsset" instance=ExtResource("rem_reef")]
+
+[node name="Alga4" type="Node3D" parent="Decoracion"]
+position = Vector3(8.5, -0.55, -23.9)
+rotation_degrees = Vector3(0, 76, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(1.3, 1.2, 1.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Alga4"]
+
+
+[node name="Asset" parent="Decoracion/Alga4/ModeloAsset" instance=ExtResource("a_algae")]
+
+[node name="Peces4" type="Node3D" parent="Decoracion"]
+position = Vector3(9, -0.3, -19.8)
+rotation_degrees = Vector3(0, 60, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.1, 0.8, 2.1)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Peces4"]
+
+
+[node name="Asset" parent="Decoracion/Peces4/ModeloAsset" instance=ExtResource("rem_fish")]
+
+[node name="Coral5" type="Node3D" parent="Decoracion"]
+position = Vector3(-9, -0.5, -27)
+rotation_degrees = Vector3(0, 155, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(3.0999999999999996, 1.6, 3.0999999999999996)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Coral5"]
+
+
+[node name="Asset" parent="Decoracion/Coral5/ModeloAsset" instance=ExtResource("a_coral")]
+
+[node name="CoralSano5" type="Node3D" parent="Decoracion/Restaurado"]
+position = Vector3(-9, -0.5, -27)
+rotation_degrees = Vector3(0, 155, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(3.0999999999999996, 1.6, 3.0999999999999996)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Restaurado/CoralSano5"]
+
+
+[node name="Asset" parent="Decoracion/Restaurado/CoralSano5/ModeloAsset" instance=ExtResource("a_coral2")]
+
+[node name="Arrecife5" type="Node3D" parent="Decoracion"]
+position = Vector3(-10.7, -0.58, -25.8)
+rotation_degrees = Vector3(0, 145, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(3.5, 0.8, 3.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Arrecife5"]
+
+
+[node name="Asset" parent="Decoracion/Arrecife5/ModeloAsset" instance=ExtResource("rem_reef")]
+
+[node name="Alga5" type="Node3D" parent="Decoracion"]
+position = Vector3(-8.5, -0.55, -28.9)
+rotation_degrees = Vector3(0, 95, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(1.3, 1.2, 1.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Alga5"]
+
+
+[node name="Asset" parent="Decoracion/Alga5/ModeloAsset" instance=ExtResource("a_algae")]
+
+[node name="Coral6" type="Node3D" parent="Decoracion"]
+position = Vector3(11, -0.5, -29)
+rotation_degrees = Vector3(0, 186, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.3, 1.6, 2.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Coral6"]
+
+
+[node name="Asset" parent="Decoracion/Coral6/ModeloAsset" instance=ExtResource("a_coral")]
+
+[node name="CoralSano6" type="Node3D" parent="Decoracion/Restaurado"]
+position = Vector3(11, -0.5, -29)
+rotation_degrees = Vector3(0, 186, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.3, 1.6, 2.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Restaurado/CoralSano6"]
+
+
+[node name="Asset" parent="Decoracion/Restaurado/CoralSano6/ModeloAsset" instance=ExtResource("a_coral2")]
+
+[node name="Arrecife6" type="Node3D" parent="Decoracion"]
+position = Vector3(12.7, -0.58, -27.8)
+rotation_degrees = Vector3(0, 174, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(3.5, 0.8, 3.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Arrecife6"]
+
+
+[node name="Asset" parent="Decoracion/Arrecife6/ModeloAsset" instance=ExtResource("rem_reef")]
+
+[node name="Alga6" type="Node3D" parent="Decoracion"]
+position = Vector3(10.5, -0.55, -30.9)
+rotation_degrees = Vector3(0, 114, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(1.3, 1.2, 1.3)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Alga6"]
+
+
+[node name="Asset" parent="Decoracion/Alga6/ModeloAsset" instance=ExtResource("a_algae")]
+
+[node name="Peces6" type="Node3D" parent="Decoracion"]
+position = Vector3(11, -0.3, -26.8)
+rotation_degrees = Vector3(0, 90, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.1, 0.8, 2.1)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Peces6"]
+
+
+[node name="Asset" parent="Decoracion/Peces6/ModeloAsset" instance=ExtResource("rem_fish")]
+
+[node name="BoyaRuta0" type="Node3D" parent="Decoracion"]
+position = Vector3(9, -0.52, 2)
+rotation_degrees = Vector3(0, 0, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 1.2, 0.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/BoyaRuta0"]
+
+
+[node name="Asset" parent="Decoracion/BoyaRuta0/ModeloAsset" instance=ExtResource("a_buoy")]
+
+[node name="BoyaRuta1" type="Node3D" parent="Decoracion"]
+position = Vector3(-9, -0.52, -4)
+rotation_degrees = Vector3(0, 25, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 1.2, 0.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/BoyaRuta1"]
+
+
+[node name="Asset" parent="Decoracion/BoyaRuta1/ModeloAsset" instance=ExtResource("a_buoy")]
+
+[node name="BoyaRuta2" type="Node3D" parent="Decoracion"]
+position = Vector3(9, -0.52, -12)
+rotation_degrees = Vector3(0, 50, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 1.2, 0.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/BoyaRuta2"]
+
+
+[node name="Asset" parent="Decoracion/BoyaRuta2/ModeloAsset" instance=ExtResource("a_buoy")]
+
+[node name="BoyaRuta3" type="Node3D" parent="Decoracion"]
+position = Vector3(-9, -0.52, -18)
+rotation_degrees = Vector3(0, 75, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 1.2, 0.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/BoyaRuta3"]
+
+
+[node name="Asset" parent="Decoracion/BoyaRuta3/ModeloAsset" instance=ExtResource("a_buoy")]
+
+[node name="BoyaRuta4" type="Node3D" parent="Decoracion"]
+position = Vector3(7, -0.52, -27)
+rotation_degrees = Vector3(0, 100, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 1.2, 0.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/BoyaRuta4"]
+
+
+[node name="Asset" parent="Decoracion/BoyaRuta4/ModeloAsset" instance=ExtResource("a_buoy")]
+
+[node name="BoyaRuta5" type="Node3D" parent="Decoracion"]
+position = Vector3(-7, -0.52, -27)
+rotation_degrees = Vector3(0, 125, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 1.2, 0.8)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/BoyaRuta5"]
+
+
+[node name="Asset" parent="Decoracion/BoyaRuta5/ModeloAsset" instance=ExtResource("a_buoy")]
+
+[node name="ReservaMuelle" type="Node3D" parent="07_Juego"]
+position = Vector3(-5, 0, -23)
+script = ExtResource("supply")
+
+[node name="Equipo" type="Node3D" parent="07_Juego/ReservaMuelle"]
+position = Vector3(0, 0, 0)
+rotation_degrees = Vector3(0, 0, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(1.5, 1.7, 1.5)
+exacto = false
+
+[node name="ModeloAsset" type="Node3D" parent="07_Juego/ReservaMuelle/Equipo"]
+
+
+[node name="Asset" parent="07_Juego/ReservaMuelle/Equipo/ModeloAsset" instance=ExtResource("a_supply")]
+
