@@ -4,7 +4,7 @@ Base: `43d4972afb20526ad1351dc2ada39896101a6c70`, rama remota `integracion/juego
 
 Los originales permanecen recuperables individualmente desde el commit base. `BASE_Y_RESPALDO.json` registra los hashes de los archivos versionados y los maestros externos de Blender; no se guardan modificaciones en esos maestros. Mundo 1 se utiliza solamente como referencia.
 
-Herramientas comprobadas: Blender 3.6.23 y Godot 4.7.2, Compatibility. La automatización importa los FBX oficiales, intenta Collapse desde el ratio de categoría y aumenta el ratio cuando falla la conservación de forma. Las piezas con 24 triángulos o menos se conservan; también se protegen rigs, pesos, shape keys, animaciones y modificadores. Se conservan los materiales nativos y los archivos de importación originales.
+Herramientas comprobadas: Blender 3.6.23 y Godot 4.7.2, Compatibility. La automatización importa los FBX oficiales, intenta Collapse desde el ratio de categoría y aumenta el ratio cuando falla la conservación de forma. En piezas con varios materiales usa Decimate Planar a 0.1 grados con fronteras de material, UV y normales protegidas: Collapse no respeta esos delimitadores. Las piezas con 24 triángulos o menos se conservan; también se protegen rigs, pesos, shape keys, animaciones y modificadores. Se conservan los materiales nativos y los archivos de importación originales.
 
 Cada pieza reducida debe mantener todos sus materiales, los límites dentro del 0.5 % de su diagonal y una distancia bidireccional de muestras a la superficie inferior al 1.2 % de su diagonal. Estas comprobaciones geométricas son filtros técnicos; no equivalen a aprobación artística. Shade Flat se aplica a las piezas reducidas; las piezas conservadas mantienen sus normales originales.
 

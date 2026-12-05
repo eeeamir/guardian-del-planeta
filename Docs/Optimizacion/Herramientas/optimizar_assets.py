@@ -41,6 +41,16 @@ def optimize_mesh(o, target):
     if diag<1e-8:return 'degenerate_preserved'
     tree=BVHTree.FromPolygons(verts,[tuple(p.vertices) for p in original.polygons])
     used={p.material_index for p in original.polygons}
+    # Collapse's delimit flags do not protect material borders. Preserve the original
+    # tessellated colour regions with planar dissolve on multi-material components.
+    if len(used)>1:
+        o.data=original.copy();bpy.context.view_layer.objects.active=o
+        mod=o.modifiers.new('Planos_y_materiales','DECIMATE');mod.decimate_type='DISSOLVE';mod.angle_limit=math.radians(.1);mod.delimit={'MATERIAL','UV','SEAM','SHARP','NORMAL'};mod.use_dissolve_boundaries=False
+        bpy.ops.object.modifier_apply(modifier=mod.name);o.data.calc_loop_triangles()
+        if len(o.data.loop_triangles)<len(original.loop_triangles) and used=={p.material_index for p in o.data.polygons}:
+            return 'planar_material_boundaries'
+        failed=o.data;o.data=original;bpy.data.meshes.remove(failed)
+        return 'preserved_material_boundaries'
     for r in sorted({target,.5,.6,.75,.9}):
         if r<target:continue
         o.data=original.copy(); bpy.context.view_layer.objects.active=o
@@ -111,9 +121,12 @@ def main():
                     bpy.ops.export_scene.fbx(filepath=str(temp),use_selection=True,object_types={'EMPTY','MESH','ARMATURE'},global_scale=1.,apply_unit_scale=True,apply_scale_options='FBX_SCALE_UNITS',axis_forward='-Z',axis_up='Y',use_space_transform=True,bake_space_transform=False,mesh_smooth_type='FACE',use_tspace=True,add_leaf_bones=False,bake_anim=False,use_custom_props=True,path_mode='AUTO')
                     load(temp);after=stats();errors=verify(before,after,removed)
                     if errors:temp.unlink();row.update(status='revertido_validacion',errors=errors,final=before,bytes_final=p.stat().st_size)
+                    elif after['triangles']==before['triangles'] and after['meshes']==before['meshes']:
+                        temp.unlink();dest.write_bytes(p.read_bytes());row.update(status='conservado_suficientemente_optimizado',final=before,bytes_final=p.stat().st_size)
                     else:temp.replace(dest);row.update(status='optimizado',final=after,bytes_final=dest.stat().st_size)
                 row.update(methods=dict(methods),removed_static_leaves=removed,ratio_initial=ratio(p))
-            rows.append(row);dump(OUT/f'{MODE}.json',rows)
+            rows.append(row)
+            if len(rows)%10==0:dump(OUT/f'{MODE}.json',rows)
             print('ASSET',MODE,rel, row.get('status','audit'),before['triangles'],row.get('final',before)['triangles'],flush=True)
         except Exception:
             rows.append(dict(path=rel.as_posix(),error=traceback.format_exc()));dump(OUT/f'{MODE}.json',rows);print(traceback.format_exc(),flush=True)

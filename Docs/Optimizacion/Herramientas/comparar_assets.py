@@ -43,7 +43,7 @@ def sheets():
             draw.text((x+8,y),view,font=font,fill='white')
             for j,version in enumerate(['base','pilot']):
                 p=WORK/version/'renders'/f"M{row['world']}_{row['code']}_{i}.png"
-                if p.exists():canvas.paste(Image.open(p).convert('RGB').resize((320,380)),(x+j*320,y+30))
+                if p.exists():canvas.paste(Image.open(p).convert('RGB').resize((320,320)),(x+j*320,y+30))
         canvas.save(dest/f"M{row['world']}_{row['code']}.jpg",quality=88)
     thumbs=[]
     for p in sorted(dest.glob('M*.jpg')):

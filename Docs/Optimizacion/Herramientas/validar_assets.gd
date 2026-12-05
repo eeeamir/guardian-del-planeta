@@ -86,6 +86,7 @@ func render_pilot() -> void:
 		var size = maxf((hi-lo).length(),0.1)
 		var model = load(path).instantiate(); stage.add_child(model)
 		camera.size = size * 1.12
+		await create_timer(1.5).timeout
 		for i in range(directions.size()):
 			camera.position = center + directions[i].normalized()*size*3
 			camera.look_at(center)
@@ -105,15 +106,20 @@ func benchmark() -> void:
 	var rows = []
 	for path in levels():
 		for repetition in range(2):
+			seed(20261204)
 			var start = Time.get_ticks_msec()
 			var packed = load(path)
 			if not packed is PackedScene:
 				rows.append({"path":path,"error":"cannot load"}); continue
-			var instance = packed.instantiate(); root.add_child(instance); current_scene = instance
+			var instance = packed.instantiate()
+			var static_scene = inspect(instance)
+			root.add_child(instance); current_scene = instance
 			var load_ms = Time.get_ticks_msec()-start
 			for i in range(45):
 				paused = false
 				await process_frame
+			var mission = instance.find_child("PanelMision", true, false)
+			if mission is CanvasItem: mission.hide()
 			var snapshot_data = inspect(instance)
 			var samples = []; var draws = []; var triangles = []
 			for i in range(90):
@@ -126,7 +132,7 @@ func benchmark() -> void:
 			if repetition == 0:
 				await RenderingServer.frame_post_draw
 				root.get_texture().get_image().save_png(output.get_base_dir().path_join(path.get_file().get_basename()+".png"))
-			rows.append({"path":path,"repetition":repetition,"load_ms":load_ms,"frame_ms":samples,"draw_calls":draws,"rendered_primitives":triangles,"ram_bytes":Performance.get_monitor(Performance.MEMORY_STATIC),"video_bytes":Performance.get_monitor(Performance.RENDER_VIDEO_MEM_USED),"scene":snapshot_data})
+			rows.append({"path":path,"repetition":repetition,"load_ms":load_ms,"frame_ms":samples,"draw_calls":draws,"rendered_primitives":triangles,"ram_bytes":Performance.get_monitor(Performance.MEMORY_STATIC),"video_bytes":Performance.get_monitor(Performance.RENDER_VIDEO_MEM_USED),"static_scene":static_scene,"scene":snapshot_data})
 			current_scene = null; instance.free(); paused = false
 			for i in range(3): await process_frame
 			save_json(output,rows)
