@@ -1,48 +1,99 @@
 extends Control
-const RUTAS = ["res://Scenes/Mundo2/nivel_1_raices.tscn", "res://Scenes/Mundo2/nivel_2_incendios.tscn", "res://Scenes/Mundo2/nivel_3_tronchador.tscn"]
-const NOMBRES = ["Raíces en peligro", "Incendios en la arboleda", "Tronchador"]
+## Selector del bosque: desbloqueo por victoria y continuidad de baliza.
+
+const NOMBRES = [
+    "Raíces en peligro",
+    "Incendios en la arboleda",
+    "Tronchador"
+]
+const IDS = ["2-1", "2-2", "2-3"]
+const ESCENAS = [
+    "res://Scenes/Mundo2/nivel_1_raices.tscn",
+    "res://Scenes/Mundo2/nivel_2_incendios.tscn",
+    "res://Scenes/Mundo2/nivel_3_tronchador.tscn"
+]
+const OBJETIVOS = [
+    "Objetivo: sembrar, regar\ny detener taladores",
+    "Objetivo: apagar incendios\ny recuperar el bosque",
+    "Objetivo: vencer al\nTronchador en 3 fases"
+]
+
+var nivel_elegido: int = 1
 
 func _ready() -> void:
-	var fondo := ColorRect.new()
-	fondo.color = Color(0.07, 0.18, 0.12)
-	fondo.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	add_child(fondo)
-	var centro := CenterContainer.new()
-	centro.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	add_child(centro)
-	var columna := VBoxContainer.new()
-	columna.custom_minimum_size = Vector2(620, 0)
-	columna.add_theme_constant_override("separation", 16)
-	centro.add_child(columna)
-	var titulo := Label.new()
-	titulo.text = "GUARDIÁN DEL PLANETA\nMundo 2 · El bosque en peligro"
-	titulo.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	titulo.add_theme_font_size_override("font_size", 34)
-	columna.add_child(titulo)
-	var nota := Label.new()
-	nota.text = "Acceso de revisión: utiliza una copia de prueba aislada."
-	nota.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	columna.add_child(nota)
-	for i in range(3):
-		var b := Button.new()
-		var id: String = "2-%d" % (i+1)
-		b.text = "%d · %s%s" % [i+1, NOMBRES[i], " · Continuar baliza" if not Progreso.checkpoint_de(id).is_empty() else ""]
-		b.custom_minimum_size = Vector2(0, 54)
-		b.pressed.connect(_entrar.bind(i, true))
-		columna.add_child(b)
-		var nuevo := Button.new()
-		nuevo.text = "Iniciar nivel %d desde el comienzo" % (i+1)
-		nuevo.pressed.connect(_entrar.bind(i, false))
-		columna.add_child(nuevo)
-	var volver := Button.new()
-	volver.text = "Volver al menú principal"
-	volver.pressed.connect(func(): get_tree().change_scene_to_file("res://Scenes/menu_principal.tscn"))
-	columna.add_child(volver)
+    $Volver.pressed.connect(_volver)
+    for numero in range(1, 4):
+        var boton: Button = get_node("ContenedorNiveles/Nivel%d/Margen/VBoxContainer/Seleccionar" % numero)
+        boton.pressed.connect(_seleccionar.bind(numero))
+    var dialogo: ConfirmationDialog = $DialogoBaliza
+    dialogo.confirmed.connect(_confirmar_baliza)
+    dialogo.add_button("Empezar de nuevo", true, "nuevo")
+    dialogo.custom_action.connect(_accion_dialogo)
+    if $MusicaMenu.stream is AudioStreamWAV:
+        $MusicaMenu.stream.loop_mode = AudioStreamWAV.LOOP_FORWARD
+    _actualizar_tarjetas()
 
-func _entrar(i: int, continuar: bool) -> void:
-	var id: String = "2-%d" % (i+1)
-	if not continuar:
-		Progreso.borrar_checkpoint(id)
-		Progreso.guardar()
-	Progreso.reanudar_desde_baliza = continuar and not Progreso.checkpoint_de(id).is_empty()
-	get_tree().change_scene_to_file(RUTAS[i])
+func _actualizar_tarjetas() -> void:
+    $TextoXP.text = "XP total: %d" % Progreso.xp_total()
+    for numero in range(1, 4):
+        var id: String = IDS[numero - 1]
+        var ruta: String = "ContenedorNiveles/Nivel%d/Margen/VBoxContainer/" % numero
+        var estado: Label = get_node(ruta + "Estado")
+        var boton: Button = get_node(ruta + "Seleccionar")
+        if not Progreso.nivel_desbloqueado(id):
+            estado.text = "Derrota al Rey Basurón" if not Progreso.mundo_2_desbloqueado() else "Completa el nivel anterior"
+            estado.add_theme_color_override("font_color", Color(1, 0.75, 0.6))
+            boton.disabled = true
+            continue
+        boton.disabled = false
+        var info: Dictionary = Progreso.info_nivel(id)
+        if info.get("completado", false):
+            var medallas: int = 0
+            for m in info.get("medallas", []):
+                if m:
+                    medallas += 1
+            estado.text = "EcoMedallas %d/3\nRestauración %d %%" % [medallas, int(info.get("restauracion", 0))]
+        else:
+            estado.text = OBJETIVOS[numero - 1]
+
+func _seleccionar(numero: int) -> void:
+    if not Progreso.nivel_desbloqueado(IDS[numero - 1]):
+        return
+    nivel_elegido = numero
+    var id: String = IDS[numero - 1]
+    if not Progreso.checkpoint_de(id).is_empty():
+        $SonidoBotones.play()
+        var titulo: String = "JEFE FINAL" if numero == 3 else "NIVEL %d" % numero
+        $DialogoBaliza.dialog_text = "%s - %s\n\nTienes una baliza activada en este nivel.\n¿Quieres continuar desde la baliza?" % [titulo, NOMBRES[numero - 1]]
+        $DialogoBaliza.popup_centered()
+        return
+    _entrar_nivel(numero, false)
+
+func _confirmar_baliza() -> void:
+    _entrar_nivel(nivel_elegido, true)
+
+func _accion_dialogo(accion: StringName) -> void:
+    if accion == &"nuevo":
+        $DialogoBaliza.hide()
+        Progreso.borrar_checkpoint(IDS[nivel_elegido - 1])
+        Progreso.guardar()
+        _entrar_nivel(nivel_elegido, false)
+
+func _entrar_nivel(numero: int, desde_baliza: bool) -> void:
+    if not Progreso.nivel_desbloqueado(IDS[numero - 1]):
+        return
+    Progreso.reanudar_desde_baliza = desde_baliza
+    get_tree().change_scene_to_file(ESCENAS[numero - 1])
+
+func _volver() -> void:
+    get_tree().change_scene_to_file("res://Scenes/seleccion_mundos.tscn")
+
+func _unhandled_key_input(event: InputEvent) -> void:
+    if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_ESCAPE:
+        get_viewport().set_input_as_handled()
+        if $AvisoNivel.visible:
+            $AvisoNivel.hide()
+        elif $DialogoBaliza.visible:
+            $DialogoBaliza.hide()
+        else:
+            _volver()

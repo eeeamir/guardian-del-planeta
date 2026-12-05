@@ -11,7 +11,6 @@
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/capsula_reparacion.tscn" id="10_as8q6"]
 [ext_resource type="PackedScene" uid="uid://odbu365goyd8" path="res://Assets/Mundo 1/Funcionales/Estacion de Reciclaje.fbx" id="12_cvxve"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/baliza.tscn" id="12_mfbsq"]
-[ext_resource type="PackedScene" path="res://Scenes/Objetos/dispensador.tscn" id="13_cvxve"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/foco_contaminacion.tscn" id="14_ipf0x"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/foco_pequeno.tscn" id="15_gw8sg"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/salida_nivel.tscn" id="16_50x2q"]
@@ -23,6 +22,8 @@
 [ext_resource type="PackedScene" uid="uid://ihe54aavo5qp" path="res://Assets/Mundo 1/Edificios/Edificio Comercial.fbx" id="22_gw8sg"]
 [ext_resource type="PackedScene" uid="uid://b40fpjpw6kwjo" path="res://Assets/Mundo 1/Edificios/Edificio.fbx" id="23_50x2q"]
 [ext_resource type="Texture2D" uid="uid://bc3mr5vkfqad7" path="res://Assets/Mundo 1/SkyBox.png" id="24_yjgxf"]
+[ext_resource type="Script" path="res://Scripts/Nivel/dispensador.gd" id="28_yjgxf"]
+[ext_resource type="PackedScene" uid="uid://cwyi7lga8bscq" path="res://Assets/Mundo 2/Funcionales/N37_Deposito_agua.fbx" id="29_657pi"]
 [ext_resource type="Script" uid="uid://chocko8gtroel" path="res://Scripts/Nivel/estacion_reciclaje.gd" id="estacion_logica"]
 [ext_resource type="Script" uid="uid://be6hw0p3owle5" path="res://Scripts/Sistemas/visual_ajustable.gd" id="fit_visual"]
 [ext_resource type="PackedScene" uid="uid://1f8ghsjim2js" path="res://Assets/Guardian/Guardian with Idle.fbx" id="guardian_visual"]
@@ -998,9 +999,6 @@ script = ExtResource("estacion_logica")
 [node name="Baliza_P01" parent="07_Juego/SectorE_Parque" unique_id=1089005569 instance=ExtResource("12_mfbsq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.81818557, 0.0805891, -5.9473515)
 
-[node name="Dispensador" parent="07_Juego/SectorE_Parque" unique_id=1839497780 instance=ExtResource("13_cvxve")]
-transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 16.28946, -0.083416894, -9.943764)
-
 [node name="Foco_C1" parent="07_Juego/SectorE_Parque" unique_id=1667277477 instance=ExtResource("14_ipf0x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0.05535221, 3)
 id_foco = "C1"
@@ -1119,3 +1117,9 @@ bus = &"Musica"
 
 [node name="Ambiente" type="WorldEnvironment" parent="." unique_id=1608747085]
 environment = SubResource("Environment_lcdqc")
+
+[node name="Dispensador" type="Node3D" parent="." unique_id=1570450714]
+transform = Transform3D(1.25, 0, -4.440892e-15, 0, 1.25, 0, 4.440892e-15, 0, 1.25, 15.05004, 0, -9.620382)
+script = ExtResource("28_yjgxf")
+recurso = ExtResource("29_657pi")
+dimensiones = Vector3(2, 2.5, 2)

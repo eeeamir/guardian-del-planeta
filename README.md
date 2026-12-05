@@ -10,14 +10,14 @@ El jugador asume el papel de un guardián equipado con herramientas tecnológica
 
 - Estilo visual 3D Low Poly.
 - Cámara isométrica.
-- Tres niveles jugables con dificultad progresiva.
+- Mundos 1 y 2 con tres niveles jugables cada uno y dificultad progresiva.
 - Sistema de combate mediante el EcoBláster.
 - Recolección y clasificación interactiva de residuos.
 - Sistema de vida, stamina y energía para las botas.
 - Sistema de experiencia y recolección de nitrógeno.
 - Puntos de control mediante balizas.
 - Enemigos con comportamientos y ataques personalizados.
-- Cinemáticas, efectos de partículas y ambientación sonora.
+- Animaciones de combate, efectos de partículas y ambientación sonora.
 - Restauración visual del entorno conforme avanza el jugador.
 
 ## 🗺️ Mundo 1 — Comunidad sostenible
@@ -27,6 +27,18 @@ El jugador asume el papel de un guardián equipado con herramientas tecnológica
 | 01 | Comunidad | Limpia espacios urbanos, neutraliza enemigos y aprende a clasificar residuos. |
 | 02 | Basura desde el aire | Enfrenta enemigos voladores, explora plataformas y recupera espacios contaminados. |
 | 03 | Rey Basurón | Explora una planta de reciclaje industrial y enfréntate al jefe final. |
+
+## 🌳 Mundo 2 — El bosque en peligro
+
+Se desbloquea al derrotar al Rey Basurón. El resultado se guarda en la partida y cada nivel del bosque habilita el siguiente al completarse.
+
+| Nivel | Nombre | Descripción |
+|---|---|---|
+| 01 | Raíces en peligro | Siembra, riega y desactiva los taladores. |
+| 02 | Incendios en la arboleda | Apaga incendios y desactiva máquinas incendiarias. |
+| 03 | Tronchador | Recupera la vegetación, desactiva los módulos de combate y expón el núcleo. |
+
+El EcoBláster forestal dispone de Limpieza, Sembrador, Riego y Desarmador. Los niveles comienzan directamente; los tutoriales audiovisuales quedan para una integración posterior.
 
 ## 👾 Enemigos
 
@@ -52,7 +64,9 @@ Cuenta con cinco modos previstos para la progresión del videojuego:
 | Herramienta | Función | Estado |
 |---|---|---|
 | Limpieza | Neutralizar la contaminación | Disponible |
-| Sembrar | Recuperar la vegetación | Futuro |
+| Sembrador | Sembrar brotes | Mundo 2 |
+| Riego | Regar, apagar incendios y enfriar máquinas | Mundo 2 |
+| Desarmador | Desactivar maquinaria enfriada | Mundo 2 |
 | Purificar | Purificar espacios contaminados | Futuro |
 | Red | Capturar elementos contaminantes | Futuro |
 | Estabilizar | Estabilizar zonas afectadas | Futuro |

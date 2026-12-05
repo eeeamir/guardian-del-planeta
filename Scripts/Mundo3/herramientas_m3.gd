@@ -16,7 +16,7 @@ signal cartucho_cambiado(tiene: bool)
 signal respirando_smog(dentro: bool, sin_filtro: bool)
 
 const D = preload("res://Scripts/Mundo3/datos_mundo3.gd")
-const SCRIPT_PROYECTIL: Script = preload("res://Scripts/proyectil_ecoblaster.gd")
+const SEMILLAS_MAXIMAS: int = 4
 
 ## Herramienta activa; las nubes, robots y torres la consultan al recibir un chorro.
 static var modo: String = "limpieza"
@@ -28,7 +28,7 @@ var filtro: float = D.FILTRO_MAXIMO
 var cartucho: bool = false
 var dentro_smog: bool = false
 var _potencia_original: float = 1.0
-var _carga_antes_disparo: float = -1.0
+var semillas: int = SEMILLAS_MAXIMAS
 var _aviso_bajo_dado: bool = false
 var _tiempo_tos: float = 0.0
 var _proxy_lentitud: Node3D
@@ -48,7 +48,6 @@ func configurar(j: CharacterBody3D, h: CanvasLayer, herramientas: Array[String])
 	_proxy_lentitud.set_script(preload("res://Scripts/Mundo3/lentitud_sin_filtro.gd"))
 	_proxy_lentitud.set("herramientas", self)
 	add_child(_proxy_lentitud)
-	get_tree().node_added.connect(_al_agregar_nodo)
 	_conectar_botones()
 	cambiar_modo(D.LIMPIEZA, false)
 	filtro_cambiado.emit(filtro, D.FILTRO_MAXIMO)
@@ -66,18 +65,6 @@ func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("cambiar_modo"):
 		siguiente_modo()
 		get_viewport().set_input_as_handled()
-	elif event.is_action_pressed("disparar") and modo == D.PURIFICADOR:
-		if filtro <= 0.0:
-			jugador.emit_signal("mensaje", "Filtro agotado: recárgalo en una estación de filtrado.")
-			Sonidos.reproducir("sin_carga")
-			get_viewport().set_input_as_handled()
-			return
-		# El purificador no gasta la carga del EcoBláster: se guarda la carga
-		# actual y se devuelve cuando sale el disparo.
-		_carga_antes_disparo = float(jugador.get("carga"))
-		var costo: float = float(jugador.get("costo_disparo"))
-		if _carga_antes_disparo < costo:
-			jugador.set("carga", costo)
 
 
 func siguiente_modo() -> void:
@@ -86,6 +73,9 @@ func siguiente_modo() -> void:
 
 
 func cambiar_modo(nuevo: String, con_mensaje: bool = true) -> void:
+	if con_mensaje and (bool(jugador.get("accion_disparo")) or not (jugador.get("objetivos_en_cola") as Array).is_empty() or not (jugador.get("clics_pendientes") as Array).is_empty()):
+		_actualizar_botones()
+		return
 	if not nuevo in obtenidas:
 		if con_mensaje:
 			jugador.emit_signal("mensaje", "%s: se construye en otro mundo." % String(D.NOMBRE_HERRAMIENTA.get(nuevo, nuevo)))
@@ -101,7 +91,7 @@ func cambiar_modo(nuevo: String, con_mensaje: bool = true) -> void:
 			D.PURIFICADOR:
 				jugador.emit_signal("mensaje", "PURIFICADOR: absorbe smog. Gasta filtro.")
 			D.LIMPIEZA:
-				jugador.emit_signal("mensaje", "LIMPIEZA: chorro de agua. Gasta carga.")
+				jugador.emit_signal("mensaje", "LIMPIEZA: chorro de agua. Gasta limpiador.")
 			_:
 				jugador.emit_signal("mensaje", "Modo %s activo." % String(D.NOMBRE_HERRAMIENTA[nuevo]))
 	modo_cambiado.emit(nuevo)
@@ -137,18 +127,32 @@ func _actualizar_botones() -> void:
 
 # ------------------------------------------------------------ Disparo del purificador
 
-func _al_agregar_nodo(nodo: Node) -> void:
-	if nodo.get_script() != SCRIPT_PROYECTIL:
-		return
-	if modo != D.PURIFICADOR:
-		return
-	# Devolver la carga y gastar filtro.
-	if _carga_antes_disparo >= 0.0:
-		jugador.set("carga", _carga_antes_disparo)
-		jugador.emit_signal("carga_cambiada", _carga_antes_disparo, float(jugador.get("carga_maxima")))
-		_carga_antes_disparo = -1.0
-	gastar_filtro(D.FILTRO_POR_DISPARO)
-	_tenir_proyectil(nodo)
+func tipo_municion() -> String:
+	match modo:
+		D.PURIFICADOR: return "filtro"
+		D.SEMBRADOR: return "semillas"
+	return "limpiador"
+
+
+func tiene_municion() -> bool:
+	return semillas > 0 if modo == D.SEMBRADOR else filtro > 0.0
+
+
+func consumir_municion() -> bool:
+	if not tiene_municion():
+		return false
+	if modo == D.SEMBRADOR:
+		semillas -= 1
+		hud.call("set_semillas", semillas, SEMILLAS_MAXIMAS)
+	else:
+		gastar_filtro(D.FILTRO_POR_DISPARO)
+	return true
+
+
+func recargar_municiones() -> void:
+	semillas = SEMILLAS_MAXIMAS
+	hud.call("set_semillas", semillas, SEMILLAS_MAXIMAS)
+	recargar_filtro(D.FILTRO_MAXIMO)
 
 
 func _tenir_proyectil(p: Node) -> void:
@@ -231,11 +235,13 @@ func _physics_process(delta: float) -> void:
 # ------------------------------------------------------------ Guardado
 
 func estado() -> Dictionary:
-	return {"filtro": filtro, "cartucho": cartucho, "modo": modo}
+	return {"filtro": filtro, "cartucho": cartucho, "modo": modo, "semillas": semillas}
 
 
 func restaurar(e: Dictionary) -> void:
-	filtro = float(e.get("filtro", D.FILTRO_MAXIMO))
+	semillas = clampi(int(e.get("semillas", SEMILLAS_MAXIMAS)), 0, SEMILLAS_MAXIMAS)
+	hud.call("set_semillas", semillas, SEMILLAS_MAXIMAS)
+	filtro = clampf(float(e.get("filtro", D.FILTRO_MAXIMO)), 0.0, D.FILTRO_MAXIMO)
 	filtro_cambiado.emit(filtro, D.FILTRO_MAXIMO)
 	set_cartucho(bool(e.get("cartucho", false)))
 	cambiar_modo(String(e.get("modo", D.LIMPIEZA)), false)

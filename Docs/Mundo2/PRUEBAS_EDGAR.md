@@ -15,20 +15,20 @@ Estado: desarrollo remoto ampliado; todas las pruebas de ejecución y jugabilida
 ## Casos de aceptación (manual, pp. 10–11)
 | ID | Acción de Edgar | Resultado esperado |
 |---|---|---|
-| M2-01 | Nivel 1: Q y botones de modo | Limpieza, Sembrador, Riego, Desarmador; modos futuros no disponibles |
+| M2-01 | Nivel 1: Q y botones de modo | Limpieza y riego, Sembrador; tarjetas futuras visibles y bloqueadas |
 | M2-02 | Sembrar en parcela válida, suelo libre y repetir | Solo cambia parcela válida, sin castigo ni doble premio |
 | M2-03 | Regar antes y después de sembrar | Solo secuencia correcta produce árbol, transición visible |
 | M2-04 | Agotar carga y acudir a estación/baliza | Recarga disponible y misión no bloqueada |
 | M2-05 | Observar cortadora y esquivar | Patrulla, aviso, radio de peligro, corte recuperable y cese al desactivar |
-| M2-06 | Desarmar caliente, enfriar, desarmar | Orden obligatorio y material recuperable |
-| M2-07 | Activar baliza, avanzar, reactivarla y perder | Guarda estado actualizado y reanuda sin XP repetida |
+| M2-06 | Mojar máquina dos veces | Primer impacto enfría, segundo desactiva; material recuperable |
+| M2-07 | Activar baliza, gastar munición, intentar reactivarla y perder | No recarga ni guarda otra vez; reanuda desde el checkpoint y la baliza sigue bloqueada |
 | M2-08 | Completar nivel 1 sin opcionales y repetir con ellos | Victoria, tres EcoDatos, rampa y plantación opcional alcanzables |
 | M2-09 | Nivel 2: extinguir foco aislado | Se apaga, disminuye zona dañada al completar sector |
-| M2-10 | Dejar actuar incendiaria, apagar, enfriar y desarmar | Reignición limitada, cese permanente tras desarmar |
+| M2-10 | Dejar actuar incendiaria, apagar y mojar dos veces | Reignición limitada, cese permanente tras desactivación |
 | M2-11 | Cruzar zona peligrosa, usar rampa/pasarela, balizas y suministros | Colisiones correctas y recursos alcanzables |
 | M2-12 | Completar nivel 2 y comparar capturas | Bosque transformado, salida habilitada |
 | M2-13 | Entrar arena tras repaso; proteger árboles e inutilizar brazos | No saltar fase 1, árboles recuperables |
-| M2-14 | Desarmar lanzador antes de apagar fuego; luego apagar y enfriar | Secuencia obligatoria; pasa fase 2 correctamente |
+| M2-14 | Mojar lanzador antes de apagar fuego; luego apagar y mojar dos veces | Secuencia obligatoria; pasa fase 2 correctamente |
 | M2-15 | Probar núcleo protegido; sembrar y regar tres puntos | Escudo permanece hasta restauración, núcleo luego desactivable |
 | M2-16 | Perder y cerrar/reabrir en cada fase | Recupera fase correspondiente y no duplica recompensas |
 | M2-17 | Desactivar Tronchador, recoger materiales, clasificar y salir | Jefe inactivo, victoria, mensaje y retorno al selector |
@@ -42,3 +42,10 @@ Revisar también orientación y escala FBX, legibilidad de etiquetas, rendimient
 
 ## Informe
 Registrar SHA, versión Godot, nivel, caso, resultado PASS/FAIL/BLOQUEADO, pasos, esperado/real, gravedad y captura/vídeo. Cada FAIL grave debe originar una corrección y retest. Reportar también avances locales anteriores de Edgar; conservar la copia original y comparar antes de integrar. Abdiel realiza la segunda validación independiente y graba clips T27–T36 una vez aprobados.
+
+## Revisión de coleccionables y restauración (2-1)
+- Las 4 monedas y los 3 EcoDatos reaparecen en un intento nuevo sin borrar la XP ni el álbum de EcoDatos. Las monedas se acreditan una vez por intento, también al reanudar desde una baliza. Los EcoDatos recogidos antes de la baliza se conservan en el checkpoint; los posteriores pueden volver a encontrarse al reanudar.
+- Las coordenadas X/Z de los coleccionables se mantienen; su altura y la de los metales soltados se ajustan al suelo físico del mapa por un raycast dedicado.
+- Restauración = (objetivos forestales completados + metales clasificados + EcoDatos recogidos) / (10 + 12 + 3). Las monedas son recursos, no tareas ambientales. La salida se puede usar con tareas opcionales pendientes, pero la guía y el HUD muestran cómo alcanzar el 100 %.
+- Taladores del nivel 2-1: radio del aviso 2.2 m, intervalo 2.2 s, anticipación 1.2 s. Se conserva detección a 16 m y velocidad de la sierra de 16 m/s. El radio visual se compensa por la escala del modelo.
+- QA ampliada para coleccionables en una partida previa, persistencia de EcoDatos, no duplicación por contacto, denominador y 100 % alcanzable. No ejecutada aquí: motor Godot no instalado.

@@ -63,7 +63,7 @@ func frase_final() -> String:
 	return "Rey Basurón se desarmó en materiales reciclables. Lo que tiramos puede volver a ser útil si lo separamos bien. ¡La herramienta forestal está lista para el Mundo 2!"
 
 func siguiente_nivel() -> String:
-	return ""
+	return "res://Scenes/Mundo2/seleccion_bosque_desarrollo.tscn"
 
 
 func datos_mision() -> Dictionary:
@@ -162,8 +162,7 @@ func _process(delta: float) -> void:
 		# La baliza queda dentro de la segunda compuerta. Si se pasó sin usarla,
 		# se activa antes de la cinemática para garantizar la recuperación.
 		if baliza_actual == null and not balizas.is_empty():
-			balizas[0].call("encender", true)
-			_al_activar_baliza(balizas[0])
+			balizas[0].call("interactuar", jugador)
 		_presentar_jefe()
 
 

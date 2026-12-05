@@ -2,16 +2,16 @@
 Base: 65f1160a1a7ae89429b5c6a3acdcb986f0c7f31c. Rama trabajo/m2-daniel. Edgar conserva su rama sin cambios publicados; su trabajo local no está disponible. No se ha recuperado ni sustituido. Antes de integrar, comparar sus escenas y commits locales.
 
 ## Acceso
-Abrir el proyecto Godot 4.7.2 con Compatibility, importar recursos. Abrir Scenes/Mundo2/seleccion_bosque_desarrollo.tscn y pulsar F6. También F6 en cada nivel. Q o botones para Limpieza, Sembrador, Riego, Desarmador; clic izquierdo apunta y acciona el modo; E interactúa; WASD/flechas, Mayús, Espacio, Esc permanecen del Guardián original. Usar copia y perfil aislados: el selector guarda con Progreso existente. No usar F5 como prueba de acceso al bosque: mapa y fabricación global siguen diferidos.
+Abrir el proyecto Godot 4.7.2 con Compatibility, importar recursos. Abrir Scenes/Mundo2/seleccion_bosque_desarrollo.tscn y pulsar F6. También F6 en cada nivel. Q o botones para Limpieza y riego, Sembrador; clic izquierdo apunta y acciona el modo; E interactúa; WASD/flechas, Mayús, Espacio, Esc permanecen del Guardián original. Usar copia y perfil aislados: el selector guarda con Progreso existente. No usar F5 como prueba de acceso al bosque: mapa y fabricación global siguen diferidos.
 
 ## Contenido y parámetros de diseño propuestos
 | Nivel | Obligatorios | Opcionales |
 |---|---|---|
-| Raíces en peligro | 4 plantaciones (sembrar y regar), 2 cortadoras (enfriar y desarmar) | 1 plantación, 3 EcoDatos, materiales |
+| Raíces en peligro | 4 plantaciones (sembrar y regar), 2 cortadoras (enfriar y desactivar con agua) | 1 plantación, 3 EcoDatos, materiales |
 | Incendios en la arboleda | 3 incendios, 2 incendiarias y 1 cortadora, 2 plantaciones | 1 plantación, 3 EcoDatos, materiales |
 | Tronchador | repaso inicial (plantación y cortadora); fase 1: 2 árboles y 2 brazos; fase 2: 2 incendios y 2 lanzadores; fase 3: 3 plantaciones y núcleo | 1 plantación, 3 EcoDatos, materiales |
 
-GDD §§3.1.3, 3.2, 4.2–4.5, 5.3–5.6, 6.3–6.4, 7.2, 9.5–9.6 y 10.2. Valores y posiciones no fijados por GDD: propuestas ajustables. XP forestal 15 por objetivo obligatorio, 10 opcional; coste usa controlador existente. Balizas y estaciones recargan; recursos y XP persistentes reutilizan Progreso. La fase 1 de Tronchador permite recuperar árboles dañados; la fase 2 exige apagar antes de enfriar/desarmar; la fase 3 protege el núcleo mediante dependencias. Se guarda al entrar a cada fase. No incluye banco tecnológico ni desbloqueo definitivo del mundo.
+GDD §§3.1.3, 3.2, 4.2–4.5, 5.3–5.6, 6.3–6.4, 7.2, 9.5–9.6 y 10.2. Valores y posiciones no fijados por GDD: propuestas ajustables. XP forestal 15 por objetivo obligatorio, 10 opcional; coste usa controlador existente. Balizas y estaciones recargan; recursos y XP persistentes reutilizan Progreso. La fase 1 de Tronchador permite recuperar árboles dañados; la fase 2 exige apagar antes de enfriar y desactivar con agua; la fase 3 protege el núcleo mediante dependencias. Se guarda al entrar a cada fase. No incluye banco tecnológico ni desbloqueo definitivo del mundo.
 
 ## Edición de escenarios
 Cada objetivo es nodo editable con codigo único, tipo, fase, opcional, dependencias y amplitud_patrulla. Decoración tiene FBX y dimensiones exportadas. Los modelos aprobados se usan con visual_ajustable.gd. Colisiones simples. O13/O14/O15 ausentes del remoto: maquinaria y carcasa de Tronchador provisionales, sin aprobación artística. Ajustar proporciones, cámara, terreno, sonido, animaciones y rutas mediante pruebas visuales; no modificar maestros Blender. No tocar archivos compartidos ni ramas M3.

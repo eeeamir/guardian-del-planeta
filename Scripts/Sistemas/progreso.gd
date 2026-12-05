@@ -100,7 +100,18 @@ func ya_recompensado(id_objetivo: String) -> bool:
 	return id_objetivo in datos["recompensas"]
 
 
+func mundo_2_desbloqueado() -> bool:
+	# La victoria sobre el jefe se registra en el guardado, no solo por XP.
+	return bool(info_nivel("1-3").get("completado", false))
+
+
 func nivel_desbloqueado(nivel: String) -> bool:
+	if nivel == "2-1":
+		return mundo_2_desbloqueado()
+	if nivel == "2-2":
+		return mundo_2_desbloqueado() and bool(info_nivel("2-1").get("completado", false))
+	if nivel == "2-3":
+		return mundo_2_desbloqueado() and bool(info_nivel("2-2").get("completado", false))
 	return xp_total() >= int(XP_REQUERIDA.get(nivel, 999999))
 
 

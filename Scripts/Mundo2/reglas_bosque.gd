@@ -1,15 +1,25 @@
 extends RefCounted
-const MODOS: Array[String] = ["Limpieza", "Sembrador", "Riego", "Desarmador"]
+const AGUA: String = "Limpieza y riego"
+const SEMBRADOR: String = "Sembrador"
+const MODOS: Array[String] = [AGUA, SEMBRADOR]
+
+# Los checkpoints anteriores tenían cuatro índices: agua, semilla, riego, desarmador.
+# Los modos eliminados vuelven al agua, sin cambiar el progreso de los objetivos.
+static func restaurar_modo(indice: int) -> int:
+	return 1 if indice == 1 else 0
 
 static func completo(tipo: String, estado: int) -> bool:
-	return estado >= (2 if tipo in ["plantar", "cortadora", "incendiaria", "brazo", "lanzador"] else 1)
+	return estado >= impactos_necesarios(tipo)
+
+static func impactos_necesarios(tipo: String) -> int:
+	if tipo == "cortadora":
+		return 3
+	return 2 if tipo in ["plantar", "incendiaria", "brazo", "lanzador"] else 1
 
 static func herramienta(tipo: String, estado: int) -> String:
 	match tipo:
-		"plantar": return "Sembrador" if estado == 0 else "Riego"
-		"fuego", "joven": return "Riego"
-		"cortadora", "incendiaria", "brazo", "lanzador": return "Riego" if estado == 0 else "Desarmador"
-		"nucleo": return "Desarmador"
+		"plantar": return SEMBRADOR if estado == 0 else AGUA
+		"fuego", "joven", "cortadora", "incendiaria", "brazo", "lanzador", "nucleo": return AGUA
 	return ""
 
 static func aplicar(tipo: String, estado: int, modo: String, activo: bool, dependencias: bool) -> Dictionary:
@@ -21,4 +31,13 @@ static func aplicar(tipo: String, estado: int, modo: String, activo: bool, depen
 	if requerido.is_empty() or modo != requerido:
 		return {"ok": false, "estado": estado, "texto": "Usa " + requerido + "."}
 	var nuevo: int = estado + 1
-	return {"ok": true, "estado": nuevo, "texto": "¡Objetivo restaurado!" if completo(tipo, nuevo) else ("Semilla plantada. Ahora riega." if tipo == "plantar" else "Máquina fría. Usa desarmador.")}
+	var texto: String = "¡Objetivo restaurado!"
+	if tipo == "cortadora":
+		texto = "¡Talador destruido! Recoge el metal." if completo(tipo, nuevo) else "Talador: %d/3 de vida." % (3 - nuevo)
+	elif tipo in ["incendiaria", "brazo", "lanzador"]:
+		texto = "¡Máquina desactivada!" if completo(tipo, nuevo) else "Máquina enfriada. Otro chorro de agua la desactivará."
+	elif tipo == "nucleo":
+		texto = "¡Núcleo desactivado!"
+	elif tipo == "plantar" and not completo(tipo, nuevo):
+		texto = "Semilla plantada. Ahora riega."
+	return {"ok": true, "estado": nuevo, "texto": texto}

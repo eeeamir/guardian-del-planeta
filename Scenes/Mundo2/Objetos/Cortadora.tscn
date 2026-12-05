@@ -1,27 +1,26 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene format=3 uid="uid://hn36adu66522"]
 
-[ext_resource type="Script" path="res://Scripts/Mundo2/objetivo_bosque.gd" id="1"]
+[ext_resource type="Script" uid="uid://e7orq3duqxyo" path="res://Scripts/Mundo2/objetivo_bosque.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://d3gni4dpu1n8v" path="res://Assets/Mundo 2/Enemigos/Talador.fbx" id="asset"]
+[ext_resource type="Script" uid="uid://sy1fyndkmco8" path="res://Scripts/Mundo2/decoracion_bosque.gd" id="visual"]
 
-[sub_resource type="StandardMaterial3D" id="mat"]
-albedo_color = Color(0.72, 0.42, 0.17, 1)
-
-[sub_resource type="BoxMesh" id="mesh"]
-material = SubResource("mat")
-size = Vector3(1.8, 1.7, 1.8)
-
-[node name="Cortadora" type="Node3D"]
+[node name="Cortadora" type="Node3D" unique_id=814009420]
 script = ExtResource("1")
 tipo = "cortadora"
+alcance_sierra = 10.0
 
-[node name="EditorVista" type="Node3D" parent="."]
+[node name="EditorVista" type="Node3D" parent="." unique_id=751541884]
 
-[node name="Volumen" type="MeshInstance3D" parent="EditorVista"]
-position = Vector3(0, 0.85, 0)
-mesh = SubResource("mesh")
+[node name="Modelo" type="Node3D" parent="EditorVista" unique_id=356406629]
+script = ExtResource("visual")
+recurso = ExtResource("asset")
+dimensiones = Vector3(1.8, 1.7, 1.8)
+colision = false
+solo_editor = true
 
-[node name="Etiqueta" type="Label3D" parent="EditorVista"]
-position = Vector3(0, 2.0, 0)
-billboard = 1
-font_size = 36
+[node name="Etiqueta" type="Label3D" parent="EditorVista" unique_id=1840816892]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
 pixel_size = 0.006
-text = "Cortadora · Provisional"
+billboard = 1
+text = "Talador"
+font_size = 36

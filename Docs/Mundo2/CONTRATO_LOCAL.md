@@ -4,3 +4,9 @@
 - nivel_bosque extiende nivel_base; IDs 2-1, 2-2, 2-3; snapshot extra con fase_bosque, objetivos_bosque, danos_bosque, modo_forestal. No cambia singleton ni formato global.
 - Decoración y colisiones locales. Reutiliza HUD, baliza, residuo, estación, dispensador, recolectables, vida, XP y Progreso de M1.
 - M3 no depende de estos archivos. Antes de cambiar sistemas comunes, coordinar contrato general con ambos equipos.
+
+## Herramientas unificadas
+- El selector compartido conserva cinco tarjetas; Q y clic solo activan Limpieza y riego o Sembrador. Las restantes quedan bloqueadas.
+- recibir_limpieza(potencia, punto) conecta el proyectil de agua de M1 con las reglas forestales. Un disparo consume la carga habitual aunque falle; la siembra consume carga al aplicar una acción válida.
+- Máquinas y módulos conservan dos impactos efectivos (enfriar y desactivar), las plantaciones conservan siembra y riego. El núcleo requiere agua y sus dependencias originales.
+- Los índices de checkpoint 2 y 3 anteriores se migran al agua (0); los estados de objetivos no cambian.

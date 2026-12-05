@@ -932,7 +932,7 @@ theme_override_constants/separation = 8
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5, 1, 0.9, 1)
 theme_override_font_sizes/font_size = 16
-text = "ECOBLÁSTER"
+text = "LIMPIADOR"
 
 [node name="BarraCarga" type="ProgressBar" parent="Raiz/PanelEstado/Columna/FilaCarga" unique_id=133700510]
 unique_name_in_owner = true
@@ -949,6 +949,35 @@ unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 16
 text = "100 %"
+
+[node name="FilaSemillas" type="HBoxContainer" parent="Raiz/PanelEstado/Columna"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="Etiqueta" type="Label" parent="Raiz/PanelEstado/Columna/FilaSemillas"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.76, 1, 0.48, 1)
+theme_override_font_sizes/font_size = 16
+text = "SEMILLAS"
+
+[node name="BarraSemillas" type="ProgressBar" parent="Raiz/PanelEstado/Columna/FilaSemillas"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(150, 14)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+theme_override_styles/fill = SubResource("StyleBoxFlat_7coi6")
+modulate = Color(0.8, 1, 0.55, 1)
+show_percentage = false
+
+[node name="TextoSemillas" type="Label" parent="Raiz/PanelEstado/Columna/FilaSemillas"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "4/4"
 
 [node name="BotonPausa" type="Button" parent="Raiz" unique_id=628876906]
 unique_name_in_owner = true
@@ -1559,7 +1588,7 @@ alignment = 1
 unique_name_in_owner = true
 custom_minimum_size = Vector2(320, 62)
 layout_mode = 2
-text = "¡A restaurar!  (Enter)"
+text = "Cerrar"
 
 [node name="Clasificacion" type="Control" parent="Raiz" unique_id=658885904]
 unique_name_in_owner = true
@@ -1873,6 +1902,7 @@ layout_mode = 2
 text = "Continuar"
 
 [node name="VerMision" type="Button" parent="Raiz/MenuPausa/Ventana/Columnas/Botones" unique_id=1915595865]
+visible = false
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 56)
 layout_mode = 2

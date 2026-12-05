@@ -10,7 +10,6 @@
 [ext_resource type="PackedScene" uid="uid://2j4cx4n0bx5o" path="res://Assets/Mundo 1/Decoracion/Muro.fbx" id="6_8lw7w"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/ala_sucia_nivel2.tscn" id="7_yhw2q"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/baliza.tscn" id="11_j8epf"]
-[ext_resource type="PackedScene" path="res://Scenes/Objetos/dispensador.tscn" id="12_ohwm6"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/capsula_reparacion.tscn" id="13_pqqc8"]
 [ext_resource type="PackedScene" uid="uid://owhv7tmcd18g" path="res://Scenes/Objetos/foco_acceso_bloqueado.tscn" id="14_8a5x7"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/ecodato.tscn" id="15_4gnbp"]
@@ -25,7 +24,9 @@
 [ext_resource type="PackedScene" uid="uid://dydsvaor3cm7s" path="res://Assets/Mundo 1/Pisos modulares/Stone Path.fbx" id="25_f8m0t"]
 [ext_resource type="PackedScene" uid="uid://fkg622vow3v7" path="res://Assets/Mundo 1/Funcionales/Compactadora.fbx" id="25_rghnx"]
 [ext_resource type="PackedScene" uid="uid://bl85qe2qu3y1w" path="res://Assets/Mundo 1/Pisos modulares/Plataforma de Jefe.fbx" id="26_j8epf"]
+[ext_resource type="Script" path="res://Scripts/Nivel/dispensador.gd" id="27_j8epf"]
 [ext_resource type="PackedScene" uid="uid://bpwomgrodof2o" path="res://Assets/Mundo 1/Pisos modulares/Plataforma Superior.fbx" id="27_ohwm6"]
+[ext_resource type="PackedScene" uid="uid://cwyi7lga8bscq" path="res://Assets/Mundo 2/Funcionales/N37_Deposito_agua.fbx" id="28_ohwm6"]
 [ext_resource type="Script" uid="uid://chocko8gtroel" path="res://Scripts/Nivel/estacion_reciclaje.gd" id="estacion_n3"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_02w3n"]
@@ -215,12 +216,6 @@ residuos = Array[String](["bolsa_plastico", "botella_vidrio"])
 [node name="Baliza_P01" parent="07_Juego/SectorA_Vertedero" unique_id=1089005569 instance=ExtResource("11_j8epf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5433669, 0.05, 4.5791016)
 
-[node name="Dispensador" parent="07_Juego/SectorA_Vertedero" unique_id=1839497780 instance=ExtResource("12_ohwm6")]
-transform = Transform3D(-0.07390439, 0, 1.2478133, 0, 1.25, 0, -1.2478133, 0, -0.07390439, -24.338007, 0.7571447, 28.139898)
-
-[node name="Dispensador2" parent="07_Juego/SectorA_Vertedero" unique_id=1567045178 instance=ExtResource("12_ohwm6")]
-transform = Transform3D(-0.07390439, 0, 1.2478133, 0, 1.25, 0, -1.2478133, 0, -0.07390439, -24.00149, 0.1569941, -2.4792557)
-
 [node name="Capsula_1" parent="07_Juego/SectorA_Vertedero" unique_id=10974587 instance=ExtResource("13_pqqc8")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0.05, 20.932337)
 id_objeto = "1-3/CR1"
@@ -274,7 +269,7 @@ id_estacion = "RC_Vertedero"
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5013218, 0.4, -14.5)
 
 [node name="Capsula_2" parent="07_Juego/SectorB_Arena" unique_id=822730815 instance=ExtResource("13_pqqc8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20167351, 0.95, -22)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.017689, 0.95, -9.024934)
 id_objeto = "1-3/CR2"
 
 [node name="Capsula_3" parent="07_Juego/SectorB_Arena" unique_id=1365445900 instance=ExtResource("13_pqqc8")]
@@ -547,3 +542,15 @@ transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 6.5857134, 1.6789863, -1.6213
 
 [node name="Plataforma Superior2" parent="." unique_id=1871414379 instance=ExtResource("27_ohwm6")]
 transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, -8.138339, 1.6789863, -1.6213932)
+
+[node name="Dispensador" type="Node3D" parent="." unique_id=212459774]
+transform = Transform3D(-6.556708e-08, 0, 1.5, 0, 1.5, 0, -1.5, 0, -6.556708e-08, -22.328163, 0, -2.303)
+script = ExtResource("27_j8epf")
+recurso = ExtResource("28_ohwm6")
+dimensiones = Vector3(2, 2.5, 2)
+
+[node name="Dispensador2" type="Node3D" parent="." unique_id=388759021]
+transform = Transform3D(-6.556708e-08, 0, 1.5, 0, 1.5, 0, -1.5, 0, -6.556708e-08, -23.726181, 0.5309093, 27.722443)
+script = ExtResource("27_j8epf")
+recurso = ExtResource("28_ohwm6")
+dimensiones = Vector3(2, 2.5, 2)

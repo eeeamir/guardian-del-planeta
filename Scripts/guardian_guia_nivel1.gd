@@ -395,7 +395,8 @@ func _unhandled_input(event: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 	elif event.is_action_pressed("interactuar"):
 		if interactuable_actual != null and is_instance_valid(interactuable_actual):
-			interactuable_actual.call("interactuar", self)
+			if not interactuable_actual.has_method("puede_interactuar") or bool(interactuable_actual.call("puede_interactuar", self)):
+				interactuable_actual.call("interactuar", self)
 			get_viewport().set_input_as_handled()
 	elif event.is_action_pressed("cambiar_modo"):
 		_cambiar_modo()
@@ -481,10 +482,54 @@ func _solicitar_disparo(punto_pantalla: Vector2) -> void:
 	_empezar_disparo(objetivo)
 
 
+func tipo_municion() -> String:
+	var m3 := get_node_or_null("HerramientasM3")
+	if m3 != null:
+		return String(m3.call("tipo_municion"))
+	return "limpiador"
+
+
+# Una baliza recarga los depósitos del Guardián, no monedas ni cartuchos.
+func recargar_todo() -> void:
+	recargar(carga_maxima)
+	if has_method("recargar_semillas"):
+		call("recargar_semillas", int(get("semillas_maximas")))
+	var m3 := get_node_or_null("HerramientasM3")
+	if m3 != null:
+		m3.call("recargar_municiones")
+
+
+func tiene_municion() -> bool:
+	var m3 := get_node_or_null("HerramientasM3")
+	if m3 != null and tipo_municion() != "limpiador":
+		return bool(m3.call("tiene_municion"))
+	return carga >= costo_disparo
+
+
+func consumir_municion() -> bool:
+	if not tiene_municion():
+		return false
+	var m3 := get_node_or_null("HerramientasM3")
+	if m3 != null and tipo_municion() != "limpiador":
+		return bool(m3.call("consumir_municion"))
+	carga = maxf(0.0, carga - costo_disparo)
+	carga_cambiada.emit(carga, carga_maxima)
+	return true
+
+
+func mensaje_sin_municion() -> String:
+	match tipo_municion():
+		"filtro": return "Filtro agotado. Busca una máquina de filtros."
+		"semillas": return "Sin semillas. Busca un semillero o una baliza sin activar."
+	if has_node("HerramientasM3"):
+		return "Sin limpiador. Busca una baliza sin activar o recupera el checkpoint."
+	return "Sin limpiador. Busca una estación, dispensador o baliza sin activar."
+
+
 func _empezar_disparo(objetivo: Vector3) -> void:
-	if carga < costo_disparo:
+	if not tiene_municion():
 		Sonidos.reproducir("sin_carga")
-		mensaje.emit("El EcoBláster no tiene carga. Recárgalo en la estación de reciclaje, una baliza o un dispensador.")
+		mensaje.emit(mensaje_sin_municion())
 		objetivos_en_cola.clear()
 		return
 	objetivo_disparo = objetivo
@@ -564,10 +609,8 @@ func _lanzar_proyectil() -> void:
 	if proyectil_de_esta_animacion:
 		return
 	proyectil_de_esta_animacion = true
-	if carga < costo_disparo:
+	if not consumir_municion():
 		return
-	carga = maxf(0.0, carga - costo_disparo)
-	carga_cambiada.emit(carga, carga_maxima)
 	var salida: Vector3 = global_position + Vector3(0.0, 1.0, 0.0)
 	if is_instance_valid(boca_blaster):
 		salida = boca_blaster.global_position
@@ -578,6 +621,10 @@ func _lanzar_proyectil() -> void:
 	get_tree().current_scene.add_child(bala)
 	bala.global_position = salida
 	bala.call("configurar", objetivo_disparo, [get_rid()], potencia_limpieza)
+	if tipo_municion() == "semillas":
+		bala.call("usar_semilla", self)
+	elif tipo_municion() == "filtro":
+		get_node("HerramientasM3").call("_tenir_proyectil", bala)
 	Sonidos.reproducir("disparo", -4.0, randf_range(0.95, 1.08))
 	_animar_retroceso(rumbo)
 	accion_tutorial.emit("disparar")
@@ -921,7 +968,10 @@ func _crear_particulas_botas() -> void:
 	mat.emission = Color(0.3, 0.9, 1.0)
 	malla.material = mat
 	particulas_botas.mesh = malla
-	particulas_botas.position = Vector3(0, 0.05, 0)
+	# El origen visual está en GuardianModelo, no siempre en el pivote:
+	# el nivel 1 baja ReferenciaPersonaje; las escenas instanciadas bajan el FBX.
+	# Convertimos su punto de los pies al espacio del pivote sin heredar escala del FBX.
+	particulas_botas.position = pivote_visual.to_local(modelo_guardian.to_global(Vector3(0, 0.05, 0)))
 	pivote_visual.add_child(particulas_botas)
 
 

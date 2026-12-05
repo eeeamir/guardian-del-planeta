@@ -16,8 +16,6 @@ func seleccionar_modo(indice: int) -> void:
 	mensaje.emit("Modo: " + REGLAS.MODOS[indice])
 
 func _ajustar_objetivo(punto: Vector3, cursor: Vector2) -> Vector3:
-	if modo_forestal == 0:
-		return super._ajustar_objetivo(punto, cursor)
 	# Ayuda en pantalla, con alcance y línea de visión; nunca dispara a través de obstáculos.
 	var elegido: Vector3 = punto
 	var mejor: float = 44.0 * get_viewport().get_visible_rect().size.y / 900.0
@@ -41,52 +39,45 @@ func _ajustar_objetivo(punto: Vector3, cursor: Vector2) -> Vector3:
 			elegido = centro
 	return _limitar_alcance(elegido)
 
-func _lanzar_proyectil() -> void:
-	if modo_forestal == 0:
-		super._lanzar_proyectil()
-		return
-	if proyectil_de_esta_animacion:
-		return
-	proyectil_de_esta_animacion = true
-	if carga < costo_disparo:
-		mensaje.emit("Recarga el EcoBláster en una baliza o estación.")
-		return
-	var origen: Vector3 = global_position + Vector3.UP * 0.6
-	var rumbo: Vector3 = objetivo_disparo - origen
-	if rumbo.length_squared() < 0.001:
-		return
-	var fin: Vector3 = origen + rumbo.normalized() * minf(alcance, rumbo.length() + 0.18)
-	var consulta := PhysicsRayQueryParameters3D.create(origen, fin)
-	consulta.exclude = [get_rid()]
-	var choque: Dictionary = get_world_3d().direct_space_state.intersect_ray(consulta)
-	var blanco: Node = choque.get("collider") as Node
-	while blanco != null and not blanco.has_method("recibir_herramienta"):
-		blanco = blanco.get_parent()
-	if blanco == null:
-		mensaje.emit("Acércate y apunta al centro del objetivo forestal, sin obstáculos.")
-		return
-	var respuesta: Dictionary = blanco.call("recibir_herramienta", REGLAS.MODOS[modo_forestal])
-	mensaje.emit(String(respuesta.get("texto", "")))
-	if not bool(respuesta.get("ok", false)):
-		return
-	carga = maxf(0.0, carga - costo_disparo)
-	carga_cambiada.emit(carga, carga_maxima)
-	Sonidos.reproducir("disparo", -4.0)
-	Sonidos.reproducir("impacto", -7.0, 1.2 if modo_forestal == 1 else 1.0)
-	_animar_retroceso(rumbo.normalized())
-	accion_tutorial.emit("disparar")
-	var trazo := MeshInstance3D.new()
-	var malla := BoxMesh.new()
-	var impacto: Vector3 = choque["position"]
-	malla.size = Vector3(0.09, 0.09, maxf(0.1, origen.distance_to(impacto)))
-	var mat := StandardMaterial3D.new()
-	mat.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
-	mat.albedo_color = [Color.WHITE, Color.GREEN_YELLOW, Color.SKY_BLUE, Color.GOLD][modo_forestal]
-	malla.material = mat
-	trazo.mesh = malla
-	get_tree().current_scene.add_child(trazo)
-	trazo.global_position = (origen + impacto) * 0.5
-	if absf(rumbo.normalized().dot(Vector3.UP)) < 0.99:
-		trazo.look_at(impacto, Vector3.UP)
-	get_tree().create_timer(0.18, false).timeout.connect(trazo.queue_free)
+# El EcoBláster usa el mismo disparo para agua y semillas; solo cambia la munición.
+signal semillas_cambiadas(valor: int, maxima: int)
+@export var semillas_maximas: int = 4
+var semillas: int = 4
 
+func _ready() -> void:
+	semillas = semillas_maximas
+	var colision := $ColisionJugador as CollisionShape3D
+	var capsula := colision.shape.duplicate() as CapsuleShape3D
+	capsula.height = 1.7072265
+	colision.shape = capsula
+	colision.position.y = -0.001464963
+	# Misma relación entre el modelo y la cápsula que en Mundo 1/Nivel 1.
+	modelo_guardian.position.y = -0.729907
+	floor_snap_length = 0.3
+	super._ready()
+
+func emitir_estado_completo() -> void:
+	super.emitir_estado_completo()
+	semillas_cambiadas.emit(semillas, semillas_maximas)
+
+func tipo_municion() -> String:
+	return "semillas" if modo_forestal == 1 else "limpiador"
+
+func tiene_municion() -> bool:
+	return semillas > 0 if modo_forestal == 1 else super.tiene_municion()
+
+func consumir_municion() -> bool:
+	if modo_forestal == 0:
+		return super.consumir_municion()
+	if semillas <= 0:
+		return false
+	semillas -= 1
+	semillas_cambiadas.emit(semillas, semillas_maximas)
+	return true
+
+func recargar_semillas(cantidad: int) -> void:
+	semillas = mini(semillas_maximas, semillas + cantidad)
+	semillas_cambiadas.emit(semillas, semillas_maximas)
+
+func mensaje_sin_municion() -> String:
+	return "Sin semillas. Busca el semillero." if modo_forestal == 1 else "Sin limpiador. Busca el dispensador."

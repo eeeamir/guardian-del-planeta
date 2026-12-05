@@ -122,6 +122,10 @@ func _tareas_extra() -> Array:
 # ================================================================== Inicio
 
 func _ready() -> void:
+	if not (id_nivel().begins_with("1-") or id_nivel().begins_with("2-") or id_nivel().begins_with("3-")):
+		var etiqueta_carga := hud.get_node_or_null("Raiz/PanelEstado/Columna/FilaCarga/Etiqueta") as Label
+		if etiqueta_carga != null:
+			etiqueta_carga.text = "ECOBLÁSTER"
 	camara.look_at(jugador.global_position + Vector3(0, 1.4, 0), Vector3.UP)
 	punto_inicio = jugador.global_position
 	if ambiente.environment != null:
@@ -143,13 +147,7 @@ func _ready() -> void:
 		hud.titulo_inicio(titulo_nivel(), "Continúas desde la baliza")
 		_empezo = true
 	else:
-		var datos: Dictionary = datos_mision()
-		if datos.is_empty():
-			_empezar()
-		else:
-			hud.mision_cerrada.connect(_empezar, CONNECT_ONE_SHOT)
-			hud.mostrar_mision.call_deferred(datos)
-
+		_empezar()
 
 func _empezar() -> void:
 	_empezo = true
@@ -499,10 +497,12 @@ func _ocultar_obstaculos() -> void:
 		excluir.append(choque["rid"])
 		if cuerpo.is_in_group("no_transparentar"):
 			continue
-		var raiz: Node3D = cuerpo.get_parent() as Node3D if cuerpo.name == "CuerpoPrincipal" or cuerpo.name.begins_with("Barrera") else cuerpo as Node3D
+		var raiz: Node3D = cuerpo.get_parent() as Node3D if cuerpo.name == "CuerpoPrincipal" or cuerpo.name == "CuerpoFisico" or cuerpo.name.begins_with("Barrera") else cuerpo as Node3D
 		if raiz != null:
 			encontrados[raiz] = true
 	for par in _altos_sin_colision:
+		if not is_instance_valid(par[0]) or not par[0].is_visible_in_tree():
+			continue
 		var caja: AABB = par[1]
 		if caja.has_point(desde) or caja.intersects_segment(desde, hasta):
 			encontrados[par[0]] = true
@@ -668,7 +668,10 @@ func _al_clasificar(item: Dictionary, correcto: bool) -> void:
 	clasificados += 1
 	var cat: String = CatalogoResiduos.categoria_de(String(item["tipo"]))
 	materiales[cat] = int(materiales.get(cat, 0)) + 1
-	dar_xp("clas/" + String(item["id"]), Progreso.XP["clasificar"])
+	var id_clasificacion: String = "clas/" + String(item["id"])
+	if (id_nivel().begins_with("1-") or id_nivel().begins_with("2-")) and not Progreso.ya_recompensado(id_nivel() + "/" + id_clasificacion):
+		Progreso.sumar_monedas("nitrogeno", 1)
+	dar_xp(id_clasificacion, Progreso.XP["clasificar"])
 	_al_clasificar_nivel(item)
 	_actualizar_todo()
 
@@ -677,7 +680,7 @@ func _al_activar_baliza(b: Node3D) -> void:
 	baliza_actual = b
 	dar_xp("baliza/" + String(b.get("id_baliza")), Progreso.XP["baliza"])
 	guardar_checkpoint()
-	hud.mostrar_mensaje("Baliza activada: progreso guardado y EcoBláster recargado.", 3.5)
+	hud.mostrar_mensaje("Baliza activada: progreso guardado y municiones recargadas.", 3.5)
 	_al_activar_baliza_nivel(b)
 	_actualizar_todo()
 
@@ -834,6 +837,8 @@ func _restaurar_baliza() -> bool:
 		baliza_actual.call("encender", false)
 	_restaurar_extra(estado.get("extra", {}))
 	jugador.call("reaparecer", baliza_actual.call("punto_reaparicion"))
+	if id_nivel().left(2) in ["1-", "2-", "3-"]:
+		jugador.call("recargar_todo")
 	return true
 
 
@@ -883,6 +888,7 @@ func terminar_nivel(xp_cierre: int = -1) -> void:
 	if terminado:
 		return
 	terminado = true
+	hud.menu_final_abierto = true
 	paso = pasos.size()
 	_actualizar_todo()
 	flecha.visible = false
@@ -910,10 +916,13 @@ func terminar_nivel(xp_cierre: int = -1) -> void:
 		"siguiente_disponible": siguiente != "" and Progreso.nivel_desbloqueado(id_sig),
 		"xp_faltante": Progreso.xp_faltante(id_sig) if siguiente != "" else 0,
 		"hay_siguiente": siguiente != "",
+		"texto_siguiente": "Ir al Mundo 2" if id_sig == "2-1" else "Siguiente nivel",
 	})
 
 
 func _id_de_escena(ruta: String) -> String:
+	if ruta == "res://Scenes/Mundo2/seleccion_bosque_desarrollo.tscn":
+		return "2-1"
 	if ruta.contains("nivel_2"):
 		return "1-2"
 	if ruta.contains("nivel_3"):

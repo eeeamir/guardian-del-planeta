@@ -109,9 +109,8 @@ static func id_de_escena(ruta: String) -> String:
 ## El Sembrador se considera obtenido solo si el Mundo 2 lo registró en el
 ## guardado (contrato propuesto: Progreso.datos["herramientas"]).
 static func herramientas_obtenidas() -> Array[String]:
-	var lista: Array[String] = [LIMPIEZA]
+	var lista: Array[String] = [LIMPIEZA, PURIFICADOR]
 	var guardadas: Array = Progreso.datos.get("herramientas", []) if Progreso.datos is Dictionary else []
 	if SEMBRADOR in guardadas:
 		lista.append(SEMBRADOR)
-	lista.append(PURIFICADOR)
 	return lista

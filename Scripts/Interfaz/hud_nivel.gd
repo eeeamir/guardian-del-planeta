@@ -42,18 +42,6 @@ var _datos_mision: Dictionary = {}
 
 
 func _ready() -> void:
-	var videos := Button.new()
-	videos.text = "Ver cinemáticas y tutoriales"
-	videos.pressed.connect(func(): Cinematicas.open_help())
-	%SubAyuda.add_child(videos)
-	var automaticos := CheckButton.new()
-	automaticos.text = "Tutoriales audiovisuales automáticos"
-	automaticos.button_pressed = Cinematicas.tutorials_enabled
-	automaticos.toggled.connect(func(enabled: bool): Cinematicas.set_automatic_tutorials(enabled))
-	%SubAyuda.add_child(automaticos)
-	pausa_cambiada.connect(func(active: bool):
-		if active and Cinematicas.tutorials_enabled:Cinematicas.play("TG10")
-	)
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	%MenuPausa.visible = false
 	%Clasificacion.visible = false
@@ -67,7 +55,7 @@ func _ready() -> void:
 	%IndicadorBorde.visible = false
 	%PanelJefe.visible = false
 	%EmpezarMision.pressed.connect(cerrar_mision)
-	%VerMision.pressed.connect(_ver_mision_desde_pausa)
+	%VerMision.hide()
 	%BotonPausa.pressed.connect(alternar_pausa)
 	%Continuar.pressed.connect(alternar_pausa)
 	%VerObjetivos.pressed.connect(_mostrar_subpanel.bind("Objetivos"))
@@ -107,8 +95,6 @@ func _process(delta: float) -> void:
 
 
 func _unhandled_input(event: InputEvent) -> void:
-	if Cinematicas.is_playing():
-		return
 	if %PanelMision.visible:
 		if event.is_action_pressed("pausa") or event.is_action_pressed("ui_accept") or event.is_action_pressed("interactuar"):
 			cerrar_mision()
@@ -159,6 +145,13 @@ func set_carga(valor: float, maxima: float) -> void:
 	%BarraCarga.max_value = maxima
 	%BarraCarga.value = valor
 	%TextoCarga.text = "%d %%" % int(round(valor / maxima * 100.0))
+
+
+func set_semillas(valor: int, maxima: int) -> void:
+	%FilaSemillas.show()
+	%BarraSemillas.max_value = maxima
+	%BarraSemillas.value = valor
+	%TextoSemillas.text = "%d/%d" % [valor, maxima]
 
 
 func set_xp(total: int, ganada: int) -> void:
@@ -262,7 +255,7 @@ func mostrar_mision(datos: Dictionary) -> void:
 	%PanelMision.visible = true
 	%MenuPausa.visible = false
 	get_tree().paused = true
-	%EmpezarMision.text = "Volver a la pausa" if _mision_desde_pausa else "¡A restaurar!  (Enter)"
+	%EmpezarMision.text = "Volver a la pausa" if _mision_desde_pausa else "Cerrar"
 	%EmpezarMision.grab_focus()
 
 
@@ -349,7 +342,10 @@ func _al_reaparecer() -> void:
 
 func _cerrar_pausa() -> void:
 	if en_pausa:
-		alternar_pausa()
+		en_pausa = false
+		%MenuPausa.hide()
+		get_tree().paused = false
+		pausa_cambiada.emit(false)
 
 
 func _mostrar_subpanel(nombre: String) -> void:
@@ -530,17 +526,21 @@ func mostrar_victoria(datos: Dictionary) -> void:
 			linea += "%s %d" % [String(CatalogoResiduos.CATEGORIAS[cat]["nombre"]), int(materiales[cat])]
 	%MaterialesVictoria.text = "Materiales recuperados: " + (linea if linea != "" else "ninguno")
 	%FraseVictoria.text = String(datos["frase"])
+	%Siguiente.show()
 	%Siguiente.disabled = not bool(datos["siguiente_disponible"])
 	if not bool(datos.get("hay_siguiente", true)):
-		%Siguiente.text = "Mundo 2 en preparación"
+		%Siguiente.hide()
 	elif %Siguiente.disabled:
 		%Siguiente.text = "Siguiente nivel (faltan %d XP)" % int(datos["xp_faltante"])
 	else:
-		%Siguiente.text = "Siguiente nivel"
+		%Siguiente.text = String(datos.get("texto_siguiente", "Siguiente nivel"))
 	var panel: Control = %PantallaVictoria
 	panel.modulate.a = 0.0
 	create_tween().tween_property(panel, "modulate:a", 1.0, 0.6)
-	%MapaVictoria.grab_focus()
+	if %Siguiente.visible and not %Siguiente.disabled:
+		%Siguiente.grab_focus()
+	else:
+		%MapaVictoria.grab_focus()
 
 
 func mostrar_derrota(hay_baliza: bool) -> void:

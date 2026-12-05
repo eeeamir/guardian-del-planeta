@@ -6,6 +6,7 @@ extends Node3D
 signal abrir_clasificacion(estacion: Node3D)
 
 @export var id_estacion: String = "RC1"
+@export var recarga_habilitada: bool = true
 var radio_interaccion: float = 1.6
 const VISUAL = preload("res://Scripts/Sistemas/visual_ajustable.gd")
 var _rotulo_asset: Label3D
@@ -72,6 +73,8 @@ func puede_interactuar(_jugador: Node) -> bool:
 
 func texto_interaccion(jugador: Node) -> String:
 	var cantidad: int = (jugador.get("inventario") as Array).size()
+	if not recarga_habilitada:
+		return "Clasificar residuos (%d)" % cantidad
 	if cantidad == 0:
 		return "Recargar EcoBláster (no llevas residuos)"
 	return "Clasificar residuos (%d) y recargar" % cantidad
@@ -84,10 +87,11 @@ func resaltar(activo: bool) -> void:
 
 
 func interactuar(jugador: Node) -> void:
-	jugador.call("recargar", 1000.0)
+	if recarga_habilitada:
+		jugador.call("recargar", 1000.0)
 	Sonidos.reproducir("reparacion", -4.0)
 	if (jugador.get("inventario") as Array).is_empty():
-		jugador.emit_signal("mensaje", "EcoBláster recargado. Trae residuos para clasificarlos aquí.")
+		jugador.emit_signal("mensaje", "Trae residuos para clasificarlos aquí." if not recarga_habilitada else "Limpiador recargado. Trae residuos para clasificarlos aquí.")
 		return
 	abrir_clasificacion.emit(self)
 

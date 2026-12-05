@@ -5,10 +5,8 @@ func _ready() -> void:
 	DirAccess.remove_absolute(ProjectSettings.globalize_path(Progreso.RUTA_GUARDADO))
 	Progreso.nueva_partida()
 	await cargar_nivel("res://Scenes/Mundo3/nivel_3_1_ciudad_humo.tscn")
-	ok(hud.get_node("%PanelMision").visible and get_tree().paused, "se muestra la misión del nivel 3-1")
-	await cap("mision")
-	await cerrar_mision()
-	ok(not get_tree().paused, "Enter cierra la misión")
+	ok(not hud.get_node("%PanelMision").visible and not get_tree().paused, "el nivel 3-1 comienza sin pantalla de misión")
+	ok(not get_tree().paused, "el nivel sigue activo")
 	await esperar(1.0)
 	print("   focos %d, emisores %d, enemigos %d, estaciones filtro %d, ecodatos %d" % [nivel.focos.size(), nivel.emisores.size(), nivel.enemigos.size(), nivel.estaciones_filtro.size(), nivel.ecodatos.size()])
 	ok(nivel.emisores.size() == 3 and nivel.enemigos.size() == 2, "3 emisores y 2 robots emisores")
@@ -27,11 +25,13 @@ func _ready() -> void:
 	await tecla_q()
 	ok(HerramientasM3.modo == "purificador", "Q cambia al purificador")
 	ok(nivel.paso_id() == "nube", "paso 2: absorber la nube (%s)" % nivel.paso_id())
+	j.carga = 0.0
 	var carga1: float = j.carga
 	await disparar_a(a1, 5)
 	ok(a1.call("esta_limpio"), "el purificador absorbe la nube A1")
 	ok(is_equal_approx(j.carga, carga1), "el purificador no gasta carga del EcoBláster (%.0f -> %.0f)" % [carga1, j.carga])
 	ok(h.filtro < 45.0, "el purificador gasta filtro (%.0f %%)" % h.filtro)
+	j.recargar(j.carga_maxima)
 	await esperar(0.6)
 	ok(nivel.paso_id() == "filtro", "paso 3: oxígeno y dispensador (%s)" % nivel.paso_id())
 	await cap("nube_absorbida")
@@ -104,7 +104,15 @@ func _ready() -> void:
 
 	print("== D. Baliza y resto")
 	var b: Node3D = nivel.balizas[0]
+	j.carga = 10.0
+	h.filtro = 10.0
+	h.semillas = 0
 	await usar(b, Vector3(0, 0, 1.5))
+	ok(is_equal_approx(j.carga, j.carga_maxima) and h.filtro >= 99.0 and h.semillas == HerramientasM3.SEMILLAS_MAXIMAS, "baliza recarga limpiador, semillas y filtro")
+	j.carga = 5.0
+	h.filtro = 10.0
+	b.call("interactuar", j)
+	ok(is_equal_approx(j.carga, 5.0) and is_equal_approx(h.filtro, 10.0) and not b.call("puede_interactuar", j), "baliza activa no vuelve a recargar")
 	ok(b.get("activa"), "baliza P01 activada")
 	ok(not Progreso.checkpoint_de("3-1").is_empty(), "checkpoint guardado")
 	print("== Baliza: restaurar")
@@ -116,6 +124,7 @@ func _ready() -> void:
 	ok(nivel.emisor_tutorial.call("esta_apagado") and nivel.robot_tutorial.call("esta_neutralizado"), "se restauran emisor E1 y robot RE1")
 	ok(nivel.nube_tutorial.call("esta_limpio"), "se restaura la nube A1 absorbida")
 	ok(j.global_position.distance_to(nivel.balizas[0].call("punto_reaparicion")) < 1.5, "empieza en la baliza")
+	ok(not nivel.balizas[0].call("puede_interactuar", j) and not nivel.balizas[0].is_in_group("interactuable"), "baliza restaurada sigue bloqueada")
 	var xp0: int = Progreso.xp_total()
 	await esperar(0.5)
 	ok(Progreso.xp_total() == xp0, "restaurar no duplica XP")

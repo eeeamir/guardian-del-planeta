@@ -12,6 +12,19 @@ var rumbo: Vector3
 var tiempo: float = 0.0
 var ignorar: Array[RID] = []
 var potencia: float = 1.0
+var es_semilla: bool = false
+var tirador: Node
+
+func usar_semilla(jugador: Node) -> void:
+	es_semilla = true
+	tirador = jugador
+	var mat := StandardMaterial3D.new()
+	mat.albedo_color = Color(0.65, 0.9, 0.2)
+	mat.emission_enabled = true
+	mat.emission = Color(0.35, 0.75, 0.12)
+	$NucleoLuminoso.material_override = mat
+	$LuzSuave.light_color = Color(0.65, 0.9, 0.2)
+
 
 func configurar(punto: Vector3, cuerpos_excluidos: Array, fuerza: float = 1.0) -> void:
 	objetivo = punto
@@ -51,6 +64,18 @@ func _physics_process(delta: float) -> void:
 	global_position += paso
 
 func _impactar(punto: Vector3, colisionador: Object, normal: Vector3) -> void:
+	if es_semilla:
+		var blanco: Node = colisionador as Node
+		while blanco != null and not blanco.has_method("recibir_herramienta"):
+			blanco = blanco.get_parent()
+		if blanco != null:
+			var respuesta: Dictionary = blanco.call("recibir_herramienta", "Sembrador")
+			if is_instance_valid(tirador):
+				tirador.emit_signal("mensaje", String(respuesta.get("texto", "")))
+			if bool(respuesta.get("ok", false)):
+				Sonidos.reproducir("impacto", -4.0)
+		queue_free()
+		return
 	var limpiado: bool = false
 	var nodo: Node = colisionador as Node
 	while nodo != null:

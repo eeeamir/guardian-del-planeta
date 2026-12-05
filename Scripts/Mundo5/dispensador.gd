@@ -18,4 +18,4 @@ func interactuar(j: Node) -> void:
 		Progreso.guardar()
 		j.emit_signal("mensaje","Filtro limpio instalado.")
 	else:
-		j.emit_signal("mensaje","Recursos completos o fichas insuficientes. Usa una baliza si necesitas recarga.")
+		j.emit_signal("mensaje","Recursos completos o fichas insuficientes. Busca un dispensador o una baliza sin activar.")

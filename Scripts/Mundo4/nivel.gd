@@ -87,9 +87,9 @@ func _crear_panel() -> void:
 		botones.append(b)
 	jugador.connect("modo_local_cambiado", _mostrar_modo)
 	_mostrar_modo(MODOS_LOCAL[int(jugador.get("modo_local"))])
-	panel_modos.hide()
+	panel_modos.show()
 	hud.pausa_cambiada.connect(func(p: bool): panel_modos.visible = not p and _empezo and not terminado)
-	hud.mision_cerrada.connect(func(): panel_modos.show())
+
 
 func _seleccionar(i: int) -> void:
 	jugador.call("seleccionar_modo", i)
@@ -223,7 +223,7 @@ func _definir_pasos() -> Array:
 
 func _guia_local() -> Node3D:
 	var recargas: Array = estaciones.duplicate()
-	recargas.append_array(balizas)
+	recargas.append_array(balizas.filter(func(b): return not bool(b.get("activa"))))
 	if float(jugador.get("carga")) < float(jugador.get("costo_disparo")):
 		return mas_cercano(recargas)
 	var pendientes: Array = []
@@ -379,7 +379,6 @@ func _al_recolectar(objeto: Node3D) -> void:
 func _al_activar_baliza(b: Node3D) -> void:
 	# Conserva progreso de fase, incluso si el jugador regresa a la estación inicial.
 	if numero == 3 and fase > 1 and baliza_actual != null and b != cp_arena and b != cp_final:
-		jugador.call("recargar",1000.0)
 		guardar_checkpoint()
 		hud.mostrar_mensaje("Recarga completa. Se conserva la baliza de la fase.")
 		return

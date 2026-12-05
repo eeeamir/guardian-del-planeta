@@ -123,7 +123,7 @@ func _definir_pasos() -> Array:
 		{"id": "parque", "objetivo": "Restaura la plaza y el parque",
 			"cartel": "Limpia los 3 focos y los Mugrines, y clasifica 6 residuos", "teclas": "Sigue la flecha: te lleva a la tarea más cercana",
 			"indicacion": "Limpia focos y Mugrines, recoge con E\ny clasifica en la estación",
-			"pistas": ["Sigue la flecha: te lleva a la tarea más cercana.", "Revisa la lista en Pausa > Objetivos para ver qué falta.", "Si el inventario está lleno, vacíalo en la estación. Si no tienes carga, recarga en la estación, la baliza o el dispensador."],
+			"pistas": ["Sigue la flecha: te lleva a la tarea más cercana.", "Revisa la lista en Pausa > Objetivos para ver qué falta.", "Si el inventario está lleno, vacíalo en la estación. Si no tienes carga, recarga en la estación, el dispensador o una baliza sin activar."],
 			"cumplido": _obligatorios_cumplidos,
 			"guia": func(): return objetivo_tareas()},
 		{"id": "salida", "objetivo": "¡Ve a la salida!",

@@ -57,6 +57,12 @@
 [ext_resource type="PackedScene" path="res://Assets/Mundo 2/Funcionales/N52_Barrera_maquinaria_tala.fbx" id="barrier"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 2/Vegetacion/N11_Hierba_alta.fbx" id="grass2"]
 
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Enemigos/Tronchador.fbx" id="tronchador"]
+
+[ext_resource type="Script" path="res://Scripts/Nivel/dispensador.gd" id="recarga_comun"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Funcionales/N37_Deposito_agua.fbx" id="modelo_recarga"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Funcionales/O11_Dispositivo_sembrador.fbx" id="modelo_semillero"]
+
 [sub_resource type="StandardMaterial3D" id="ground_mat"]
 albedo_color = Color(0.29, 0.27, 0.19, 1)
 roughness = 0.95
@@ -84,10 +90,6 @@ size = Vector3(1.1, 1, 44)
 
 [sub_resource type="BoxShape3D" id="border_col"]
 size = Vector3(1.1, 1, 44)
-
-[sub_resource type="BoxMesh" id="boss_mesh"]
-material = SubResource("border_mat")
-size = Vector3(5, 3, 3)
 
 [sub_resource type="BoxShape3D" id="boss_col"]
 size = Vector3(4.8, 2.6, 2.6)
@@ -571,13 +573,27 @@ id_baliza = "CP02"
 [node name="Reciclaje" parent="07_Juego" instance=ExtResource("recycle")]
 position = Vector3(6, 0, 0)
 id_estacion = "RC01"
+recarga_habilitada = false
 
 [node name="ReciclajeCentral" parent="07_Juego" instance=ExtResource("recycle")]
 position = Vector3(9, 0, -17)
 id_estacion = "RC02"
+recarga_habilitada = false
 
-[node name="Dispensador" parent="07_Juego" instance=ExtResource("supply")]
+[node name="Dispensador" type="Node3D" parent="07_Juego"]
 position = Vector3(-8, 0, -2)
+script = ExtResource("recarga_comun")
+recurso = ExtResource("modelo_recarga")
+costo_nitrogeno = 3
+cooldown = 0.0
+
+[node name="Semillero" type="Node3D" parent="07_Juego"]
+position = Vector3(-8, 0, 1.5)
+script = ExtResource("recarga_comun")
+recurso = ExtResource("modelo_semillero")
+dimensiones = Vector3(1.4, 1.5, 1.4)
+costo_nitrogeno = 0
+municion = "semillas"
 
 [node name="Capsula1" parent="07_Juego" instance=ExtResource("heal")]
 position = Vector3(7, 0, -10)
@@ -627,9 +643,11 @@ position = Vector3(0, 0, -37)
 [node name="CuerpoTronchador" type="Node3D" parent="07_Juego"]
 position = Vector3(0, 0, -27)
 
-[node name="Carcasa" type="MeshInstance3D" parent="07_Juego/CuerpoTronchador"]
-position = Vector3(0, 1.5, 0)
-mesh = SubResource("boss_mesh")
+[node name="Carcasa" type="Node3D" parent="07_Juego/CuerpoTronchador"]
+script = ExtResource("decor")
+recurso = ExtResource("tronchador")
+dimensiones = Vector3(5, 3, 3)
+colision = false
 
 [node name="Estado" type="Label3D" parent="07_Juego/CuerpoTronchador"]
 position = Vector3(0, 4, 0)
@@ -637,7 +655,7 @@ billboard = 1
 font_size = 54
 outline_size = 12
 pixel_size = 0.008
-text = "TRONCHADOR · Provisional"
+text = "TRONCHADOR"
 
 [node name="CruceEntrada" type="Node3D" parent="Decoracion"]
 position = Vector3(0, 0.012, -1)

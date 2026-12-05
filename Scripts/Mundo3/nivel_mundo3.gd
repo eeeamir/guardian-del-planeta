@@ -253,7 +253,9 @@ func _restaurar_extra_nivel(_e: Dictionary) -> void:
 
 ## Al reaparecer, la máscara vuelve con algo de filtro para no quedar atascado.
 func _al_reaparecer_nivel() -> void:
-	if herramientas.filtro < D.FILTRO_ESTACION_GRATIS:
+	if baliza_actual != null:
+		jugador.call("recargar_todo")
+	elif herramientas.filtro < D.FILTRO_ESTACION_GRATIS:
 		herramientas.recargar_filtro(D.FILTRO_ESTACION_GRATIS)
 	_al_reaparecer_m3()
 

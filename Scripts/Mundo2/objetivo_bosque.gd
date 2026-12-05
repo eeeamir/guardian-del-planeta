@@ -1,5 +1,6 @@
 extends Node3D
 const REGLAS = preload("res://Scripts/Mundo2/reglas_bosque.gd")
+const SIERRA = preload("res://Scripts/Mundo2/sierra_talador.gd")
 const VISUAL = preload("res://Scripts/Sistemas/visual_ajustable.gd")
 signal cambiado(objetivo: Node3D, completado: bool)
 signal aviso_incendio(objetivo: Node3D)
@@ -24,13 +25,21 @@ var jugador: Node3D
 var origen: Vector3
 var tiempo: float = 0.0
 var ataque: float = 5.0
+var blanco_sierra: Vector3 = Vector3.ZERO
 var aviso: bool = false
 var arbol_danado: bool = false
 var intentos: int = 0
 var forma: CollisionShape3D
 var visual: Node3D
 var rotulo: Label3D
-var piezas: Array[Node3D] = []
+var destruccion: Tween
+var fase_paso: float = 0.0
+var retroceso: float = 0.0
+var impacto: float = 0.0
+@export var intervalo_sierra: float = 1.8
+@export var alcance_sierra: float = 16.0
+@export var aviso_sierra: float = 0.55
+@export var velocidad_patrulla: float = 1.65
 
 func _ready() -> void:
 	# La vista de editor permite ubicar cada prefab sin ejecutar el juego.
@@ -39,9 +48,10 @@ func _ready() -> void:
 		remove_child(editor_vista)
 		editor_vista.queue_free()
 	origen = position
-	ataque = intervalo_ataque
+	ataque = _intervalo_real()
 	var cuerpo := AnimatableBody3D.new()
 	cuerpo.sync_to_physics = false
+	cuerpo.name = "CuerpoPrincipal"
 	add_child(cuerpo)
 	forma = CollisionShape3D.new()
 	var caja := BoxShape3D.new()
@@ -68,8 +78,9 @@ func punto_de_mira() -> Vector3:
 func _crear_aviso() -> void:
 	anillo_ataque = MeshInstance3D.new()
 	var disco := CylinderMesh.new()
-	disco.top_radius = radio_ataque
-	disco.bottom_radius = radio_ataque
+	var radio_local: float = radio_ataque / maxf(absf(global_transform.basis.get_scale().x), 0.01) if tipo == "cortadora" else radio_ataque
+	disco.top_radius = radio_local
+	disco.bottom_radius = radio_local
 	disco.height = 0.018
 	disco.radial_segments = 32
 	var m := StandardMaterial3D.new()
@@ -113,6 +124,12 @@ func _particulas(color: Color, cantidad: int, velocidad: float, tamano: float, a
 func completo() -> bool:
 	return REGLAS.completo(tipo, estado)
 
+# El chorro de agua compartido con los mundos 1 y 3 llega aquí al impactar.
+func recibir_limpieza(_potencia: float, _punto: Vector3) -> void:
+	var respuesta: Dictionary = recibir_herramienta(REGLAS.AGUA)
+	if is_instance_valid(jugador):
+		jugador.emit_signal("mensaje", String(respuesta.get("texto", "")))
+
 func recibir_herramienta(modo: String) -> Dictionary:
 	var disponible: bool = not permiso.is_valid() or bool(permiso.call(self))
 	var r: Dictionary = REGLAS.aplicar(tipo, estado, modo, habilitado, disponible)
@@ -127,21 +144,37 @@ func recibir_herramienta(modo: String) -> Dictionary:
 		var efecto: String = "foco_limpio" if tipo == "fuego" else ("mugrin_desarmado" if tipo in ["cortadora", "incendiaria", "brazo", "lanzador", "nucleo"] else "reparacion")
 		Sonidos.reproducir(efecto, -6.0)
 	arbol_danado = false
-	aviso = false
-	ataque = intervalo_ataque
-	refrescar()
+	# Los impactos no reinician continuamente el ataque del Talador.
+	if tipo != "cortadora" or completo():
+		aviso = false
+		ataque = _intervalo_real()
+	if tipo == "cortadora" and completo():
+		_destruir_talador()
+	else:
+		refrescar()
+		if tipo in ["cortadora", "incendiaria", "brazo", "lanzador"] and not completo():
+			impacto = 0.22
 	cambiado.emit(self, completo())
 	return r
 
 func establecer_fase(activo: bool) -> void:
+	if habilitado == activo:
+		return
 	habilitado = activo
+	if destruccion != null and destruccion.is_running():
+		return
 	refrescar()
 
 func restaurar(valor: int, danado: bool = false) -> void:
-	estado = clampi(valor, 0, 2)
+	estado = clampi(valor, 0, REGLAS.impactos_necesarios(tipo))
+	if destruccion != null and destruccion.is_valid():
+		destruccion.kill()
 	arbol_danado = danado
+	retroceso = 0.0
+	impacto = 0.0
+	fase_paso = 0.0
 	aviso = false
-	ataque = intervalo_ataque
+	ataque = _intervalo_real()
 	position = origen
 	refrescar()
 
@@ -164,30 +197,25 @@ func _modelo(ruta: String, dimensiones: Vector3) -> void:
 	if escena != null:
 		VISUAL.instalar(visual, escena, dimensiones)
 
-func _caja(tamano: Vector3, color: Color, pos: Vector3) -> Node3D:
-	var mi := MeshInstance3D.new()
-	var m := BoxMesh.new()
-	m.size = tamano
-	var mat := StandardMaterial3D.new()
-	mat.albedo_color = color
-	m.material = mat
-	mi.mesh = m
-	mi.position = pos
-	visual.add_child(mi)
-	return mi
-
 func refrescar() -> void:
 	if visual == null:
 		return
 	for hijo in visual.get_children():
 		visual.remove_child(hijo)
 		hijo.queue_free()
-	piezas.clear()
 	humo = null
 	llama = null
 	if anillo_ataque != null:
 		anillo_ataque.hide()
+	visual.rotation = Vector3.ZERO
+	visual.position = Vector3.ZERO
+	visual.scale = Vector3.ONE
+	rotulo.show()
 	var listo: bool = completo()
+	if tipo == "cortadora" and listo:
+		hide()
+		forma.set_deferred("disabled", true)
+		return
 	# Retirar brazos y lanzadores de fases superadas, sin volver a generar materiales.
 	visible = habilitado or (listo and tipo not in ["brazo", "lanzador"])
 	forma.set_deferred("disabled", not visible or (listo and tipo not in ["plantar", "joven"]))
@@ -222,39 +250,30 @@ func refrescar() -> void:
 				if habilitado:
 					llama = _particulas(Color(1, 0.43, 0.06, 0.85), 18, 1.5, 0.14, 0.3)
 					humo = _particulas(Color(0.34, 0.31, 0.29, 0.42), 10, 1.0, 0.22, 1.0)
-			rotulo.text = "Fuego apagado" if listo else "Apagar: riego"
+			rotulo.text = "Fuego apagado" if listo else "Apagar: agua"
 		"nucleo":
-			_caja(Vector3(1.6, 1.5, 1.6), Color.DARK_SLATE_GRAY, Vector3(0, 0.75, 0))
-			_caja(Vector3(0.8, 0.8, 0.8), Color.SEA_GREEN if listo else Color.GOLD, Vector3(0, 1.1, 0.85))
-			rotulo.text = "Tronchador inactivo" if listo else "Núcleo: desarmar"
+			_modelo("Funcionales/N39_Generador_energia.fbx", Vector3(1.7, 1.6, 1.7))
+			rotulo.text = "Tronchador inactivo" if listo else "Núcleo: mojar"
 		_:
-			# O13/O14/O15 pendientes: piezas provisionales.
-			var color := Color.DIM_GRAY if listo else (Color.STEEL_BLUE if estado == 1 else Color.DARK_ORANGE)
-			_caja(Vector3(1.6, 0.55, 1.6), Color.DARK_SLATE_GRAY, Vector3(0, 0.28, 0))
-			_caja(Vector3(1.25, 0.85, 1.15), color, Vector3(0, 0.95, 0))
-			for lado in [-1.0, 1.0]:
-				piezas.append(_caja(Vector3(0.45, 0.45, 1.2), color, Vector3(lado * 0.9, 0.85, 0.25)))
-			if tipo in ["cortadora", "brazo"]:
-				for lado in [-1.0, 1.0]:
-					var sierra := MeshInstance3D.new()
-					var rueda := CylinderMesh.new()
-					rueda.top_radius = 0.44
-					rueda.bottom_radius = 0.44
-					rueda.height = 0.09
-					rueda.radial_segments = 12
-					var metal := StandardMaterial3D.new()
-					metal.albedo_color = Color(0.58, 0.65, 0.68)
-					rueda.material = metal
-					sierra.mesh = rueda
-					sierra.rotation.z = PI * 0.5
-					sierra.position = Vector3(lado * 1.05, 0.78, 0.82)
-					visual.add_child(sierra)
-					piezas.append(sierra)
-			elif tipo in ["incendiaria", "lanzador"]:
-				_caja(Vector3(0.48, 0.48, 1.2), color, Vector3(0, 1.4, 0.6))
-			_caja(Vector3(0.65, 0.22, 0.08), Color.GREEN if listo else Color.RED, Vector3(0, 1.2, 0.6))
-			var nombre: String = {"cortadora":"Cortadora", "incendiaria":"Incendiaria", "brazo":"Brazo cortador", "lanzador":"Lanzador"}.get(tipo, tipo)
-			rotulo.text = nombre + (": inactiva" if listo else (": desarmar" if estado == 1 else ": enfriar")) + "\n[Provisional]"
+			var talador: bool = tipo in ["cortadora", "brazo"]
+			var ruta: String = "Enemigos/Talador.fbx" if talador else "Enemigos/Maquina Incendiaria.fbx"
+			_modelo(ruta, Vector3(1.8, 1.7, 1.8))
+			# Diferencia visual entre máquina caliente, enfriada y desactivada.
+			if estado == 0:
+				humo = _particulas(Color(0.30, 0.28, 0.24, 0.42), 8, 0.65, 0.14, 1.0)
+			elif listo:
+				visual.rotation.z = -0.12
+			else:
+				humo = _particulas(Color(0.68, 0.86, 0.96, 0.40), 6, 0.45, 0.09, 1.0)
+			var nombre: String = {"cortadora":"Talador", "incendiaria":"Máquina incendiaria", "brazo":"Módulo de corte", "lanzador":"Módulo incendiario"}.get(tipo, tipo)
+			if tipo == "cortadora":
+				rotulo.text = "Talador · %d/3 vida" % (3 - estado)
+				if aviso:
+					anillo_ataque.show()
+					rotulo.modulate = Color.ORANGE_RED
+					rotulo.text = "¡Sierra! Muévete a un lado"
+			else:
+				rotulo.text = nombre + (": desactivado" if listo else (": mojar de nuevo" if estado == 1 else ": enfriar con agua"))
 
 func _physics_process(delta: float) -> void:
 	if not habilitado or completo() or jugador == null or bool(jugador.get("muerto")) or bool(jugador.get("bloqueado")):
@@ -262,35 +281,111 @@ func _physics_process(delta: float) -> void:
 	tiempo += delta
 	if tipo == "fuego":
 		if jugador.global_position.distance_to(global_position + Vector3.UP) < 1.6:
-			jugador.call("recibir_danio", 1, global_position, "Evita el fuego. Usa riego.")
+			jugador.call("recibir_danio", 1, global_position, "Evita el fuego. Usa Limpieza y riego.")
 		return
-	if tipo not in ["cortadora", "incendiaria", "brazo", "lanzador"] or estado != 0:
+	if tipo not in ["cortadora", "incendiaria", "brazo", "lanzador"]:
 		return
-	if tipo == "cortadora" and not aviso:
-		position = origen + eje_patrulla.normalized() * sin(tiempo * 0.65) * amplitud_patrulla
-	for p in piezas:
-		p.rotation.x = sin(tiempo * 5.0) * 0.25
-	if jugador.global_position.distance_to(global_position) > 8.0 and not aviso:
+	if estado != 0 and tipo != "cortadora":
+		_animar_maquina(delta, Vector3.ZERO)
+		return
+	var desplazamiento := Vector3.ZERO
+	if tipo == "cortadora" and not aviso and retroceso <= 0.0:
+		var anterior: Vector3 = global_position
+		fase_paso += delta
+		position = origen + eje_patrulla.normalized() * sin(fase_paso * velocidad_patrulla) * amplitud_patrulla
+		desplazamiento = global_position - anterior
+	_animar_maquina(delta, desplazamiento)
+	if jugador.global_position.distance_to(global_position) > (alcance_sierra if tipo == "cortadora" else 8.0) and not aviso:
 		return
 	ataque -= delta
-	if ataque <= aviso_segundos and not aviso:
+	if ataque <= (aviso_sierra if tipo == "cortadora" else aviso_segundos) and not aviso:
 		aviso = true
 		anillo_ataque.show()
 		rotulo.modulate = Color.ORANGE_RED
-		rotulo.text = "¡Aléjate! Ataque próximo"
+		rotulo.text = "¡Sierra! Muévete a un lado" if tipo == "cortadora" else "¡Aléjate! Ataque próximo"
+		blanco_sierra = jugador.global_position + Vector3.UP * 0.3
 		Sonidos.reproducir("aviso_mugrin", -12.0, 0.8)
 	if ataque > 0.0:
 		return
-	if jugador.global_position.distance_to(global_position + Vector3.UP) < radio_ataque:
+	retroceso = 0.30
+	if tipo == "cortadora":
+		_lanzar_sierra()
+	elif jugador.global_position.distance_to(global_position + Vector3.UP) < radio_ataque:
 		jugador.call("recibir_danio", 1, global_position, "Esquiva la maquinaria.")
 	if tipo in ["incendiaria", "lanzador"]:
 		aviso_incendio.emit(self)
 	else:
 		aviso_corte.emit(self)
 	aviso = false
-	ataque = intervalo_ataque
+	ataque = _intervalo_real()
 	anillo_ataque.hide()
 	rotulo.modulate = Color(1.0, 0.9, 0.55)
-	rotulo.text = "Enfriar máquina [Provisional]"
+	rotulo.text = "Talador · %d/3 vida" % (3 - estado) if tipo == "cortadora" else "Enfriar máquina"
 
 
+
+func _intervalo_real() -> float:
+	return intervalo_sierra if tipo == "cortadora" else intervalo_ataque
+
+# Pose inspirada en Mugrin: girar, balanceo de marcha, anticipación y retroceso.
+# Solo se anima el pivote visual; la caja física y los objetivos no cambian.
+func _animar_maquina(delta: float, desplazamiento: Vector3) -> void:
+	var direccion: Vector3 = desplazamiento
+	if aviso or retroceso > 0.0:
+		direccion = (blanco_sierra if tipo == "cortadora" else jugador.global_position) - global_position
+	if direccion.length_squared() > 0.000001:
+		var local: Vector3 = global_basis.inverse() * direccion
+		visual.rotation.y = lerp_angle(visual.rotation.y, atan2(local.x, local.z), minf(delta * 14.0, 1.0))
+	var caminando: bool = desplazamiento.length_squared() > 0.000001
+	var paso: float = tiempo * 12.0
+	var altura: float = absf(sin(paso)) * 0.075 if caminando else 0.012 * (1.0 + sin(tiempo * 4.0))
+	var inclinacion: float = sin(paso) * 0.065 if caminando else 0.0
+	var cabeceo: float = 0.0
+	var escala := Vector3.ONE
+	if aviso:
+		var duracion: float = aviso_sierra if tipo == "cortadora" else aviso_segundos
+		var intensidad: float = clampf(1.0 - ataque / maxf(duracion, 0.01), 0.0, 1.0)
+		cabeceo = -0.24 * intensidad
+		escala = Vector3.ONE.lerp(Vector3(1.12, 0.84, 1.12), intensidad)
+		altura = 0.0
+		inclinacion = 0.0
+	elif retroceso > 0.0:
+		var pulso: float = sin(clampf(retroceso / 0.30, 0.0, 1.0) * PI)
+		cabeceo = 0.35 * pulso
+		escala = Vector3.ONE.lerp(Vector3(0.94, 1.13, 0.94), pulso)
+		altura = 0.10 * pulso
+	if impacto > 0.0:
+		var golpe: float = sin(clampf(impacto / 0.22, 0.0, 1.0) * PI)
+		escala *= Vector3.ONE.lerp(Vector3(1.13, 0.87, 1.13), golpe)
+		inclinacion += 0.12 * golpe
+	var mezcla: float = minf(delta * 18.0, 1.0)
+	visual.position.y = lerpf(visual.position.y, altura, mezcla)
+	visual.rotation.x = lerpf(visual.rotation.x, cabeceo, mezcla)
+	visual.rotation.z = lerpf(visual.rotation.z, inclinacion, mezcla)
+	visual.scale = visual.scale.lerp(escala, mezcla)
+	retroceso = maxf(0.0, retroceso - delta)
+	impacto = maxf(0.0, impacto - delta)
+
+func _lanzar_sierra() -> void:
+	var cuerpo := forma.get_parent() as CollisionObject3D
+	if cuerpo == null:
+		return
+	var desde: Vector3 = global_position + Vector3.UP * 0.85
+	var sierra := SIERRA.new()
+	get_tree().current_scene.add_child(sierra)
+	sierra.configurar(desde, blanco_sierra, cuerpo.get_rid())
+	Sonidos.reproducir("disparo", -9.0, 0.7)
+
+
+# Como los Mugrines: pierde la colisión, cae, se encoge y desaparece.
+# Conservamos el nodo lógico para los objetivos y checkpoints.
+func _destruir_talador() -> void:
+	forma.set_deferred("disabled", true)
+	anillo_ataque.hide()
+	rotulo.hide()
+	if humo != null:
+		humo.emitting = false
+	destruccion = create_tween().set_parallel(true)
+	destruccion.tween_property(visual, "rotation:z", 0.85, 0.38)
+	destruccion.tween_property(visual, "scale", Vector3.ONE * 0.01, 0.45)
+	destruccion.chain().tween_callback(hide)

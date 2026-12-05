@@ -37,6 +37,10 @@ func _ejecutar() -> void:
 		baliza.call("interactuar",actor)
 		verificar(float(actor.get("carga")) == float(actor.get("carga_maxima")),id+" recarga")
 		verificar(not Progreso.checkpoint_de(id).is_empty(),id+" checkpoint")
+		actor.set("carga", 0.0)
+		baliza.call("interactuar", actor)
+		verificar(float(actor.get("carga")) == 0.0 and not bool(baliza.call("puede_interactuar", actor)), id+" baliza de un solo uso")
+		actor.call("recargar", 1000.0)
 		var avance: int = 0
 		while not bool(nivel.call("_obligatorios_cumplidos")) and avance < 100:
 			avance += 1

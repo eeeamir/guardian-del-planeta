@@ -23,10 +23,12 @@ func configurar(h: CanvasLayer, herramientas: HerramientasM3) -> void:
 	hud = h
 	name = "HudM3"
 	h.add_child(self)
-	# Debajo de VIDA y BOTAS (arriba a la izquierda), donde no tapa otros paneles.
-	var columna: VBoxContainer = h.get_node("Raiz/PanelVida/Columna") as VBoxContainer
+	# Recursos centralizados: LIMPIADOR, SEMILLAS y FILTRO, en ese orden.
+	var columna: VBoxContainer = h.get_node("Raiz/PanelEstado/Columna") as VBoxContainer
+	h.call("set_semillas", herramientas.semillas, HerramientasM3.SEMILLAS_MAXIMAS)
 	# Fila de oxígeno (moneda del Mundo 3).
 	var fila_o: HBoxContainer = _fila(columna, "FilaOxigeno")
+	columna.move_child(fila_o, columna.get_node("FilaCarga").get_index())
 	var icono_o: ColorRect = ColorRect.new()
 	icono_o.custom_minimum_size = Vector2(18, 18)
 	icono_o.size_flags_vertical = Control.SIZE_SHRINK_CENTER
@@ -37,12 +39,15 @@ func configurar(h: CanvasLayer, herramientas: HerramientasM3) -> void:
 	texto_cartucho = _label(fila_o, "", 16, Color(1.0, 0.9, 0.5))
 	# Fila del filtro de la máscara.
 	var fila_f: HBoxContainer = _fila(columna, "FilaFiltro")
+	columna.move_child(fila_f, columna.get_node("FilaSemillas").get_index() + 1)
 	_label(fila_f, "FILTRO", 16, Color(0.75, 0.9, 1.0))
 	barra_filtro = ProgressBar.new()
 	barra_filtro.custom_minimum_size = Vector2(150, 14)
 	barra_filtro.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	barra_filtro.show_percentage = false
 	barra_filtro.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	var barra_base := columna.get_node("FilaCarga/BarraCarga") as ProgressBar
+	barra_filtro.add_theme_stylebox_override("background", barra_base.get_theme_stylebox("background"))
 	_estilo_lleno = StyleBoxFlat.new()
 	_estilo_lleno.bg_color = Color(0.75, 0.9, 1.0)
 	_estilo_lleno.set_corner_radius_all(4)
@@ -85,6 +90,7 @@ func configurar(h: CanvasLayer, herramientas: HerramientasM3) -> void:
 	Progreso.monedas_cambiadas.connect(_al_cambiar_monedas)
 	set_oxigeno(Progreso.monedas("oxigeno"))
 	set_filtro(herramientas.filtro, D.FILTRO_MAXIMO)
+	set_cartucho(herramientas.cartucho)
 
 
 func _fila(columna: VBoxContainer, nombre: String) -> HBoxContainer:

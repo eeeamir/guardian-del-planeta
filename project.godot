@@ -23,7 +23,6 @@ buses/default_bus_layout="res://Audio/default_bus_layout.tres"
 Configuracion="*res://Scripts/Sistemas/configuracion.gd"
 Progreso="*res://Scripts/Sistemas/progreso.gd"
 Sonidos="*res://Scripts/Sistemas/sonidos.gd"
-Cinematicas="*res://Cinematicas/gestor_cinematicas.gd"
 
 [display]
 

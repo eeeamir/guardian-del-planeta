@@ -6,8 +6,11 @@ const VISUAL = preload("res://Scripts/Sistemas/visual_ajustable.gd")
 @export var colision: bool = true
 @export var ancho_colision: float = 0.8
 @export var ajuste_exacto: bool = false
+@export var solo_editor: bool = false
 
 func _ready() -> void:
+	if solo_editor and not Engine.is_editor_hint():
+		return
 	if recurso == null or has_node("ModeloAsset"):
 		return
 	var pivote: Node3D = VISUAL.instalar(self, recurso, dimensiones)

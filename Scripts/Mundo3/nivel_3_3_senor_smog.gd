@@ -155,8 +155,7 @@ func _process(delta: float) -> void:
 	if jugador.global_position.z < Z_ARENA and not bool(jugador.get("muerto")) and not bool(jugador.get("bloqueado")):
 		# La baliza previa garantiza la recuperación aunque no se haya usado.
 		if baliza_actual == null and not balizas.is_empty():
-			balizas[0].call("encender", true)
-			_al_activar_baliza(balizas[0])
+			balizas[0].call("interactuar", jugador)
 		_presentar_jefe()
 
 
