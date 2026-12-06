@@ -40,7 +40,7 @@ func _disco(color: Color, r: float) -> MeshInstance3D:
 	return v
 
 func _desactivado() -> bool:
-	if bool(nivel.get("terminado")) or int(nivel.get("fase")) < fase_desde or int(nivel.get("fase")) > fase_hasta:
+	if bool(nivel.get("terminado")) or (int(nivel.get("numero")) == 3 and bool(nivel.call("_obligatorios_cumplidos"))) or int(nivel.get("fase")) < fase_desde or int(nivel.get("fase")) > fase_hasta:
 		return true
 	if desactivar_con.is_empty():
 		return false
@@ -58,15 +58,18 @@ func _physics_process(delta: float) -> void:
 		preparando = false
 		return
 	var d: Vector3 = jugador.global_position - global_position
-	if not preparando and Vector2(d.x,d.z).length() > 12.0:
+	if not preparando and (Vector2(d.x,d.z).length() > 12.0 or bool(jugador.get("volando"))):
 		return
 	tiempo -= delta
 	if tiempo <= 1.4 and not preparando:
 		preparando = true
 		fijado = jugador.global_position
-		fijado.y = 0.04
+		fijado.y = 0.08
 		aviso.global_position = fijado
 		aviso.show()
+		var jefe: Node3D = nivel.get("jefe") as Node3D
+		if jefe != null and global_position.distance_to(jefe.global_position) < 12.0:
+			jefe.call("anticipar")
 		jugador.emit_signal("mensaje", "¡Oleaje! Sal de la zona marcada." if tipo == "oleaje" else ("¡Tentáculo! Esquiva el golpe." if tipo == "tentaculo" else "¡Pulso atmosférico! Aléjate de la zona marcada."))
 		Sonidos.reproducir("aviso_mugrin",-10.0)
 	if tiempo <= 0.0:
@@ -74,6 +77,9 @@ func _physics_process(delta: float) -> void:
 		aviso.hide()
 		marca.global_position = fijado
 		marca.show()
+		var jefe: Node3D = nivel.get("jefe") as Node3D
+		if jefe != null and global_position.distance_to(jefe.global_position) < 12.0:
+			jefe.call("golpear")
 		get_tree().create_timer(0.25,false).timeout.connect(_ocultar_marca)
 		var distancia: Vector3 = jugador.global_position-fijado
 		if Vector2(distancia.x,distancia.z).length() < radio and absf(distancia.y) < 3.4:

@@ -118,6 +118,18 @@ size = Vector3(0.8, 0.65, 9.6)
 [sub_resource type="BoxShape3D" id="ca_CostaLimite2E"]
 size = Vector3(0.8, 0.65, 9.6)
 
+[sub_resource type="BoxShape3D" id="acceso_col"]
+size = Vector3(17, 6, 0.38)
+
+[sub_resource type="StandardMaterial3D" id="acceso_mat"]
+albedo_color = Color(0.95, 0.62, 0.15, 0.40)
+transparency = 1
+shading_mode = 0
+
+[sub_resource type="BoxMesh" id="acceso_mesh"]
+material = SubResource("acceso_mat")
+size = Vector3(16, 1.8, 0.26)
+
 [node name="Nivel" type="Node3D"]
 script = ExtResource("level")
 numero = 3
@@ -417,6 +429,9 @@ dependencias = Array[String](["ACCESO"])
 tamano = Vector3(2.2, 1.6, 1.8)
 modelo = ExtResource("a_net")
 residuo_tipo = "bolsa_plastico"
+intervalo = 5.4
+radio_ataque = 2.7
+
 
 [node name="B02" type="Node3D" parent="07_Juego/Objetivos"]
 position = Vector3(3.1, 0, -22.3)
@@ -430,6 +445,9 @@ dependencias = Array[String](["ACCESO"])
 tamano = Vector3(2.2, 1.6, 1.8)
 modelo = ExtResource("a_bag")
 residuo_tipo = "bolsa_plastico"
+intervalo = 6.7
+radio_ataque = 2.7
+
 
 [node name="B03" type="Node3D" parent="07_Juego/Objetivos"]
 position = Vector3(-3.0, 0, -25.6)
@@ -443,6 +461,9 @@ dependencias = Array[String](["ACCESO"])
 tamano = Vector3(2.2, 1.6, 1.8)
 modelo = ExtResource("a_rope")
 residuo_tipo = "bolsa_plastico"
+intervalo = 8.1
+radio_ataque = 2.7
+
 
 [node name="F01" type="Node3D" parent="07_Juego/Objetivos"]
 position = Vector3(-4, 0, -19)
@@ -583,6 +604,8 @@ position = Vector3(0, 0, -24)
 script = ExtResource("anim_jefe")
 mundo = 4
 modelo = ExtResource("jefe_modelo")
+
+[node name="Modelo" parent="07_Juego/Jefe" instance=ExtResource("jefe_modelo")]
 
 [node name="Estado" type="Label3D" parent="07_Juego/Jefe"]
 font = ExtResource("fredoka_bold")
@@ -1415,3 +1438,23 @@ pixel_size = 0.005
 outline_size = 9
 modulate = Color(0.85, 1, 0.95, 1)
 text = "Retira el residuo antes de acceder al Kraken"
+
+[node name="BarreraAcceso" type="StaticBody3D" parent="07_Juego" groups=["no_transparentar"]]
+position = Vector3(0, 0, -12.1)
+
+[node name="Colision" type="CollisionShape3D" parent="07_Juego/BarreraAcceso"]
+position = Vector3(0, 2.5, 0)
+shape = SubResource("acceso_col")
+
+[node name="Barrera" type="MeshInstance3D" parent="07_Juego/BarreraAcceso"]
+position = Vector3(0, 0.9, 0)
+mesh = SubResource("acceso_mesh")
+
+[node name="Aviso" type="Label3D" parent="07_Juego/BarreraAcceso"]
+position = Vector3(0, 2.4, 0)
+font = ExtResource("fredoka_bold")
+font_size = 48
+outline_size = 9
+pixel_size = 0.006
+billboard = 1
+text = "RETIRA EL RESIDUO PARA ABRIR EL ACCESO"

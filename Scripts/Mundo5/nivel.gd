@@ -135,6 +135,11 @@ func _mostrar_modo(m: String) -> void:
 				imagen.self_modulate = Color.WHITE if MODOS_LOCAL[i] == m else Color(0.72, 0.76, 0.8)
 
 func _process(delta: float) -> void:
+	if jefe != null and bool(jefe.get("en_cinematica")):
+		return
+	if jefe != null and bool(jefe.get("presentado")) and _obligatorios_cumplidos() and not bool(jefe.get("cierre")) and not bool(jugador.get("bloqueado")) and not bool(jugador.get("muerto")):
+		jefe.call("iniciar_derrota")
+		return
 	super._process(delta)
 	if panel_modos != null:
 		panel_modos.visible = _empezo and not terminado and not get_tree().paused and not bool(jugador.get("muerto")) and not bool(jugador.get("bloqueado"))
@@ -147,7 +152,7 @@ func _process(delta: float) -> void:
 		if 6 in disponibles: lineas.append("Hielo: %d%% · Calor: %d" % [int(jugador.get("criogenia")), Progreso.monedas("calor")])
 		if 7 in disponibles: lineas.append("Estabilizador: %d%%" % int(jugador.get("estabilizacion")))
 		recursos.text = "\n".join(lineas)
-	if not terminado and not bool(jugador.get("muerto")):
+	if not terminado and not bool(jugador.get("muerto")) and not bool(jugador.get("bloqueado")):
 		if jugador.global_position.y < -3.0:
 			jugador.call("recibir_danio", 1, jugador.global_position, "Vuelve a una plataforma segura.")
 			if not bool(jugador.get("muerto")):
@@ -177,13 +182,16 @@ func _fase_lista() -> bool:
 	return true
 
 func _cambio(obj: Node3D) -> void:
+	if jefe != null and not bool(obj.get("transito")):
+		jefe.call("reaccion")
 	if bool(obj.call("completo")) and not bool(obj.get("transito")):
 		if MUNDO == 5 and numero == 3 and String(obj.get("codigo")) == "V02" and cp_final != null:
 			baliza_actual = cp_final
 			cp_final.call("encender",false)
 			jugador.call("recargar_todo")
-			guardar_checkpoint()
 		dar_xp("objetivo/" + String(obj.get("codigo")), 10 if bool(obj.get("opcional")) else 15)
+		if numero == 3 and baliza_actual != null:
+			guardar_checkpoint()
 	if not pendiente:
 		pendiente = true
 		call_deferred("_avanzar_fase_local")
@@ -204,6 +212,8 @@ func _avanzar_fase_local() -> void:
 			guardar_checkpoint()
 		hud.mostrar_mensaje("Fase %d: continúa con los nuevos objetivos." % fase)
 	_actualizar_todo()
+	if numero == 3 and baliza_actual != null:
+		guardar_checkpoint()
 
 func _obligatorios_cumplidos() -> bool:
 	for obj in objetivos:
@@ -386,13 +396,14 @@ func _indicar() -> void:
 	if obj.has_method("modo_requerido"):
 		var modo: String = obj.call("modo_requerido")
 		clave += modo
-		texto = "E para iniciar el vuelo" if modo == "Vuelo" else ("Hielo: pulsa E o usa el modo Hielo; cruza antes de que se derrita." if modo == "Hielo" else "Selecciona " + modo + " con Q y apunta con clic.")
+		texto = "E para iniciar el vuelo (30 energía)" if modo == "Vuelo" else ("Hielo: pulsa E o usa el modo Hielo; cruza antes de que se derrita." if modo == "Hielo" else "Selecciona " + modo + " con Q y apunta con clic.")
 	if clave != etiqueta_guia:
 		etiqueta_guia = clave
 		hud.set_paso(fase, fase_final, "Fase %d · %s" % [fase, nombre], texto)
 
 func _actualizar_todo() -> void:
 	super._actualizar_todo()
+	_actualizar_acceso()
 	etiqueta_guia = ""
 	_indicar()
 	_actualizar_jefe()
@@ -420,28 +431,32 @@ func _actualizar_ambiente() -> void:
 	if MUNDO == 5 and _entorno != null:
 		_entorno.background_color = Color(0.24,0.40,0.62).lerp(Color(0.42,0.72,0.9), float(_porcentaje_restauracion())/100.0)
 
+func _actualizar_acceso() -> void:
+	if numero != 3:
+		return
+	var acceso := get_node_or_null("07_Juego/BarreraAcceso") as Node3D
+	if acceso != null:
+		var id: String = "ACCESO" if MUNDO == 4 else "R01"
+		var obj: Node = por_id.get(id)
+		var abierto: bool = obj != null and bool(obj.call("completo"))
+		acceso.visible = not abierto
+		(acceso.get_node("Colision") as CollisionShape3D).set_deferred("disabled", abierto)
+	var final := get_node_or_null("07_Juego/BarreraFinal") as Node3D
+	if final != null:
+		final.visible = fase < 4
+		(final.get_node("Colision") as CollisionShape3D).set_deferred("disabled", fase >= 4)
+
 func _actualizar_jefe() -> void:
 	if jefe != null:
-		var rot := jefe.get_node_or_null("Estado") as Label3D
-		if rot != null:
-			rot.text = ("KRAKEN PLÁSTICO" if MUNDO == 4 else "SOLARIS") + (" · INACTIVO" if _obligatorios_cumplidos() else " · FASE %d/%d" % [fase, fase_final]) + "\nModelo provisional"
-		var escudo := jefe.get_node_or_null("Escudo") as Node3D
-		if escudo != null:
-			escudo.visible = fase < fase_final and not _obligatorios_cumplidos()
-		var masa := jefe.get_node_or_null("MasaResiduos" if MUNDO == 4 else "NucleoExterior") as Node3D
-		if masa != null:
-			masa.scale = Vector3.ONE * (0.25 if _obligatorios_cumplidos() else maxf(0.4,1.0-float(fase-1)*0.16))
-		for parte in jefe.get_children():
-			if parte.name in ["Bolsa","Botella"]:
-				parte.visible = fase < 3 and not _obligatorios_cumplidos()
+		jefe.call("actualizar", fase, _obligatorios_cumplidos(), por_id)
 	if numero == 3 and not terminado:
 		var total: int = 0
 		var faltan: int = 0
 		for obj in objetivos:
 			if not bool(obj.get("transito")) and not bool(obj.get("opcional")):
-				total += 1
-				if not bool(obj.call("completo")):
-					faltan += 1
+				var pasos_obj: int = (obj.call("secuencia") as Array).size()
+				total += pasos_obj
+				faltan += maxi(0, pasos_obj - int(obj.get("estado")))
 		hud.mostrar_barra_jefe("Contaminación marina" if MUNDO == 4 else "Desequilibrio atmosférico", float(faltan), float(maxi(1,total)), "Fase %d/%d" % [fase, fase_final])
 	elif terminado:
 		hud.ocultar_barra_jefe()
@@ -450,9 +465,12 @@ func _estado_extra() -> Dictionary:
 	var estados: Dictionary = {}
 	for obj in objetivos:
 		estados[String(obj.get("codigo"))] = int(obj.get("estado"))
-	return {"fase":fase, "objetivos":estados, "modo":int(jugador.get("modo_local"))}
+	return {"fase":fase, "objetivos":estados, "modo":int(jugador.get("modo_local")), "jefe_presentado":jefe != null and bool(jefe.get("presentado")), "jefe_cierre":jefe != null and bool(jefe.get("cierre")) and not bool(jefe.get("en_cinematica"))}
 
 func _restaurar_extra(datos: Dictionary) -> void:
+	if jefe != null:
+		jefe.set("presentado", bool(datos.get("jefe_presentado", false)))
+		jefe.set("cierre", bool(datos.get("jefe_cierre", false)))
 	fase = clampi(int(datos.get("fase",1)),1,fase_final)
 	var estados: Dictionary = datos.get("objetivos", {})
 	for obj in objetivos:
@@ -498,6 +516,8 @@ func _repetir() -> void:
 
 func terminar_nivel(_xp_cierre: int = -1) -> void:
 	if terminado or not _obligatorios_cumplidos():
+		return
+	if jefe != null and bool(jefe.get("presentado")) and (not bool(jefe.get("cierre")) or bool(jefe.get("en_cinematica"))):
 		return
 	terminado = true
 	paso = pasos.size()

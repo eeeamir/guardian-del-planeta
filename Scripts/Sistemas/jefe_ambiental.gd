@@ -18,6 +18,7 @@ var cierre: bool = false
 var en_cinematica: bool = false
 var derrotado: bool = false
 var inicializado: bool = false
+var aspecto_restaurado: bool = false
 var _hud_oculto: bool = false
 var _bloqueo_previo: bool = false
 var _menu_previo: bool = false
@@ -25,8 +26,10 @@ var _rotulo: Label3D
 
 func _ready() -> void:
 	nivel = get_parent().get_parent()
-	visual = modelo.instantiate() as Node3D
-	add_child(visual)
+	visual = get_node_or_null("Modelo") as Node3D
+	if visual == null:
+		visual = modelo.instantiate() as Node3D
+		add_child(visual)
 	pose = visual.get_node("Pose") as Node3D
 	_rotulo = get_node_or_null("Estado") as Label3D
 	camara_jefe = Camera3D.new()
@@ -68,13 +71,17 @@ func actualizar(fase: int, completo: bool, estados: Dictionary) -> void:
 		_pose_restaurada()
 
 func _pose_restaurada() -> void:
+	if aspecto_restaurado:
+		return
+	aspecto_restaurado = true
 	if mundo == 4:
 		visual.hide()
 	else:
 		pose.position = Vector3.ZERO
 		pose.rotation = Vector3.ZERO
 		var nucleo := pose.get_node("Nucleo") as MeshInstance3D
-		var mat := nucleo.mesh.surface_get_material(0).duplicate() as StandardMaterial3D
+		var original := (nucleo.mesh as PrimitiveMesh).material as StandardMaterial3D
+		var mat := original.duplicate() as StandardMaterial3D
 		mat.albedo_color = Color(0.18, 0.9, 0.86)
 		mat.emission = Color(0.18, 0.9, 0.86)
 		nucleo.material_override = mat
@@ -98,7 +105,7 @@ func _process(delta: float) -> void:
 	var j := nivel.get("jugador") as Node3D
 	if j == null:
 		return
-	var cerca: bool = j.global_position.distance_to(global_position) < 11.0 and not bool(j.get("muerto")) and not bool(j.get("bloqueado"))
+	var cerca: bool = j.global_position.z < (-16.8 if mundo == 4 else -36.0) and j.global_position.distance_to(global_position) < 11.0 and not bool(j.get("muerto")) and not bool(j.get("bloqueado"))
 	if cerca and not presentado and not bool(j.get("volando")) and bool(nivel.get("_empezo")):
 		_presentacion.call_deferred()
 		presentado = true
@@ -119,7 +126,7 @@ func _process(delta: float) -> void:
 			aro.rotate_y(delta * (0.45 + fase_actual * 0.12) * (1.0 if i % 2 == 0 else -1.0))
 
 func _bloquear() -> bool:
-	if en_cinematica or bool(nivel.get("terminado")):
+	if en_cinematica or bool(nivel.get("terminado")) or get_tree().paused:
 		return false
 	var j := nivel.get("jugador") as CharacterBody3D
 	if j == null or bool(j.get("muerto")) or bool(j.get("volando")):
@@ -135,6 +142,7 @@ func _bloquear() -> bool:
 	j.velocity = Vector3.ZERO
 	var hud: CanvasLayer = nivel.get("hud")
 	hud.call("cerrar_clasificacion")
+	j.set("bloqueado", true)
 	_menu_previo = bool(hud.get("menu_final_abierto"))
 	hud.set("menu_final_abierto", true)
 	var raiz := hud.get_node("Raiz") as Control
@@ -199,7 +207,11 @@ func _presentacion() -> void:
 	_onda(Color(0.18, 0.75, 0.96, 0.65) if mundo == 4 else Color(1, 0.58, 0.12, 0.65))
 	await get_tree().create_timer(0.55, false).timeout
 	await _devolver()
-	if nivel.get("baliza_actual") != null: nivel.call("guardar_checkpoint")
+	var cp: Node3D = nivel.get("cp_arena") if mundo == 4 else nivel.get("cp_final")
+	if cp != null:
+		nivel.set("baliza_actual", cp)
+		cp.call("encender", false)
+		nivel.call("guardar_checkpoint")
 	(nivel.get("hud") as CanvasLayer).call("mostrar_mensaje", "Retira el plástico de los brazos." if mundo == 4 else "Estabiliza los nodos antes de intervenir el núcleo.")
 
 func iniciar_derrota() -> void:

@@ -50,6 +50,9 @@ var impacto_centro: Vector3
 var radio_interaccion: float = 0.7
 var proyectiles: Array[Dictionary] = []
 var superficie: bool = true
+var punto_debil: MeshInstance3D
+var pulso_visual: float = 0.0
+var mat_debil: StandardMaterial3D
 
 func _ready() -> void:
 	punto_base = position
@@ -84,6 +87,8 @@ func _ready() -> void:
 		add_to_group("interactuable")
 	if amenaza:
 		_crear_aviso()
+	if tipo in ["brazo", "nucleo_agua", "solar", "nodo", "escudo"]:
+		_crear_punto_debil()
 	habilitado = transito
 	refrescar()
 
@@ -159,6 +164,7 @@ func recibir_modo(modo: String, actor: Node) -> Dictionary:
 		if not _entregar_material(actor):
 			return {"ok":false, "texto":"Libera un espacio del inventario antes de desactivar."}
 	estado += 1
+	pulso_visual = 0.22
 	advertencia = false
 	ataque = intervalo
 	refrescar()
@@ -221,6 +227,10 @@ func refrescar() -> void:
 	if visual == null:
 		return
 	visible = habilitado or completo()
+	if punto_debil != null:
+		punto_debil.visible = habilitado and not completo() and modo_requerido() != "Clasificar"
+		mat_debil.albedo_color = Color(0.20, 0.95, 1.0) if estado > 0 else Color(1, 0.32, 0.09)
+		mat_debil.emission = mat_debil.albedo_color
 	if anillo != null:
 		anillo.hide()
 	if tipo != "hielo":
@@ -281,6 +291,23 @@ func _crear_hielo() -> void:
 		VISUAL.ajustar(piv, Vector3(4.5, 0.15, longitud_hielo), false, true)
 	hielo_visual.hide()
 
+func _crear_punto_debil() -> void:
+	punto_debil = MeshInstance3D.new()
+	var m := SphereMesh.new()
+	m.radius = 0.23
+	m.height = 0.46
+	m.radial_segments = 8
+	m.rings = 4
+	mat_debil = StandardMaterial3D.new()
+	mat_debil.albedo_color = Color(1, 0.32, 0.09)
+	mat_debil.emission_enabled = true
+	mat_debil.emission = mat_debil.albedo_color
+	mat_debil.emission_energy_multiplier = 0.8
+	m.material = mat_debil
+	punto_debil.mesh = m
+	punto_debil.position = Vector3(0, maxf(0.4, tamano.y * 0.7), tamano.z * 0.5 + 0.05)
+	add_child(punto_debil)
+
 func _crear_aviso() -> void:
 	anillo = MeshInstance3D.new()
 	var m := CylinderMesh.new()
@@ -299,6 +326,11 @@ func _crear_aviso() -> void:
 
 func _physics_process(delta: float) -> void:
 	_actualizar_proyectiles(delta)
+	if punto_debil != null:
+		pulso_visual = maxf(0.0, pulso_visual - delta)
+		punto_debil.scale = Vector3.ONE * (1.0 + 0.14 * sin(Time.get_ticks_msec() * 0.008) + pulso_visual)
+		if permiso.is_valid():
+			punto_debil.visible = habilitado and not completo() and modo_requerido() != "Clasificar" and bool(permiso.call(self))
 	if tipo == "hielo" and hielo_t > 0.0:
 		hielo_t = maxf(0.0, hielo_t - delta)
 		rotulo.text = ("¡Hielo por derretirse! %d s" if hielo_t <= 5.0 else "Hielo: %d s · renovar") % ceili(hielo_t)
@@ -306,7 +338,7 @@ func _physics_process(delta: float) -> void:
 			hielo_col.set_deferred("disabled", true)
 			hielo_visual.hide()
 			rotulo.text = "Hielo derretido · vuelve a congelar"
-	if not habilitado or completo() or not amenaza or jugador == null or bool(jugador.get("muerto")) or bool(jugador.get("bloqueado")):
+	if not habilitado or completo() or not amenaza or jugador == null or bool(jugador.get("muerto")) or bool(jugador.get("bloqueado")) or (permiso.is_valid() and not bool(permiso.call(self))):
 		if anillo != null:
 			anillo.hide()
 		advertencia = false
@@ -316,6 +348,10 @@ func _physics_process(delta: float) -> void:
 	if not advertencia:
 		if tipo in ["barco", "volador"]:
 			position.x = punto_base.x + sin(tiempo * 0.8) * amplitud
+			visual.rotation.y = sin(tiempo * 0.8 + PI * 0.5) * 0.22
+			if tipo == "volador":
+				position.y = punto_base.y + sin(tiempo * 2.1) * 0.22
+				visual.rotation.z = sin(tiempo * 1.6) * 0.10
 		elif tipo == "submarino":
 			# Emerge durante una ventana de 3 segundos; se sumerge y no puede recibir herramientas.
 			superficie = fmod(tiempo, 6.0) < 3.0
@@ -324,7 +360,7 @@ func _physics_process(delta: float) -> void:
 			rotulo.text = nombre_jugable() + " · " + modo_requerido() if superficie else nombre_jugable() + " · Espera a que emerja"
 		elif tipo == "brazo":
 			visual.rotation.z = sin(tiempo * 3.5) * 0.18
-	if jugador.global_position.distance_to(global_position) > 12.0 and not advertencia:
+	if (jugador.global_position.distance_to(global_position) > 12.0 or bool(jugador.get("volando"))) and not advertencia:
 		return
 	ataque -= delta
 	if ataque <= 1.2 and not advertencia:
@@ -376,7 +412,16 @@ func _actualizar_proyectiles(delta: float) -> void:
 		p["t"] = minf(1.0, float(p["t"]) + delta / 0.8)
 		var origen: Vector3 = p["origen"]
 		var destino_final: Vector3 = p["destino"]
-		b.global_position = origen.lerp(destino_final,float(p["t"])) + Vector3.UP*sin(float(p["t"])*PI)*1.2
+		var siguiente: Vector3 = origen.lerp(destino_final,float(p["t"])) + Vector3.UP*sin(float(p["t"])*PI)*1.2
+		var consulta := PhysicsRayQueryParameters3D.create(b.global_position, siguiente, 1)
+		var cuerpo := forma.get_parent() as CollisionObject3D
+		var actor := jugador as CollisionObject3D
+		consulta.exclude = [cuerpo.get_rid(), actor.get_rid()]
+		if not get_world_3d().direct_space_state.intersect_ray(consulta).is_empty():
+			b.queue_free()
+			proyectiles.remove_at(i)
+			continue
+		b.global_position = siguiente
 		if b.global_position.distance_to(jugador.global_position) < 1.1:
 			jugador.call("recibir_danio",1,b.global_position,"Esquiva los proyectiles señalizados.")
 			b.queue_free()
