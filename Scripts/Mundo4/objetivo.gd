@@ -93,6 +93,26 @@ func secuencia() -> Array:
 func completo() -> bool:
 	return estado >= secuencia().size() and not secuencia().is_empty()
 
+func nombre_jugable() -> String:
+	match tipo:
+		"residuo", "residuo_limpio", "residuo_escudo": return "Residuo contaminante"
+		"fauna": return "Fauna atrapada"
+		"barco": return "Barco contaminante"
+		"submarino": return "Submarino contaminante"
+		"brazo": return "Tentáculo cubierto de plástico"
+		"nucleo_agua": return "Núcleo plástico"
+		"hielo": return "Cruce de hielo"
+		"vuelo": return "Plataforma de vuelo"
+		"nodo": return "Nodo atmosférico"
+		"escudo": return "Escudo atmosférico"
+		"vegetacion": return "Parcela de reforestación"
+		"smog": return "Nube de smog"
+		"agua": return "Agua contaminada"
+		"emisor": return "Emisor contaminante"
+		"volador": return "Enemigo volador"
+		"solar": return "Núcleo de Solaris"
+		_: return "Objetivo ambiental"
+
 func modo_requerido() -> String:
 	if tipo == "hielo":
 		return "Hielo"
@@ -156,7 +176,7 @@ func puede_interactuar(_actor: Node) -> bool:
 	return tipo in ["vuelo", "hielo"] and (habilitado or completo()) and (not permiso.is_valid() or bool(permiso.call(self)))
 
 func texto_interaccion(_actor: Node) -> String:
-	return "Crear o renovar hielo (15 suministros)" if tipo == "hielo" else "Volar hacia la plataforma señalada"
+	return "Crear o renovar hielo (15 suministros)" if tipo == "hielo" else "Volar a la plataforma (30 de energía)"
 
 func resaltar(_activo: bool) -> void:
 	pass
@@ -205,6 +225,8 @@ func refrescar() -> void:
 		anillo.hide()
 	if tipo != "hielo":
 		forma.set_deferred("disabled", not visible or completo() or modo_requerido() == "Clasificar")
+		var cuerpo := forma.get_parent() as CollisionObject3D
+		cuerpo.set_deferred("collision_layer", 3 if tipo in ["barco", "submarino", "emisor", "escudo", "solar", "nodo", "brazo"] else 2)
 	for h in visual.get_children():
 		visual.remove_child(h)
 		h.queue_free()
@@ -215,7 +237,7 @@ func refrescar() -> void:
 	elif not completo():
 		_caja(visual, tamano * 0.8, Color.GOLD if tipo == "solar" else Color.SLATE_GRAY, Vector3.UP * tamano.y * 0.4)
 	rotulo.modulate = Color.GREEN_YELLOW if completo() else Color.WHITE
-	rotulo.text = codigo + " · " + ("Restaurado" if completo() else modo_requerido())
+	rotulo.text = nombre_jugable() + " · " + ("Restaurado" if completo() else modo_requerido())
 	if tipo == "hielo":
 		forma.set_deferred("disabled", not visible)
 		rotulo.text = "Ruta de hielo · Hielo"
@@ -279,12 +301,16 @@ func _physics_process(delta: float) -> void:
 	_actualizar_proyectiles(delta)
 	if tipo == "hielo" and hielo_t > 0.0:
 		hielo_t = maxf(0.0, hielo_t - delta)
-		rotulo.text = "Hielo: %d s · renovar con Hielo" % ceili(hielo_t)
+		rotulo.text = ("¡Hielo por derretirse! %d s" if hielo_t <= 5.0 else "Hielo: %d s · renovar") % ceili(hielo_t)
 		if hielo_t <= 0.0:
 			hielo_col.set_deferred("disabled", true)
 			hielo_visual.hide()
 			rotulo.text = "Hielo derretido · vuelve a congelar"
 	if not habilitado or completo() or not amenaza or jugador == null or bool(jugador.get("muerto")) or bool(jugador.get("bloqueado")):
+		if anillo != null:
+			anillo.hide()
+		advertencia = false
+		ataque = intervalo
 		return
 	tiempo += delta
 	if not advertencia:
@@ -295,7 +321,7 @@ func _physics_process(delta: float) -> void:
 			superficie = fmod(tiempo, 6.0) < 3.0
 			position.y = move_toward(position.y, punto_base.y if superficie else punto_base.y - 1.4, delta * 2.6)
 			forma.set_deferred("disabled", not superficie)
-			rotulo.text = codigo + " · " + modo_requerido() if superficie else codigo + " · Espera a que emerja"
+			rotulo.text = nombre_jugable() + " · " + modo_requerido() if superficie else nombre_jugable() + " · Espera a que emerja"
 		elif tipo == "brazo":
 			visual.rotation.z = sin(tiempo * 3.5) * 0.18
 	if jugador.global_position.distance_to(global_position) > 12.0 and not advertencia:
@@ -314,11 +340,11 @@ func _physics_process(delta: float) -> void:
 		advertencia = false
 		ataque = intervalo
 		var d: Vector3 = jugador.global_position - impacto_centro
-		if tipo in ["barco", "submarino"]:
+		if tipo in ["barco", "submarino", "volador"]:
 			_lanzar_residuo(impacto_centro)
 		elif Vector2(d.x, d.z).length() < radio_ataque and absf(d.y) < 3.5:
-			jugador.call("recibir_danio", 1, global_position, "Esquiva los tentáculos.")
-		rotulo.text = codigo + " · " + modo_requerido()
+			jugador.call("recibir_danio", 1, global_position, "Esquiva la zona de ataque marcada.")
+		rotulo.text = nombre_jugable() + " · " + modo_requerido()
 		Sonidos.reproducir("lanzamiento", -8.0)
 
 # Proyectiles telegrafiados: destino fijo; no persiguen al jugador.
@@ -343,7 +369,7 @@ func _actualizar_proyectiles(delta: float) -> void:
 		if not is_instance_valid(b):
 			proyectiles.remove_at(i)
 			continue
-		if completo() or jugador == null or bool(jugador.get("muerto")):
+		if completo() or not habilitado or jugador == null or bool(jugador.get("muerto")) or bool(jugador.get("bloqueado")):
 			b.queue_free()
 			proyectiles.remove_at(i)
 			continue

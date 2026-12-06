@@ -11,14 +11,78 @@ var vuelo_duracion: float = 1.0
 var vuelo_fin: Callable
 var filtro: float = 100.0
 var criogenia: float = 100.0
+var semillas: int = 4
+var red: float = 100.0
+var estabilizacion: float = 100.0
+var modos_disponibles: Array[int] = []
+signal semillas_cambiadas(valor: int, maxima: int)
+@export var semillas_maximas: int = 4
+
+func _ready() -> void:
+	semillas = semillas_maximas
+	var colision := $ColisionJugador as CollisionShape3D
+	var capsula := colision.shape.duplicate() as CapsuleShape3D
+	capsula.height = 1.7072265
+	colision.shape = capsula
+	colision.position.y = -0.001464963
+	modelo_guardian.position.y = -0.729907
+	floor_snap_length = 0.3
+	super._ready()
+
+func tiene_municion_para(modo: String) -> bool:
+	match modo:
+		"Sembrador": return semillas > 0
+		"Purificador": return filtro >= 10.0
+		"Red": return red >= 5.0
+		"Hielo": return criogenia >= 15.0
+		"Estabilizador": return estabilizacion >= 5.0
+		_: return carga >= costo_disparo
+
+func tiene_municion() -> bool:
+	return tiene_municion_para(MODOS_LOCAL[modo_local])
+
+func mensaje_sin_municion() -> String:
+	return "Sin munición de %s. Busca un punto de recarga." % MODOS_LOCAL[modo_local]
+
+func consumir_municion() -> bool:
+	var modo: String = MODOS_LOCAL[modo_local]
+	if not tiene_municion_para(modo):
+		return false
+	match modo:
+		"Sembrador":
+			semillas -= 1
+			semillas_cambiadas.emit(semillas, semillas_maximas)
+		"Purificador": filtro -= 10.0
+		"Red": red -= 5.0
+		"Hielo": criogenia -= 15.0
+		"Estabilizador": estabilizacion -= 5.0
+		_:
+			carga = maxf(0.0, carga - costo_disparo)
+			carga_cambiada.emit(carga, carga_maxima)
+	return true
+
+func recargar_semillas(cantidad: int) -> void:
+	semillas = mini(semillas_maximas, semillas + cantidad)
+	semillas_cambiadas.emit(semillas, semillas_maximas)
+
+func recargar_todo() -> void:
+	super.recargar_todo()
+	filtro = 100.0
+	criogenia = 100.0
+	red = 100.0
+	estabilizacion = 100.0
 
 func _cambiar_modo() -> void:
-	seleccionar_modo((modo_local + 1) % MODOS_LOCAL.size())
+	for paso_modo in range(1, MODOS_LOCAL.size() + 1):
+		var siguiente: int = (modo_local + paso_modo) % MODOS_LOCAL.size()
+		if modos_disponibles.is_empty() or siguiente in modos_disponibles:
+			seleccionar_modo(siguiente)
+			return
 
 func seleccionar_modo(i: int) -> void:
 	if muerto or bloqueado or accion_disparo or volando or not clics_pendientes.is_empty() or not objetivos_en_cola.is_empty():
 		return
-	if i >= 0 and i < MODOS_LOCAL.size():
+	if i >= 0 and i < MODOS_LOCAL.size() and (modos_disponibles.is_empty() or i in modos_disponibles):
 		modo_local = i
 		modo_local_cambiado.emit(MODOS_LOCAL[i])
 		mensaje.emit("Modo: " + MODOS_LOCAL[i])
@@ -68,25 +132,14 @@ func _lanzar_proyectil() -> void:
 		return
 	proyectil_de_esta_animacion = true
 	var modo: String = MODOS_LOCAL[modo_local]
-	if carga < costo_disparo:
-		mensaje.emit("Recarga en una estación o baliza.")
-		return
-	if modo == "Hielo" and criogenia < 15.0:
-		mensaje.emit("Necesitas suministros criogénicos. Pulsa E en una baliza o dispensador.")
-		return
-	if modo == "Purificador" and filtro < 10.0:
-		mensaje.emit("Filtro agotado. Recarga en una baliza o dispensador.")
+	if not tiene_municion_para(modo):
+		mensaje.emit(mensaje_sin_municion())
 		return
 	var r: Dictionary = n.call("recibir_modo", modo, self)
 	mensaje.emit(String(r.get("texto", "")))
 	if not bool(r.get("ok", false)):
 		return
-	carga = maxf(0.0, carga - costo_disparo)
-	if modo == "Hielo":
-		criogenia = maxf(0.0, criogenia - 15.0)
-	elif modo == "Purificador":
-		filtro = maxf(0.0, filtro - 10.0)
-	carga_cambiada.emit(carga, carga_maxima)
+	consumir_municion()
 	Sonidos.reproducir("disparo", -4.0, 0.85 if modo == "Hielo" else 1.15)
 	_animar_retroceso(rumbo.normalized())
 	accion_tutorial.emit("disparar")
@@ -105,11 +158,9 @@ func _lanzar_proyectil() -> void:
 		trazo.look_at(fin)
 	get_tree().create_timer(0.18, false).timeout.connect(trazo.queue_free)
 
+# Reciclaje recarga limpiador; las balizas recargan todos los depósitos.
 func recargar(cantidad: float) -> void:
 	super.recargar(cantidad)
-	if cantidad >= 100.0:
-		filtro = 100.0
-		criogenia = 100.0
 
 func iniciar_vuelo(destino: Vector3, al_llegar: Callable) -> bool:
 	if MUNDO != 5 or volando or muerto or bloqueado or accion_disparo:
@@ -144,6 +195,8 @@ func _physics_process(delta: float) -> void:
 	var impacto := move_and_collide(siguiente - global_position)
 	if impacto != null:
 		global_position = vuelo_origen
+		energia = minf(energia_maxima, energia + 30.0)
+		energia_cambiada.emit(energia, energia_maxima)
 		volando = false
 		mensaje.emit("Ruta de vuelo obstruida. Inténtalo de nuevo.")
 		return
@@ -161,8 +214,7 @@ func _unhandled_input(event: InputEvent) -> void:
 func reaparecer(posicion: Vector3) -> void:
 	volando = false
 	super.reaparecer(posicion)
-	filtro = 100.0
-	criogenia = 100.0
+	recargar_todo()
 
 func cancelar_vuelo() -> void:
 	volando = false
