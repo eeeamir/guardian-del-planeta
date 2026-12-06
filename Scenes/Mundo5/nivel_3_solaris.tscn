@@ -49,7 +49,8 @@
 [ext_resource type="Script" path="res://Scripts/Mundo5/riesgo_ambiental.gd" id="riesgo"]
 
 [ext_resource type="Script" path="res://Scripts/Sistemas/decoracion_editable.gd" id="decor_edit"]
-[ext_resource type="Script" path="res://Scripts/Sistemas/animacion_jefe.gd" id="anim_jefe"]
+[ext_resource type="Script" path="res://Scripts/Sistemas/jefe_ambiental.gd" id="anim_jefe"]
+[ext_resource type="PackedScene" path="res://Scenes/Mundo5/jefe_visual.tscn" id="jefe_modelo"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 5/Decoracion/N45_Barandilla_tecnologica.fbx" id="rem_rail"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 5/Funcionales/N19_Generador_escudo_atmosferico.fbx" id="rem_shieldgen"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 5/Decoracion/N14_Nube_tormenta_energetica.fbx" id="rem_cloudstorm"]
@@ -604,7 +605,7 @@ modelo = ExtResource("a_node")
 modelo_restaurado = ExtResource("a_node2")
 
 [node name="S01" type="Node3D" parent="07_Juego/Objetivos"]
-position = Vector3(0, 0, -44)
+position = Vector3(0, 0, -42.1)
 script = ExtResource("obj")
 codigo = "S01"
 tipo = "solar"
@@ -632,35 +633,12 @@ modelo_restaurado = ExtResource("a_node2")
 [node name="Jefe" type="Node3D" parent="07_Juego"]
 position = Vector3(0, 0, -44)
 script = ExtResource("anim_jefe")
-pieza = NodePath("NucleoExterior")
-amplitud_vertical = 0.2
-amplitud_giro = 0.15
-
-[node name="NucleoExterior" type="Node3D" parent="07_Juego/Jefe"]
-position = Vector3(0, 2.1, 0)
-script = ExtResource("decor_edit")
-dimensiones = Vector3(3.8, 3.8, 3.8)
-exacto = false
-
-[node name="ModeloAsset" type="Node3D" parent="07_Juego/Jefe/NucleoExterior"]
-
-
-[node name="Asset" parent="07_Juego/Jefe/NucleoExterior/ModeloAsset" instance=ExtResource("a_contain")]
-
-[node name="Escudo" type="Node3D" parent="07_Juego/Jefe"]
-position = Vector3(0, 2.1, 0)
-script = ExtResource("decor_edit")
-dimensiones = Vector3(4.4, 4.4, 4.4)
-exacto = false
-
-[node name="ModeloAsset" type="Node3D" parent="07_Juego/Jefe/Escudo"]
-
-
-[node name="Asset" parent="07_Juego/Jefe/Escudo/ModeloAsset" instance=ExtResource("a_shield")]
+mundo = 5
+modelo = ExtResource("jefe_modelo")
 
 [node name="Estado" type="Label3D" parent="07_Juego/Jefe"]
 font = ExtResource("fredoka_bold")
-position = Vector3(0, 5.6, 0)
+position = Vector3(0, 5.5, 0)
 billboard = 1
 font_size = 54
 pixel_size = 0.007

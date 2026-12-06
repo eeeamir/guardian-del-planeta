@@ -39,7 +39,8 @@
 [ext_resource type="Script" path="res://Scripts/Mundo4/riesgo_ambiental.gd" id="riesgo"]
 
 [ext_resource type="Script" path="res://Scripts/Sistemas/decoracion_editable.gd" id="decor_edit"]
-[ext_resource type="Script" path="res://Scripts/Sistemas/animacion_jefe.gd" id="anim_jefe"]
+[ext_resource type="Script" path="res://Scripts/Sistemas/jefe_ambiental.gd" id="anim_jefe"]
+[ext_resource type="PackedScene" path="res://Scenes/Mundo4/jefe_visual.tscn" id="jefe_modelo"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 4/Terreno/N36_Arrecife_decorativo.fbx" id="rem_reef"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 4/Funcionales/N43_Grua_recolectora.fbx" id="rem_crane"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 4/Fauna/N29_Peces_ambientacion.fbx" id="rem_fish"]
@@ -405,7 +406,7 @@ outline_size = 10
 text = "HIELO · crea y renueva el puente"
 
 [node name="B01" type="Node3D" parent="07_Juego/Objetivos"]
-position = Vector3(-4, 0, -20)
+position = Vector3(-3.1, 0, -22.3)
 script = ExtResource("obj")
 codigo = "B01"
 tipo = "brazo"
@@ -418,7 +419,7 @@ modelo = ExtResource("a_net")
 residuo_tipo = "bolsa_plastico"
 
 [node name="B02" type="Node3D" parent="07_Juego/Objetivos"]
-position = Vector3(3.4, 0, -21.5)
+position = Vector3(3.1, 0, -22.3)
 script = ExtResource("obj")
 codigo = "B02"
 tipo = "brazo"
@@ -431,7 +432,7 @@ modelo = ExtResource("a_bag")
 residuo_tipo = "bolsa_plastico"
 
 [node name="B03" type="Node3D" parent="07_Juego/Objetivos"]
-position = Vector3(-3, 0, -25)
+position = Vector3(-3.0, 0, -25.6)
 script = ExtResource("obj")
 codigo = "B03"
 tipo = "brazo"
@@ -483,7 +484,7 @@ modelo = ExtResource("a_turtle")
 modelo_restaurado = ExtResource("a_freed")
 
 [node name="N01" type="Node3D" parent="07_Juego/Objetivos"]
-position = Vector3(0, 0, -23)
+position = Vector3(0, 0, -21.8)
 script = ExtResource("obj")
 codigo = "N01"
 tipo = "nucleo_agua"
@@ -578,64 +579,19 @@ exacto = false
 [node name="Asset" parent="Decoracion/Limite1_2/ModeloAsset" instance=ExtResource("a_barrier")]
 
 [node name="Jefe" type="Node3D" parent="07_Juego"]
-position = Vector3(0, -0.35, -23)
+position = Vector3(0, 0, -24)
 script = ExtResource("anim_jefe")
-pieza = NodePath("MasaResiduos")
-amplitud_vertical = 0.14
-amplitud_giro = 0.08
-
-[node name="MasaResiduos" type="Node3D" parent="07_Juego/Jefe"]
-position = Vector3(0, 1.6, -1.5)
-script = ExtResource("decor_edit")
-dimensiones = Vector3(4.5, 2.6, 3.5)
-exacto = false
-
-[node name="ModeloAsset" type="Node3D" parent="07_Juego/Jefe/MasaResiduos"]
-
-
-[node name="Asset" parent="07_Juego/Jefe/MasaResiduos/ModeloAsset" instance=ExtResource("a_net")]
-
-[node name="Bolsa" type="Node3D" parent="07_Juego/Jefe"]
-position = Vector3(-1.4, 1.1, -1.4)
-script = ExtResource("decor_edit")
-dimensiones = Vector3(2, 2, 2)
-exacto = false
-
-[node name="ModeloAsset" type="Node3D" parent="07_Juego/Jefe/Bolsa"]
-
-
-[node name="Asset" parent="07_Juego/Jefe/Bolsa/ModeloAsset" instance=ExtResource("a_bag")]
-
-[node name="Botella" type="Node3D" parent="07_Juego/Jefe"]
-position = Vector3(1.6, 1.1, -1.5)
-script = ExtResource("decor_edit")
-dimensiones = Vector3(1.8, 2.4, 1.8)
-exacto = false
-
-[node name="ModeloAsset" type="Node3D" parent="07_Juego/Jefe/Botella"]
-
-
-[node name="Asset" parent="07_Juego/Jefe/Botella/ModeloAsset" instance=ExtResource("a_bottle")]
+mundo = 4
+modelo = ExtResource("jefe_modelo")
 
 [node name="Estado" type="Label3D" parent="07_Juego/Jefe"]
 font = ExtResource("fredoka_bold")
-position = Vector3(0, 4.8, -1.5)
+position = Vector3(0, 4.8, 0)
 billboard = 1
 font_size = 52
 outline_size = 10
 pixel_size = 0.007
 text = "KRAKEN PLÁSTICO · FASE 1"
-
-[node name="Escudo" type="Node3D" parent="07_Juego/Jefe"]
-position = Vector3(0, 0.5, 0)
-script = ExtResource("decor_edit")
-dimensiones = Vector3(2.2, 2.2, 2.2)
-exacto = false
-
-[node name="ModeloAsset" type="Node3D" parent="07_Juego/Jefe/Escudo"]
-
-
-[node name="Asset" parent="07_Juego/Jefe/Escudo/ModeloAsset" instance=ExtResource("a_net")]
 
 [node name="Arena" type="Label3D" parent="Decoracion"]
 font = ExtResource("fredoka_medium")

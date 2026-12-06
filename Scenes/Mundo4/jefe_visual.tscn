@@ -1,0 +1,519 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Sistemas/decoracion_editable.gd" id="adjust"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Contaminacion/N50_Contaminacion_extensa.fbx" id="a7"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Contaminacion/N23_Red_enredada.fbx" id="a38"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Contaminacion/N22_Bolsa_plastica.fbx" id="a39"]
+
+[sub_resource type="StandardMaterial3D" id="skin"]
+albedo_color = Color(0.17, 0.46, 0.48, 1)
+roughness = 0.76
+
+[sub_resource type="StandardMaterial3D" id="belly"]
+albedo_color = Color(0.40, 0.72, 0.66, 1)
+roughness = 0.76
+
+[sub_resource type="StandardMaterial3D" id="dark"]
+albedo_color = Color(0.08, 0.19, 0.24, 1)
+roughness = 0.76
+
+[sub_resource type="StandardMaterial3D" id="eye"]
+albedo_color = Color(1, 0.67, 0.14, 1)
+roughness = 0.76
+emission_enabled = true
+emission = Color(1, 0.67, 0.14, 1)
+emission_energy_multiplier = 0.65
+
+[sub_resource type="StandardMaterial3D" id="warning"]
+albedo_color = Color(1, 0.28, 0.07, 1)
+roughness = 0.76
+emission_enabled = true
+emission = Color(1, 0.28, 0.07, 1)
+emission_energy_multiplier = 0.65
+
+[sub_resource type="SphereMesh" id="mesh1"]
+material = SubResource("skin")
+radius = 1.75
+height = 3.6
+radial_segments = 10
+rings = 5
+
+[sub_resource type="SphereMesh" id="mesh2"]
+material = SubResource("belly")
+radius = 1.15
+height = 1.6
+radial_segments = 10
+rings = 5
+
+[sub_resource type="SphereMesh" id="mesh3"]
+material = SubResource("eye")
+radius = 0.38
+height = 0.72
+radial_segments = 10
+rings = 5
+
+[sub_resource type="SphereMesh" id="mesh4"]
+material = SubResource("dark")
+radius = 0.16
+height = 0.36
+radial_segments = 10
+rings = 5
+
+[sub_resource type="SphereMesh" id="mesh5"]
+material = SubResource("eye")
+radius = 0.38
+height = 0.72
+radial_segments = 10
+rings = 5
+
+[sub_resource type="SphereMesh" id="mesh6"]
+material = SubResource("dark")
+radius = 0.16
+height = 0.36
+radial_segments = 10
+rings = 5
+
+[sub_resource type="CylinderMesh" id="mesh8"]
+material = SubResource("skin")
+top_radius = 0.49
+bottom_radius = 0.62
+height = 1.55
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh9"]
+material = SubResource("skin")
+top_radius = 0.28
+bottom_radius = 0.45
+height = 1.65
+radial_segments = 8
+
+[sub_resource type="SphereMesh" id="mesh10"]
+material = SubResource("belly")
+radius = 0.34
+height = 0.68
+radial_segments = 10
+rings = 5
+
+[sub_resource type="CylinderMesh" id="mesh11"]
+material = SubResource("belly")
+top_radius = 0.13
+bottom_radius = 0.2
+height = 0.14
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh12"]
+material = SubResource("belly")
+top_radius = 0.13
+bottom_radius = 0.2
+height = 0.14
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh13"]
+material = SubResource("belly")
+top_radius = 0.13
+bottom_radius = 0.2
+height = 0.14
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh14"]
+material = SubResource("skin")
+top_radius = 0.49
+bottom_radius = 0.62
+height = 1.55
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh15"]
+material = SubResource("skin")
+top_radius = 0.28
+bottom_radius = 0.45
+height = 1.65
+radial_segments = 8
+
+[sub_resource type="SphereMesh" id="mesh16"]
+material = SubResource("belly")
+radius = 0.34
+height = 0.68
+radial_segments = 10
+rings = 5
+
+[sub_resource type="CylinderMesh" id="mesh17"]
+material = SubResource("belly")
+top_radius = 0.13
+bottom_radius = 0.2
+height = 0.14
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh18"]
+material = SubResource("belly")
+top_radius = 0.13
+bottom_radius = 0.2
+height = 0.14
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh19"]
+material = SubResource("belly")
+top_radius = 0.13
+bottom_radius = 0.2
+height = 0.14
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh20"]
+material = SubResource("skin")
+top_radius = 0.49
+bottom_radius = 0.62
+height = 1.55
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh21"]
+material = SubResource("skin")
+top_radius = 0.28
+bottom_radius = 0.45
+height = 1.65
+radial_segments = 8
+
+[sub_resource type="SphereMesh" id="mesh22"]
+material = SubResource("belly")
+radius = 0.34
+height = 0.68
+radial_segments = 10
+rings = 5
+
+[sub_resource type="CylinderMesh" id="mesh23"]
+material = SubResource("belly")
+top_radius = 0.13
+bottom_radius = 0.2
+height = 0.14
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh24"]
+material = SubResource("belly")
+top_radius = 0.13
+bottom_radius = 0.2
+height = 0.14
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh25"]
+material = SubResource("belly")
+top_radius = 0.13
+bottom_radius = 0.2
+height = 0.14
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh26"]
+material = SubResource("skin")
+top_radius = 0.49
+bottom_radius = 0.62
+height = 1.55
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh27"]
+material = SubResource("skin")
+top_radius = 0.28
+bottom_radius = 0.45
+height = 1.65
+radial_segments = 8
+
+[sub_resource type="SphereMesh" id="mesh28"]
+material = SubResource("belly")
+radius = 0.34
+height = 0.68
+radial_segments = 10
+rings = 5
+
+[sub_resource type="CylinderMesh" id="mesh29"]
+material = SubResource("belly")
+top_radius = 0.13
+bottom_radius = 0.2
+height = 0.14
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh30"]
+material = SubResource("belly")
+top_radius = 0.13
+bottom_radius = 0.2
+height = 0.14
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh31"]
+material = SubResource("belly")
+top_radius = 0.13
+bottom_radius = 0.2
+height = 0.14
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh32"]
+material = SubResource("skin")
+top_radius = 0.49
+bottom_radius = 0.62
+height = 1.55
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh33"]
+material = SubResource("skin")
+top_radius = 0.28
+bottom_radius = 0.45
+height = 1.65
+radial_segments = 8
+
+[sub_resource type="SphereMesh" id="mesh34"]
+material = SubResource("belly")
+radius = 0.34
+height = 0.68
+radial_segments = 10
+rings = 5
+
+[sub_resource type="CylinderMesh" id="mesh35"]
+material = SubResource("belly")
+top_radius = 0.13
+bottom_radius = 0.2
+height = 0.14
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh36"]
+material = SubResource("belly")
+top_radius = 0.13
+bottom_radius = 0.2
+height = 0.14
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="mesh37"]
+material = SubResource("belly")
+top_radius = 0.13
+bottom_radius = 0.2
+height = 0.14
+radial_segments = 8
+
+[sub_resource type="SphereMesh" id="mesh40"]
+material = SubResource("warning")
+radius = 0.48
+height = 0.95
+radial_segments = 10
+rings = 5
+
+[node name="KrakenPlastico" type="Node3D"]
+
+[node name="Pose" type="Node3D" parent="."]
+position = Vector3(0,0,0)
+
+[node name="Cabeza" type="MeshInstance3D" parent="Pose"]
+position = Vector3(0,2,-0.3)
+mesh = SubResource("mesh1")
+
+[node name="Mandibula" type="MeshInstance3D" parent="Pose"]
+position = Vector3(0,1.25,0.75)
+mesh = SubResource("mesh2")
+
+[node name="OjoI" type="MeshInstance3D" parent="Pose"]
+position = Vector3(-0.68,2.65,1.15)
+mesh = SubResource("mesh3")
+
+[node name="PupilaI" type="MeshInstance3D" parent="Pose"]
+position = Vector3(-0.68,2.65,1.46)
+mesh = SubResource("mesh4")
+
+[node name="OjoD" type="MeshInstance3D" parent="Pose"]
+position = Vector3(0.68,2.65,1.15)
+mesh = SubResource("mesh5")
+
+[node name="PupilaD" type="MeshInstance3D" parent="Pose"]
+position = Vector3(0.68,2.65,1.46)
+mesh = SubResource("mesh6")
+
+[node name="CoronaResiduos" type="Node3D" parent="Pose"]
+position = Vector3(0,3.25,-0.3)
+script = ExtResource("adjust")
+dimensiones = Vector3(2.7,1.2,2)
+
+[node name="ModeloAsset" type="Node3D" parent="Pose/CoronaResiduos"]
+position = Vector3(0,0,0)
+
+[node name="Asset" parent="Pose/CoronaResiduos/ModeloAsset" instance=ExtResource("a7")]
+
+[node name="Brazo0" type="Node3D" parent="Pose"]
+position = Vector3(-1.35,0.65,0.45)
+rotation_degrees = Vector3(0,-60,0)
+
+[node name="Raiz" type="MeshInstance3D" parent="Pose/Brazo0"]
+position = Vector3(0,0,0.62)
+mesh = SubResource("mesh8")
+rotation_degrees = Vector3(90,0,0)
+
+[node name="Articulacion" type="Node3D" parent="Pose/Brazo0"]
+position = Vector3(0,0,1.28)
+
+[node name="Segmento" type="MeshInstance3D" parent="Pose/Brazo0/Articulacion"]
+position = Vector3(0,0.12,0.63)
+mesh = SubResource("mesh9")
+rotation_degrees = Vector3(75,0,0)
+
+[node name="Punta" type="MeshInstance3D" parent="Pose/Brazo0/Articulacion"]
+position = Vector3(0,0.36,1.35)
+mesh = SubResource("mesh10")
+
+[node name="Ventosa0" type="MeshInstance3D" parent="Pose/Brazo0/Articulacion"]
+position = Vector3(0,0.4,0.25)
+mesh = SubResource("mesh11")
+
+[node name="Ventosa1" type="MeshInstance3D" parent="Pose/Brazo0/Articulacion"]
+position = Vector3(0,0.4,0.61)
+mesh = SubResource("mesh12")
+
+[node name="Ventosa2" type="MeshInstance3D" parent="Pose/Brazo0/Articulacion"]
+position = Vector3(0,0.4,0.97)
+mesh = SubResource("mesh13")
+
+[node name="Brazo1" type="Node3D" parent="Pose"]
+position = Vector3(1.35,0.65,0.45)
+rotation_degrees = Vector3(0,60,0)
+
+[node name="Raiz" type="MeshInstance3D" parent="Pose/Brazo1"]
+position = Vector3(0,0,0.62)
+mesh = SubResource("mesh14")
+rotation_degrees = Vector3(90,0,0)
+
+[node name="Articulacion" type="Node3D" parent="Pose/Brazo1"]
+position = Vector3(0,0,1.28)
+
+[node name="Segmento" type="MeshInstance3D" parent="Pose/Brazo1/Articulacion"]
+position = Vector3(0,0.12,0.63)
+mesh = SubResource("mesh15")
+rotation_degrees = Vector3(75,0,0)
+
+[node name="Punta" type="MeshInstance3D" parent="Pose/Brazo1/Articulacion"]
+position = Vector3(0,0.36,1.35)
+mesh = SubResource("mesh16")
+
+[node name="Ventosa0" type="MeshInstance3D" parent="Pose/Brazo1/Articulacion"]
+position = Vector3(0,0.4,0.25)
+mesh = SubResource("mesh17")
+
+[node name="Ventosa1" type="MeshInstance3D" parent="Pose/Brazo1/Articulacion"]
+position = Vector3(0,0.4,0.61)
+mesh = SubResource("mesh18")
+
+[node name="Ventosa2" type="MeshInstance3D" parent="Pose/Brazo1/Articulacion"]
+position = Vector3(0,0.4,0.97)
+mesh = SubResource("mesh19")
+
+[node name="Brazo2" type="Node3D" parent="Pose"]
+position = Vector3(-1,0.55,-1)
+rotation_degrees = Vector3(0,-135,0)
+
+[node name="Raiz" type="MeshInstance3D" parent="Pose/Brazo2"]
+position = Vector3(0,0,0.62)
+mesh = SubResource("mesh20")
+rotation_degrees = Vector3(90,0,0)
+
+[node name="Articulacion" type="Node3D" parent="Pose/Brazo2"]
+position = Vector3(0,0,1.28)
+
+[node name="Segmento" type="MeshInstance3D" parent="Pose/Brazo2/Articulacion"]
+position = Vector3(0,0.12,0.63)
+mesh = SubResource("mesh21")
+rotation_degrees = Vector3(75,0,0)
+
+[node name="Punta" type="MeshInstance3D" parent="Pose/Brazo2/Articulacion"]
+position = Vector3(0,0.36,1.35)
+mesh = SubResource("mesh22")
+
+[node name="Ventosa0" type="MeshInstance3D" parent="Pose/Brazo2/Articulacion"]
+position = Vector3(0,0.4,0.25)
+mesh = SubResource("mesh23")
+
+[node name="Ventosa1" type="MeshInstance3D" parent="Pose/Brazo2/Articulacion"]
+position = Vector3(0,0.4,0.61)
+mesh = SubResource("mesh24")
+
+[node name="Ventosa2" type="MeshInstance3D" parent="Pose/Brazo2/Articulacion"]
+position = Vector3(0,0.4,0.97)
+mesh = SubResource("mesh25")
+
+[node name="Brazo3" type="Node3D" parent="Pose"]
+position = Vector3(1,0.55,-1)
+rotation_degrees = Vector3(0,135,0)
+
+[node name="Raiz" type="MeshInstance3D" parent="Pose/Brazo3"]
+position = Vector3(0,0,0.62)
+mesh = SubResource("mesh26")
+rotation_degrees = Vector3(90,0,0)
+
+[node name="Articulacion" type="Node3D" parent="Pose/Brazo3"]
+position = Vector3(0,0,1.28)
+
+[node name="Segmento" type="MeshInstance3D" parent="Pose/Brazo3/Articulacion"]
+position = Vector3(0,0.12,0.63)
+mesh = SubResource("mesh27")
+rotation_degrees = Vector3(75,0,0)
+
+[node name="Punta" type="MeshInstance3D" parent="Pose/Brazo3/Articulacion"]
+position = Vector3(0,0.36,1.35)
+mesh = SubResource("mesh28")
+
+[node name="Ventosa0" type="MeshInstance3D" parent="Pose/Brazo3/Articulacion"]
+position = Vector3(0,0.4,0.25)
+mesh = SubResource("mesh29")
+
+[node name="Ventosa1" type="MeshInstance3D" parent="Pose/Brazo3/Articulacion"]
+position = Vector3(0,0.4,0.61)
+mesh = SubResource("mesh30")
+
+[node name="Ventosa2" type="MeshInstance3D" parent="Pose/Brazo3/Articulacion"]
+position = Vector3(0,0.4,0.97)
+mesh = SubResource("mesh31")
+
+[node name="Brazo4" type="Node3D" parent="Pose"]
+position = Vector3(0,0.55,-1.55)
+rotation_degrees = Vector3(0,180,0)
+
+[node name="Raiz" type="MeshInstance3D" parent="Pose/Brazo4"]
+position = Vector3(0,0,0.62)
+mesh = SubResource("mesh32")
+rotation_degrees = Vector3(90,0,0)
+
+[node name="Articulacion" type="Node3D" parent="Pose/Brazo4"]
+position = Vector3(0,0,1.28)
+
+[node name="Segmento" type="MeshInstance3D" parent="Pose/Brazo4/Articulacion"]
+position = Vector3(0,0.12,0.63)
+mesh = SubResource("mesh33")
+rotation_degrees = Vector3(75,0,0)
+
+[node name="Punta" type="MeshInstance3D" parent="Pose/Brazo4/Articulacion"]
+position = Vector3(0,0.36,1.35)
+mesh = SubResource("mesh34")
+
+[node name="Ventosa0" type="MeshInstance3D" parent="Pose/Brazo4/Articulacion"]
+position = Vector3(0,0.4,0.25)
+mesh = SubResource("mesh35")
+
+[node name="Ventosa1" type="MeshInstance3D" parent="Pose/Brazo4/Articulacion"]
+position = Vector3(0,0.4,0.61)
+mesh = SubResource("mesh36")
+
+[node name="Ventosa2" type="MeshInstance3D" parent="Pose/Brazo4/Articulacion"]
+position = Vector3(0,0.4,0.97)
+mesh = SubResource("mesh37")
+
+[node name="PlasticoIzq" type="Node3D" parent="Pose"]
+position = Vector3(-0.8,1.15,0.8)
+script = ExtResource("adjust")
+dimensiones = Vector3(1.4,1.1,1.4)
+
+[node name="ModeloAsset" type="Node3D" parent="Pose/PlasticoIzq"]
+position = Vector3(0,0,0)
+
+[node name="Asset" parent="Pose/PlasticoIzq/ModeloAsset" instance=ExtResource("a38")]
+
+[node name="PlasticoDer" type="Node3D" parent="Pose"]
+position = Vector3(0.9,1.25,0.5)
+script = ExtResource("adjust")
+dimensiones = Vector3(1.1,1,1.1)
+
+[node name="ModeloAsset" type="Node3D" parent="Pose/PlasticoDer"]
+position = Vector3(0,0,0)
+
+[node name="Asset" parent="Pose/PlasticoDer/ModeloAsset" instance=ExtResource("a39")]
+
+[node name="Nucleo" type="MeshInstance3D" parent="Pose"]
+position = Vector3(0,1.65,1.55)
+mesh = SubResource("mesh40")
