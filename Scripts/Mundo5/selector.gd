@@ -80,7 +80,10 @@ func _ready() -> void:
 		var tiene_cp: bool = not Progreso.checkpoint_de(id).is_empty()
 		var info: Dictionary = Progreso.info_nivel(id)
 		var estado := Label.new()
-		estado.text = "Completado" if bool(info.get("completado", false)) else ("Punto guardado" if tiene_cp else "Por explorar")
+		var medallas: int = 0
+		for m in info.get("medallas", []):
+			if bool(m): medallas += 1
+		estado.text = "EcoMedallas %d/3 · Restauración %d%%" % [medallas, int(info.get("restauracion", 0))] if bool(info.get("completado", false)) else ("Punto guardado" if tiene_cp else "Por explorar")
 		estado.add_theme_font_override("font", MEDIUM)
 		estado.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		contenido.add_child(estado)
@@ -94,6 +97,7 @@ func _ready() -> void:
 		reinicio.text = "Iniciar desde cero"
 		reinicio.custom_minimum_size = Vector2(0, 44)
 		reinicio.add_theme_font_override("font", MEDIUM)
+		reinicio.visible = tiene_cp or bool(info.get("completado", false))
 		reinicio.pressed.connect(_entrar.bind(i, false))
 		contenido.add_child(reinicio)
 	var salir := Button.new()
@@ -110,3 +114,8 @@ func _entrar(i: int, continuar: bool) -> void:
 		Progreso.guardar()
 	Progreso.reanudar_desde_baliza = continuar and not Progreso.checkpoint_de(id).is_empty()
 	get_tree().change_scene_to_file(RUTAS[i])
+
+func _unhandled_key_input(event: InputEvent) -> void:
+	if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_ESCAPE:
+		get_viewport().set_input_as_handled()
+		get_tree().change_scene_to_file("res://Scenes/seleccion_mundos.tscn")

@@ -19,7 +19,10 @@ func _ready() -> void:
         elif numero == 3:
             boton.pressed.connect(_abrir_mundo_3)
         else:
-            boton.pressed.connect(_proximamente.bind(numero))
+            boton.disabled = false
+            boton.text = "JUGAR"
+            boton.tooltip_text = "Explorar los tres niveles del mundo."
+            boton.pressed.connect(_abrir_mundo_avanzado.bind(numero))
     if $MusicaMenu.stream is AudioStreamWAV:
         $MusicaMenu.stream.loop_mode = AudioStreamWAV.LOOP_FORWARD
 
@@ -32,6 +35,9 @@ func _abrir_mundo_2() -> void:
 
 func _abrir_mundo_3() -> void:
     get_tree().change_scene_to_file("res://Scenes/Mundo3/niveles_mundo_3.tscn")
+
+func _abrir_mundo_avanzado(numero: int) -> void:
+    get_tree().change_scene_to_file("res://Scenes/Mundo%d/seleccion_desarrollo.tscn" % numero)
 
 func _proximamente(numero: int) -> void:
     $SonidoBotones.play()
