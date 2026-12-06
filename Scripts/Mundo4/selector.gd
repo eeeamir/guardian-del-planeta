@@ -1,41 +1,108 @@
 extends Control
 const TITULOS: Array[String] = ["Costa contaminada","Amenazas bajo el agua","Kraken Plástico"]
 const RUTAS: Array[String] = ["res://Scenes/Mundo4/nivel_1_costa.tscn","res://Scenes/Mundo4/nivel_2_amenazas.tscn","res://Scenes/Mundo4/nivel_3_kraken.tscn"]
+const BOLD = preload("res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf")
+const MEDIUM = preload("res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf")
+const IMAGENES: Array[Texture2D] = [preload("res://Img/Niveles/Mundo 4/Nivel 1.png"), preload("res://Img/Niveles/Mundo 4/Nivel 2.png"), preload("res://Img/Niveles/Mundo 4/Nivel 3.png")]
+
 func _ready() -> void:
-	var fondo := ColorRect.new()
-	fondo.color = Color(0.06,0.14,0.24)
+	var fondo := TextureRect.new()
+	fondo.texture = preload("res://Img/Backgrounds/menu background.png")
+	fondo.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	fondo.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	fondo.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	add_child(fondo)
-	var centro := CenterContainer.new()
-	centro.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	add_child(centro)
-	var lista := VBoxContainer.new()
-	lista.custom_minimum_size = Vector2(680,0)
-	lista.add_theme_constant_override("separation",12)
-	centro.add_child(lista)
-	var t := Label.new()
-	t.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf"))
-	t.text = "GUARDIÁN DEL PLANETA · MUNDO 4\nSelector de pruebas"
-	t.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	t.add_theme_font_size_override("font_size",32)
-	lista.add_child(t)
+	var tinta := ColorRect.new()
+	tinta.color = Color(0.025, 0.09, 0.16, 0.72)
+	tinta.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	add_child(tinta)
+	var margen := MarginContainer.new()
+	margen.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	for lado in ["left", "right", "top", "bottom"]:
+		margen.add_theme_constant_override("margin_" + lado, 42)
+	add_child(margen)
+	var col := VBoxContainer.new()
+	col.add_theme_constant_override("separation", 18)
+	margen.add_child(col)
+	var encabezado := HBoxContainer.new()
+	encabezado.custom_minimum_size = Vector2(0, 140)
+	col.add_child(encabezado)
+	var portada := TextureRect.new()
+	portada.texture = preload("res://Img/World Selection/Mundo 4.png")
+	portada.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	portada.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	portada.custom_minimum_size = Vector2(210, 140)
+	encabezado.add_child(portada)
+	var titulo := Label.new()
+	titulo.text = "MUNDO 4 · OCÉANO"
+	titulo.add_theme_font_override("font", BOLD)
+	titulo.add_theme_font_size_override("font_size", 43)
+	titulo.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	titulo.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	titulo.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	encabezado.add_child(titulo)
+	var fila := HBoxContainer.new()
+	fila.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	fila.add_theme_constant_override("separation", 22)
+	col.add_child(fila)
 	for i in range(3):
-		var b := Button.new()
-		b.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf"))
-		b.text = "%d · %s" % [i+1,TITULOS[i]]
-		b.custom_minimum_size = Vector2(0,52)
-		b.pressed.connect(_entrar.bind(i,true))
-		lista.add_child(b)
+		var tarjeta := PanelContainer.new()
+		tarjeta.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		var estilo := StyleBoxFlat.new()
+		estilo.bg_color = Color(0.04, 0.32, 0.43)
+		estilo.set_corner_radius_all(22)
+		estilo.set_border_width_all(2)
+		estilo.border_color = Color(0.5, 0.83, 0.94)
+		estilo.content_margin_left = 16
+		estilo.content_margin_right = 16
+		estilo.content_margin_top = 16
+		estilo.content_margin_bottom = 16
+		tarjeta.add_theme_stylebox_override("panel", estilo)
+		fila.add_child(tarjeta)
+		var contenido := VBoxContainer.new()
+		contenido.add_theme_constant_override("separation", 10)
+		tarjeta.add_child(contenido)
+		var imagen := TextureRect.new()
+		imagen.texture = IMAGENES[i]
+		imagen.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		imagen.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+		imagen.custom_minimum_size = Vector2(0, 190)
+		imagen.size_flags_vertical = Control.SIZE_EXPAND_FILL
+		contenido.add_child(imagen)
+		var nombre := Label.new()
+		nombre.text = "NIVEL %d · %s" % [i + 1, TITULOS[i]]
+		nombre.add_theme_font_override("font", BOLD)
+		nombre.add_theme_font_size_override("font_size", 25)
+		nombre.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		nombre.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		contenido.add_child(nombre)
+		var id: String = "4-%d" % (i + 1)
+		var tiene_cp: bool = not Progreso.checkpoint_de(id).is_empty()
+		var info: Dictionary = Progreso.info_nivel(id)
+		var estado := Label.new()
+		estado.text = "Completado" if bool(info.get("completado", false)) else ("Punto guardado" if tiene_cp else "Por explorar")
+		estado.add_theme_font_override("font", MEDIUM)
+		estado.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		contenido.add_child(estado)
+		var jugar := Button.new()
+		jugar.text = "Continuar" if tiene_cp else "Jugar"
+		jugar.custom_minimum_size = Vector2(0, 50)
+		jugar.add_theme_font_override("font", MEDIUM)
+		jugar.pressed.connect(_entrar.bind(i, true))
+		contenido.add_child(jugar)
 		var reinicio := Button.new()
-		reinicio.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf"))
 		reinicio.text = "Iniciar desde cero"
-		reinicio.pressed.connect(_entrar.bind(i,false))
-		lista.add_child(reinicio)
+		reinicio.custom_minimum_size = Vector2(0, 44)
+		reinicio.add_theme_font_override("font", MEDIUM)
+		reinicio.pressed.connect(_entrar.bind(i, false))
+		contenido.add_child(reinicio)
 	var salir := Button.new()
-	salir.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf"))
-	salir.text = "Menú principal"
-	salir.pressed.connect(func():get_tree().change_scene_to_file("res://Scenes/menu_principal.tscn"))
-	lista.add_child(salir)
+	salir.text = "Volver a los mundos"
+	salir.custom_minimum_size = Vector2(0, 52)
+	salir.add_theme_font_override("font", MEDIUM)
+	salir.pressed.connect(func(): get_tree().change_scene_to_file("res://Scenes/seleccion_mundos.tscn"))
+	col.add_child(salir)
+
 func _entrar(i: int, continuar: bool) -> void:
 	var id: String = "4-%d" % (i+1)
 	if not continuar:

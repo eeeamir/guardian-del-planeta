@@ -55,6 +55,10 @@
 [ext_resource type="PackedScene" path="res://Assets/Mundo 5/Decoracion/N14_Nube_tormenta_energetica.fbx" id="rem_cloudstorm"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 5/Funcionales/N53_Pilares_control_activacion.fbx" id="rem_controlpillar"]
 
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Pisos modulares/N01_Plataforma_recta.fbx" id="ca_route"]
+
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Pisos modulares/N30_Estacion_recarga_propulsor.fbx" id="ca_energy"]
+
 [sub_resource type="Environment" id="env"]
 background_mode = 1
 background_color = Color(0.20, 0.33, 0.54, 1)
@@ -112,6 +116,45 @@ size = Vector3(0.24, 0.9, 11)
 
 [sub_resource type="BoxShape3D" id="rem_rail_2_E"]
 size = Vector3(0.24, 0.9, 11)
+
+[sub_resource type="BoxShape3D" id="ca_LimiteRuta0NO"]
+size = Vector3(0.4, 0.85, 4.1)
+
+[sub_resource type="BoxShape3D" id="ca_LimiteRuta0NE"]
+size = Vector3(0.4, 0.85, 4.1)
+
+[sub_resource type="BoxShape3D" id="ca_LimiteFinal0S"]
+size = Vector3(0.4, 0.85, 14.7)
+
+[sub_resource type="BoxShape3D" id="ca_LimiteRuta1NO"]
+size = Vector3(0.4, 0.85, 4.1)
+
+[sub_resource type="BoxShape3D" id="ca_LimiteRuta1NE"]
+size = Vector3(0.4, 0.85, 4.1)
+
+[sub_resource type="BoxShape3D" id="ca_LimiteRuta1SO"]
+size = Vector3(0.4, 0.85, 4.1)
+
+[sub_resource type="BoxShape3D" id="ca_LimiteRuta1SE"]
+size = Vector3(0.4, 0.85, 4.1)
+
+[sub_resource type="BoxShape3D" id="ca_LimiteFinal2N"]
+size = Vector3(0.4, 0.85, 14.7)
+
+[sub_resource type="BoxShape3D" id="ca_LimiteRuta2SO"]
+size = Vector3(0.4, 0.85, 4.1)
+
+[sub_resource type="BoxShape3D" id="ca_LimiteRuta2SE"]
+size = Vector3(0.4, 0.85, 4.1)
+
+[sub_resource type="BoxShape3D" id="ca_EstacionPropulsorEntrada"]
+size = Vector3(1.3, 1.3, 1.3)
+
+[sub_resource type="BoxShape3D" id="ca_EstacionPropulsorCentro"]
+size = Vector3(1.2, 1.4, 1.2)
+
+[sub_resource type="BoxShape3D" id="ca_EstacionPropulsorFinal"]
+size = Vector3(1.2, 1.4, 1.2)
 
 [node name="Nivel" type="Node3D"]
 script = ExtResource("level")
@@ -300,7 +343,7 @@ position = Vector3(-6, 0, -6)
 id_objeto = "5-3/vida/1"
 
 [node name="Capsula2" parent="07_Juego" instance=ExtResource("s_capsula_reparacion")]
-position = Vector3(5, 0, -25)
+position = Vector3(3, 0, -27)
 id_objeto = "5-3/vida/2"
 
 [node name="EcoDato1" parent="07_Juego" instance=ExtResource("s_ecodato")]
@@ -329,7 +372,7 @@ tipo = "vuelo"
 fase = 1
 opcional = false
 transito = false
-dependencias = Array[String]([])
+dependencias = Array[String](["R01"])
 tamano = Vector3(2.2, 0.25, 2.2)
 modelo = ExtResource("a_launch")
 destino = Vector3(0, 1.2, -18)
@@ -457,7 +500,7 @@ modelo = ExtResource("a_vegetation")
 modelo_restaurado = ExtResource("a_tree")
 
 [node name="P02" type="Node3D" parent="07_Juego/Objetivos"]
-position = Vector3(4, 0, -24)
+position = Vector3(3.1, 0, -23)
 script = ExtResource("obj")
 codigo = "P02"
 tipo = "vegetacion"
@@ -495,7 +538,7 @@ tamano = Vector3(1.55, 1.6, 1.55)
 modelo = ExtResource("a_smog")
 
 [node name="A02" type="Node3D" parent="07_Juego/Objetivos"]
-position = Vector3(4, 0, -27)
+position = Vector3(3.5, 0, -27)
 script = ExtResource("obj")
 codigo = "A02"
 tipo = "emisor"
@@ -574,7 +617,7 @@ modelo = ExtResource("a_solar")
 modelo_restaurado = ExtResource("a_solar2")
 
 [node name="N04" type="Node3D" parent="07_Juego/Objetivos"]
-position = Vector3(-4, 0, -47)
+position = Vector3(-2.5, 0, -47)
 script = ExtResource("obj")
 codigo = "N04"
 tipo = "nodo"
@@ -694,12 +737,12 @@ exacto = false
 position = Vector3(0, 0, -48)
 
 [node name="BalizaFinal" parent="07_Juego" instance=ExtResource("s_baliza")]
-position = Vector3(-4, 0, -39)
+position = Vector3(-3.0, 0, -38.5)
 script = ExtResource("cp")
 id_baliza = "CP03"
 
 [node name="ReciclajeCentral" parent="07_Juego" instance=ExtResource("s_estacion_reciclaje")]
-position = Vector3(5, 0, -25)
+position = Vector3(5, 0, -26.5)
 id_estacion = "RC03"
 
 [node name="PulsoEscudo" type="Node3D" parent="07_Juego"]
@@ -1168,3 +1211,330 @@ exacto = true
 position = Vector3(0, 0.45, 0)
 shape = SubResource("rem_rail_2_E")
 
+[node name="LimiteRuta0NO" type="Node3D" parent="Decoracion"]
+position = Vector3(-5.5, 0, -10.4)
+rotation_degrees = Vector3(0, 90, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.4, 0.85, 4.1)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/LimiteRuta0NO"]
+
+[node name="Asset" parent="Decoracion/LimiteRuta0NO/ModeloAsset" instance=ExtResource("rem_rail")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/LimiteRuta0NO"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/LimiteRuta0NO/CuerpoPrincipal"]
+position = Vector3(0, 0.425, 0)
+shape = SubResource("ca_LimiteRuta0NO")
+
+[node name="LimiteRuta0NE" type="Node3D" parent="Decoracion"]
+position = Vector3(5.5, 0, -10.4)
+rotation_degrees = Vector3(0, 90, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.4, 0.85, 4.1)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/LimiteRuta0NE"]
+
+[node name="Asset" parent="Decoracion/LimiteRuta0NE/ModeloAsset" instance=ExtResource("rem_rail")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/LimiteRuta0NE"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/LimiteRuta0NE/CuerpoPrincipal"]
+position = Vector3(0, 0.425, 0)
+shape = SubResource("ca_LimiteRuta0NE")
+
+[node name="LimiteFinal0S" type="Node3D" parent="Decoracion"]
+position = Vector3(0, 0, 4.45)
+rotation_degrees = Vector3(0, 90, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.4, 0.85, 14.7)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/LimiteFinal0S"]
+
+[node name="Asset" parent="Decoracion/LimiteFinal0S/ModeloAsset" instance=ExtResource("rem_rail")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/LimiteFinal0S"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/LimiteFinal0S/CuerpoPrincipal"]
+position = Vector3(0, 0.425, 0)
+shape = SubResource("ca_LimiteFinal0S")
+
+[node name="Carril0_0" type="Node3D" parent="Decoracion"]
+position = Vector3(0, 0.11, -6.2)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.4, 0.05, 2.8)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Carril0_0"]
+
+[node name="Asset" parent="Decoracion/Carril0_0/ModeloAsset" instance=ExtResource("ca_route")]
+
+[node name="Carril0_1" type="Node3D" parent="Decoracion"]
+position = Vector3(0, 0.11, -3)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.4, 0.05, 2.8)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Carril0_1"]
+
+[node name="Asset" parent="Decoracion/Carril0_1/ModeloAsset" instance=ExtResource("ca_route")]
+
+[node name="Carril0_2" type="Node3D" parent="Decoracion"]
+position = Vector3(0, 0.11, 0.20000000000000018)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.4, 0.05, 2.8)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Carril0_2"]
+
+[node name="Asset" parent="Decoracion/Carril0_2/ModeloAsset" instance=ExtResource("ca_route")]
+
+[node name="LimiteRuta1NO" type="Node3D" parent="Decoracion"]
+position = Vector3(-5.5, 0, -28.9)
+rotation_degrees = Vector3(0, 90, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.4, 0.85, 4.1)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/LimiteRuta1NO"]
+
+[node name="Asset" parent="Decoracion/LimiteRuta1NO/ModeloAsset" instance=ExtResource("rem_rail")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/LimiteRuta1NO"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/LimiteRuta1NO/CuerpoPrincipal"]
+position = Vector3(0, 0.425, 0)
+shape = SubResource("ca_LimiteRuta1NO")
+
+[node name="LimiteRuta1NE" type="Node3D" parent="Decoracion"]
+position = Vector3(5.5, 0, -28.9)
+rotation_degrees = Vector3(0, 90, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.4, 0.85, 4.1)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/LimiteRuta1NE"]
+
+[node name="Asset" parent="Decoracion/LimiteRuta1NE/ModeloAsset" instance=ExtResource("rem_rail")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/LimiteRuta1NE"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/LimiteRuta1NE/CuerpoPrincipal"]
+position = Vector3(0, 0.425, 0)
+shape = SubResource("ca_LimiteRuta1NE")
+
+[node name="LimiteRuta1SO" type="Node3D" parent="Decoracion"]
+position = Vector3(-5.5, 0, -17.1)
+rotation_degrees = Vector3(0, 90, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.4, 0.85, 4.1)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/LimiteRuta1SO"]
+
+[node name="Asset" parent="Decoracion/LimiteRuta1SO/ModeloAsset" instance=ExtResource("rem_rail")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/LimiteRuta1SO"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/LimiteRuta1SO/CuerpoPrincipal"]
+position = Vector3(0, 0.425, 0)
+shape = SubResource("ca_LimiteRuta1SO")
+
+[node name="LimiteRuta1SE" type="Node3D" parent="Decoracion"]
+position = Vector3(5.5, 0, -17.1)
+rotation_degrees = Vector3(0, 90, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.4, 0.85, 4.1)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/LimiteRuta1SE"]
+
+[node name="Asset" parent="Decoracion/LimiteRuta1SE/ModeloAsset" instance=ExtResource("rem_rail")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/LimiteRuta1SE"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/LimiteRuta1SE/CuerpoPrincipal"]
+position = Vector3(0, 0.425, 0)
+shape = SubResource("ca_LimiteRuta1SE")
+
+[node name="Carril1_0" type="Node3D" parent="Decoracion"]
+position = Vector3(0, 0.11, -26.2)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.4, 0.05, 2.8)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Carril1_0"]
+
+[node name="Asset" parent="Decoracion/Carril1_0/ModeloAsset" instance=ExtResource("ca_route")]
+
+[node name="Carril1_1" type="Node3D" parent="Decoracion"]
+position = Vector3(0, 0.11, -23)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.4, 0.05, 2.8)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Carril1_1"]
+
+[node name="Asset" parent="Decoracion/Carril1_1/ModeloAsset" instance=ExtResource("ca_route")]
+
+[node name="Carril1_2" type="Node3D" parent="Decoracion"]
+position = Vector3(0, 0.11, -19.8)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.4, 0.05, 2.8)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Carril1_2"]
+
+[node name="Asset" parent="Decoracion/Carril1_2/ModeloAsset" instance=ExtResource("ca_route")]
+
+[node name="LimiteFinal2N" type="Node3D" parent="Decoracion"]
+position = Vector3(0, 0, -49.45)
+rotation_degrees = Vector3(0, 90, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.4, 0.85, 14.7)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/LimiteFinal2N"]
+
+[node name="Asset" parent="Decoracion/LimiteFinal2N/ModeloAsset" instance=ExtResource("rem_rail")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/LimiteFinal2N"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/LimiteFinal2N/CuerpoPrincipal"]
+position = Vector3(0, 0.425, 0)
+shape = SubResource("ca_LimiteFinal2N")
+
+[node name="LimiteRuta2SO" type="Node3D" parent="Decoracion"]
+position = Vector3(-5.5, 0, -36.6)
+rotation_degrees = Vector3(0, 90, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.4, 0.85, 4.1)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/LimiteRuta2SO"]
+
+[node name="Asset" parent="Decoracion/LimiteRuta2SO/ModeloAsset" instance=ExtResource("rem_rail")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/LimiteRuta2SO"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/LimiteRuta2SO/CuerpoPrincipal"]
+position = Vector3(0, 0.425, 0)
+shape = SubResource("ca_LimiteRuta2SO")
+
+[node name="LimiteRuta2SE" type="Node3D" parent="Decoracion"]
+position = Vector3(5.5, 0, -36.6)
+rotation_degrees = Vector3(0, 90, 0)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.4, 0.85, 4.1)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/LimiteRuta2SE"]
+
+[node name="Asset" parent="Decoracion/LimiteRuta2SE/ModeloAsset" instance=ExtResource("rem_rail")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/LimiteRuta2SE"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/LimiteRuta2SE/CuerpoPrincipal"]
+position = Vector3(0, 0.425, 0)
+shape = SubResource("ca_LimiteRuta2SE")
+
+[node name="Carril2_0" type="Node3D" parent="Decoracion"]
+position = Vector3(0, 0.11, -46.2)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.4, 0.05, 2.8)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Carril2_0"]
+
+[node name="Asset" parent="Decoracion/Carril2_0/ModeloAsset" instance=ExtResource("ca_route")]
+
+[node name="Carril2_1" type="Node3D" parent="Decoracion"]
+position = Vector3(0, 0.11, -43)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.4, 0.05, 2.8)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Carril2_1"]
+
+[node name="Asset" parent="Decoracion/Carril2_1/ModeloAsset" instance=ExtResource("ca_route")]
+
+[node name="Carril2_2" type="Node3D" parent="Decoracion"]
+position = Vector3(0, 0.11, -39.8)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.4, 0.05, 2.8)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/Carril2_2"]
+
+[node name="Asset" parent="Decoracion/Carril2_2/ModeloAsset" instance=ExtResource("ca_route")]
+
+[node name="EstacionPropulsorEntrada" type="Node3D" parent="Decoracion"]
+position = Vector3(-6.6, 0, -8.2)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(1.3, 1.3, 1.3)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/EstacionPropulsorEntrada"]
+
+[node name="Asset" parent="Decoracion/EstacionPropulsorEntrada/ModeloAsset" instance=ExtResource("ca_energy")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/EstacionPropulsorEntrada"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/EstacionPropulsorEntrada/CuerpoPrincipal"]
+position = Vector3(0, 0.65, 0)
+shape = SubResource("ca_EstacionPropulsorEntrada")
+
+[node name="EstacionPropulsorCentro" type="Node3D" parent="Decoracion"]
+position = Vector3(6.3, 0, -22)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(1.2, 1.4, 1.2)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/EstacionPropulsorCentro"]
+
+[node name="Asset" parent="Decoracion/EstacionPropulsorCentro/ModeloAsset" instance=ExtResource("ca_energy")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/EstacionPropulsorCentro"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/EstacionPropulsorCentro/CuerpoPrincipal"]
+position = Vector3(0, 0.7, 0)
+shape = SubResource("ca_EstacionPropulsorCentro")
+
+[node name="EstacionPropulsorFinal" type="Node3D" parent="Decoracion"]
+position = Vector3(6.1, 0, -42)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(1.2, 1.4, 1.2)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/EstacionPropulsorFinal"]
+
+[node name="Asset" parent="Decoracion/EstacionPropulsorFinal/ModeloAsset" instance=ExtResource("ca_energy")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/EstacionPropulsorFinal"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/EstacionPropulsorFinal/CuerpoPrincipal"]
+position = Vector3(0, 0.7, 0)
+shape = SubResource("ca_EstacionPropulsorFinal")
+
+[node name="DespegueSeguro" type="Label3D" parent="Decoracion"]
+position = Vector3(0, 1.7, -9)
+font = ExtResource("fredoka_medium")
+billboard = 1
+font_size = 42
+pixel_size = 0.005
+outline_size = 9
+modulate = Color(0.85, 1, 0.95, 1)
+text = "E · vuelo dirigido (30 energía)"
+
+[node name="DespegueCentral" type="Label3D" parent="Decoracion"]
+position = Vector3(0, 1.7, -28)
+font = ExtResource("fredoka_medium")
+billboard = 1
+font_size = 42
+pixel_size = 0.005
+outline_size = 9
+modulate = Color(0.85, 1, 0.95, 1)
+text = "E · siguiente plataforma"

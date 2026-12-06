@@ -44,6 +44,10 @@
 [ext_resource type="PackedScene" path="res://Assets/Mundo 4/Obstaculos/N47_Senal_marina.fbx" id="rem_signal"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 4/Funcionales/N44_Recuperacion_marina.fbx" id="rem_recovery"]
 
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Terreno/N04_Costa_rocosa_baja.fbx" id="ca_rock"]
+
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Pisos modulares/N10_Muelle_recto.fbx" id="ca_walk"]
+
 [sub_resource type="Environment" id="env"]
 background_mode = 1
 background_color = Color(0.40, 0.68, 0.78, 1)
@@ -79,6 +83,18 @@ roughness = 0.38
 
 [sub_resource type="BoxMesh" id="water_mesh"]
 size = Vector3(55, 0.15, 65)
+
+[sub_resource type="BoxShape3D" id="ca_CostaLimite0O"]
+size = Vector3(0.8, 0.65, 17)
+
+[sub_resource type="BoxShape3D" id="ca_CostaLimite0E"]
+size = Vector3(0.8, 0.65, 17)
+
+[sub_resource type="BoxShape3D" id="ca_CostaLimite1O"]
+size = Vector3(0.8, 0.65, 6.6)
+
+[sub_resource type="BoxShape3D" id="ca_CostaLimite1E"]
+size = Vector3(0.8, 0.65, 6.6)
 
 [node name="Nivel" type="Node3D"]
 script = ExtResource("level")
@@ -302,7 +318,7 @@ modelo = ExtResource("a_turtle")
 modelo_restaurado = ExtResource("a_freed")
 
 [node name="R05" type="Node3D" parent="07_Juego/Objetivos"]
-position = Vector3(-4, 0, -26)
+position = Vector3(-2.8, 0, -26)
 script = ExtResource("obj")
 codigo = "R05"
 tipo = "residuo"
@@ -330,7 +346,7 @@ titulo = "Prevención"
 texto = "Reducir plásticos de un solo uso disminuye residuos."
 
 [node name="EcoDato3" parent="07_Juego" instance=ExtResource("s_ecodato")]
-position = Vector3(-4.5, 0, -25)
+position = Vector3(-4.3, 0, -28)
 id_objeto = "4-1/ed/3"
 titulo = "Reciclaje"
 texto = "Separa los residuos por material, no solo por color."
@@ -957,3 +973,106 @@ exacto = false
 
 [node name="Asset" parent="07_Juego/ReservaMuelle/Equipo/ModeloAsset" instance=ExtResource("a_supply")]
 
+[node name="CostaLimite0O" type="Node3D" parent="Decoracion"]
+position = Vector3(-8.08, 0, -8)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.65, 17)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/CostaLimite0O"]
+
+[node name="Asset" parent="Decoracion/CostaLimite0O/ModeloAsset" instance=ExtResource("ca_rock")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/CostaLimite0O"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/CostaLimite0O/CuerpoPrincipal"]
+position = Vector3(0, 0.325, 0)
+shape = SubResource("ca_CostaLimite0O")
+
+[node name="CostaLimite0E" type="Node3D" parent="Decoracion"]
+position = Vector3(8.08, 0, -8)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.65, 17)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/CostaLimite0E"]
+
+[node name="Asset" parent="Decoracion/CostaLimite0E/ModeloAsset" instance=ExtResource("ca_rock")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/CostaLimite0E"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/CostaLimite0E/CuerpoPrincipal"]
+position = Vector3(0, 0.325, 0)
+shape = SubResource("ca_CostaLimite0E")
+
+[node name="CostaLimite1O" type="Node3D" parent="Decoracion"]
+position = Vector3(-5.58, 0, -25)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.65, 6.6)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/CostaLimite1O"]
+
+[node name="Asset" parent="Decoracion/CostaLimite1O/ModeloAsset" instance=ExtResource("ca_rock")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/CostaLimite1O"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/CostaLimite1O/CuerpoPrincipal"]
+position = Vector3(0, 0.325, 0)
+shape = SubResource("ca_CostaLimite1O")
+
+[node name="CostaLimite1E" type="Node3D" parent="Decoracion"]
+position = Vector3(5.58, 0, -25)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.65, 6.6)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/CostaLimite1E"]
+
+[node name="Asset" parent="Decoracion/CostaLimite1E/ModeloAsset" instance=ExtResource("ca_rock")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/CostaLimite1E"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/CostaLimite1E/CuerpoPrincipal"]
+position = Vector3(0, 0.325, 0)
+shape = SubResource("ca_CostaLimite1E")
+
+[node name="SenderoMuelle0" type="Node3D" parent="Decoracion"]
+position = Vector3(0, 0.11, -17.5)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.4, 0.05, 2.65)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/SenderoMuelle0"]
+
+[node name="Asset" parent="Decoracion/SenderoMuelle0/ModeloAsset" instance=ExtResource("ca_walk")]
+
+[node name="SenderoMuelle1" type="Node3D" parent="Decoracion"]
+position = Vector3(0, 0.11, -20.5)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.4, 0.05, 2.65)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/SenderoMuelle1"]
+
+[node name="Asset" parent="Decoracion/SenderoMuelle1/ModeloAsset" instance=ExtResource("ca_walk")]
+
+[node name="SenderoMuelle2" type="Node3D" parent="Decoracion"]
+position = Vector3(0, 0.11, -23.5)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(2.4, 0.05, 2.65)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/SenderoMuelle2"]
+
+[node name="Asset" parent="Decoracion/SenderoMuelle2/ModeloAsset" instance=ExtResource("ca_walk")]
+
+[node name="AvisoCosta" type="Label3D" parent="Decoracion"]
+position = Vector3(0, 1.5, -7.8)
+font = ExtResource("fredoka_medium")
+billboard = 1
+font_size = 42
+pixel_size = 0.005
+outline_size = 9
+modulate = Color(0.85, 1, 0.95, 1)
+text = "Recoge con Red · clasifica en la estación"

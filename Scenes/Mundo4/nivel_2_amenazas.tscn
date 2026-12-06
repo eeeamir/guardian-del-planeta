@@ -43,6 +43,10 @@
 [ext_resource type="PackedScene" path="res://Assets/Mundo 4/Contaminacion/N50_Contaminacion_extensa.fbx" id="rem_debris"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 4/Funcionales/N44_Recuperacion_marina.fbx" id="rem_recovery"]
 
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Terreno/N04_Costa_rocosa_baja.fbx" id="ca_rock"]
+
+[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Pisos modulares/N10_Muelle_recto.fbx" id="ca_walk"]
+
 [sub_resource type="Environment" id="env"]
 background_mode = 1
 background_color = Color(0.33, 0.58, 0.68, 1)
@@ -89,6 +93,24 @@ roughness = 0.38
 
 [sub_resource type="BoxMesh" id="water_mesh"]
 size = Vector3(55, 0.15, 65)
+
+[sub_resource type="BoxShape3D" id="ca_CostaLimite0O"]
+size = Vector3(0.8, 0.65, 14.6)
+
+[sub_resource type="BoxShape3D" id="ca_CostaLimite0E"]
+size = Vector3(0.8, 0.65, 14.6)
+
+[sub_resource type="BoxShape3D" id="ca_CostaLimite1O"]
+size = Vector3(0.8, 0.65, 8.6)
+
+[sub_resource type="BoxShape3D" id="ca_CostaLimite1E"]
+size = Vector3(0.8, 0.65, 8.6)
+
+[sub_resource type="BoxShape3D" id="ca_CostaLimite2O"]
+size = Vector3(0.8, 0.65, 9.6)
+
+[sub_resource type="BoxShape3D" id="ca_CostaLimite2E"]
+size = Vector3(0.8, 0.65, 9.6)
 
 [node name="Nivel" type="Node3D"]
 script = ExtResource("level")
@@ -349,7 +371,7 @@ titulo = "Fauna marina"
 texto = "Las tortugas deben liberarse sin dañar a los animales."
 
 [node name="EcoDato3" parent="07_Juego" instance=ExtResource("s_ecodato")]
-position = Vector3(-5.5, 0, -41)
+position = Vector3(-5.4, 0, -42.8)
 id_objeto = "4-2/ed/3"
 titulo = "Hielo temporal"
 texto = "Las placas de hielo son una mecánica ficticia; no una solución real a la contaminación."
@@ -360,12 +382,12 @@ tipo_moneda = "calor"
 id_objeto = "4-2/moneda/4"
 
 [node name="Ficha5" parent="07_Juego" instance=ExtResource("s_moneda_nitrogeno")]
-position = Vector3(-4, 0, -37)
+position = Vector3(-4, 0, -39.5)
 tipo_moneda = "calor"
 id_objeto = "4-2/moneda/5"
 
 [node name="CapsulaMar" parent="07_Juego" instance=ExtResource("s_capsula_reparacion")]
-position = Vector3(5, 0, -24)
+position = Vector3(3, 0, -26)
 id_objeto = "4-2/vida/2"
 
 [node name="Cruce" type="Label3D" parent="Decoracion"]
@@ -473,7 +495,7 @@ modelo_restaurado = ExtResource("a_freed")
 position = Vector3(0, 0, -43)
 
 [node name="BalizaFinal" parent="07_Juego" instance=ExtResource("s_baliza")]
-position = Vector3(-4, 0, -38)
+position = Vector3(-2.8, 0, -35)
 script = ExtResource("cp")
 id_baliza = "CP03"
 
@@ -1141,3 +1163,123 @@ exacto = false
 
 [node name="Asset" parent="07_Juego/ReservaFlotante/Equipo/ModeloAsset" instance=ExtResource("a_supply")]
 
+[node name="CostaLimite0O" type="Node3D" parent="Decoracion"]
+position = Vector3(-7.58, 0, -4)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.65, 14.6)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/CostaLimite0O"]
+
+[node name="Asset" parent="Decoracion/CostaLimite0O/ModeloAsset" instance=ExtResource("ca_rock")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/CostaLimite0O"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/CostaLimite0O/CuerpoPrincipal"]
+position = Vector3(0, 0.325, 0)
+shape = SubResource("ca_CostaLimite0O")
+
+[node name="CostaLimite0E" type="Node3D" parent="Decoracion"]
+position = Vector3(7.58, 0, -4)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.65, 14.6)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/CostaLimite0E"]
+
+[node name="Asset" parent="Decoracion/CostaLimite0E/ModeloAsset" instance=ExtResource("ca_rock")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/CostaLimite0E"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/CostaLimite0E/CuerpoPrincipal"]
+position = Vector3(0, 0.325, 0)
+shape = SubResource("ca_CostaLimite0E")
+
+[node name="CostaLimite1O" type="Node3D" parent="Decoracion"]
+position = Vector3(-7.58, 0, -22)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.65, 8.6)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/CostaLimite1O"]
+
+[node name="Asset" parent="Decoracion/CostaLimite1O/ModeloAsset" instance=ExtResource("ca_rock")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/CostaLimite1O"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/CostaLimite1O/CuerpoPrincipal"]
+position = Vector3(0, 0.325, 0)
+shape = SubResource("ca_CostaLimite1O")
+
+[node name="CostaLimite1E" type="Node3D" parent="Decoracion"]
+position = Vector3(7.58, 0, -22)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.65, 8.6)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/CostaLimite1E"]
+
+[node name="Asset" parent="Decoracion/CostaLimite1E/ModeloAsset" instance=ExtResource("ca_rock")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/CostaLimite1E"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/CostaLimite1E/CuerpoPrincipal"]
+position = Vector3(0, 0.325, 0)
+shape = SubResource("ca_CostaLimite1E")
+
+[node name="CostaLimite2O" type="Node3D" parent="Decoracion"]
+position = Vector3(-7.58, 0, -39)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.65, 9.6)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/CostaLimite2O"]
+
+[node name="Asset" parent="Decoracion/CostaLimite2O/ModeloAsset" instance=ExtResource("ca_rock")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/CostaLimite2O"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/CostaLimite2O/CuerpoPrincipal"]
+position = Vector3(0, 0.325, 0)
+shape = SubResource("ca_CostaLimite2O")
+
+[node name="CostaLimite2E" type="Node3D" parent="Decoracion"]
+position = Vector3(7.58, 0, -39)
+script = ExtResource("decor_edit")
+dimensiones = Vector3(0.8, 0.65, 9.6)
+exacto = true
+
+[node name="ModeloAsset" type="Node3D" parent="Decoracion/CostaLimite2E"]
+
+[node name="Asset" parent="Decoracion/CostaLimite2E/ModeloAsset" instance=ExtResource("ca_rock")]
+
+[node name="CuerpoPrincipal" type="StaticBody3D" parent="Decoracion/CostaLimite2E"]
+
+[node name="Colision" type="CollisionShape3D" parent="Decoracion/CostaLimite2E/CuerpoPrincipal"]
+position = Vector3(0, 0.325, 0)
+shape = SubResource("ca_CostaLimite2E")
+
+[node name="ReciclajeIsla" parent="07_Juego" instance=ExtResource("s_estacion_reciclaje")]
+position = Vector3(5.2, 0, -24.8)
+id_estacion = "RC_ISLA"
+recarga_habilitada = true
+
+[node name="CruceA" type="Label3D" parent="Decoracion"]
+position = Vector3(0, 1.8, -12)
+font = ExtResource("fredoka_medium")
+billboard = 1
+font_size = 42
+pixel_size = 0.005
+outline_size = 9
+modulate = Color(0.85, 1, 0.95, 1)
+text = "Congela el paso · vuelve antes de que se derrita"
+
+[node name="CruceB" type="Label3D" parent="Decoracion"]
+position = Vector3(0, 1.8, -27)
+font = ExtResource("fredoka_medium")
+billboard = 1
+font_size = 42
+pixel_size = 0.005
+outline_size = 9
+modulate = Color(0.85, 1, 0.95, 1)
+text = "Renueva el hielo desde ambos extremos"
