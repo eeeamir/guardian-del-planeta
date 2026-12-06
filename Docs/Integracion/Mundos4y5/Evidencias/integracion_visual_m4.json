@@ -1,0 +1,776 @@
+{
+	"fallos": 0,
+	"pruebas": 150,
+	"registros": [
+		{
+			"aprobado": true,
+			"caso": "adaptadores del mundo 4-1",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 costa física a altura cero",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "pausa mediante entrada 4-1",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "reanudar mediante entrada 4-1",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "movimiento físico con entrada 4-1",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 consumo Limpieza",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 independencia Limpieza",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 consumo Sembrador",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 independencia Sembrador",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 consumo Riego",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 independencia Riego",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 consumo Desarmador",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 independencia Desarmador",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 consumo Purificador",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 independencia Purificador",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 consumo Red",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 independencia Red",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 consumo Hielo",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 independencia Hielo",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 Q conserva herramientas disponibles",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 botón disponible Red",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 botón disponible Desarmador",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 clic real / animación / raycast R01",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 E activa baliza",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 E no reutiliza baliza",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 reserva esencial sin monedas",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 espera de recarga impide duplicación",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 inventario respeta capacidad",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 clasificación incorrecta conserva material y XP",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 clasificación correcta por HUD",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 botas crean apoyo y consumen criogenia",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 caminar libre sobre océano con Red activa",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 botas independientes del modo Red",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 placas de botas expiran y liberan cuerpos",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 agotamiento en agua recupera punto seguro",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "reinicio 1 IDs únicos 4-1",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "reinicio 2 IDs únicos 4-1",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "reinicio 3 IDs únicos 4-1",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "reinicio 4 IDs únicos 4-1",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "reinicio 5 IDs únicos 4-1",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "adaptadores del mundo 4-2",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 costa física a altura cero",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "pausa mediante entrada 4-2",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "reanudar mediante entrada 4-2",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "movimiento físico con entrada 4-2",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 consumo Limpieza",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 independencia Limpieza",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 consumo Sembrador",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 independencia Sembrador",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 consumo Riego",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 independencia Riego",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 consumo Desarmador",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 independencia Desarmador",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 consumo Purificador",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 independencia Purificador",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 consumo Red",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 independencia Red",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 consumo Hielo",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 independencia Hielo",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 Q conserva herramientas disponibles",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 botón disponible Hielo",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 botón disponible Red",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 botón disponible Desarmador",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 clic real / animación / raycast F01",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 E activa baliza",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 E no reutiliza baliza",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 reserva esencial sin monedas",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 espera de recarga impide duplicación",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 inventario respeta capacidad",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 clasificación incorrecta conserva material y XP",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 clasificación correcta por HUD",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 botas crean apoyo y consumen criogenia",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 caminar libre sobre océano con Red activa",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 botas independientes del modo Red",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 placas de botas expiran y liberan cuerpos",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 agotamiento en agua recupera punto seguro",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 hielo físico/costo H01",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 caminar sobre hielo H01 real=(0.0, 0.855234, -18.30833)",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 hielo derretido sin colisión H01",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 hielo físico/costo H02",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 caminar sobre hielo H02 real=(0.0, 0.855234, -35.03334)",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 hielo derretido sin colisión H02",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 hielo físico/costo H01R",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 caminar sobre hielo H01R real=(0.0, 0.855233, -10.69169)",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 hielo derretido sin colisión H01R",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 hielo físico/costo H02R",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 caminar sobre hielo H02R real=(0.0, 0.855234, -26.4667)",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 hielo derretido sin colisión H02R",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "reinicio 1 IDs únicos 4-2",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "reinicio 2 IDs únicos 4-2",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "reinicio 3 IDs únicos 4-2",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "reinicio 4 IDs únicos 4-2",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "reinicio 5 IDs únicos 4-2",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "adaptadores del mundo 4-3",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 costa física a altura cero",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "pausa mediante entrada 4-3",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "reanudar mediante entrada 4-3",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "movimiento físico con entrada 4-3",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 consumo Limpieza",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 independencia Limpieza",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 consumo Sembrador",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 independencia Sembrador",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 consumo Riego",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 independencia Riego",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 consumo Desarmador",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 independencia Desarmador",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 consumo Purificador",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 independencia Purificador",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 consumo Red",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 independencia Red",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 consumo Hielo",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 independencia Hielo",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 Q conserva herramientas disponibles",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 botón disponible Hielo",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 botón disponible Red",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 clic real / animación / raycast ACCESO",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 E activa baliza",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 E no reutiliza baliza",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 reserva esencial sin monedas",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 espera de recarga impide duplicación",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 inventario respeta capacidad",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 clasificación incorrecta conserva material y XP",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 clasificación correcta por HUD",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 botas crean apoyo y consumen criogenia",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 caminar libre sobre océano con Red activa",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 botas independientes del modo Red",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 placas de botas expiran y liberan cuerpos",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 agotamiento en agua recupera punto seguro",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 hielo físico/costo H01",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 caminar sobre hielo H01 real=(0.0, 0.855234, -18.30833)",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 hielo derretido sin colisión H01",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 hielo físico/costo H02",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 caminar sobre hielo H02 real=(0.0, 0.855234, -35.03335)",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 hielo derretido sin colisión H02",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 hielo físico/costo H01R",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 caminar sobre hielo H01R real=(0.0, 0.855233, -10.69169)",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 hielo derretido sin colisión H01R",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 hielo físico/costo H02R",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 caminar sobre hielo H02R real=(0.0, 0.855234, -26.46668)",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 hielo derretido sin colisión H02R",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 presentación bloquea controles",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 presentación devuelve cámara y controles",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 sin daño durante presentación",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 presentación guardada en checkpoint",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 clic real alcanza núcleo del modelo original",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "reinicio 1 IDs únicos 4-3",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "reinicio 2 IDs únicos 4-3",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "reinicio 3 IDs únicos 4-3",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "reinicio 4 IDs únicos 4-3",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "reinicio 5 IDs únicos 4-3",
+			"nivel": "4-3"
+		}
+	],
+	"rendimiento": [
+		{
+			"fps_muestra": 31.0,
+			"limite": "Muestra breve; no certifica sesión de 20 minutos",
+			"memoria_estatica_bytes": 101439110.0,
+			"nivel": "4-1"
+		},
+		{
+			"fps_muestra": 22.0,
+			"limite": "Muestra breve; no certifica sesión de 20 minutos",
+			"memoria_estatica_bytes": 105702565.0,
+			"nivel": "4-2"
+		},
+		{
+			"fps_muestra": 20.0,
+			"limite": "Muestra breve; no certifica sesión de 20 minutos",
+			"memoria_estatica_bytes": 108396438.0,
+			"nivel": "4-3"
+		}
+	]
+}

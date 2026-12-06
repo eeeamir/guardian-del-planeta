@@ -1,0 +1,12 @@
+Incidencia observada durante la ampliación del litoral, antes del retest final.
+Godot 4.7.2, rama integracion/juego-completo, escena nivel_3_kraken.tscn.
+
+Extracto transcrito de qa_4.log:
+ERROR: Parse Error: Parse error. [Resource file res://Scenes/Mundo4/nivel_3_kraken.tscn:1487]
+ERROR: Failed loading resource: res://Scenes/Mundo4/nivel_3_kraken.tscn.
+ERROR: FAIL M4 | carga res://Scenes/Mundo4/nivel_3_kraken.tscn
+RESULTADO M4: 56/57 PASS; fallos=1
+
+Causa: nueva instancia ExtResource("rem_coastrock") sin declaración en esa escena.
+Corrección: declarar N34_Roca_costera_grande.fbx con ese identificador.
+El retest definitivo sustituye qa_4.log y conserva este registro de la incidencia.

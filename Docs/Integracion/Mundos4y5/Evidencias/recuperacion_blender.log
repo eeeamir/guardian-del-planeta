@@ -1,0 +1,193 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Reloading external rigs...
+Reloading external metarigs...
+13:26:23 | INFO: Draco mesh compression is available, use library at C:\Program Files\Blender Foundation\Blender 3.6\3.6\python\lib\site-packages\extern_draco.dll
+13:26:25 | INFO: Starting glTF 2.0 export
+13:26:25 | INFO: Extracting primitive: O17_Cabeza_acorazada.001
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Blindaje_nucleo.001
+13:26:25 | INFO: Primitives created: 5
+13:26:25 | INFO: Extracting primitive: O17_Cuerpo_mecanico.001
+13:26:25 | INFO: Primitives created: 6
+13:26:25 | INFO: Extracting primitive: O17_Bolsa_cuerpo.007
+13:26:25 | INFO: Primitives created: 9
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.032
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado
+13:26:25 | INFO: Primitives created: 3
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.033
+13:26:25 | INFO: Primitives created: 6
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.003
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.034
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.006
+13:26:25 | INFO: Primitives created: 3
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.035
+13:26:25 | INFO: Primitives created: 6
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.009
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.036
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.012
+13:26:25 | INFO: Primitives created: 3
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.037
+13:26:25 | INFO: Primitives created: 6
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.015
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.038
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.018
+13:26:25 | INFO: Primitives created: 3
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.039
+13:26:25 | INFO: Primitives created: 6
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.021
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.040
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.024
+13:26:25 | INFO: Primitives created: 3
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.041
+13:26:25 | INFO: Primitives created: 6
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.027
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.042
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.030
+13:26:25 | INFO: Primitives created: 3
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.043
+13:26:25 | INFO: Primitives created: 6
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.033
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.044
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.036
+13:26:25 | INFO: Primitives created: 3
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.045
+13:26:25 | INFO: Primitives created: 6
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.039
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.046
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.042
+13:26:25 | INFO: Primitives created: 3
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.047
+13:26:25 | INFO: Primitives created: 6
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.045
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.048
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.048
+13:26:25 | INFO: Primitives created: 3
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.049
+13:26:25 | INFO: Primitives created: 6
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.051
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.050
+13:26:25 | INFO: Primitives created: 4
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.054
+13:26:25 | INFO: Primitives created: 3
+13:26:25 | INFO: Extracting primitive: O17_Segmento_tentaculo.051
+13:26:25 | INFO: Primitives created: 6
+13:26:25 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.057
+13:26:26 | INFO: Primitives created: 4
+13:26:26 | INFO: Extracting primitive: O17_Segmento_tentaculo.052
+13:26:26 | INFO: Primitives created: 4
+13:26:26 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.060
+13:26:26 | INFO: Primitives created: 3
+13:26:26 | INFO: Extracting primitive: O17_Segmento_tentaculo.053
+13:26:26 | INFO: Primitives created: 6
+13:26:26 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.063
+13:26:26 | INFO: Primitives created: 4
+13:26:26 | INFO: Extracting primitive: O17_Segmento_tentaculo.054
+13:26:26 | INFO: Primitives created: 4
+13:26:26 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.066
+13:26:26 | INFO: Primitives created: 3
+13:26:26 | INFO: Extracting primitive: O17_Segmento_tentaculo.055
+13:26:26 | INFO: Primitives created: 6
+13:26:26 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.069
+13:26:26 | INFO: Primitives created: 4
+13:26:26 | INFO: Extracting primitive: O17_Segmento_tentaculo.056
+13:26:26 | INFO: Primitives created: 4
+13:26:26 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.072
+13:26:26 | INFO: Primitives created: 3
+13:26:26 | INFO: Extracting primitive: O17_Segmento_tentaculo.057
+13:26:26 | INFO: Primitives created: 6
+13:26:26 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.075
+13:26:26 | INFO: Primitives created: 4
+13:26:26 | INFO: Extracting primitive: O17_Segmento_tentaculo.058
+13:26:26 | INFO: Primitives created: 4
+13:26:26 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.078
+13:26:26 | INFO: Primitives created: 3
+13:26:26 | INFO: Extracting primitive: O17_Segmento_tentaculo.059
+13:26:26 | INFO: Primitives created: 6
+13:26:26 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.081
+13:26:26 | INFO: Primitives created: 4
+13:26:26 | INFO: Extracting primitive: O17_Segmento_tentaculo.060
+13:26:26 | INFO: Primitives created: 4
+13:26:26 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.084
+13:26:26 | INFO: Primitives created: 3
+13:26:26 | INFO: Extracting primitive: O17_Segmento_tentaculo.061
+13:26:26 | INFO: Primitives created: 6
+13:26:26 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.087
+13:26:26 | INFO: Primitives created: 4
+13:26:26 | INFO: Extracting primitive: O17_Segmento_tentaculo.062
+13:26:26 | INFO: Primitives created: 4
+13:26:26 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.090
+13:26:26 | INFO: Primitives created: 3
+13:26:26 | INFO: Extracting primitive: O17_Segmento_tentaculo.063
+13:26:26 | INFO: Primitives created: 6
+13:26:26 | INFO: Extracting primitive: O17_Fragmento_plastico_incrustado.093
+13:26:26 | INFO: Primitives created: 4
+13:26:26 | INFO: Finished glTF 2.0 export in 0.9626188278198242 s
+
+Data are loaded, start creating Blender stuff
+glTF import finished in 0.96s
+RECUPERADO O17 1109 68 ROUNDTRIP PASS
+13:26:40 | INFO: Draco mesh compression is available, use library at C:\Program Files\Blender Foundation\Blender 3.6\3.6\python\lib\site-packages\extern_draco.dll
+13:26:40 | INFO: Starting glTF 2.0 export
+13:26:40 | INFO: Extracting primitive: O19_Ala_larguero
+13:26:40 | INFO: Primitives created: 6
+13:26:40 | INFO: Extracting primitive: O19_Ala_larguero.001
+13:26:40 | INFO: Primitives created: 6
+13:26:40 | INFO: Extracting primitive: O19_Hombro_rotula
+13:26:40 | INFO: Primitives created: 5
+13:26:40 | INFO: Extracting primitive: O19_Antebrazo_mecanico
+13:26:40 | INFO: Primitives created: 4
+13:26:40 | INFO: Extracting primitive: O19_Nudillo_Solaris
+13:26:40 | INFO: Primitives created: 4
+13:26:40 | INFO: Extracting primitive: O19_Nudillo_Solaris.001
+13:26:40 | INFO: Primitives created: 4
+13:26:40 | INFO: Extracting primitive: O19_Nudillo_Solaris.002
+13:26:40 | INFO: Primitives created: 4
+13:26:40 | INFO: Extracting primitive: O19_Palma_Solaris
+13:26:40 | INFO: Primitives created: 3
+13:26:40 | INFO: Extracting primitive: O19_Hombro_rotula.001
+13:26:40 | INFO: Primitives created: 5
+13:26:40 | INFO: Extracting primitive: O19_Antebrazo_mecanico.001
+13:26:40 | INFO: Primitives created: 4
+13:26:40 | INFO: Extracting primitive: O19_Nudillo_Solaris.003
+13:26:40 | INFO: Primitives created: 4
+13:26:40 | INFO: Extracting primitive: O19_Nudillo_Solaris.004
+13:26:40 | INFO: Primitives created: 4
+13:26:40 | INFO: Extracting primitive: O19_Nudillo_Solaris.005
+13:26:40 | INFO: Primitives created: 4
+13:26:40 | INFO: Extracting primitive: O19_Palma_Solaris.001
+13:26:40 | INFO: Primitives created: 3
+13:26:40 | INFO: Extracting primitive: O19_Cabeza_interna
+13:26:40 | INFO: Primitives created: 4
+13:26:40 | INFO: Extracting primitive: O19_Segmento_inferior
+13:26:40 | INFO: Primitives created: 4
+13:26:40 | INFO: Extracting primitive: O19_Torso_chasis
+13:26:40 | INFO: Primitives created: 11
+13:26:40 | INFO: Finished glTF 2.0 export in 0.28282713890075684 s
+
+Data are loaded, start creating Blender stuff
+glTF import finished in 0.14s
+RECUPERADO O19 290 17 ROUNDTRIP PASS
+Blender 3.6.23 (hash e467db79ca8c built 2025-06-17 03:22:43)
+Read prefs: "C:\Users\allan\AppData\Roaming\Blender Foundation\Blender\3.6\config\userpref.blend"
+Read blend: "C:\Users\allan\OneDrive\Documents\GODOT\Proyectos\Guardian_del_Planeta_3D\mundo_4\Mundo_4_Oceanos_en_Peligro.blend"
+Read blend: "C:\Users\allan\OneDrive\Documents\GODOT\Proyectos\Guardian_del_Planeta_3D\mundo_5\Mundo_5_Crisis_Atmosferica.blend"
+
+Blender quit

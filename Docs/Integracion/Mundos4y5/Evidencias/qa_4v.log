@@ -1,0 +1,110 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Your video card drivers are known to have low quality OpenGL 3.3 support, switching to ANGLE.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8229)
+OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: aaebda1c5a40) - Compatibility - Using Device: Google Inc. (Intel) - ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)
+
+PASS M4 | carga res://Scenes/Mundo4/nivel_1_costa.tscn
+PASS M4 | 4-1 identificador
+PASS M4 | 4-1 tres EcoDatos
+PASS M4 | 4-1 salida inicialmente bloqueada
+PASS M4 | 4-1 recarga
+PASS M4 | 4-1 checkpoint
+PASS M4 | 4-1 baliza de un solo uso
+PASS M4 | 4-1 rechazo modo R01
+PASS M4 | 4-1 R01 Red
+PASS M4 | 4-1 rechazo modo R02
+PASS M4 | 4-1 R02 Red
+PASS M4 | 4-1 rechazo modo R03
+PASS M4 | 4-1 R03 Red
+PASS M4 | 4-1 rechazo modo B01
+PASS M4 | 4-1 B01 Red
+PASS M4 | 4-1 rechazo modo R04
+PASS M4 | 4-1 R04 Red
+PASS M4 | 4-1 rechazo modo F01
+PASS M4 | 4-1 F01 Red
+PASS M4 | 4-1 rechazo modo B01
+PASS M4 | 4-1 B01 Desarmador
+PASS M4 | 4-1 objetivos obligatorios terminados
+PASS M4 | 4-1 denominador estable
+PASS M4 | 4-1 salida habilitada
+PASS M4 | 4-1 opcional R05
+PASS M4 | 4-1 100 % lógico con opcionales y reciclaje
+PASS M4 | 4-1 inventario vacío no duplica clasificación
+PASS M4 | 4-1 resultado persistente
+PASS M4 | carga res://Scenes/Mundo4/nivel_2_amenazas.tscn
+PASS M4 | 4-2 identificador
+PASS M4 | 4-2 tres EcoDatos
+PASS M4 | 4-2 salida inicialmente bloqueada
+PASS M4 | 4-2 recarga
+PASS M4 | 4-2 checkpoint
+PASS M4 | 4-2 baliza de un solo uso
+PASS M4 | 4-2 rechazo modo F01
+PASS M4 | 4-2 F01 Red
+PASS M4 | 4-2 rechazo modo R01
+PASS M4 | 4-2 R01 Red
+PASS M4 | 4-2 rechazo modo F02
+PASS M4 | 4-2 F02 Red
+PASS M4 | 4-2 rechazo modo S01
+PASS M4 | 4-2 S01 Red
+PASS M4 | 4-2 rechazo modo R02
+PASS M4 | 4-2 R02 Red
+PASS M4 | 4-2 rechazo modo R03
+PASS M4 | 4-2 R03 Red
+PASS M4 | 4-2 rechazo modo S01
+PASS M4 | 4-2 S01 Desarmador
+PASS M4 | 4-2 objetivos obligatorios terminados
+PASS M4 | 4-2 denominador estable
+PASS M4 | 4-2 salida habilitada
+PASS M4 | 4-2 opcional F03
+PASS M4 | 4-2 100 % lógico con opcionales y reciclaje
+PASS M4 | 4-2 inventario vacío no duplica clasificación
+PASS M4 | 4-2 resultado persistente
+PASS M4 | carga res://Scenes/Mundo4/nivel_3_kraken.tscn
+PASS M4 | 4-3 identificador
+PASS M4 | 4-3 tres EcoDatos
+PASS M4 | 4-3 salida inicialmente bloqueada
+PASS M4 | 4-3 recarga
+PASS M4 | 4-3 checkpoint
+PASS M4 | 4-3 baliza de un solo uso
+PASS M4 | 4-3 rechazo modo ACCESO
+PASS M4 | 4-3 ACCESO Red
+PASS M4 | 4-3 rechazo modo B01
+PASS M4 | 4-3 B01 Red
+PASS M4 | 4-3 rechazo modo B02
+PASS M4 | 4-3 B02 Red
+PASS M4 | 4-3 rechazo modo B03
+PASS M4 | 4-3 B03 Red
+PASS M4 | 4-3 rechazo modo B01
+PASS M4 | 4-3 B01 Red
+PASS M4 | 4-3 rechazo modo B02
+PASS M4 | 4-3 B02 Red
+PASS M4 | 4-3 rechazo modo B03
+PASS M4 | 4-3 B03 Red
+PASS M4 | 4-3 fase guardada
+PASS M4 | carga res://Scenes/Mundo4/nivel_3_kraken.tscn
+PASS M4 | 4-3 fase restaurada
+PASS M4 | 4-3 XP sin duplicación
+PASS M4 | 4-3 rechazo modo F01
+PASS M4 | 4-3 F01 Red
+PASS M4 | 4-3 rechazo modo F02
+PASS M4 | 4-3 F02 Red
+PASS M4 | 4-3 rechazo modo F03
+PASS M4 | 4-3 F03 Red
+PASS M4 | 4-3 fase guardada
+PASS M4 | carga res://Scenes/Mundo4/nivel_3_kraken.tscn
+PASS M4 | 4-3 fase restaurada
+PASS M4 | 4-3 XP sin duplicación
+PASS M4 | 4-3 rechazo modo N01
+PASS M4 | 4-3 N01 Red
+PASS M4 | 4-3 estación de playa rechaza núcleo
+PASS M4 | 4-3 núcleo no clasificado por estación incorrecta
+PASS M4 | 4-3 objetivos obligatorios terminados
+PASS M4 | 4-3 denominador estable
+PASS M4 | 4-3 salida habilitada
+PASS M4 | 4-3 minicinemática de derrota finalizada
+PASS M4 | 4-3 cámara y controles devueltos
+PASS M4 | 4-3 opcional R01
+PASS M4 | 4-3 100 % lógico con opcionales y reciclaje
+PASS M4 | 4-3 inventario vacío no duplica clasificación
+PASS M4 | 4-3 resultado persistente
+RESULTADO M4: 104/104 PASS; fallos=0

@@ -1,0 +1,156 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Your video card drivers are known to have low quality OpenGL 3.3 support, switching to ANGLE.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8229)
+OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: aaebda1c5a40) - Compatibility - Using Device: Google Inc. (Intel) - ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)
+
+PASS | adaptadores del mundo 4-1
+PASS | 4-1 costa física a altura cero
+PASS | pausa mediante entrada 4-1
+PASS | reanudar mediante entrada 4-1
+PASS | movimiento físico con entrada 4-1
+PASS | 4-1 consumo Limpieza
+PASS | 4-1 independencia Limpieza
+PASS | 4-1 consumo Sembrador
+PASS | 4-1 independencia Sembrador
+PASS | 4-1 consumo Riego
+PASS | 4-1 independencia Riego
+PASS | 4-1 consumo Desarmador
+PASS | 4-1 independencia Desarmador
+PASS | 4-1 consumo Purificador
+PASS | 4-1 independencia Purificador
+PASS | 4-1 consumo Red
+PASS | 4-1 independencia Red
+PASS | 4-1 consumo Hielo
+PASS | 4-1 independencia Hielo
+PASS | 4-1 Q conserva herramientas disponibles
+PASS | 4-1 botón disponible Red
+PASS | 4-1 botón disponible Desarmador
+PASS | 4-1 clic real / animación / raycast R01
+PASS | 4-1 E activa baliza
+PASS | 4-1 E no reutiliza baliza
+PASS | 4-1 reserva esencial sin monedas
+PASS | 4-1 espera de recarga impide duplicación
+PASS | 4-1 inventario respeta capacidad
+PASS | 4-1 clasificación incorrecta conserva material y XP
+PASS | 4-1 clasificación correcta por HUD
+PASS | 4-1 botas crean apoyo y consumen criogenia
+PASS | 4-1 caminar libre sobre océano con Red activa
+PASS | 4-1 botas independientes del modo Red
+PASS | 4-1 placas de botas expiran y liberan cuerpos
+PASS | 4-1 agotamiento en agua recupera punto seguro
+PASS | reinicio 1 IDs únicos 4-1
+PASS | reinicio 2 IDs únicos 4-1
+PASS | reinicio 3 IDs únicos 4-1
+PASS | reinicio 4 IDs únicos 4-1
+PASS | reinicio 5 IDs únicos 4-1
+PASS | adaptadores del mundo 4-2
+PASS | 4-2 costa física a altura cero
+PASS | pausa mediante entrada 4-2
+PASS | reanudar mediante entrada 4-2
+PASS | movimiento físico con entrada 4-2
+PASS | 4-2 consumo Limpieza
+PASS | 4-2 independencia Limpieza
+PASS | 4-2 consumo Sembrador
+PASS | 4-2 independencia Sembrador
+PASS | 4-2 consumo Riego
+PASS | 4-2 independencia Riego
+PASS | 4-2 consumo Desarmador
+PASS | 4-2 independencia Desarmador
+PASS | 4-2 consumo Purificador
+PASS | 4-2 independencia Purificador
+PASS | 4-2 consumo Red
+PASS | 4-2 independencia Red
+PASS | 4-2 consumo Hielo
+PASS | 4-2 independencia Hielo
+PASS | 4-2 Q conserva herramientas disponibles
+PASS | 4-2 botón disponible Hielo
+PASS | 4-2 botón disponible Red
+PASS | 4-2 botón disponible Desarmador
+PASS | 4-2 clic real / animación / raycast F01
+PASS | 4-2 E activa baliza
+PASS | 4-2 E no reutiliza baliza
+PASS | 4-2 reserva esencial sin monedas
+PASS | 4-2 espera de recarga impide duplicación
+PASS | 4-2 inventario respeta capacidad
+PASS | 4-2 clasificación incorrecta conserva material y XP
+PASS | 4-2 clasificación correcta por HUD
+PASS | 4-2 botas crean apoyo y consumen criogenia
+PASS | 4-2 caminar libre sobre océano con Red activa
+PASS | 4-2 botas independientes del modo Red
+PASS | 4-2 placas de botas expiran y liberan cuerpos
+PASS | 4-2 agotamiento en agua recupera punto seguro
+PASS | 4-2 hielo físico/costo H01
+PASS | 4-2 caminar sobre hielo H01 real=(0.0, 0.855234, -18.30833)
+PASS | 4-2 hielo derretido sin colisión H01
+PASS | 4-2 hielo físico/costo H02
+PASS | 4-2 caminar sobre hielo H02 real=(0.0, 0.855234, -35.03334)
+PASS | 4-2 hielo derretido sin colisión H02
+PASS | 4-2 hielo físico/costo H01R
+PASS | 4-2 caminar sobre hielo H01R real=(0.0, 0.855233, -10.69169)
+PASS | 4-2 hielo derretido sin colisión H01R
+PASS | 4-2 hielo físico/costo H02R
+PASS | 4-2 caminar sobre hielo H02R real=(0.0, 0.855234, -26.4667)
+PASS | 4-2 hielo derretido sin colisión H02R
+PASS | reinicio 1 IDs únicos 4-2
+PASS | reinicio 2 IDs únicos 4-2
+PASS | reinicio 3 IDs únicos 4-2
+PASS | reinicio 4 IDs únicos 4-2
+PASS | reinicio 5 IDs únicos 4-2
+PASS | adaptadores del mundo 4-3
+PASS | 4-3 costa física a altura cero
+PASS | pausa mediante entrada 4-3
+PASS | reanudar mediante entrada 4-3
+PASS | movimiento físico con entrada 4-3
+PASS | 4-3 consumo Limpieza
+PASS | 4-3 independencia Limpieza
+PASS | 4-3 consumo Sembrador
+PASS | 4-3 independencia Sembrador
+PASS | 4-3 consumo Riego
+PASS | 4-3 independencia Riego
+PASS | 4-3 consumo Desarmador
+PASS | 4-3 independencia Desarmador
+PASS | 4-3 consumo Purificador
+PASS | 4-3 independencia Purificador
+PASS | 4-3 consumo Red
+PASS | 4-3 independencia Red
+PASS | 4-3 consumo Hielo
+PASS | 4-3 independencia Hielo
+PASS | 4-3 Q conserva herramientas disponibles
+PASS | 4-3 botón disponible Hielo
+PASS | 4-3 botón disponible Red
+PASS | 4-3 clic real / animación / raycast ACCESO
+PASS | 4-3 E activa baliza
+PASS | 4-3 E no reutiliza baliza
+PASS | 4-3 reserva esencial sin monedas
+PASS | 4-3 espera de recarga impide duplicación
+PASS | 4-3 inventario respeta capacidad
+PASS | 4-3 clasificación incorrecta conserva material y XP
+PASS | 4-3 clasificación correcta por HUD
+PASS | 4-3 botas crean apoyo y consumen criogenia
+PASS | 4-3 caminar libre sobre océano con Red activa
+PASS | 4-3 botas independientes del modo Red
+PASS | 4-3 placas de botas expiran y liberan cuerpos
+PASS | 4-3 agotamiento en agua recupera punto seguro
+PASS | 4-3 hielo físico/costo H01
+PASS | 4-3 caminar sobre hielo H01 real=(0.0, 0.855234, -18.30833)
+PASS | 4-3 hielo derretido sin colisión H01
+PASS | 4-3 hielo físico/costo H02
+PASS | 4-3 caminar sobre hielo H02 real=(0.0, 0.855234, -35.03335)
+PASS | 4-3 hielo derretido sin colisión H02
+PASS | 4-3 hielo físico/costo H01R
+PASS | 4-3 caminar sobre hielo H01R real=(0.0, 0.855233, -10.69169)
+PASS | 4-3 hielo derretido sin colisión H01R
+PASS | 4-3 hielo físico/costo H02R
+PASS | 4-3 caminar sobre hielo H02R real=(0.0, 0.855234, -26.46668)
+PASS | 4-3 hielo derretido sin colisión H02R
+PASS | 4-3 presentación bloquea controles
+PASS | 4-3 presentación devuelve cámara y controles
+PASS | 4-3 sin daño durante presentación
+PASS | 4-3 presentación guardada en checkpoint
+PASS | 4-3 clic real alcanza núcleo del modelo original
+PASS | reinicio 1 IDs únicos 4-3
+PASS | reinicio 2 IDs únicos 4-3
+PASS | reinicio 3 IDs únicos 4-3
+PASS | reinicio 4 IDs únicos 4-3
+PASS | reinicio 5 IDs únicos 4-3
+RESULTADO INTEGRACION: 150/150 PASS; fallos=0

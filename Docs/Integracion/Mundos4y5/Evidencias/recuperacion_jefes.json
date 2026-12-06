@@ -1,0 +1,568 @@
+[
+  {
+    "world": 4,
+    "code": "O17",
+    "source": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\mundo_4\\Mundo_4_Oceanos_en_Peligro.blend",
+    "source_sha256_before": "59a9fa57513a7e180c63d548bf02c1c601061829848c939c6d968e32a4eb397e",
+    "source_sha256_after": "59a9fa57513a7e180c63d548bf02c1c601061829848c939c6d968e32a4eb397e",
+    "output": "Assets\\Mundo 4\\Jefes\\O17_Original.glb",
+    "output_sha256": "eef620a8f9d17de88057bf072a61bcfaaa733e9d1ab6d2ec7074172e766ced59",
+    "meshes_before": 1109,
+    "meshes_after": 68,
+    "pivots": [
+      {
+        "name": "O17_PIVOTE",
+        "parent": null,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "O17_Cabeza_PIVOTE",
+        "parent": "O17_PIVOTE",
+        "position": [
+          0.0,
+          0.0,
+          0.9200000166893005
+        ]
+      },
+      {
+        "name": "O17_Nucleo_PIVOTE",
+        "parent": "O17_PIVOTE",
+        "position": [
+          0.0,
+          -0.23999999463558197,
+          1.840000033378601
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_01_Segmento_4_PIVOTE",
+        "parent": "O17_Tentaculo_01_Segmento_3_PIVOTE",
+        "position": [
+          0.884166419506073,
+          -2.036332368850708,
+          0.3799999952316284
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_01_Segmento_3_PIVOTE",
+        "parent": "O17_Tentaculo_01_Segmento_2_PIVOTE",
+        "position": [
+          0.8369702100753784,
+          -1.5254772901535034,
+          0.6399999856948853
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_01_Segmento_2_PIVOTE",
+        "parent": "O17_Tentaculo_01_Segmento_1_PIVOTE",
+        "position": [
+          0.5307297110557556,
+          -0.9862686991691589,
+          0.7799999713897705
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_01_Segmento_1_PIVOTE",
+        "parent": "O17_PIVOTE",
+        "position": [
+          0.21430271863937378,
+          -0.5173725485801697,
+          0.6399999856948853
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_02_Segmento_4_PIVOTE",
+        "parent": "O17_Tentaculo_02_Segmento_3_PIVOTE",
+        "position": [
+          2.0651044845581055,
+          -0.814704418182373,
+          0.6100000143051147
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_02_Segmento_3_PIVOTE",
+        "parent": "O17_Tentaculo_02_Segmento_2_PIVOTE",
+        "position": [
+          1.6705026626586914,
+          -0.48684799671173096,
+          1.1299999952316284
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_02_Segmento_2_PIVOTE",
+        "parent": "O17_Tentaculo_02_Segmento_1_PIVOTE",
+        "position": [
+          1.072679877281189,
+          -0.3221147358417511,
+          1.2699999809265137
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_02_Segmento_1_PIVOTE",
+        "parent": "O17_PIVOTE",
+        "position": [
+          0.5173725485801697,
+          -0.21430271863937378,
+          0.6399999856948853
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_03_Segmento_4_PIVOTE",
+        "parent": "O17_Tentaculo_03_Segmento_3_PIVOTE",
+        "position": [
+          2.036332368850708,
+          0.884166419506073,
+          0.6100000143051147
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_03_Segmento_3_PIVOTE",
+        "parent": "O17_Tentaculo_03_Segmento_2_PIVOTE",
+        "position": [
+          1.5254772901535034,
+          0.8369702100753784,
+          1.409999966621399
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_03_Segmento_2_PIVOTE",
+        "parent": "O17_Tentaculo_03_Segmento_1_PIVOTE",
+        "position": [
+          0.9862686991691589,
+          0.5307297110557556,
+          1.5499999523162842
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_03_Segmento_1_PIVOTE",
+        "parent": "O17_PIVOTE",
+        "position": [
+          0.5173725485801697,
+          0.21430271863937378,
+          0.6399999856948853
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_04_Segmento_4_PIVOTE",
+        "parent": "O17_Tentaculo_04_Segmento_3_PIVOTE",
+        "position": [
+          0.814704418182373,
+          2.0651044845581055,
+          0.6100000143051147
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_04_Segmento_3_PIVOTE",
+        "parent": "O17_Tentaculo_04_Segmento_2_PIVOTE",
+        "position": [
+          0.48684799671173096,
+          1.6705026626586914,
+          1.1299999952316284
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_04_Segmento_2_PIVOTE",
+        "parent": "O17_Tentaculo_04_Segmento_1_PIVOTE",
+        "position": [
+          0.3221147358417511,
+          1.072679877281189,
+          1.2699999809265137
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_04_Segmento_1_PIVOTE",
+        "parent": "O17_PIVOTE",
+        "position": [
+          0.21430271863937378,
+          0.5173725485801697,
+          0.6399999856948853
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_05_Segmento_4_PIVOTE",
+        "parent": "O17_Tentaculo_05_Segmento_3_PIVOTE",
+        "position": [
+          -0.884166419506073,
+          2.036332368850708,
+          0.6100000143051147
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_05_Segmento_3_PIVOTE",
+        "parent": "O17_Tentaculo_05_Segmento_2_PIVOTE",
+        "position": [
+          -0.8369702100753784,
+          1.5254772901535034,
+          1.409999966621399
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_05_Segmento_2_PIVOTE",
+        "parent": "O17_Tentaculo_05_Segmento_1_PIVOTE",
+        "position": [
+          -0.5307297110557556,
+          0.9862686991691589,
+          1.5499999523162842
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_05_Segmento_1_PIVOTE",
+        "parent": "O17_PIVOTE",
+        "position": [
+          -0.21430271863937378,
+          0.5173725485801697,
+          0.6399999856948853
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_06_Segmento_4_PIVOTE",
+        "parent": "O17_Tentaculo_06_Segmento_3_PIVOTE",
+        "position": [
+          -2.0651044845581055,
+          0.814704418182373,
+          0.6100000143051147
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_06_Segmento_3_PIVOTE",
+        "parent": "O17_Tentaculo_06_Segmento_2_PIVOTE",
+        "position": [
+          -1.6705026626586914,
+          0.48684799671173096,
+          1.1299999952316284
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_06_Segmento_2_PIVOTE",
+        "parent": "O17_Tentaculo_06_Segmento_1_PIVOTE",
+        "position": [
+          -1.072679877281189,
+          0.3221147358417511,
+          1.2699999809265137
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_06_Segmento_1_PIVOTE",
+        "parent": "O17_PIVOTE",
+        "position": [
+          -0.5173725485801697,
+          0.21430271863937378,
+          0.6399999856948853
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_07_Segmento_4_PIVOTE",
+        "parent": "O17_Tentaculo_07_Segmento_3_PIVOTE",
+        "position": [
+          -2.036332368850708,
+          -0.884166419506073,
+          0.6100000143051147
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_07_Segmento_3_PIVOTE",
+        "parent": "O17_Tentaculo_07_Segmento_2_PIVOTE",
+        "position": [
+          -1.5254772901535034,
+          -0.8369702100753784,
+          1.409999966621399
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_07_Segmento_2_PIVOTE",
+        "parent": "O17_Tentaculo_07_Segmento_1_PIVOTE",
+        "position": [
+          -0.9862686991691589,
+          -0.5307297110557556,
+          1.5499999523162842
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_07_Segmento_1_PIVOTE",
+        "parent": "O17_PIVOTE",
+        "position": [
+          -0.5173725485801697,
+          -0.21430271863937378,
+          0.6399999856948853
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_08_Segmento_4_PIVOTE",
+        "parent": "O17_Tentaculo_08_Segmento_3_PIVOTE",
+        "position": [
+          -0.814704418182373,
+          -2.0651044845581055,
+          0.3799999952316284
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_08_Segmento_3_PIVOTE",
+        "parent": "O17_Tentaculo_08_Segmento_2_PIVOTE",
+        "position": [
+          -0.48684799671173096,
+          -1.6705026626586914,
+          0.6399999856948853
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_08_Segmento_2_PIVOTE",
+        "parent": "O17_Tentaculo_08_Segmento_1_PIVOTE",
+        "position": [
+          -0.3221147358417511,
+          -1.072679877281189,
+          0.7799999713897705
+        ]
+      },
+      {
+        "name": "O17_Tentaculo_08_Segmento_1_PIVOTE",
+        "parent": "O17_PIVOTE",
+        "position": [
+          -0.21430271863937378,
+          -0.5173725485801697,
+          0.6399999856948853
+        ]
+      }
+    ],
+    "geometry_decimated": false,
+    "roundtrip": {
+      "expected": {
+        "triangles": 72156,
+        "bounds": [
+          [
+            -2.5800416469573975,
+            -2.417729139328003,
+            -0.0005000000819563866
+          ],
+          [
+            2.5800416469573975,
+            2.5800416469573975,
+            2.292800188064575
+          ]
+        ]
+      },
+      "imported": {
+        "triangles": 72156,
+        "bounds": [
+          [
+            -2.5800416469573975,
+            -2.417729139328003,
+            -0.0005000000819563866
+          ],
+          [
+            2.5800416469573975,
+            2.5800416469573975,
+            2.292800188064575
+          ]
+        ]
+      },
+      "max_bounds_error_m": 0.0,
+      "pivots_preserved": true
+    },
+    "art_approval": "Pendiente; recupera la biblioteca original, no certifica identidad exacta con la lámina"
+  },
+  {
+    "world": 5,
+    "code": "O19",
+    "source": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\mundo_5\\Mundo_5_Crisis_Atmosferica.blend",
+    "source_sha256_before": "49c6f36fe17819dbcf4860defe9156cf010f509976c82ec682731f877e8b9c36",
+    "source_sha256_after": "49c6f36fe17819dbcf4860defe9156cf010f509976c82ec682731f877e8b9c36",
+    "output": "Assets\\Mundo 5\\Jefes\\O19_Original.glb",
+    "output_sha256": "e33a1e42cf5ff0716e00110cf24828057c87893a9238892b17633074969acf06",
+    "meshes_before": 290,
+    "meshes_after": 17,
+    "pivots": [
+      {
+        "name": "O19_PIVOTE",
+        "parent": null,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "O19_Cabeza_PIVOTE",
+        "parent": "O19_PIVOTE",
+        "position": [
+          0.0,
+          0.0,
+          2.809999942779541
+        ]
+      },
+      {
+        "name": "O19_Ala_-1_PIVOTE",
+        "parent": "O19_PIVOTE",
+        "position": [
+          -0.47999998927116394,
+          0.18000000715255737,
+          2.609999895095825
+        ]
+      },
+      {
+        "name": "O19_Dedo_-1_0_PIVOTE",
+        "parent": "O19_Mano_-1_PIVOTE",
+        "position": [
+          -1.3600000143051147,
+          -0.07999999821186066,
+          1.5199999809265137
+        ]
+      },
+      {
+        "name": "O19_Dedo_-1_1_PIVOTE",
+        "parent": "O19_Mano_-1_PIVOTE",
+        "position": [
+          -1.2300000190734863,
+          -0.07999999821186066,
+          1.5199999809265137
+        ]
+      },
+      {
+        "name": "O19_Dedo_-1_2_PIVOTE",
+        "parent": "O19_Mano_-1_PIVOTE",
+        "position": [
+          -1.100000023841858,
+          -0.07999999821186066,
+          1.5199999809265137
+        ]
+      },
+      {
+        "name": "O19_Mano_-1_PIVOTE",
+        "parent": "O19_Codo_-1_PIVOTE",
+        "position": [
+          -1.2300000190734863,
+          -0.059999994933605194,
+          1.690000057220459
+        ]
+      },
+      {
+        "name": "O19_Codo_-1_PIVOTE",
+        "parent": "O19_Brazo_-1_PIVOTE",
+        "position": [
+          -0.8199999928474426,
+          -0.009999999776482582,
+          2.0199999809265137
+        ]
+      },
+      {
+        "name": "O19_Brazo_-1_PIVOTE",
+        "parent": "O19_PIVOTE",
+        "position": [
+          -0.47999998927116394,
+          0.0,
+          2.4200000762939453
+        ]
+      },
+      {
+        "name": "O19_Ala_1_PIVOTE",
+        "parent": "O19_PIVOTE",
+        "position": [
+          0.47999998927116394,
+          0.18000000715255737,
+          2.609999895095825
+        ]
+      },
+      {
+        "name": "O19_Dedo_1_0_PIVOTE",
+        "parent": "O19_Mano_1_PIVOTE",
+        "position": [
+          1.100000023841858,
+          -0.07999999821186066,
+          1.5199999809265137
+        ]
+      },
+      {
+        "name": "O19_Dedo_1_1_PIVOTE",
+        "parent": "O19_Mano_1_PIVOTE",
+        "position": [
+          1.2300000190734863,
+          -0.07999999821186066,
+          1.5199999809265137
+        ]
+      },
+      {
+        "name": "O19_Dedo_1_2_PIVOTE",
+        "parent": "O19_Mano_1_PIVOTE",
+        "position": [
+          1.3600000143051147,
+          -0.07999999821186066,
+          1.5199999809265137
+        ]
+      },
+      {
+        "name": "O19_Mano_1_PIVOTE",
+        "parent": "O19_Codo_1_PIVOTE",
+        "position": [
+          1.2300000190734863,
+          -0.059999994933605194,
+          1.690000057220459
+        ]
+      },
+      {
+        "name": "O19_Codo_1_PIVOTE",
+        "parent": "O19_Brazo_1_PIVOTE",
+        "position": [
+          0.8199999928474426,
+          -0.009999999776482582,
+          2.0199999809265137
+        ]
+      },
+      {
+        "name": "O19_Brazo_1_PIVOTE",
+        "parent": "O19_PIVOTE",
+        "position": [
+          0.47999998927116394,
+          0.0,
+          2.4200000762939453
+        ]
+      },
+      {
+        "name": "O19_Estructura_inferior_PIVOTE",
+        "parent": "O19_PIVOTE",
+        "position": [
+          0.0,
+          0.0,
+          1.8300000429153442
+        ]
+      }
+    ],
+    "geometry_decimated": false,
+    "roundtrip": {
+      "expected": {
+        "triangles": 16348,
+        "bounds": [
+          [
+            -2.188664436340332,
+            -0.921999990940094,
+            0.11799999326467514
+          ],
+          [
+            2.188664436340332,
+            0.921999990940094,
+            3.3947460651397705
+          ]
+        ]
+      },
+      "imported": {
+        "triangles": 16348,
+        "bounds": [
+          [
+            -2.188664436340332,
+            -0.921999990940094,
+            0.11799999326467514
+          ],
+          [
+            2.188664436340332,
+            0.921999990940094,
+            3.3947465419769287
+          ]
+        ]
+      },
+      "max_bounds_error_m": 4.76837158203125e-07,
+      "pivots_preserved": true
+    },
+    "art_approval": "Pendiente; recupera la biblioteca original, no certifica identidad exacta con la lámina"
+  }
+]
