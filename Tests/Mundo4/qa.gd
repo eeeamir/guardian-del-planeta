@@ -56,6 +56,10 @@ func _ejecutar() -> void:
 					cambio = true
 					continue
 				if modo == "Clasificar":
+					if i == 2 and String(obj.get("codigo")) == "N01":
+						nivel.call("_abrir_clasificacion", nivel.get_node("07_Juego/ReciclajeEntrada"))
+						verificar(not nivel.get("hud").get_node("%Clasificacion").visible, id+" estación de playa rechaza núcleo")
+						verificar(not bool(obj.call("completo")), id+" núcleo no clasificado por estación incorrecta")
 					clasificar(nivel,actor)
 					cambio = true
 					continue
@@ -88,6 +92,39 @@ func _ejecutar() -> void:
 		verificar(bool(nivel.call("_obligatorios_cumplidos")),id+" objetivos obligatorios terminados")
 		verificar(int(nivel.call("_tareas_totales")) == total,id+" denominador estable")
 		verificar(bool(nivel.get("salida").get("activa")),id+" salida habilitada")
+		if i == 2:
+			# La salida espera el cierre asíncrono del jefe, igual que una partida real.
+			var director: Node = nivel.get("jefe")
+			var limite: int = Time.get_ticks_msec() + 12000
+			while (not bool(director.get("cierre")) or bool(director.get("en_cinematica"))) and Time.get_ticks_msec() < limite:
+				await get_tree().process_frame
+			verificar(bool(director.get("cierre")) and not bool(director.get("en_cinematica")), id+" minicinemática de derrota finalizada")
+			verificar(not bool(actor.get("bloqueado")) and actor.get("camara").current, id+" cámara y controles devueltos")
+
+		# Cobertura adicional de opcionales y reciclaje: no sustituye recorrido físico.
+		for obj in nivel.get("objetivos"):
+			if not bool(obj.get("opcional")) or bool(obj.get("transito")):
+				continue
+			var intentos: int = 0
+			while not bool(obj.call("completo")) and intentos < 10:
+				intentos += 1
+				if bool(actor.call("inventario_lleno")) or String(obj.call("modo_requerido")) == "Clasificar":
+					clasificar(nivel, actor)
+				else:
+					var respuesta: Dictionary = obj.call("recibir_modo", obj.call("modo_requerido"), actor)
+					verificar(bool(respuesta.get("ok", false)), id+" opcional "+String(obj.get("codigo")))
+				await get_tree().process_frame
+		clasificar(nivel, actor)
+		verificar(int(nivel.call("_porcentaje_restauracion")) == 100, id+" 100 % lógico con opcionales y reciclaje")
+		var total_clasificados: int = int(nivel.get("clasificados"))
+		clasificar(nivel, actor)
+		verificar(int(nivel.get("clasificados")) == total_clasificados, id+" inventario vacío no duplica clasificación")
+		if i == 2 and DisplayServer.get_name() != "headless":
+			actor.set("global_position", nivel.get("jefe").global_position + Vector3(0, 0.94, 6))
+			await get_tree().physics_frame
+			await get_tree().physics_frame
+			await RenderingServer.frame_post_draw
+			get_viewport().get_texture().get_image().save_png("res://Docs/Integracion/Mundos4y5/Evidencias/%d-3_derrota.png" % MUNDO)
 		nivel.call("terminar_nivel")
 		verificar(bool(Progreso.info_nivel(id).get("completado",false)),id+" resultado persistente")
 		await get_tree().create_timer(3.1).timeout
@@ -96,9 +133,15 @@ func _ejecutar() -> void:
 	get_tree().quit(0 if fallos == 0 else 1)
 
 func clasificar(nivel: Node,actor: Node) -> void:
+	if (actor.get("inventario") as Array).is_empty():
+		return
+	var hud: CanvasLayer = nivel.get("hud")
+	var estacion: Node3D = nivel.call("_estacion_material")
+	nivel.call("_abrir_clasificacion", estacion)
 	while not (actor.get("inventario") as Array).is_empty():
-		var item: Dictionary = actor.call("quitar_residuo",0)
-		nivel.call("_al_clasificar",item,true)
+		var item: Dictionary = actor.get("inventario")[0]
+		hud.call("_clasificar", CatalogoResiduos.categoria_de(String(item["tipo"])))
+	hud.call("cerrar_clasificacion")
 
 func cargar(i: int,continuar: bool) -> Node:
 	Progreso.reanudar_desde_baliza = continuar

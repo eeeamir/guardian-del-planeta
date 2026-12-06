@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://rctukk6sgokh"]
 
-[ext_resource type="Texture2D" uid="uid://dn7b46qfms868" path="res://Img/Banners/opciones.png" id="banner"]
+[ext_resource type="Texture2D" uid="uid://dn7b46qfms868" path="res://Img/Banners/Opciones.png" id="banner"]
 [ext_resource type="Texture2D" uid="uid://cxbv7f3xs26v5" path="res://Img/Backgrounds/menu background.png" id="bg"]
 [ext_resource type="AudioStream" uid="uid://p2jxcb6g3smf" path="res://Audio/clic_menu.wav" id="click"]
 [ext_resource type="FontFile" uid="uid://bn2uwtwgr8k7n" path="res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf" id="fredoka_bold"]

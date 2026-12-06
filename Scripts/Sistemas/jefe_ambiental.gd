@@ -23,6 +23,10 @@ var _hud_oculto: bool = false
 var _bloqueo_previo: bool = false
 var _menu_previo: bool = false
 var _rotulo: Label3D
+var articulaciones: Array[Dictionary] = []
+var brazos_objetivo: Array[Node3D] = []
+var nucleo_original: Node3D
+var estados_actuales: Dictionary = {}
 
 func _ready() -> void:
 	nivel = get_parent().get_parent()
@@ -31,6 +35,7 @@ func _ready() -> void:
 		visual = modelo.instantiate() as Node3D
 		add_child(visual)
 	pose = visual.get_node("Pose") as Node3D
+	_registrar_original()
 	_rotulo = get_node_or_null("Estado") as Label3D
 	camara_jefe = Camera3D.new()
 	camara_jefe.name = "CamaraJefe"
@@ -40,33 +45,55 @@ func _ready() -> void:
 	add_child(cuerpo)
 	forma = CollisionShape3D.new()
 	var caja := BoxShape3D.new()
-	caja.size = Vector3(2.5, 2.6, 1.4) if mundo == 4 else Vector3(2.1, 2.0, 2.1)
+	caja.size = Vector3(2.1, 1.8, 1.5) if mundo == 4 else Vector3(1.8, 2.8, 1.3)
 	forma.shape = caja
-	forma.position = Vector3(0, 1.4, -0.75) if mundo == 4 else Vector3(0, 2.7, 0)
+	forma.position = Vector3(0, 0.95, -0.3) if mundo == 4 else Vector3(0, 3.0, 0)
 	cuerpo.add_child(forma)
 	inicializado = true
+
+func _registrar_original() -> void:
+	for nodo in pose.find_children("*PIVOTE", "Node3D", true, false):
+		var parte := nodo as Node3D
+		var nombre: String = String(parte.name)
+		if "Tentaculo" in nombre or "_Ala_" in nombre or "_Brazo_" in nombre:
+			articulaciones.append({"nodo": parte, "base": parte.rotation, "ala": "_Ala_" in nombre})
+	if mundo == 4:
+		for rama in ["08", "01", "07"]:
+			brazos_objetivo.append(pose.find_child("O17_Tentaculo_%s_Segmento_3_PIVOTE" % rama, true, false) as Node3D)
+		nucleo_original = pose.find_child("O17_Nucleo_PIVOTE", true, false) as Node3D
+
+func _alinear_objetivos() -> void:
+	if mundo == 4:
+		for i in range(brazos_objetivo.size()):
+			var obj: Node3D = estados_actuales.get("B0%d" % (i + 1)) as Node3D
+			if obj != null and brazos_objetivo[i] != null:
+				obj.global_position = brazos_objetivo[i].global_position - Vector3.UP * 0.45
+		var nucleo: Node3D = estados_actuales.get("N01") as Node3D
+		if nucleo != null and nucleo_original != null:
+			nucleo.global_position = nucleo_original.global_position - Vector3.UP * 0.45
+	else:
+		var nucleo: Node3D = estados_actuales.get("S01") as Node3D
+		if nucleo != null:
+			var original := pose.get_node("Original") as Node3D
+			nucleo.global_position = original.to_global(Vector3(0, 2.39, 0.54)) - Vector3.UP * 0.45
 
 func actualizar(fase: int, completo: bool, estados: Dictionary) -> void:
 	if not inicializado:
 		return
 	fase_actual = fase
+	estados_actuales = estados
 	derrotado = completo
 	if _rotulo != null:
 		_rotulo.text = ("KRAKEN PLÁSTICO" if mundo == 4 else "SOLARIS") + (" · RESTAURADO" if completo else " · FASE %d" % fase)
 	forma.set_deferred("disabled", completo)
 	if mundo == 4:
 		for i in range(3):
-			var brazo := pose.get_node_or_null("Brazo%d" % i) as Node3D
 			var obj: Node = estados.get("B0%d" % (i + 1))
-			if brazo != null and obj != null:
-				brazo.scale = Vector3.ONE * (0.72 if bool(obj.call("completo")) else 1.0)
-		for nombre in ["CoronaResiduos", "PlasticoIzq", "PlasticoDer"]:
-			var parte := pose.get_node(nombre) as Node3D
-			parte.visible = fase < 3 and not completo
-	else:
-		for i in range(3):
-			var aro := pose.get_node("Anillo%d" % i) as Node3D
-			aro.scale = Vector3.ONE * (1.0 - 0.07 * float(fase - 1))
+			if i < brazos_objetivo.size() and brazos_objetivo[i] != null and obj != null:
+				var rama: Node = brazos_objetivo[i].get_parent().get_parent()
+				for residuo in rama.find_children("*Residuos*", "Node3D", true, false):
+					(residuo as Node3D).visible = not bool(obj.call("completo"))
+	_alinear_objetivos()
 	if completo and cierre and not en_cinematica:
 		_pose_restaurada()
 
@@ -79,12 +106,15 @@ func _pose_restaurada() -> void:
 	else:
 		pose.position = Vector3.ZERO
 		pose.rotation = Vector3.ZERO
-		var nucleo := pose.get_node("Nucleo") as MeshInstance3D
-		var original := (nucleo.mesh as PrimitiveMesh).material as StandardMaterial3D
-		var mat := original.duplicate() as StandardMaterial3D
-		mat.albedo_color = Color(0.18, 0.9, 0.86)
-		mat.emission = Color(0.18, 0.9, 0.86)
-		nucleo.material_override = mat
+		for nodo in pose.find_children("*", "MeshInstance3D", true, false):
+			var malla := nodo as MeshInstance3D
+			for superficie in range(malla.mesh.get_surface_count()):
+				var original := malla.get_active_material(superficie) as StandardMaterial3D
+				if original != null and ("energia" in original.resource_name or "magenta" in original.resource_name or "rojo_luz" in original.resource_name):
+					var mat := original.duplicate() as StandardMaterial3D
+					mat.albedo_color = Color(0.18, 0.9, 0.86)
+					mat.emission = Color(0.18, 0.9, 0.86)
+					malla.set_surface_override_material(superficie, mat)
 
 func reaccion() -> void:
 	impacto = 0.24
@@ -110,20 +140,14 @@ func _process(delta: float) -> void:
 		_presentacion.call_deferred()
 		presentado = true
 	var golpe: float = sin(impacto * 55.0) * impacto * 0.35
-	if mundo == 4:
-		pose.position.y = sin(tiempo * 1.7) * 0.10
-		pose.rotation.z = golpe
-		for i in range(5):
-			var brazo := pose.get_node("Brazo%d" % i) as Node3D
-			brazo.rotation.x = sin(tiempo * 2.0 + i) * 0.14 - carga * 0.4
-			var articulacion := brazo.get_node("Articulacion") as Node3D
-			articulacion.rotation.x = sin(tiempo * 2.8 + i) * 0.25
-	else:
-		pose.position.y = sin(tiempo * 2.0) * 0.16 + carga * 0.24
-		pose.rotation.z = golpe
-		for i in range(3):
-			var aro := pose.get_node("Anillo%d" % i) as Node3D
-			aro.rotate_y(delta * (0.45 + fase_actual * 0.12) * (1.0 if i % 2 == 0 else -1.0))
+	pose.position.y = sin(tiempo * 1.7) * (0.08 if mundo == 4 else 0.16) + carga * 0.12
+	pose.rotation.z = golpe
+	for i in range(articulaciones.size()):
+		var registro: Dictionary = articulaciones[i]
+		var parte: Node3D = registro["nodo"]
+		var base: Vector3 = registro["base"]
+		parte.rotation = base + Vector3(sin(tiempo * 1.7 + i) * 0.045 - carga * 0.06, 0, sin(tiempo * 1.4 + i) * (0.055 if registro["ala"] else 0.018))
+	_alinear_objetivos()
 
 func _bloquear() -> bool:
 	if en_cinematica or bool(nivel.get("terminado")) or get_tree().paused:
@@ -164,7 +188,7 @@ func _encuadrar() -> void:
 	camara_jefe.h_offset = cam.h_offset
 	camara_jefe.v_offset = cam.v_offset
 	camara_jefe.current = true
-	var foco: Vector3 = global_position + Vector3.UP * 2.0
+	var foco: Vector3 = global_position + Vector3.UP * (2.0 if mundo == 4 else 3.0)
 	var origen: Vector3 = foco + Vector3(7.0, 5.5, 9.5)
 	var objetivo := Transform3D(Basis.IDENTITY, origen).looking_at(foco, Vector3.UP)
 	var t := create_tween().set_parallel(true).set_trans(Tween.TRANS_SINE)
@@ -229,9 +253,8 @@ func iniciar_derrota() -> void:
 		t.tween_property(pose, "position:y", -2.2, 1.1)
 		t.parallel().tween_property(pose, "scale", Vector3.ONE * 0.18, 1.1)
 	else:
-		for i in range(3):
-			var aro := pose.get_node("Anillo%d" % i) as Node3D
-			t.parallel().tween_property(aro, "rotation", Vector3(0, i * 0.5, 0), 1.0)
+		for registro in articulaciones:
+			t.parallel().tween_property(registro["nodo"], "rotation", registro["base"], 1.0)
 		t.tween_property(pose, "position:y", 0.0, 0.5)
 	await t.finished
 	_pose_restaurada()

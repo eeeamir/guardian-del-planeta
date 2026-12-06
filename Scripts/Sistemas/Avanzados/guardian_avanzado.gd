@@ -15,6 +15,7 @@ var semillas: int = 4
 var red: float = 100.0
 var estabilizacion: float = 100.0
 var modos_disponibles: Array[int] = []
+var botas_criogenicas: Node
 signal semillas_cambiadas(valor: int, maxima: int)
 @export var semillas_maximas: int = 4
 
@@ -29,6 +30,10 @@ func _ready() -> void:
 		modelo_guardian.position.y = -0.729907
 	floor_snap_length = 0.3
 	super._ready()
+	if MUNDO == 4:
+		botas_criogenicas = preload("res://Scripts/Sistemas/Avanzados/botas_criogenicas.gd").new()
+		botas_criogenicas.set("actor", self)
+		add_child(botas_criogenicas)
 
 func tiene_municion_para(modo: String) -> bool:
 	match modo:
@@ -178,12 +183,16 @@ func iniciar_vuelo(destino: Vector3, al_llegar: Callable) -> bool:
 	vuelo_fin = al_llegar
 	volando = true
 	velocity = Vector3.ZERO
+	_mirar_hacia(destino, "saltar")
+	_reproducir("saltar", 0.12, true)
 	accion_tutorial.emit("saltar")
 	Sonidos.reproducir("doble_salto")
 	_rafaga_botas(28)
 	return true
 
 func _physics_process(delta: float) -> void:
+	if botas_criogenicas != null:
+		botas_criogenicas.call("actualizar", delta)
 	if not volando:
 		super._physics_process(delta)
 		return
@@ -199,6 +208,7 @@ func _physics_process(delta: float) -> void:
 		energia = minf(energia_maxima, energia + 30.0)
 		energia_cambiada.emit(energia, energia_maxima)
 		volando = false
+		vuelo_fin = Callable()
 		mensaje.emit("Ruta de vuelo obstruida. Inténtalo de nuevo.")
 		return
 	if vuelo_t >= 1.0:
@@ -220,5 +230,6 @@ func reaparecer(posicion: Vector3) -> void:
 
 func cancelar_vuelo() -> void:
 	volando = false
+	vuelo_fin = Callable()
 	velocity = Vector3.ZERO
 	cayendo = false

@@ -30,6 +30,13 @@ func siguiente_nivel() -> String:
 func frase_final() -> String:
 	return "Protege el océano: reduce residuos y respeta la fauna." if MUNDO == 4 else "La capa de ozono protege de radiación UV; el calentamiento global se relaciona principalmente con gases de efecto invernadero. El Sol no es el enemigo."
 
+func puede_congelar_agua(punto: Vector3) -> bool:
+	if MUNDO != 4 or absf(punto.x) > 11.5 or punto.z < -47.0 or punto.z > 4.5:
+		return false
+	if numero == 3 and punto.z < -10.5 and por_id.has("ACCESO") and not bool(por_id["ACCESO"].call("completo")):
+		return false
+	return true
+
 func _ready() -> void:
 	jefe = get_node_or_null("07_Juego/Jefe")
 	cp_arena = get_node_or_null("07_Juego/BalizaArena")
@@ -49,6 +56,10 @@ func _ready() -> void:
 	_aplicar_fase()
 	super._ready()
 	_crear_panel()
+	_ajustar_rotulos(self)
+	var decoracion := get_node_or_null("Decoracion") as Node3D
+	if decoracion != null:
+		preload("res://Scripts/Sistemas/Avanzados/decoracion_agrupada.gd").aplicar(decoracion)
 	_actualizar_jefe()
 	_actualizar_ambiente()
 
@@ -62,6 +73,8 @@ func datos_mision() -> Dictionary:
 
 func _crear_panel() -> void:
 	panel_modos = hud.get_node("Raiz/PanelHerramientas") as Control
+	panel_modos.offset_left = -235.0
+	panel_modos.offset_right = -45.0
 	var contenedor := hud.get_node("%Herramientas") as VBoxContainer
 	var originales: Array = contenedor.get_children()
 	var orden: Array[int] = [0, 1, 4, 5, 7]
@@ -78,7 +91,7 @@ func _crear_panel() -> void:
 		if b == null or i >= orden.size():
 			continue
 		var indice: int = orden[i]
-		b.custom_minimum_size = Vector2(92, 69)
+		b.custom_minimum_size = Vector2(148, 69)
 		var ilustracion := b.get_node("Ilustracion") as TextureRect
 		ilustracion.offset_top = -32
 		ilustracion.offset_bottom = 32
@@ -99,7 +112,9 @@ func _crear_panel() -> void:
 		if indice == 3: b.icon = preload("res://Assets/UI/Mundo2/desarmador.svg")
 		if indice == 6: b.icon = preload("res://Assets/UI/Herramientas/hielo.svg")
 		b.expand_icon = true
-		b.custom_minimum_size = Vector2(92, 42)
+		b.custom_minimum_size = Vector2(148, 42)
+		b.add_theme_font_size_override("font_size", 18)
+		b.add_theme_constant_override("icon_max_width", 22)
 		b.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf"))
 		b.add_theme_stylebox_override("pressed", (originales[0] as Button).get_theme_stylebox("pressed"))
 		contenedor.add_child(b)
@@ -113,6 +128,11 @@ func _crear_panel() -> void:
 		b.focus_mode = Control.FOCUS_NONE
 		b.tooltip_text = MODOS_LOCAL[i] + " · Q o clic"
 		b.pressed.connect(_seleccionar.bind(i))
+	var alto_panel: float = 44.0
+	for b in botones:
+		if b != null:
+			alto_panel += b.custom_minimum_size.y + 5.0
+	panel_modos.offset_bottom = panel_modos.offset_top + alto_panel
 	recursos = Label.new()
 	recursos.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf"))
 	recursos.add_theme_font_size_override("font_size", 15)
@@ -124,6 +144,24 @@ func _crear_panel() -> void:
 	_mostrar_modo(MODOS_LOCAL[int(jugador.get("modo_local"))])
 	panel_modos.show()
 	hud.pausa_cambiada.connect(func(p: bool): panel_modos.visible = not p and _empezo and not terminado)
+
+func _ajustar_rotulos(nodo: Node) -> void:
+	# Ajuste local: los rótulos compartidos conservan su tamaño en los mundos 1–3.
+	if nodo is Label3D:
+		var rotulo := nodo as Label3D
+		rotulo.font_size = mini(rotulo.font_size, 36)
+		rotulo.pixel_size = minf(rotulo.pixel_size, 0.004)
+		rotulo.outline_size = mini(rotulo.outline_size, 8)
+		if nodo.name == "Inicio":
+			# El HUD y la señal de sector ya comunican esta misma instrucción.
+			rotulo.hide()
+	for hijo in nodo.get_children():
+		_ajustar_rotulos(hijo)
+
+func _actualizar_color_mundo() -> void:
+	super._actualizar_color_mundo()
+	if _entorno != null:
+		_entorno.fog_light_color = Color(0.35, 0.58, 0.64) if MUNDO == 4 else Color(0.40, 0.58, 0.74)
 
 func _seleccionar(i: int) -> void:
 	if not get_tree().paused and not terminado:
@@ -154,7 +192,7 @@ func _process(delta: float) -> void:
 		if 1 in disponibles: lineas.append("Semillas: %d" % int(jugador.get("semillas")))
 		if 4 in disponibles: lineas.append("Filtro: %d%% · O₂: %d" % [int(jugador.get("filtro")), Progreso.monedas("oxigeno")])
 		if 5 in disponibles: lineas.append("Red: %d%%" % int(jugador.get("red")))
-		if 6 in disponibles: lineas.append("Hielo: %d%% · Calor: %d" % [int(jugador.get("criogenia")), Progreso.monedas("calor")])
+		if MUNDO == 4: lineas.append("Criogenia: %d%% · Calor: %d" % [int(jugador.get("criogenia")), Progreso.monedas("calor")])
 		if 7 in disponibles: lineas.append("Estabilizador: %d%%" % int(jugador.get("estabilizacion")))
 		recursos.text = "\n".join(lineas)
 	if not terminado and not bool(jugador.get("muerto")) and not bool(jugador.get("bloqueado")):
@@ -305,6 +343,12 @@ func _ruta_hacia(elegido: Node3D) -> Node3D:
 	var hasta: int = _sector(elegido.global_position)
 	if desde == hasta:
 		return elegido
+	if MUNDO == 4 and absi(hasta - desde) == 1 and puede_congelar_agua(elegido.global_position):
+		var d: Vector3 = elegido.global_position - jugador.global_position
+		var costo_estimado: float = ceilf(Vector2(d.x, d.z).length() / 1.6) * 3.0 + 6.0
+		if float(jugador.get("criogenia")) >= costo_estimado:
+			# Con suministros suficientes, las botas permiten navegar el agua libre.
+			return elegido
 	var prefijo: String = "H" if MUNDO == 4 else "V"
 	var ruta: String = prefijo + ("01" if desde == 0 or (desde == 1 and hasta == 0) else "02") + ("R" if hasta < desde else "")
 	var cruce: Node3D = por_id.get(ruta) as Node3D
@@ -405,6 +449,8 @@ func _indicar() -> void:
 		var modo: String = obj.call("modo_requerido")
 		clave += modo
 		texto = "E para iniciar el vuelo (30 energía)" if modo == "Vuelo" else ("Hielo: pulsa E o usa el modo Hielo; cruza antes de que se derrita." if modo == "Hielo" else "Selecciona " + modo + " con Q y apunta con clic.")
+		if MUNDO == 4 and _sector(obj.global_position) != _sector(jugador.global_position) and modo != "Hielo":
+			texto = "Cruza con botas criogénicas y usa " + modo + "."
 	if clave != etiqueta_guia:
 		etiqueta_guia = clave
 		hud.set_paso(fase, fase_final, "Fase %d · %s" % [fase, nombre], texto)
@@ -423,6 +469,8 @@ func _actualizar_ambiente() -> void:
 		var mat := agua.material_override as StandardMaterial3D
 		if mat != null:
 			mat.albedo_color = Color(0.19, 0.40, 0.41).lerp(Color(0.12, 0.68, 0.86), float(_porcentaje_restauracion()) / 100.0)
+		elif agua.material_override is ShaderMaterial:
+			(agua.material_override as ShaderMaterial).set_shader_parameter("restauracion", float(_porcentaje_restauracion()) / 100.0)
 	var cambios := get_node_or_null("Decoracion/Restaurado") as Node3D
 	if cambios != null:
 		cambios.visible = _obligatorios_cumplidos()

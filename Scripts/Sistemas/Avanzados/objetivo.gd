@@ -20,6 +20,7 @@ signal cambiado(objetivo: Node3D)
 @export var dependencias: Array[String] = []
 @export var modelo: PackedScene
 @export var modelo_restaurado: PackedScene
+@export var visual_integrado: bool = false
 @export var tamano: Vector3 = Vector3(1.5, 1.6, 1.5)
 @export var residuo_tipo: String = ""
 @export var destino: Vector3
@@ -242,7 +243,9 @@ func refrescar() -> void:
 		h.queue_free()
 	visual.rotation = Vector3.ZERO
 	var escena: PackedScene = modelo_restaurado if completo() and modelo_restaurado != null else modelo
-	if escena != null and (not completo() or modelo_restaurado != null or tipo in ["hielo", "vuelo"]):
+	if visual_integrado:
+		pass # La geometría pertenece al jefe original; este nodo conserva interacción.
+	elif escena != null and (not completo() or modelo_restaurado != null or tipo in ["hielo", "vuelo"]):
 		VISUAL.instalar(visual, escena, tamano)
 	elif not completo():
 		_caja(visual, tamano * 0.8, Color.GOLD if tipo == "solar" else Color.SLATE_GRAY, Vector3.UP * tamano.y * 0.4)
