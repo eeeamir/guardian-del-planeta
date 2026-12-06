@@ -9,7 +9,7 @@ var fase: int = 1
 var objetivos: Array[Node3D] = []
 var por_id: Dictionary = {}
 var botones: Array[Button] = []
-var panel_modos: PanelContainer
+var panel_modos: Control
 var recursos: Label
 var pendiente: bool = false
 var jefe: Node3D
@@ -60,52 +60,93 @@ func datos_mision() -> Dictionary:
 	return {"titulo":titulo_nivel(), "subtitulo":subtitulo_nivel(), "historia":"Recupera el equilibrio ambiental.", "objetivos":descripcion, "consejo":"Q cambia modo; clic/J aplica herramienta; E interactúa. WASD, Espacio y Mayús conservan los controles previos."}
 
 func _crear_panel() -> void:
-	panel_modos = PanelContainer.new()
-	panel_modos.name = "HerramientasLocales"
-	hud.add_child(panel_modos)
-	panel_modos.set_anchors_and_offsets_preset(Control.PRESET_CENTER_BOTTOM)
-	panel_modos.offset_left = -620
-	panel_modos.offset_right = 620
-	panel_modos.offset_top = -100
-	panel_modos.offset_bottom = -12
-	var col := VBoxContainer.new()
-	panel_modos.add_child(col)
-	recursos = Label.new()
-	recursos.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf"))
-	recursos.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	col.add_child(recursos)
-	var fila := HBoxContainer.new()
-	fila.alignment = BoxContainer.ALIGNMENT_CENTER
-	col.add_child(fila)
-	for i in range(MODOS_LOCAL.size()):
+	panel_modos = hud.get_node("Raiz/PanelHerramientas") as Control
+	var contenedor := hud.get_node("%Herramientas") as VBoxContainer
+	var originales: Array = contenedor.get_children()
+	var orden: Array[int] = [0, 1, 4, 5, 7]
+	var disponibles: Array[int] = []
+	for obj in objetivos:
+		for modo in obj.call("secuencia"):
+			var indice: int = MODOS_LOCAL.find(String(modo))
+			if indice >= 0 and not indice in disponibles:
+				disponibles.append(indice)
+	jugador.set("modos_disponibles", disponibles)
+	botones.resize(MODOS_LOCAL.size())
+	for i in range(originales.size()):
+		var b := originales[i] as Button
+		if b == null or i >= orden.size():
+			continue
+		var indice: int = orden[i]
+		b.custom_minimum_size = Vector2(92, 69)
+		var ilustracion := b.get_node("Ilustracion") as TextureRect
+		ilustracion.offset_top = -32
+		ilustracion.offset_bottom = 32
+		ilustracion.offset_left = -36
+		ilustracion.offset_right = 36
+		if indice >= MODOS_LOCAL.size() or not indice in disponibles:
+			b.hide()
+			b.disabled = true
+			continue
+		botones[indice] = b
+		b.add_theme_stylebox_override("normal", b.get_theme_stylebox("disabled"))
+		b.add_theme_stylebox_override("hover", b.get_theme_stylebox("disabled"))
+	for indice in [2, 3, 6]:
+		if not indice in disponibles:
+			continue
 		var b := Button.new()
+		b.text = MODOS_LOCAL[indice]
+		b.custom_minimum_size = Vector2(92, 42)
 		b.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf"))
-		b.text = MODOS_LOCAL[i]
+		b.add_theme_stylebox_override("pressed", (originales[0] as Button).get_theme_stylebox("pressed"))
+		contenedor.add_child(b)
+		botones[indice] = b
+	for i in range(botones.size()):
+		var b: Button = botones[i]
+		if b == null:
+			continue
+		b.disabled = false
 		b.toggle_mode = true
 		b.focus_mode = Control.FOCUS_NONE
-		b.custom_minimum_size = Vector2(110, 38)
+		b.tooltip_text = MODOS_LOCAL[i] + " · Q o clic"
 		b.pressed.connect(_seleccionar.bind(i))
-		fila.add_child(b)
-		botones.append(b)
+	recursos = Label.new()
+	recursos.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf"))
+	recursos.add_theme_font_size_override("font_size", 15)
+	var estado := hud.get_node("Raiz/PanelEstado/Columna") as VBoxContainer
+	estado.add_child(recursos)
 	jugador.connect("modo_local_cambiado", _mostrar_modo)
+	if not disponibles.is_empty() and not int(jugador.get("modo_local")) in disponibles:
+		jugador.set("modo_local", disponibles[0])
 	_mostrar_modo(MODOS_LOCAL[int(jugador.get("modo_local"))])
 	panel_modos.show()
 	hud.pausa_cambiada.connect(func(p: bool): panel_modos.visible = not p and _empezo and not terminado)
 
-
 func _seleccionar(i: int) -> void:
-	jugador.call("seleccionar_modo", i)
+	if not get_tree().paused and not terminado:
+		jugador.call("seleccionar_modo", i)
 	_mostrar_modo(MODOS_LOCAL[int(jugador.get("modo_local"))])
 
 func _mostrar_modo(m: String) -> void:
 	for i in range(botones.size()):
-		botones[i].set_pressed_no_signal(MODOS_LOCAL[i] == m)
+		if botones[i] != null:
+			botones[i].set_pressed_no_signal(MODOS_LOCAL[i] == m)
+			var imagen := botones[i].get_node_or_null("Ilustracion") as TextureRect
+			if imagen != null:
+				imagen.self_modulate = Color.WHITE if MODOS_LOCAL[i] == m else Color(0.72, 0.76, 0.8)
 
 func _process(delta: float) -> void:
 	super._process(delta)
 	if panel_modos != null:
 		panel_modos.visible = _empezo and not terminado and not get_tree().paused and not bool(jugador.get("muerto")) and not bool(jugador.get("bloqueado"))
-		recursos.text = "Criogenia %d%% · Filtro %d%% · Calor %d · Oxígeno %d" % [int(jugador.get("criogenia")), int(jugador.get("filtro")), Progreso.monedas("calor"), Progreso.monedas("oxigeno")]
+		recursos.visible = panel_modos.visible
+		var lineas: Array[String] = []
+		var disponibles: Array = jugador.get("modos_disponibles")
+		if 1 in disponibles: lineas.append("Semillas: %d" % int(jugador.get("semillas")))
+		if 4 in disponibles: lineas.append("Filtro: %d%% · O₂: %d" % [int(jugador.get("filtro")), Progreso.monedas("oxigeno")])
+		if 5 in disponibles: lineas.append("Red: %d%%" % int(jugador.get("red")))
+		if 6 in disponibles: lineas.append("Hielo: %d%% · Calor: %d" % [int(jugador.get("criogenia")), Progreso.monedas("calor")])
+		if 7 in disponibles: lineas.append("Estabilizador: %d%%" % int(jugador.get("estabilizacion")))
+		recursos.text = "\n".join(lineas)
 	if not terminado and not bool(jugador.get("muerto")):
 		if jugador.global_position.y < -3.0:
 			jugador.call("recibir_danio", 1, jugador.global_position, "Vuelve a una plataforma segura.")
@@ -140,7 +181,7 @@ func _cambio(obj: Node3D) -> void:
 		if MUNDO == 5 and numero == 3 and String(obj.get("codigo")) == "V02" and cp_final != null:
 			baliza_actual = cp_final
 			cp_final.call("encender",false)
-			jugador.call("recargar",1000.0)
+			jugador.call("recargar_todo")
 			guardar_checkpoint()
 		dar_xp("objetivo/" + String(obj.get("codigo")), 10 if bool(obj.get("opcional")) else 15)
 	if not pendiente:
@@ -159,7 +200,7 @@ func _avanzar_fase_local() -> void:
 			if MUNDO == 5 and fase == 4 and cp_final != null and por_id.has("V02") and bool(por_id["V02"].call("completo")):
 				baliza_actual = cp_final
 			baliza_actual.call("encender", false)
-			jugador.call("recargar", 1000.0)
+			jugador.call("recargar_todo")
 			guardar_checkpoint()
 		hud.mostrar_mensaje("Fase %d: continúa con los nuevos objetivos." % fase)
 	_actualizar_todo()
@@ -217,71 +258,130 @@ func _lista_objetivos() -> Array:
 	for obj in objetivos:
 		if bool(obj.get("transito")) or int(obj.get("fase")) > fase:
 			continue
-		lista.append([String(obj.get("codigo")) + " · " + String(obj.call("modo_requerido")) + (" (opcional)" if bool(obj.get("opcional")) else ""), bool(obj.call("completo"))])
+		lista.append([String(obj.call("nombre_jugable")) + " · " + ("Restaurado" if bool(obj.call("completo")) else String(obj.call("modo_requerido"))) + (" (opcional)" if bool(obj.get("opcional")) else ""), bool(obj.call("completo"))])
 	return lista
 
 func _definir_pasos() -> Array:
 	return [{"id":"recuperar","objetivo":"Restaura la zona","indicacion":"Q: modo · clic: herramienta · E: interacción","cumplido":_obligatorios_cumplidos,"guia":_guia_local},{"id":"salir","objetivo":"Alcanza la salida","indicacion":"Sigue la bandera verde","cumplido":func(): return terminado,"guia":func(): return salida}]
 
+func _sector(p: Vector3) -> int:
+	if MUNDO == 4:
+		if numero == 1: return 0
+		return 0 if p.z > -15.0 else (1 if p.z > -30.5 else 2)
+	return 0 if p.z > -14.0 else (1 if p.z > -33.0 else 2)
+
+func _recarga_local(modo: String) -> Node3D:
+	var opciones: Array = []
+	for b in balizas:
+		if not bool(b.get("activa")) and _sector(b.global_position) == _sector(jugador.global_position):
+			opciones.append(b)
+	if modo in ["Limpieza", "Riego", "Desarmador"]:
+		for e in estaciones:
+			if bool(e.get("recarga_habilitada")) and _sector(e.global_position) == _sector(jugador.global_position):
+				opciones.append(e)
+	else:
+		for e in get_tree().get_nodes_in_group("recarga_avanzada"):
+			if is_ancestor_of(e) and _sector(e.global_position) == _sector(jugador.global_position):
+				opciones.append(e)
+	return mas_cercano(opciones)
+
+func _ruta_hacia(elegido: Node3D) -> Node3D:
+	if elegido == null:
+		return null
+	var desde: int = _sector(jugador.global_position)
+	var hasta: int = _sector(elegido.global_position)
+	if desde == hasta:
+		return elegido
+	var prefijo: String = "H" if MUNDO == 4 else "V"
+	var ruta: String = prefijo + ("01" if desde == 0 or (desde == 1 and hasta == 0) else "02") + ("R" if hasta < desde else "")
+	var cruce: Node3D = por_id.get(ruta) as Node3D
+	if cruce == null:
+		return elegido
+	if MUNDO == 4:
+		var inverso: String = ruta.trim_suffix("R") if ruta.ends_with("R") else ruta + "R"
+		var regreso: Node3D = por_id.get(inverso) as Node3D
+		if float(cruce.get("hielo_t")) > 0.0 or (regreso != null and float(regreso.get("hielo_t")) > 0.0):
+			return elegido
+		if not bool(jugador.call("tiene_municion_para", "Hielo")):
+			return _recarga_local("Hielo")
+	if not bool(cruce.get("habilitado")) and not bool(cruce.call("completo")):
+		return null
+	if not _dependencias(cruce):
+		return null
+	return cruce
+
+func _estacion_material() -> Node3D:
+	if MUNDO == 4 and numero == 3:
+		for item in jugador.get("inventario"):
+			if String(item.get("id", "")) == id_nivel() + "/material/N01":
+				return get_node("07_Juego/ReciclajeFlotante")
+	var locales: Array = []
+	for e in estaciones:
+		if _sector(e.global_position) == _sector(jugador.global_position):
+			locales.append(e)
+	return mas_cercano(locales) if not locales.is_empty() else estacion_cercana()
+
 func _guia_local() -> Node3D:
-	var recargas: Array = estaciones.duplicate()
-	recargas.append_array(balizas.filter(func(b): return not bool(b.get("activa"))))
-	if float(jugador.get("carga")) < float(jugador.get("costo_disparo")):
-		return mas_cercano(recargas)
 	var pendientes: Array = []
+	var opcionales: Array = []
 	for obj in objetivos:
-		if bool(obj.get("habilitado")) and not bool(obj.get("transito")) and not bool(obj.get("opcional")) and not bool(obj.call("completo")) and _dependencias(obj):
-			if String(obj.call("modo_requerido")) == "Clasificar":
-				var estacion: Node3D = get_node("07_Juego/ReciclajeFlotante") if MUNDO == 4 and numero == 3 and String(obj.get("codigo")) == "N01" else estacion_cercana()
-				if estacion != null:
-					pendientes.append(estacion)
-			else:
-				pendientes.append(obj)
-	if bool(jugador.call("inventario_lleno")) and not estaciones.is_empty():
-		pendientes.clear()
-		var est: Node3D = estacion_cercana()
-		if MUNDO == 4 and numero == 3:
-			for item in jugador.get("inventario"):
-				if String(item.get("id","")) == id_nivel() + "/material/N01":
-					est = get_node("07_Juego/ReciclajeFlotante")
-		pendientes.append(est)
-	var elegido: Node3D = mas_cercano(pendientes)
-	if elegido != null:
-		var modo: String = String(elegido.call("modo_requerido")) if elegido.has_method("modo_requerido") else ""
-		if modo == "Purificador" and float(jugador.get("filtro")) < 10.0:
-			return mas_cercano(recargas)
-		# Guía hacia el activador del cruce que falta, en lugar de apuntar a través del vacío.
-		if MUNDO == 4 and numero >= 2:
-			var desde: float = jugador.global_position.z
-			var hasta: float = elegido.global_position.z
-			var ruta: String = ""
-			if desde > -15.0 and hasta < -15.0: ruta = "H01"
-			elif desde < -31.0 and hasta > -31.0: ruta = "H02R"
-			elif desde < -15.0 and hasta > -15.0: ruta = "H01R"
-			elif desde > -31.0 and hasta < -31.0: ruta = "H02"
-			if not ruta.is_empty() and por_id.has(ruta):
-				var cruce: Node3D = por_id[ruta]
-				if float(cruce.get("hielo_t")) <= 0.0:
-					return mas_cercano(recargas) if float(jugador.get("criogenia")) < 15.0 else cruce
-		if MUNDO == 5:
-			var desde: float = jugador.global_position.z
-			var hasta: float = elegido.global_position.z
-			var ruta: String = ""
-			if desde > -14.0 and hasta < -14.0: ruta = "V01"
-			elif desde < -33.0 and hasta > -33.0: ruta = "V02R"
-			elif desde < -14.0 and hasta > -14.0: ruta = "V01R"
-			elif desde > -33.0 and hasta < -33.0: ruta = "V02"
-			if not ruta.is_empty() and por_id.has(ruta):
-				return por_id[ruta]
+		if not bool(obj.get("habilitado")) or bool(obj.get("transito")) or bool(obj.call("completo")) or not _dependencias(obj):
+			continue
+		var lista: Array = opcionales if bool(obj.get("opcional")) else pendientes
+		if String(obj.call("modo_requerido")) == "Clasificar":
+			var estacion: Node3D = _estacion_material()
+			if estacion != null: lista.append(estacion)
+		else:
+			lista.append(obj)
+	var inventario: Array = jugador.get("inventario")
+	if bool(jugador.call("inventario_lleno")) or (pendientes.is_empty() and not inventario.is_empty()):
+		return _ruta_hacia(_estacion_material())
+	if pendientes.is_empty():
+		pendientes = opcionales
+	var locales: Array = pendientes.filter(func(n): return _sector(n.global_position) == _sector(jugador.global_position))
+	var elegido: Node3D = mas_cercano(locales if not locales.is_empty() else pendientes)
+	if elegido == null:
+		return null
+	var ruta: Node3D = _ruta_hacia(elegido)
+	if ruta != elegido:
+		return ruta
+	if elegido.has_method("modo_requerido"):
+		var modo: String = elegido.call("modo_requerido")
+		if modo not in ["Vuelo", "Clasificar", ""] and not bool(jugador.call("tiene_municion_para", modo)):
+			return _recarga_local(modo)
 	return elegido
 
+func _objetivo_guia() -> Node3D:
+	if terminado:
+		return null
+	var pendiente_actual: Node3D = _guia_local()
+	if pendiente_actual != null:
+		return pendiente_actual
+	if _obligatorios_cumplidos():
+		for e in ecodatos:
+			if e.is_visible_in_tree():
+				var ruta: Node3D = _ruta_hacia(e)
+				if ruta != null: return ruta
+		return _ruta_hacia(salida)
+	return null
+
 func _indicar() -> void:
-	if terminado or _obligatorios_cumplidos():
+	if terminado:
 		return
-	var obj: Node3D = _guia_local()
+	var obj: Node3D = _objetivo_guia()
 	if obj == null:
 		return
 	var texto: String = "Pulsa E para recargar o clasificar."
+	var nombre: String = "Punto de suministros"
+	if obj.has_method("nombre_jugable"): nombre = obj.call("nombre_jugable")
+	elif obj == salida:
+		nombre = "Salida del nivel"
+		texto = "Puedes seguir explorando antes de salir."
+	elif obj.is_in_group("ecodato"):
+		nombre = "EcoDato pendiente"
+		texto = "Acércate para recogerlo."
+	elif obj.is_in_group("estacion"): nombre = "Estación de reciclaje"
+	elif obj.is_in_group("baliza"): nombre = "Baliza de recuperación"
 	var clave: String = String(obj.name)
 	if obj.has_method("modo_requerido"):
 		var modo: String = obj.call("modo_requerido")
@@ -289,7 +389,7 @@ func _indicar() -> void:
 		texto = "E para iniciar el vuelo" if modo == "Vuelo" else ("Hielo: pulsa E o usa el modo Hielo; cruza antes de que se derrita." if modo == "Hielo" else "Selecciona " + modo + " con Q y apunta con clic.")
 	if clave != etiqueta_guia:
 		etiqueta_guia = clave
-		hud.set_paso(fase, fase_final, "Fase %d · %s" % [fase, String(obj.name)], texto)
+		hud.set_paso(fase, fase_final, "Fase %d · %s" % [fase, nombre], texto)
 
 func _actualizar_todo() -> void:
 	super._actualizar_todo()
