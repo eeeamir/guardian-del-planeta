@@ -1,5 +1,8 @@
 [gd_scene format=3]
 
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf" id="fredoka_medium"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf" id="fredoka_bold"]
+
 [ext_resource type="Script" path="res://Scripts/Mundo4/nivel.gd" id="level"]
 [ext_resource type="Script" path="res://Scripts/Mundo4/guardian_avanzado.gd" id="player"]
 [ext_resource type="PackedScene" path="res://Scenes/Personajes/guardian.tscn" id="guardian"]
@@ -187,6 +190,7 @@ mesh = SubResource("water_mesh")
 material_override = SubResource("water_mat")
 
 [node name="Inicio" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(0, 3, 3)
 billboard = 1
 font_size = 48
@@ -220,6 +224,7 @@ exacto = false
 [node name="Asset" parent="07_Juego/Dispensador/Equipo/ModeloAsset" instance=ExtResource("a_supply")]
 
 [node name="Rotulo_Dispensador" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(6, 2.1, -5)
 billboard = 1
 font_size = 48
@@ -334,6 +339,7 @@ exacto = false
 [node name="Asset" parent="07_Juego/DispensadorMar/Equipo/ModeloAsset" instance=ExtResource("a_supply")]
 
 [node name="Rotulo_DispensadorMar" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(-5, 2.1, -22)
 billboard = 1
 font_size = 48
@@ -368,6 +374,7 @@ position = Vector3(5, 0, -24)
 id_objeto = "4-3/vida/2"
 
 [node name="Cruce" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(0, 3, -10)
 billboard = 1
 font_size = 48
@@ -589,6 +596,7 @@ exacto = false
 [node name="Asset" parent="07_Juego/Jefe/Botella/ModeloAsset" instance=ExtResource("a_bottle")]
 
 [node name="Estado" type="Label3D" parent="07_Juego/Jefe"]
+font = ExtResource("fredoka_bold")
 position = Vector3(0, 4.8, -1.5)
 billboard = 1
 font_size = 52
@@ -608,6 +616,7 @@ exacto = false
 [node name="Asset" parent="07_Juego/Jefe/Escudo/ModeloAsset" instance=ExtResource("a_net")]
 
 [node name="Arena" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(0, 3.5, -17.5)
 billboard = 1
 font_size = 48
@@ -753,6 +762,7 @@ exacto = false
 [node name="Asset" parent="Decoracion/Composicion8/ModeloAsset" instance=ExtResource("rem_recovery")]
 
 [node name="SenalSector0" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(0, 2.9, 3)
 billboard = 1
 font_size = 36
@@ -762,6 +772,7 @@ modulate = Color(0.82, 0.95, 1, 1)
 text = "BRIGADA FINAL"
 
 [node name="SenalSector1" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(0, 2.9, -10)
 billboard = 1
 font_size = 36
@@ -771,6 +782,7 @@ modulate = Color(0.82, 0.95, 1, 1)
 text = "RUTA HACIA KRAKEN"
 
 [node name="SenalSector2" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(0, 2.9, -19)
 billboard = 1
 font_size = 36
@@ -780,6 +792,7 @@ modulate = Color(0.82, 0.95, 1, 1)
 text = "ARENA · LIBERA LA FAUNA"
 
 [node name="SenalSector3" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(0, 2.9, -36)
 billboard = 1
 font_size = 36

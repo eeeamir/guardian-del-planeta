@@ -1,5 +1,7 @@
 [gd_scene format=3]
 
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf" id="fredoka_bold"]
+
 [ext_resource type="Script" path="res://Scripts/Nivel/ala_sucia.gd" id="1_xvj1y"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_imo5i"]
@@ -179,6 +181,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3, 0, -0.1)
 mesh = SubResource("BoxMesh_gmqj5")
 
 [node name="Aviso" type="Label3D" parent="." unique_id=907700287]
+font = ExtResource("fredoka_bold")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3, 0)
 pixel_size = 0.008
 billboard = 1

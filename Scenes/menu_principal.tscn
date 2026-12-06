@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://b2q5j5rebfs66"]
 
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf" id="fredoka_bold"]
+
 [ext_resource type="Texture2D" uid="uid://cxbv7f3xs26v5" path="res://Img/Backgrounds/menu background.png" id="1_crked"]
 [ext_resource type="Texture2D" uid="uid://d1faecmtudogj" path="res://Img/Logo/Guardian del Planeta Logo.png" id="2_y4xp8"]
 
@@ -252,6 +254,7 @@ offset_bottom = 715.0
 theme_override_constants/separation = 19
 
 [node name="Jugar" type="Button" parent="VBoxContainer" unique_id=107987500]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 custom_minimum_size = Vector2(405, 89)
 layout_mode = 2
 mouse_default_cursor_shape = 2
@@ -266,6 +269,7 @@ theme_override_styles/focus = SubResource("green_focus")
 text = "JUGAR"
 
 [node name="Opciones" type="Button" parent="VBoxContainer" unique_id=748530716]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 custom_minimum_size = Vector2(405, 89)
 layout_mode = 2
 mouse_default_cursor_shape = 2
@@ -280,6 +284,7 @@ theme_override_styles/focus = SubResource("blue_focus")
 text = "OPCIONES"
 
 [node name="Salir" type="Button" parent="VBoxContainer" unique_id=982610321]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 custom_minimum_size = Vector2(405, 89)
 layout_mode = 2
 mouse_default_cursor_shape = 2

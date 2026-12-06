@@ -1,4 +1,6 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf" id="fredoka_medium"]
 
 [ext_resource type="Script" path="res://Scripts/Mundo2/objetivo_bosque.gd" id="1"]
 
@@ -19,6 +21,7 @@ colision = false
 solo_editor = true
 
 [node name="Etiqueta" type="Label3D" parent="EditorVista"]
+font = ExtResource("fredoka_medium")
 position = Vector3(0, 2.0, 0)
 billboard = 1
 font_size = 36

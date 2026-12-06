@@ -1,5 +1,8 @@
 [gd_scene format=3]
 
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf" id="fredoka_medium"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf" id="fredoka_bold"]
+
 [ext_resource type="PackedScene" path="res://Assets/Mundo 1/Funcionales/Bote de Reciclaje.fbx" id="bote_asset"]
 
 [ext_resource type="Script" path="res://Scripts/Sistemas/visual_ajustable.gd" id="fit_visual"]
@@ -103,6 +106,7 @@ transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 
 mesh = SubResource("CylinderMesh_6ey87")
 
 [node name="Nombre" type="Label3D" parent="Compartimientos/plastico" unique_id=1707959885]
+font = ExtResource("fredoka_medium")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38, 0.67)
 pixel_size = 0.006
 text = "PLÁSTICO"
@@ -127,6 +131,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0.68)
 mesh = SubResource("BoxMesh_dnbsi")
 
 [node name="Nombre" type="Label3D" parent="Compartimientos/papel" unique_id=1489272949]
+font = ExtResource("fredoka_medium")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38, 0.67)
 pixel_size = 0.006
 text = "PAPEL Y
@@ -152,6 +157,7 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0
 mesh = SubResource("CylinderMesh_76a0m")
 
 [node name="Nombre" type="Label3D" parent="Compartimientos/organico" unique_id=1998106056]
+font = ExtResource("fredoka_medium")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38, 0.67)
 pixel_size = 0.006
 text = "ORGÁNICOS"
@@ -176,6 +182,7 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0
 mesh = SubResource("CylinderMesh_1rtgt")
 
 [node name="Nombre" type="Label3D" parent="Compartimientos/metal" unique_id=562240807]
+font = ExtResource("fredoka_medium")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38, 0.67)
 pixel_size = 0.006
 text = "METAL"
@@ -200,6 +207,7 @@ transform = Transform3D(0.70710677, -0.70710677, 0, 0.70710677, 0.70710677, 0, 0
 mesh = SubResource("BoxMesh_srqbv")
 
 [node name="Nombre" type="Label3D" parent="Compartimientos/vidrio" unique_id=459759320]
+font = ExtResource("fredoka_medium")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38, 0.67)
 pixel_size = 0.006
 text = "VIDRIO"
@@ -213,6 +221,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
 shape = SubResource("BoxShape3D_lduho")
 
 [node name="Titulo" type="Label3D" parent="." unique_id=1176715989]
+font = ExtResource("fredoka_bold")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9, 0)
 pixel_size = 0.008
 billboard = 1

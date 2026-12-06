@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo2/objetivo_bosque.gd" id="objetivo"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Contaminacion/N28_Tronco_incendiado.fbx" id="tronco"]
+
+[node name="TroncoIncendiado" type="Node3D"]
+script = ExtResource("objetivo")
+tipo = "fuego"
+fuego_sin_suelo = true
+modelo_fuego = ExtResource("tronco")
+nombre_fuego = "Tronco en llamas"
+
+[node name="EditorVista" type="Node3D" parent="."]
+
+[node name="Modelo" parent="EditorVista" instance=ExtResource("tronco")]

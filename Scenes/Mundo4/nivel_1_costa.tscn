@@ -1,5 +1,7 @@
 [gd_scene format=3]
 
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf" id="fredoka_medium"]
+
 [ext_resource type="Script" path="res://Scripts/Mundo4/nivel.gd" id="level"]
 [ext_resource type="Script" path="res://Scripts/Mundo4/guardian_avanzado.gd" id="player"]
 [ext_resource type="PackedScene" path="res://Scenes/Personajes/guardian.tscn" id="guardian"]
@@ -153,6 +155,7 @@ mesh = SubResource("water_mesh")
 material_override = SubResource("water_mat")
 
 [node name="Inicio" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(0, 3, 3)
 billboard = 1
 font_size = 48
@@ -186,6 +189,7 @@ exacto = false
 [node name="Asset" parent="07_Juego/Dispensador/Equipo/ModeloAsset" instance=ExtResource("a_supply")]
 
 [node name="Rotulo_Dispensador" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(6, 2.1, -5)
 billboard = 1
 font_size = 48
@@ -339,6 +343,7 @@ id_objeto = "4-1/vida/2"
 position = Vector3(0, 0, -28)
 
 [node name="Sector" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(0, 3, -13)
 billboard = 1
 font_size = 48
@@ -451,6 +456,7 @@ exacto = false
 [node name="Asset" parent="Decoracion/Composicion7/ModeloAsset" instance=ExtResource("rem_recovery")]
 
 [node name="SenalSector0" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(0, 2.9, 3)
 billboard = 1
 font_size = 36
@@ -460,6 +466,7 @@ modulate = Color(0.82, 0.95, 1, 1)
 text = "BRIGADA COSTERA"
 
 [node name="SenalSector1" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(0, 2.9, -13)
 billboard = 1
 font_size = 36
@@ -469,6 +476,7 @@ modulate = Color(0.82, 0.95, 1, 1)
 text = "ZONA DE RESCATE"
 
 [node name="SenalSector2" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(0, 2.9, -26)
 billboard = 1
 font_size = 36

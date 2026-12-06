@@ -14,8 +14,8 @@ const ESCENAS = [
 ]
 const OBJETIVOS = [
     "Objetivo: sembrar, regar\ny detener taladores",
-    "Objetivo: apagar incendios\ny recuperar el bosque",
-    "Objetivo: vencer al\nTronchador en 3 fases"
+    "Objetivo: detener taladores\ny recuperar el bosque",
+    "Objetivo: restaurar el bosque\n(base editable del jefe)"
 ]
 
 var nivel_elegido: int = 1

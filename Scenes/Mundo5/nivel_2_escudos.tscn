@@ -1,5 +1,8 @@
 [gd_scene format=3]
 
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf" id="fredoka_medium"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf" id="fredoka_bold"]
+
 [ext_resource type="Script" path="res://Scripts/Mundo5/nivel.gd" id="level"]
 [ext_resource type="Script" path="res://Scripts/Mundo5/guardian_avanzado.gd" id="player"]
 [ext_resource type="PackedScene" path="res://Scenes/Personajes/guardian.tscn" id="guardian"]
@@ -222,6 +225,7 @@ exacto = false
 [node name="Asset" parent="07_Juego/SuministrosEntrada/Equipo/ModeloAsset" instance=ExtResource("a_supply")]
 
 [node name="Rotulo_SuministrosEntrada" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(6, 2.1, -6)
 billboard = 1
 font_size = 48
@@ -246,6 +250,7 @@ exacto = false
 [node name="Asset" parent="07_Juego/SuministrosCentro/Equipo/ModeloAsset" instance=ExtResource("a_supply")]
 
 [node name="Rotulo_SuministrosCentro" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(-5, 2.1, -23)
 billboard = 1
 font_size = 48
@@ -379,6 +384,7 @@ exacto = false
 [node name="Asset" parent="Decoracion/Anillo2/ModeloAsset" instance=ExtResource("a_ring")]
 
 [node name="Inicio" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(0, 3, 3)
 billboard = 1
 font_size = 48
@@ -465,6 +471,7 @@ modelo = ExtResource("a_node")
 modelo_restaurado = ExtResource("a_node2")
 
 [node name="Alerta" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_bold")
 position = Vector3(0, 3, -37)
 billboard = 1
 font_size = 48
@@ -641,6 +648,7 @@ exacto = false
 [node name="Asset" parent="Decoracion/Composicion10/ModeloAsset" instance=ExtResource("rem_crystal")]
 
 [node name="SenalSector0" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(0, 2.9, 3)
 billboard = 1
 font_size = 36
@@ -650,6 +658,7 @@ modulate = Color(0.82, 0.95, 1, 1)
 text = "PUESTO DE PROTECCIÓN UV"
 
 [node name="SenalSector1" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(0, 2.9, -9)
 billboard = 1
 font_size = 36
@@ -659,6 +668,7 @@ modulate = Color(0.82, 0.95, 1, 1)
 text = "RUTA AÉREA"
 
 [node name="SenalSector2" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(0, 2.9, -19)
 billboard = 1
 font_size = 36
@@ -668,6 +678,7 @@ modulate = Color(0.82, 0.95, 1, 1)
 text = "REPARACIÓN DE ESCUDOS"
 
 [node name="SenalSector3" type="Label3D" parent="Decoracion"]
+font = ExtResource("fredoka_medium")
 position = Vector3(0, 2.9, -38)
 billboard = 1
 font_size = 36

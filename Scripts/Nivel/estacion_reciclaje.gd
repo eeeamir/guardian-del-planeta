@@ -38,6 +38,7 @@ func _preparar_asset_importado() -> void:
 	var dimensiones: Vector3 = caja.size * global_transform.basis.get_scale().abs()
 	radio_interaccion = maxf(1.6, maxf(dimensiones.x, dimensiones.z) * 0.5)
 	_rotulo_asset = Label3D.new()
+	_rotulo_asset.font = preload("res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf")
 	_rotulo_asset.name = "Titulo"
 	_rotulo_asset.text = "ESTACIÓN DE RECICLAJE"
 	_rotulo_asset.billboard = BaseMaterial3D.BILLBOARD_ENABLED

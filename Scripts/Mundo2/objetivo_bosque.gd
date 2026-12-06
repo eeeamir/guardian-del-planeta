@@ -1,12 +1,14 @@
 extends Node3D
 const REGLAS = preload("res://Scripts/Mundo2/reglas_bosque.gd")
+const FUEGO = preload("res://Scripts/Mundo2/fuego_incendiaria.gd")
 const SIERRA = preload("res://Scripts/Mundo2/sierra_talador.gd")
 const VISUAL = preload("res://Scripts/Sistemas/visual_ajustable.gd")
 signal cambiado(objetivo: Node3D, completado: bool)
 signal aviso_incendio(objetivo: Node3D)
 signal aviso_corte(objetivo: Node3D)
+signal fuego_en_suelo(objetivo: Node3D, punto: Vector3)
 @export var codigo: String = ""
-@export_enum("plantar", "joven", "fuego", "cortadora", "incendiaria", "brazo", "lanzador", "nucleo") var tipo: String = "plantar"
+@export_enum("plantar", "joven", "fuego", "cortadora", "incendiaria", "brazo", "lanzador", "nucleo", "arbol_incendio", "nucleo_generador") var tipo: String = "plantar"
 @export var fase: int = 1
 @export var opcional: bool = false
 @export var dependencias: Array[String] = []
@@ -40,6 +42,14 @@ var impacto: float = 0.0
 @export var alcance_sierra: float = 16.0
 @export var aviso_sierra: float = 0.55
 @export var velocidad_patrulla: float = 1.65
+# Solo se habilita en las incendiarias del mapa 2-2.
+@export var ataque_fuego: bool = false
+@export var alcance_fuego: float = 12.0
+@export var escala_modelo: float = 1.0
+@export var fuego_sin_suelo: bool = false
+# Modelo alternativo para incendios que deben desaparecer por completo.
+@export var modelo_fuego: PackedScene
+@export var nombre_fuego: String = ""
 
 func _ready() -> void:
 	# La vista de editor permite ubicar cada prefab sin ejecutar el juego.
@@ -55,15 +65,16 @@ func _ready() -> void:
 	add_child(cuerpo)
 	forma = CollisionShape3D.new()
 	var caja := BoxShape3D.new()
-	caja.size = Vector3(1.8, 1.7, 1.8)
+	caja.size = Vector3(1.8, 1.7, 1.8) * escala_modelo
 	forma.position.y = caja.size.y * 0.5
 	forma.shape = caja
 	cuerpo.add_child(forma)
 	visual = Node3D.new()
 	add_child(visual)
 	rotulo = Label3D.new()
+	rotulo.font = preload("res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf")
 	rotulo.billboard = BaseMaterial3D.BILLBOARD_ENABLED
-	rotulo.position.y = 2.7
+	rotulo.position.y = 2.7 * escala_modelo
 	rotulo.font_size = 42
 	rotulo.outline_size = 9
 	rotulo.pixel_size = 0.006
@@ -73,7 +84,7 @@ func _ready() -> void:
 	refrescar()
 
 func punto_de_mira() -> Vector3:
-	return global_position + Vector3.UP * (forma.position.y if forma != null else 0.85)
+	return to_global(forma.position if forma != null else Vector3.UP * 0.85)
 
 func _crear_aviso() -> void:
 	anillo_ataque = MeshInstance3D.new()
@@ -101,7 +112,7 @@ func _particulas(color: Color, cantidad: int, velocidad: float, tamano: float, a
 	p.local_coords = true
 	p.emission_shape = CPUParticles3D.EMISSION_SHAPE_SPHERE
 	p.emission_sphere_radius = 0.45
-	p.position.y = altura
+	p.position.y = altura * escala_modelo if ataque_fuego else altura
 	p.direction = Vector3.UP
 	p.spread = 30.0
 	p.gravity = Vector3(0, 0.3, 0)
@@ -141,14 +152,14 @@ func recibir_herramienta(modo: String) -> Dictionary:
 	intentos = 0
 	estado = int(r["estado"])
 	if completo():
-		var efecto: String = "foco_limpio" if tipo == "fuego" else ("mugrin_desarmado" if tipo in ["cortadora", "incendiaria", "brazo", "lanzador", "nucleo"] else "reparacion")
+		var efecto: String = "foco_limpio" if tipo == "fuego" else ("mugrin_desarmado" if tipo in ["cortadora", "incendiaria", "brazo", "lanzador", "nucleo", "nucleo_generador"] else "reparacion")
 		Sonidos.reproducir(efecto, -6.0)
 	arbol_danado = false
 	# Los impactos no reinician continuamente el ataque del Talador.
-	if tipo != "cortadora" or completo():
+	if (tipo != "cortadora" and not ataque_fuego) or completo():
 		aviso = false
 		ataque = _intervalo_real()
-	if tipo in ["cortadora", "incendiaria", "brazo", "lanzador"] and completo():
+	if tipo in ["cortadora", "incendiaria", "brazo", "lanzador", "nucleo_generador"] and completo():
 		_destruir_talador()
 	else:
 		refrescar()
@@ -195,7 +206,7 @@ func reencender() -> void:
 func _modelo(ruta: String, dimensiones: Vector3) -> void:
 	var escena := load("res://Assets/Mundo 2/" + ruta) as PackedScene
 	if escena != null:
-		VISUAL.instalar(visual, escena, dimensiones)
+		VISUAL.instalar(visual, escena, dimensiones * escala_modelo)
 
 func refrescar() -> void:
 	if visual == null:
@@ -212,13 +223,21 @@ func refrescar() -> void:
 	visual.scale = Vector3.ONE
 	rotulo.show()
 	var listo: bool = completo()
-	if tipo in ["cortadora", "incendiaria", "brazo", "lanzador"] and listo:
+	if tipo == "arbol_incendio":
+		var altura: float = 2.5 if estado == 0 else (0.65 if estado <= 2 else 2.0)
+		(forma.shape as BoxShape3D).size = Vector3(1.8, altura, 1.8) * escala_modelo
+		forma.position.y = altura * escala_modelo * 0.5
+	if tipo in ["cortadora", "incendiaria", "brazo", "lanzador", "nucleo_generador"] and listo:
+		hide()
+		forma.set_deferred("disabled", true)
+		return
+	if tipo == "fuego" and fuego_sin_suelo and listo:
 		hide()
 		forma.set_deferred("disabled", true)
 		return
 	# Retirar brazos y lanzadores de fases superadas, sin volver a generar materiales.
 	visible = habilitado or (listo and tipo not in ["brazo", "lanzador"])
-	forma.set_deferred("disabled", not visible or (listo and tipo not in ["plantar", "joven"]))
+	forma.set_deferred("disabled", not visible or (listo and tipo not in ["plantar", "joven", "arbol_incendio"]))
 	rotulo.modulate = Color(0.55, 1.0, 0.65) if listo else Color(1.0, 0.9, 0.55)
 	match tipo:
 		"plantar":
@@ -237,6 +256,19 @@ func refrescar() -> void:
 				create_tween().tween_property(visual, "scale", Vector3.ONE, 0.65).set_trans(Tween.TRANS_SINE)
 			else:
 				visual.scale = Vector3.ONE
+		"arbol_incendio":
+			if estado == 0:
+				_modelo("Contaminacion/N27_Arbol_llamas.fbx", Vector3(2.5, 3.5, 2.5))
+				if habilitado:
+					llama = _particulas(Color(1, 0.36, 0.04, 0.9), 30, 2.0, 0.18, 0.8)
+					humo = _particulas(Color(0.25, 0.23, 0.21, 0.5), 14, 1.2, 0.28, 2.0)
+			else:
+				_modelo("Funcionales/N32_Parcela_siembra.fbx", Vector3(1.8, 0.35, 1.8))
+				if estado == 2:
+					_modelo("Vegetacion/N05_Brote_plantado.fbx", Vector3(0.9, 1.2, 0.9))
+				elif listo:
+					_modelo("Vegetacion/N08_Arbol_sano_restaurado.fbx", Vector3(2.5, 3.1, 2.5))
+			rotulo.text = ["Árbol en llamas: agua", "Sembrar", "Regar brote", "Árbol recuperado"][mini(estado, 3)]
 		"joven":
 			var arbol: String = "Vegetacion/N07_Arbol_crecimiento_etapa2.fbx" if listo else "Vegetacion/N06_Arbol_joven_etapa1.fbx"
 			if arbol_danado and not listo:
@@ -244,13 +276,30 @@ func refrescar() -> void:
 			_modelo(arbol, Vector3(1.8, 2.4, 1.8))
 			rotulo.text = "Árbol protegido" if listo else ("Recuperar árbol: riego" if arbol_danado else "Proteger: riego")
 		"fuego":
-			_modelo("Terreno/O01_Suelo_cesped.fbx" if listo else "Terreno/O03_Suelo_quemado.fbx", Vector3(2.5, 0.35, 2.5))
+			if not fuego_sin_suelo:
+				_modelo("Terreno/O01_Suelo_cesped.fbx" if listo else "Terreno/O03_Suelo_quemado.fbx", Vector3(2.5, 0.35, 2.5))
 			if not listo:
-				_modelo("Contaminacion/O09_Foco_incendio.fbx", Vector3(2.0, 1.7, 2.0))
+				if modelo_fuego != null:
+					visual.add_child(modelo_fuego.instantiate())
+					var limites_modelo: AABB = VISUAL.limites(visual)
+					if limites_modelo.size.length_squared() > 0.000001:
+						(forma.shape as BoxShape3D).size = limites_modelo.size.max(Vector3(0.15, 0.15, 0.15))
+						forma.position = limites_modelo.get_center()
+				else:
+					_modelo("Contaminacion/O09_Foco_incendio.fbx", Vector3(2.0, 1.7, 2.0))
 				if habilitado:
 					llama = _particulas(Color(1, 0.43, 0.06, 0.85), 18, 1.5, 0.14, 0.3)
 					humo = _particulas(Color(0.34, 0.31, 0.29, 0.42), 10, 1.0, 0.22, 1.0)
-			rotulo.text = "Fuego apagado" if listo else "Apagar: agua"
+			rotulo.text = "Fuego apagado" if listo else (nombre_fuego + ": agua" if not nombre_fuego.is_empty() else "Apagar: agua")
+			if modelo_fuego != null:
+				rotulo.position.y = forma.position.y + (forma.shape as BoxShape3D).size.y * 0.5 + 0.35
+		"nucleo_generador":
+			_modelo("Funcionales/N39_Generador_energia.fbx", Vector3(1.7, 1.6, 1.7))
+			if estado == 0:
+				llama = _particulas(Color(1.0, 0.55, 0.12, 0.85), 12, 0.8, 0.10, 1.0)
+			else:
+				humo = _particulas(Color(0.65, 0.81, 0.88, 0.5), 10, 0.7, 0.12, 0.85)
+			rotulo.text = "Núcleo · %d/3 vida" % (3 - estado) + (" · genera bichitos" if estado == 0 else " · mojado")
 		"nucleo":
 			_modelo("Funcionales/N39_Generador_energia.fbx", Vector3(1.7, 1.6, 1.7))
 			rotulo.text = "Tronchador inactivo" if listo else "Núcleo: mojar"
@@ -274,35 +323,39 @@ func refrescar() -> void:
 					rotulo.text = "¡Sierra! Muévete a un lado"
 			else:
 				rotulo.text = nombre + (": desactivado" if listo else (": mojar de nuevo" if estado == 1 else ": enfriar con agua"))
+				if ataque_fuego and aviso:
+					anillo_ataque.show()
+					rotulo.modulate = Color.ORANGE_RED
+					rotulo.text = "¡Fuego! Esquiva"
 
 func _physics_process(delta: float) -> void:
 	if not habilitado or completo() or jugador == null or bool(jugador.get("muerto")) or bool(jugador.get("bloqueado")):
 		return
 	tiempo += delta
-	if tipo == "fuego":
+	if tipo == "fuego" or (tipo == "arbol_incendio" and estado == 0):
 		if jugador.global_position.distance_to(global_position + Vector3.UP) < 1.6:
 			jugador.call("recibir_danio", 1, global_position, "Evita el fuego. Usa Limpieza y riego.")
 		return
 	if tipo not in ["cortadora", "incendiaria", "brazo", "lanzador"]:
 		return
-	if estado != 0 and tipo != "cortadora":
+	if estado != 0 and tipo != "cortadora" and not ataque_fuego:
 		_animar_maquina(delta, Vector3.ZERO)
 		return
 	var desplazamiento := Vector3.ZERO
-	if tipo == "cortadora" and not aviso and retroceso <= 0.0:
+	if (tipo == "cortadora" or ataque_fuego) and not aviso and retroceso <= 0.0:
 		var anterior: Vector3 = global_position
 		fase_paso += delta
 		position = origen + eje_patrulla.normalized() * sin(fase_paso * velocidad_patrulla) * amplitud_patrulla
 		desplazamiento = global_position - anterior
 	_animar_maquina(delta, desplazamiento)
-	if jugador.global_position.distance_to(global_position) > (alcance_sierra if tipo == "cortadora" else 8.0) and not aviso:
+	if jugador.global_position.distance_to(global_position) > (alcance_sierra if tipo == "cortadora" else (alcance_fuego if ataque_fuego else 8.0)) and not aviso:
 		return
 	ataque -= delta
 	if ataque <= (aviso_sierra if tipo == "cortadora" else aviso_segundos) and not aviso:
 		aviso = true
 		anillo_ataque.show()
 		rotulo.modulate = Color.ORANGE_RED
-		rotulo.text = "¡Sierra! Muévete a un lado" if tipo == "cortadora" else "¡Aléjate! Ataque próximo"
+		rotulo.text = "¡Sierra! Muévete a un lado" if tipo == "cortadora" else ("¡Fuego! Esquiva" if ataque_fuego else "¡Aléjate! Ataque próximo")
 		blanco_sierra = jugador.global_position + Vector3.UP * 0.3
 		Sonidos.reproducir("aviso_mugrin", -12.0, 0.8)
 		if tipo in ["brazo", "lanzador"]:
@@ -315,10 +368,13 @@ func _physics_process(delta: float) -> void:
 	retroceso = 0.30
 	if tipo == "cortadora":
 		_lanzar_sierra()
+	elif ataque_fuego:
+		_lanzar_fuego()
 	elif jugador.global_position.distance_to(global_position + Vector3.UP) < radio_ataque:
 		jugador.call("recibir_danio", 1, global_position, "Esquiva la maquinaria.")
 	if tipo in ["incendiaria", "lanzador"]:
-		aviso_incendio.emit(self)
+		if not ataque_fuego:
+			aviso_incendio.emit(self)
 	else:
 		aviso_corte.emit(self)
 	aviso = false
@@ -337,7 +393,7 @@ func _intervalo_real() -> float:
 func _animar_maquina(delta: float, desplazamiento: Vector3) -> void:
 	var direccion: Vector3 = desplazamiento
 	if aviso or retroceso > 0.0:
-		direccion = (blanco_sierra if tipo == "cortadora" else jugador.global_position) - global_position
+		direccion = (blanco_sierra if tipo == "cortadora" or ataque_fuego else jugador.global_position) - global_position
 	if direccion.length_squared() > 0.000001:
 		var local: Vector3 = global_basis.inverse() * direccion
 		visual.rotation.y = lerp_angle(visual.rotation.y, atan2(local.x, local.z), minf(delta * 14.0, 1.0))
@@ -398,3 +454,20 @@ func _destruir_talador() -> void:
 	destruccion.tween_property(visual, "rotation:z", 0.85, 0.38)
 	destruccion.tween_property(visual, "scale", Vector3.ONE * 0.01, 0.45)
 	destruccion.chain().tween_callback(hide)
+
+func _lanzar_fuego() -> void:
+	var cuerpo := forma.get_parent() as CollisionObject3D
+	if cuerpo == null:
+		return
+	var desde := global_position + Vector3.UP * (0.9 * escala_modelo)
+	# Apuntar al lugar marcado durante el aviso, no perseguir al jugador.
+	var consulta := PhysicsRayQueryParameters3D.create(blanco_sierra + Vector3.UP * 3.0, blanco_sierra - Vector3.UP * 5.0, 1 << 19)
+	var suelo := get_world_3d().direct_space_state.intersect_ray(consulta)
+	var destino: Vector3 = suelo.get("position", blanco_sierra - Vector3.UP * 0.6)
+	var fuego := FUEGO.new()
+	get_tree().current_scene.add_child(fuego)
+	fuego.configurar(desde, destino, cuerpo.get_rid(), _notificar_fuego_en_suelo)
+
+func _notificar_fuego_en_suelo(punto: Vector3) -> void:
+	if is_inside_tree():
+		fuego_en_suelo.emit(self, punto)

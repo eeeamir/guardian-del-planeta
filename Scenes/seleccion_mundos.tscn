@@ -1,18 +1,18 @@
 [gd_scene format=3 uid="uid://ccd5wi36xywha"]
 
-[ext_resource type="Texture2D" uid="uid://cjpq2nb0vdfb3" path="res://Img/Banners/Seleccion de mundos.png" id="banner"]
+[ext_resource type="Texture2D" uid="uid://cjpq2nb0vdfb3" path="res://Img/Banners/seleccion de mundos.png" id="banner"]
 [ext_resource type="Texture2D" uid="uid://cxbv7f3xs26v5" path="res://Img/Backgrounds/menu background.png" id="bg"]
+[ext_resource type="AudioStream" uid="uid://p2jxcb6g3smf" path="res://Audio/clic_menu.wav" id="click"]
+[ext_resource type="FontFile" uid="uid://bn2uwtwgr8k7n" path="res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf" id="fredoka_bold"]
+[ext_resource type="FontFile" uid="uid://bpsq87p35odt" path="res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf" id="fredoka_semibold"]
+[ext_resource type="Script" uid="uid://bhmfj2kn1gfy0" path="res://Scripts/seleccion_mundos.gd" id="logic_mundos"]
 [ext_resource type="Texture2D" uid="uid://d1faecmtudogj" path="res://Img/Logo/Guardian del Planeta Logo.png" id="logo"]
+[ext_resource type="AudioStream" uid="uid://brx0eo4bo2m8p" path="res://Audio/musica_menu.wav" id="music"]
 [ext_resource type="Texture2D" uid="uid://dxtmvieqiovva" path="res://Img/World Selection/Mundo 1.png" id="w1"]
 [ext_resource type="Texture2D" uid="uid://bi04ehlo7ohuv" path="res://Img/World Selection/Mundo 2.png" id="w2"]
 [ext_resource type="Texture2D" uid="uid://du06s7xf5khvc" path="res://Img/World Selection/Mundo 3.png" id="w3"]
 [ext_resource type="Texture2D" uid="uid://b0eontexdlerp" path="res://Img/World Selection/Mundo 4.png" id="w4"]
 [ext_resource type="Texture2D" uid="uid://vwuhy8b5ve8b" path="res://Img/World Selection/Mundo 5.png" id="w5"]
-
-[ext_resource type="Script" path="res://Scripts/seleccion_mundos.gd" id="logic_mundos"]
-
-[ext_resource type="AudioStream" path="res://Audio/musica_menu.wav" id="music"]
-[ext_resource type="AudioStream" path="res://Audio/clic_menu.wav" id="click"]
 
 [sub_resource type="StyleBoxFlat" id="panelbg"]
 bg_color = Color(0.01569, 0.09412, 0.16863, 0.54902)
@@ -253,10 +253,10 @@ stretch_mode = 5
 
 [node name="BannerMundos" type="TextureRect" parent="." unique_id=143010790]
 layout_mode = 1
-offset_left = 450.0
-offset_top = 181.0
-offset_right = 1170.0
-offset_bottom = 270.0
+offset_left = 477.0
+offset_top = 166.0
+offset_right = 1116.0
+offset_bottom = 294.0
 mouse_filter = 2
 texture = ExtResource("banner")
 expand_mode = 1
@@ -307,12 +307,14 @@ stretch_mode = 6
 custom_minimum_size = Vector2(0, 96)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_bold")
 theme_override_font_sizes/font_size = 24
 text = "MUNDO 1
 Residuos y
 comunidad"
 horizontal_alignment = 1
 vertical_alignment = 1
+autowrap_mode = 3
 
 [node name="Jugar" type="Button" parent="ContenedorMundos/Mundo1/Margen/VBoxContainer" unique_id=923555626]
 custom_minimum_size = Vector2(0, 72)
@@ -321,6 +323,7 @@ mouse_default_cursor_shape = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 theme_override_font_sizes/font_size = 26
 theme_override_styles/normal = SubResource("green_normal")
 theme_override_styles/pressed = SubResource("green_pressed")
@@ -356,12 +359,14 @@ stretch_mode = 6
 custom_minimum_size = Vector2(0, 96)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_bold")
 theme_override_font_sizes/font_size = 24
 text = "MUNDO 2
 El bosque
 en peligro"
 horizontal_alignment = 1
 vertical_alignment = 1
+autowrap_mode = 3
 
 [node name="Jugar" type="Button" parent="ContenedorMundos/Mundo2/Margen/VBoxContainer" unique_id=548497989]
 custom_minimum_size = Vector2(0, 72)
@@ -370,6 +375,7 @@ mouse_default_cursor_shape = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 theme_override_font_sizes/font_size = 26
 theme_override_styles/normal = SubResource("green_normal")
 theme_override_styles/pressed = SubResource("green_pressed")
@@ -405,12 +411,14 @@ stretch_mode = 6
 custom_minimum_size = Vector2(0, 96)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_bold")
 theme_override_font_sizes/font_size = 24
 text = "MUNDO 3
 Ciudad
 sin aire"
 horizontal_alignment = 1
 vertical_alignment = 1
+autowrap_mode = 3
 
 [node name="Jugar" type="Button" parent="ContenedorMundos/Mundo3/Margen/VBoxContainer" unique_id=403642806]
 custom_minimum_size = Vector2(0, 72)
@@ -419,6 +427,7 @@ mouse_default_cursor_shape = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 theme_override_font_sizes/font_size = 26
 theme_override_styles/normal = SubResource("green_normal")
 theme_override_styles/pressed = SubResource("green_pressed")
@@ -454,12 +463,14 @@ stretch_mode = 6
 custom_minimum_size = Vector2(0, 96)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_bold")
 theme_override_font_sizes/font_size = 24
 text = "MUNDO 4
 Océanos
 en peligro"
 horizontal_alignment = 1
 vertical_alignment = 1
+autowrap_mode = 3
 
 [node name="Jugar" type="Button" parent="ContenedorMundos/Mundo4/Margen/VBoxContainer" unique_id=519973072]
 custom_minimum_size = Vector2(0, 72)
@@ -468,6 +479,7 @@ mouse_default_cursor_shape = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 theme_override_font_sizes/font_size = 26
 theme_override_styles/normal = SubResource("green_normal")
 theme_override_styles/pressed = SubResource("green_pressed")
@@ -503,12 +515,14 @@ stretch_mode = 6
 custom_minimum_size = Vector2(0, 96)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_bold")
 theme_override_font_sizes/font_size = 24
 text = "MUNDO 5
 Crisis
 atmosférica"
 horizontal_alignment = 1
 vertical_alignment = 1
+autowrap_mode = 3
 
 [node name="Jugar" type="Button" parent="ContenedorMundos/Mundo5/Margen/VBoxContainer" unique_id=1081848629]
 custom_minimum_size = Vector2(0, 72)
@@ -517,6 +531,7 @@ mouse_default_cursor_shape = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 theme_override_font_sizes/font_size = 26
 theme_override_styles/normal = SubResource("green_normal")
 theme_override_styles/pressed = SubResource("green_pressed")
@@ -534,6 +549,7 @@ mouse_default_cursor_shape = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_bold")
 theme_override_font_sizes/font_size = 29
 theme_override_styles/normal = SubResource("red_normal")
 theme_override_styles/pressed = SubResource("red_pressed")
@@ -541,17 +557,17 @@ theme_override_styles/hover = SubResource("red_hover")
 theme_override_styles/focus = SubResource("red_focus")
 text = "←  VOLVER"
 
-[node name="MusicaMenu" type="AudioStreamPlayer" parent="."]
+[node name="MusicaMenu" type="AudioStreamPlayer" parent="." unique_id=1049047625]
 stream = ExtResource("music")
 volume_db = -7.0
 autoplay = true
 bus = &"Musica"
 
-[node name="SonidoBotones" type="AudioStreamPlayer" parent="."]
+[node name="SonidoBotones" type="AudioStreamPlayer" parent="." unique_id=1542339594]
 stream = ExtResource("click")
 bus = &"Efectos"
 
-[node name="AvisoProximamente" type="AcceptDialog" parent="."]
+[node name="AvisoProximamente" type="AcceptDialog" parent="." unique_id=124684568]
 title = "Próximamente"
 initial_position = 1
 size = Vector2i(440, 130)

@@ -14,21 +14,25 @@ func _ready() -> void:
 	lista.add_theme_constant_override("separation",12)
 	centro.add_child(lista)
 	var t := Label.new()
+	t.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf"))
 	t.text = "GUARDIÁN DEL PLANETA · MUNDO 4\nSelector de pruebas"
 	t.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	t.add_theme_font_size_override("font_size",32)
 	lista.add_child(t)
 	for i in range(3):
 		var b := Button.new()
+		b.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf"))
 		b.text = "%d · %s" % [i+1,TITULOS[i]]
 		b.custom_minimum_size = Vector2(0,52)
 		b.pressed.connect(_entrar.bind(i,true))
 		lista.add_child(b)
 		var reinicio := Button.new()
+		reinicio.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf"))
 		reinicio.text = "Iniciar desde cero"
 		reinicio.pressed.connect(_entrar.bind(i,false))
 		lista.add_child(reinicio)
 	var salir := Button.new()
+	salir.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf"))
 	salir.text = "Menú principal"
 	salir.pressed.connect(func():get_tree().change_scene_to_file("res://Scenes/menu_principal.tscn"))
 	lista.add_child(salir)

@@ -424,6 +424,7 @@ func _item_actual() -> Dictionary:
 
 func _crear_chip_residuo(tipo: String, seleccionado: bool, indice: int) -> Button:
 	var b: Button = Button.new()
+	b.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf"))
 	b.text = CatalogoResiduos.nombre_de(tipo)
 	b.icon = EMOJIS_RESIDUOS.get(tipo, null) as Texture2D
 	b.icon_alignment = HORIZONTAL_ALIGNMENT_RIGHT

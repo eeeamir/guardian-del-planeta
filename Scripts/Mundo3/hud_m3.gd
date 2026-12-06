@@ -40,10 +40,12 @@ func configurar(h: CanvasLayer, herramientas: HerramientasM3) -> void:
 	# Fila del filtro de la máscara.
 	var fila_f: HBoxContainer = _fila(columna, "FilaFiltro")
 	columna.move_child(fila_f, columna.get_node("FilaSemillas").get_index() + 1)
-	_label(fila_f, "FILTRO", 16, Color(0.75, 0.9, 1.0))
+	var etiqueta_filtro := _label(fila_f, "FILTRO", 16, Color(0.75, 0.9, 1.0))
+	etiqueta_filtro.custom_minimum_size = Vector2(94, 0)
 	barra_filtro = ProgressBar.new()
 	barra_filtro.custom_minimum_size = Vector2(150, 14)
 	barra_filtro.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	barra_filtro.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	barra_filtro.show_percentage = false
 	barra_filtro.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	var barra_base := columna.get_node("FilaCarga/BarraCarga") as ProgressBar
@@ -54,6 +56,8 @@ func configurar(h: CanvasLayer, herramientas: HerramientasM3) -> void:
 	barra_filtro.add_theme_stylebox_override("fill", _estilo_lleno)
 	fila_f.add_child(barra_filtro)
 	texto_filtro = _label(fila_f, "100 %", 16, Color.WHITE)
+	texto_filtro.custom_minimum_size = Vector2(52, 0)
+	texto_filtro.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 	# Velo gris al respirar smog.
 	velo = ColorRect.new()
 	velo.name = "VeloSmog"
@@ -104,6 +108,7 @@ func _fila(columna: VBoxContainer, nombre: String) -> HBoxContainer:
 
 func _label(padre: Control, texto: String, tam: int, color: Color) -> Label:
 	var l: Label = Label.new()
+	l.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf"))
 	l.text = texto
 	l.add_theme_font_size_override("font_size", tam)
 	l.add_theme_color_override("font_color", color)

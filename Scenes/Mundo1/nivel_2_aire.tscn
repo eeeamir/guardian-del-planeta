@@ -22,7 +22,7 @@
 [ext_resource type="PackedScene" uid="uid://dy1x1cr37127" path="res://Assets/Mundo 1/Edificios/Apartamento.fbx" id="24_q6ypq"]
 [ext_resource type="PackedScene" uid="uid://cl76vpl2aj2rb" path="res://Assets/Mundo 1/Edificios/Azotea.fbx" id="25_tj6kp"]
 [ext_resource type="PackedScene" uid="uid://cneokkhafrx8b" path="res://Assets/Mundo 1/Decoracion/Box.fbx" id="26_5wxjs"]
-[ext_resource type="Script" path="res://Scripts/Nivel/dispensador.gd" id="26_o40wu"]
+[ext_resource type="Script" uid="uid://bgf6q4aigjl8s" path="res://Scripts/Nivel/dispensador.gd" id="26_o40wu"]
 [ext_resource type="PackedScene" uid="uid://cwyi7lga8bscq" path="res://Assets/Mundo 2/Funcionales/N37_Deposito_agua.fbx" id="27_q6ypq"]
 [ext_resource type="PackedScene" uid="uid://drxyk21nqh1v6" path="res://Assets/Mundo 1/Decoracion/Banco de parque.fbx" id="27_qg120"]
 [ext_resource type="Texture2D" uid="uid://bc3mr5vkfqad7" path="res://Assets/Mundo 1/SkyBox.png" id="28_q6ypq"]
@@ -220,6 +220,9 @@ sky_material = SubResource("PanoramaSkyMaterial_tj6kp")
 background_mode = 2
 background_energy_multiplier = 0.67
 sky = SubResource("Sky_1o2o0")
+ssao_enabled = true
+ssao_radius = 0.4
+ssao_intensity = 5.0
 
 [node name="Nivel2Aire" type="Node3D" unique_id=120011471]
 script = ExtResource("1_xra8o")
@@ -696,4 +699,3 @@ transform = Transform3D(6.4482975, 0, 2.7238681, 0, 7, 0, -2.7238681, 0, 6.44829
 transform = Transform3D(-6.556708e-08, 0, -1.5, 0, 1.5, 0, 1.5, 0, -6.556708e-08, 15.05004, 0, -5.70508)
 script = ExtResource("26_o40wu")
 recurso = ExtResource("27_q6ypq")
-dimensiones = Vector3(2, 2.5, 2)

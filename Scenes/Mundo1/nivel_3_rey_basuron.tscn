@@ -24,7 +24,7 @@
 [ext_resource type="PackedScene" uid="uid://dydsvaor3cm7s" path="res://Assets/Mundo 1/Pisos modulares/Stone Path.fbx" id="25_f8m0t"]
 [ext_resource type="PackedScene" uid="uid://fkg622vow3v7" path="res://Assets/Mundo 1/Funcionales/Compactadora.fbx" id="25_rghnx"]
 [ext_resource type="PackedScene" uid="uid://bl85qe2qu3y1w" path="res://Assets/Mundo 1/Pisos modulares/Plataforma de Jefe.fbx" id="26_j8epf"]
-[ext_resource type="Script" path="res://Scripts/Nivel/dispensador.gd" id="27_j8epf"]
+[ext_resource type="Script" uid="uid://bgf6q4aigjl8s" path="res://Scripts/Nivel/dispensador.gd" id="27_j8epf"]
 [ext_resource type="PackedScene" uid="uid://bpwomgrodof2o" path="res://Assets/Mundo 1/Pisos modulares/Plataforma Superior.fbx" id="27_ohwm6"]
 [ext_resource type="PackedScene" uid="uid://cwyi7lga8bscq" path="res://Assets/Mundo 2/Funcionales/N37_Deposito_agua.fbx" id="28_ohwm6"]
 [ext_resource type="Script" uid="uid://chocko8gtroel" path="res://Scripts/Nivel/estacion_reciclaje.gd" id="estacion_n3"]
@@ -38,6 +38,9 @@ sky_material = SubResource("PanoramaSkyMaterial_02w3n")
 [sub_resource type="Environment" id="Environment_lcdqc"]
 background_mode = 2
 sky = SubResource("Sky_1o2o0")
+ssao_enabled = true
+ssao_radius = 0.4
+ssao_intensity = 5.0
 glow_enabled = true
 glow_intensity = 1.87
 glow_bloom = 0.02
@@ -547,10 +550,8 @@ transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, -8.138339, 1.6789863, -1.6213
 transform = Transform3D(-6.556708e-08, 0, 1.5, 0, 1.5, 0, -1.5, 0, -6.556708e-08, -22.328163, 0, -2.303)
 script = ExtResource("27_j8epf")
 recurso = ExtResource("28_ohwm6")
-dimensiones = Vector3(2, 2.5, 2)
 
 [node name="Dispensador2" type="Node3D" parent="." unique_id=388759021]
 transform = Transform3D(-6.556708e-08, 0, 1.5, 0, 1.5, 0, -1.5, 0, -6.556708e-08, -23.726181, 0.5309093, 27.722443)
 script = ExtResource("27_j8epf")
 recurso = ExtResource("28_ohwm6")
-dimensiones = Vector3(2, 2.5, 2)

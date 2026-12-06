@@ -20,9 +20,24 @@ func _ajustar_objetivo(punto: Vector3, cursor: Vector2) -> Vector3:
 	var elegido: Vector3 = punto
 	var mejor: float = 44.0 * get_viewport().get_visible_rect().size.y / 900.0
 	var origen: Vector3 = global_position + Vector3.UP * 0.6
-	for candidato in get_tree().get_nodes_in_group("m2_objetivo"):
+	var candidatos: Array[Node] = get_tree().get_nodes_in_group("m2_objetivo")
+	if modo_forestal == 0:
+		candidatos.append_array(get_tree().get_nodes_in_group("bicho_nucleo"))
+		candidatos.append_array(get_tree().get_nodes_in_group("m2_punto_debil"))
+	for candidato in candidatos:
 		var n := candidato as Node3D
-		if n == null or not n.is_visible_in_tree() or not bool(n.get("habilitado")) or bool(n.call("completo")):
+		if n == null or not n.is_visible_in_tree():
+			continue
+		if n.is_in_group("m2_punto_debil"):
+			if bool(n.call("esta_limpio")):
+				continue
+		elif n.is_in_group("bicho_nucleo"):
+			if bool(n.call("esta_limpio")):
+				continue
+		elif String(n.get("codigo")) == "TRONCHADOR":
+			# El centro de la armadura no es un objetivo de autoapuntado.
+			continue
+		elif not bool(n.get("habilitado")) or bool(n.call("completo")):
 			continue
 		var centro: Vector3 = n.call("punto_de_mira")
 		if camara.is_position_behind(centro) or origen.distance_to(centro) > alcance:

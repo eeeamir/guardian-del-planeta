@@ -1,5 +1,9 @@
 [gd_scene format=3]
 
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Regular.ttf" id="fredoka_regular"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf" id="fredoka_medium"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf" id="fredoka_bold"]
+
 [ext_resource type="Script" path="res://Scripts/Mundo3/Desarrollo/prueba_mundo3.gd" id="1"]
 
 [node name="PruebaMundo3" type="Control"]
@@ -30,18 +34,21 @@ offset_right = 360.0
 offset_bottom = 380.0
 
 [node name="Titulo" type="Label" parent="Panel"]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 layout_mode = 2
 theme_override_font_sizes/font_size = 28
 text = "MUNDO 3 - ACCESO DE DESARROLLO (F6)"
 horizontal_alignment = 1
 
 [node name="Aviso" type="Label" parent="Panel"]
+theme_override_fonts/font = ExtResource("fredoka_medium")
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.75, 0.5, 1)
 text = "Solo para pruebas. No forma parte de la campaña."
 horizontal_alignment = 1
 
 [node name="Estado" type="Label" parent="Panel"]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 layout_mode = 2
 horizontal_alignment = 1
 autowrap_mode = 3

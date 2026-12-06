@@ -1,0 +1,506 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Light.ttf" id="fredoka_light"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Regular.ttf" id="fredoka_regular"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf" id="fredoka_bold"]
+
+[ext_resource type="Texture2D" path="res://Img/Backgrounds/menu background.png" id="bg"]
+[ext_resource type="AudioStream" path="res://Audio/clic_menu.wav" id="click"]
+[ext_resource type="Script" path="res://Scripts/Mundo2/seleccion_bosque_desarrollo.gd" id="logic"]
+[ext_resource type="Texture2D" path="res://Img/Logo/Guardian del Planeta Logo.png" id="logo"]
+[ext_resource type="Texture2D" path="res://Img/Niveles/Mundo 2/Nivel 1.png" id="lvl1"]
+[ext_resource type="Texture2D" path="res://Img/Niveles/Mundo 2/Nivel 2.png" id="lvl2"]
+[ext_resource type="Texture2D" path="res://Img/Niveles/Mundo 2/Nivel 3.png" id="lvl3"]
+[ext_resource type="AudioStream" path="res://Audio/musica_menu.wav" id="music"]
+
+[sub_resource type="StyleBoxFlat" id="title_panel"]
+bg_color = Color(0.035, 0.25, 0.13, 0.96)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.45, 0.92, 0.50, 1)
+corner_radius_top_left = 17
+corner_radius_top_right = 17
+corner_radius_bottom_right = 17
+corner_radius_bottom_left = 17
+shadow_color = Color(0, 0.07, 0.15, 0.6)
+shadow_size = 7
+
+[sub_resource type="StyleBoxFlat" id="panelbg"]
+bg_color = Color(0.01569, 0.09412, 0.16863, 0.54902)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 0.2)
+corner_radius_top_left = 22
+corner_radius_top_right = 22
+corner_radius_bottom_right = 22
+corner_radius_bottom_left = 22
+
+[sub_resource type="StyleBoxFlat" id="world1"]
+bg_color = Color(0.02745, 0.15294, 0.2902, 0.94902)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.12549, 0.77255, 1, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 8
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="green_normal"]
+bg_color = Color(0.07451, 0.61961, 0.17255, 0.99216)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.6902, 1, 0.33333, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 7
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="green_pressed"]
+bg_color = Color(0.03529, 0.41176, 0.10588, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.44706, 0.98431, 0.27843, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="green_hover"]
+bg_color = Color(0.13333, 0.77255, 0.23529, 0.99216)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.90196, 1, 0.64314, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 11
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="green_focus"]
+bg_color = Color(1, 1, 1, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="boss_panel"]
+bg_color = Color(0.17, 0.09, 0.14, 0.96)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 0.7, 0.2, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0.23, 0.1, 0, 0.6)
+shadow_size = 9
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="red_normal"]
+bg_color = Color(0.64706, 0.13725, 0.28235, 0.96863)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 0.47059, 0.58431, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 7
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="red_pressed"]
+bg_color = Color(0.40784, 0.07451, 0.16078, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 0.41569, 0.54118, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="red_hover"]
+bg_color = Color(0.78824, 0.25882, 0.37647, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 0.67059, 0.6902, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.00392, 0.06667, 0.14902, 0.60784)
+shadow_size = 11
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="red_focus"]
+bg_color = Color(1, 1, 1, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[node name="NivelesMundo2" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("logic")
+
+[node name="ImagenFondo" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="CapaOscura" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.025, 0.14, 0.06, 0.48)
+
+[node name="LogoGuardian" type="TextureRect" parent="."]
+layout_mode = 1
+offset_left = 607.0
+offset_top = -1.0
+offset_right = 982.0
+offset_bottom = 196.0
+mouse_filter = 2
+texture = ExtResource("logo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BannerMundo2" type="Panel" parent="."]
+layout_mode = 1
+offset_left = 302.0
+offset_top = 183.0
+offset_right = 1298.0
+offset_bottom = 269.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("title_panel")
+
+[node name="TituloMundo2" type="Label" parent="BannerMundo2"]
+theme_override_fonts/font = ExtResource("fredoka_bold")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 39
+text = "MUNDO 2 - EL BOSQUE EN PELIGRO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Subtitulo" type="Label" parent="."]
+theme_override_fonts/font = ExtResource("fredoka_light")
+layout_mode = 1
+offset_left = 500.0
+offset_top = 275.0
+offset_right = 1100.0
+offset_bottom = 323.0
+theme_override_colors/font_color = Color(0.95, 1, 1, 1)
+theme_override_font_sizes/font_size = 25
+text = "Selecciona un nivel"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarcoTarjetas" type="Panel" parent="."]
+layout_mode = 1
+offset_left = 130.0
+offset_top = 327.0
+offset_right = 1470.0
+offset_bottom = 768.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("panelbg")
+
+[node name="ContenedorNiveles" type="HBoxContainer" parent="."]
+layout_mode = 1
+offset_left = 224.0
+offset_top = 343.0
+offset_right = 1488.0
+offset_bottom = 801.0
+scale = Vector2(0.9200006, 0.8799994)
+theme_override_constants/separation = 24
+
+[node name="Nivel1" type="PanelContainer" parent="ContenedorNiveles"]
+custom_minimum_size = Vector2(405, 395)
+layout_mode = 2
+theme_override_styles/panel = SubResource("world1")
+
+[node name="Margen" type="MarginContainer" parent="ContenedorNiveles/Nivel1"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ContenedorNiveles/Nivel1/Margen"]
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="Imagen" type="TextureRect" parent="ContenedorNiveles/Nivel1/Margen/VBoxContainer"]
+custom_minimum_size = Vector2(0, 230)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("lvl1")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Titulo" type="Label" parent="ContenedorNiveles/Nivel1/Margen/VBoxContainer"]
+theme_override_fonts/font = ExtResource("fredoka_bold")
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "Raíces en peligro"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Estado" type="Label" parent="ContenedorNiveles/Nivel1/Margen/VBoxContainer"]
+theme_override_fonts/font = ExtResource("fredoka_regular")
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85, 1, 0.8, 1)
+theme_override_font_sizes/font_size = 17
+text = "Estado del nivel"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Seleccionar" type="Button" parent="ContenedorNiveles/Nivel1/Margen/VBoxContainer"]
+theme_override_fonts/font = ExtResource("fredoka_bold")
+custom_minimum_size = Vector2(0, 59)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 27
+theme_override_styles/normal = SubResource("green_normal")
+theme_override_styles/pressed = SubResource("green_pressed")
+theme_override_styles/hover = SubResource("green_hover")
+theme_override_styles/focus = SubResource("green_focus")
+text = "NIVEL 1"
+
+[node name="Nivel2" type="PanelContainer" parent="ContenedorNiveles"]
+custom_minimum_size = Vector2(405, 395)
+layout_mode = 2
+theme_override_styles/panel = SubResource("world1")
+
+[node name="Margen" type="MarginContainer" parent="ContenedorNiveles/Nivel2"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ContenedorNiveles/Nivel2/Margen"]
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="Imagen" type="TextureRect" parent="ContenedorNiveles/Nivel2/Margen/VBoxContainer"]
+custom_minimum_size = Vector2(0, 230)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("lvl2")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Titulo" type="Label" parent="ContenedorNiveles/Nivel2/Margen/VBoxContainer"]
+theme_override_fonts/font = ExtResource("fredoka_bold")
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "Incendios en la arboleda"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Estado" type="Label" parent="ContenedorNiveles/Nivel2/Margen/VBoxContainer"]
+theme_override_fonts/font = ExtResource("fredoka_regular")
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85, 1, 0.8, 1)
+theme_override_font_sizes/font_size = 17
+text = "Estado del nivel"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Seleccionar" type="Button" parent="ContenedorNiveles/Nivel2/Margen/VBoxContainer"]
+theme_override_fonts/font = ExtResource("fredoka_bold")
+custom_minimum_size = Vector2(0, 59)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 27
+theme_override_styles/normal = SubResource("green_normal")
+theme_override_styles/pressed = SubResource("green_pressed")
+theme_override_styles/hover = SubResource("green_hover")
+theme_override_styles/focus = SubResource("green_focus")
+text = "NIVEL 2"
+
+[node name="Nivel3" type="PanelContainer" parent="ContenedorNiveles"]
+custom_minimum_size = Vector2(405, 395)
+layout_mode = 2
+theme_override_styles/panel = SubResource("boss_panel")
+
+[node name="Margen" type="MarginContainer" parent="ContenedorNiveles/Nivel3"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ContenedorNiveles/Nivel3/Margen"]
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="Imagen" type="TextureRect" parent="ContenedorNiveles/Nivel3/Margen/VBoxContainer"]
+custom_minimum_size = Vector2(0, 230)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("lvl3")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Titulo" type="Label" parent="ContenedorNiveles/Nivel3/Margen/VBoxContainer"]
+theme_override_fonts/font = ExtResource("fredoka_bold")
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "JEFE FINAL - Tronchador"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Estado" type="Label" parent="ContenedorNiveles/Nivel3/Margen/VBoxContainer"]
+theme_override_fonts/font = ExtResource("fredoka_regular")
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85, 1, 0.8, 1)
+theme_override_font_sizes/font_size = 17
+text = "Estado del nivel"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Seleccionar" type="Button" parent="ContenedorNiveles/Nivel3/Margen/VBoxContainer"]
+theme_override_fonts/font = ExtResource("fredoka_bold")
+custom_minimum_size = Vector2(0, 59)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 27
+theme_override_styles/normal = SubResource("red_normal")
+theme_override_styles/pressed = SubResource("red_pressed")
+theme_override_styles/hover = SubResource("red_hover")
+theme_override_styles/focus = SubResource("red_focus")
+text = "JEFE FINAL"
+
+[node name="Volver" type="Button" parent="."]
+theme_override_fonts/font = ExtResource("fredoka_bold")
+layout_mode = 1
+offset_left = 38.0
+offset_top = 808.0
+offset_right = 315.0
+offset_bottom = 878.0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 27
+theme_override_styles/normal = SubResource("red_normal")
+theme_override_styles/pressed = SubResource("red_pressed")
+theme_override_styles/hover = SubResource("red_hover")
+theme_override_styles/focus = SubResource("red_focus")
+text = "↶   VOLVER"
+
+[node name="AvisoNivel" type="AcceptDialog" parent="."]
+title = "Próximamente"
+initial_position = 1
+size = Vector2i(440, 160)
+
+[node name="MusicaMenu" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("music")
+volume_db = -7.0
+autoplay = true
+bus = &"Musica"
+
+[node name="SonidoBotones" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("click")
+bus = &"Efectos"
+
+[node name="TextoXP" type="Label" parent="."]
+theme_override_fonts/font = ExtResource("fredoka_bold")
+layout_mode = 0
+offset_left = 1220.0
+offset_top = 284.0
+offset_right = 1540.0
+offset_bottom = 324.0
+theme_override_colors/font_color = Color(0.75, 1, 0.6, 1)
+theme_override_font_sizes/font_size = 22
+text = "XP total: 0"
+
+[node name="DialogoBaliza" type="ConfirmationDialog" parent="."]
+title = "Baliza guardada"
+initial_position = 1
+size = Vector2i(520, 180)
+ok_button_text = "Continuar desde la baliza"
+dialog_text = "Tienes una baliza activada en este nivel.
+¿Quieres continuar desde ella?"
+cancel_button_text = "Cancelar"

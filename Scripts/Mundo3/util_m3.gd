@@ -40,6 +40,7 @@ static func modelo(padre: Node3D, ruta_relativa: String, tamano: float, nombre: 
 
 static func letrero(padre: Node3D, texto: String, altura: float, color: Color = Color.WHITE, tam: int = 44) -> Label3D:
 	var l: Label3D = Label3D.new()
+	l.font = preload("res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf")
 	l.name = "Letrero"
 	l.text = texto
 	l.billboard = BaseMaterial3D.BILLBOARD_ENABLED

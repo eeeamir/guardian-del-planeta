@@ -1,9 +1,15 @@
 extends "res://Scripts/Nivel/nivel_base.gd"
 const REGLAS = preload("res://Scripts/Mundo2/reglas_bosque.gd")
+const FOCO_DINAMICO = preload("res://Scenes/Mundo2/Objetos/FocoIncendio.tscn")
+const BICHO_NUCLEO = preload("res://Scenes/Objetos/ala_sucia_nivel2.tscn")
 const RESIDUO = preload("res://Scenes/Objetos/residuo.tscn")
 const RUTAS = ["res://Scenes/Mundo2/nivel_1_raices.tscn", "res://Scenes/Mundo2/nivel_2_incendios.tscn", "res://Scenes/Mundo2/nivel_3_tronchador.tscn"]
 const TITULOS = ["Raíces en peligro", "Incendios en la arboleda", "Tronchador"]
 @export_range(1, 3) var numero: int = 1
+# Habilita las colisiones y el ajuste al terreno de la base remodelada.
+@export var mapa_remodelado: bool = false
+# Base editable del nivel 3, sin activar todavía las fases del jefe.
+@export var base_temporal_tronchador: bool = false
 var fase: int = 1
 var fase_maxima: int = 2
 var objetivos_bosque: Array[Node3D] = []
@@ -15,6 +21,14 @@ var arena: Node3D
 var actualizacion_pendiente: bool = false
 var clave_guia: String = ""
 var tiempo_guia: float = 0.0
+var incendios_dinamicos: Dictionary = {}
+var impactos_fuego: Dictionary = {}
+var bichos_nucleo: Array[Node3D] = []
+var tiempo_bichos: float = 2.0
+var serie_bichos: int = 0
+const INTERVALO_BICHOS: float = 4.0
+const MAX_BICHOS: int = 2
+const RADIO_NUCLEO: float = 13.0
 # Capa adicional para ajustar objetos solamente al terreno remodelado.
 const CAPA_SUELO_M2: int = 1 << 19
 
@@ -28,6 +42,17 @@ func frase_final() -> String:
 	return "Proteger los bosques requiere prevenir daños y recuperar la vegetación."
 func siguiente_nivel() -> String:
 	return RUTAS[numero] if numero < 3 else ""
+
+func _usa_base_incendios() -> bool:
+	return mapa_remodelado and (numero == 2 or (numero == 3 and base_temporal_tronchador))
+
+func _usa_fases_tronchador() -> bool:
+	return numero == 3 and not base_temporal_tronchador
+
+func _revision_mapa() -> String:
+	if base_temporal_tronchador and numero == 3:
+		return "tronchador_base_incendios_v1"
+	return ("incendios_v3" if numero == 2 else "base_raices_v1") if mapa_remodelado else ""
 
 func _ready() -> void:
 	# Mismo encuadre que Mundo 1, nivel 1; NivelBase conserva el look_at común.
@@ -44,16 +69,19 @@ func _ready() -> void:
 	camara.near = 0.001
 	camara.far = 475.77
 	jugador.set("encuadre_base", Vector2(camara.h_offset, camara.v_offset))
-	fase = 0 if numero == 3 else 1
-	fase_maxima = 3 if numero == 3 else 2
+	fase = 0 if _usa_fases_tronchador() else 1
+	fase_maxima = 3 if _usa_fases_tronchador() else (1 if _usa_base_incendios() else 2)
 	arena = get_node_or_null("07_Juego/BalizaArena") as Node3D
 	var reservados: Dictionary = {}
-	for obj in $"07_Juego/Objetivos".get_children():
+	var candidatos: Array[Node] = $"07_Juego/Objetivos".get_children()
+	if numero == 3 and not base_temporal_tronchador:
+		candidatos = $"07_Juego/Objetivos".find_children("*", "Node3D", true, false)
+	for obj in candidatos:
 		if obj.has_method("recibir_herramienta"):
 			var original := String(obj.get("codigo"))
 			if not original.is_empty():
 				reservados[original] = true
-	for obj in $"07_Juego/Objetivos".get_children():
+	for obj in candidatos:
 		if not obj.has_method("recibir_herramienta"):
 			continue
 		var n := obj as Node3D
@@ -74,19 +102,30 @@ func _ready() -> void:
 		n.connect("cambiado", _al_cambiar_bosque)
 		n.connect("aviso_incendio", _al_incendiar)
 		n.connect("aviso_corte", _al_cortar)
+		n.connect("fuego_en_suelo", _al_fuego_en_suelo)
 	_aplicar_fase()
-	if numero == 1:
+	if numero == 1 or mapa_remodelado:
 		_colisiones_mapa_remodelado()
 	else:
 		var suelo := get_node_or_null("Suelo") as StaticBody3D
 		if suelo != null:
 			suelo.collision_layer |= CAPA_SUELO_M2
 	_preparar_ids_coleccionables()
+	# No restaurar checkpoints de versiones incompatibles del mapa.
+	if _usa_base_incendios():
+		var cp: Dictionary = Progreso.checkpoint_de(id_nivel())
+		var revisiones_validas: Array = ["incendios_v2", "incendios_v3"] if numero == 2 else [_revision_mapa()]
+		if not cp.is_empty() and String(cp.get("estado", {}).get("extra", {}).get("revision_mapa", "")) not in revisiones_validas:
+			Progreso.borrar_checkpoint(id_nivel())
+			Progreso.reanudar_desde_baliza = false
+			Progreso.guardar()
 	super._ready()
-	# En 2 y 3 los coleccionables se colocan sobre el suelo plano en el editor;
-	# no proyectar los de las pasarelas al suelo inferior.
-	if numero == 1:
+	# Solo proyectar al suelo los coleccionables de las escenas remodeladas;
+	# no modificar la altura de las pasarelas de las otras escenas.
+	if numero == 1 or mapa_remodelado:
 		_ajustar_coleccionables_suelo()
+	if _usa_base_incendios():
+		_ajustar_objetivos_incendios_suelo()
 	jugador.connect("semillas_cambiadas", hud.set_semillas)
 	hud.set_semillas(int(jugador.get("semillas")), int(jugador.get("semillas_maximas")))
 	_crear_selector_modos()
@@ -98,9 +137,12 @@ func datos_mision() -> Dictionary:
 	var objetivos: Array = []
 	match numero:
 		1: objetivos = ["Siembra y riega las parcelas.", "Destruye los taladores con tres impactos de agua.", "Recicla el metal y recoge los EcoDatos para alcanzar el 100 %."]
-		2: objetivos = ["Apaga los incendios y destruye las máquinas incendiarias.", "Avanza por el cortafuegos, detén al Talador y reforesta.", "Recicla el metal y recoge los EcoDatos para completar la restauración."]
+		2: objetivos = ["Apaga los focos y los árboles en llamas con agua; siembra y riega las nuevas parcelas.", "Destruye los taladores y las máquinas incendiarias; apaga los nuevos focos y moja el núcleo para detener los bichitos.", "Recicla el metal y recoge los EcoDatos para completar la restauración."]
 		3: objetivos = ["Prepara la entrada; protege árboles jóvenes e inutiliza los módulos de corte.", "Apaga incendios y destruye módulos incendiarios con agua.", "Siembra y riega para exponer el núcleo; derrota a Tronchador y recupera el bosque."]
-	var historia: String = ["Detén las máquinas y devuelve vida al bosque.", "Los taladores han dejado focos de incendio. Protege el cortafuegos y recupera la arboleda.", "La maquinaria central amenaza los últimos árboles. Desactiva sus módulos y restaura el bosque."][numero - 1]
+	var historia: String = ["Detén las máquinas y devuelve vida al bosque.", "La maquinaria incendiaria está propagando el fuego. Detén las máquinas, apaga los incendios y reforesta la arboleda antes de llegar a Tronchador.", "La maquinaria central amenaza los últimos árboles. Desactiva sus módulos y restaura el bosque."][numero - 1]
+	if numero == 3 and base_temporal_tronchador:
+		objetivos = ["Apaga los incendios con agua.", "Detén las máquinas, siembra y riega.", "Recicla el metal y recoge los EcoDatos."]
+		historia = "Restaura el bosque y prepara el terreno para el enfrentamiento final."
 	return {"titulo": titulo_nivel(), "subtitulo": subtitulo_nivel(), "historia": historia, "objetivos": objetivos, "consejo": "Q cambia el modo; clic usa la herramienta; E activa balizas, el dispensador y el semillero. Sigue la guía amarilla."}
 
 func _crear_selector_modos() -> void:
@@ -156,6 +198,8 @@ func _mostrar_modo(nombre: String) -> void:
 
 func _process(delta: float) -> void:
 	super._process(delta)
+	if _usa_base_incendios() and not terminado:
+		_actualizar_bichos_nucleo(delta)
 	if is_instance_valid(panel_herramientas):
 		_al_pausar_selector(get_tree().paused)
 	tiempo_guia += delta
@@ -200,6 +244,8 @@ func _al_cambiar_bosque(obj: Node3D, completado: bool) -> void:
 	if jefe_visual != null and jefe_visual.has_method("impacto") and String(obj.get("tipo")) in ["brazo", "lanzador", "nucleo"]:
 		jefe_visual.call("impacto")
 	if completado:
+		if String(obj.get("tipo")) == "nucleo_generador":
+			_retirar_bichos_nucleo()
 		var id: String = String(obj.get("codigo"))
 		dar_xp("bosque/" + id, 10 if bool(obj.get("opcional")) else 15)
 		if _da_material(obj):
@@ -209,10 +255,10 @@ func _al_cambiar_bosque(obj: Node3D, completado: bool) -> void:
 		call_deferred("_actualizar_fase")
 
 func _da_material(obj: Node3D) -> bool:
-	return String(obj.get("tipo")) in ["cortadora", "incendiaria", "brazo", "lanzador", "nucleo"]
+	return String(obj.get("tipo")) in ["cortadora", "incendiaria", "brazo", "lanzador", "nucleo", "nucleo_generador"]
 
 func _cantidad_material(obj: Node3D) -> int:
-	return 3 if String(obj.get("tipo")) == "cortadora" else 1
+	return 3 if String(obj.get("tipo")) in ["cortadora", "nucleo_generador"] else 1
 
 func _generar_material(obj: Node3D) -> void:
 	var base: String = id_nivel() + "/material/" + String(obj.get("codigo"))
@@ -230,7 +276,7 @@ func _generar_material(obj: Node3D) -> void:
 		r.position = juego.to_local(destino)
 		juego.add_child(r)
 		salvamento[id] = r
-		if numero == 1:
+		if numero == 1 or mapa_remodelado:
 			_ajustar_objeto_suelo(r)
 
 func _al_incendiar(obj: Node3D) -> void:
@@ -261,7 +307,7 @@ func _actualizar_fase() -> void:
 	if fase < fase_maxima and _fase_lista():
 		fase += 1
 		_aplicar_fase()
-		if numero == 3 and arena != null:
+		if _usa_fases_tronchador() and arena != null:
 			Sonidos.reproducir("rugido_basuron", -10.0, 0.75)
 			baliza_actual = arena
 			if not bool(arena.get("activa")):
@@ -358,7 +404,9 @@ func _lista_objetivos() -> Array:
 		if int(obj.get("fase")) > fase:
 			continue
 		var tipo: String = String(obj.get("tipo"))
-		var texto: String = {"plantar":"Sembrar y regar", "joven":"Proteger árbol", "fuego":"Apagar fuego", "cortadora":"Destruir talador con agua", "incendiaria":"Desactivar máquina incendiaria con agua", "brazo":"Inutilizar módulo de corte", "lanzador":"Desactivar módulo incendiario con agua", "nucleo":"Desactivar núcleo"}.get(tipo, tipo)
+		var texto: String = {"plantar":"Sembrar y regar", "joven":"Proteger árbol", "arbol_incendio":"Apagar, sembrar y regar", "fuego":"Apagar fuego", "cortadora":"Destruir talador con agua", "incendiaria":"Desactivar máquina incendiaria con agua", "brazo":"Inutilizar módulo de corte", "lanzador":"Desactivar módulo incendiario con agua", "nucleo":"Desactivar núcleo", "nucleo_generador":"Destruir núcleo generador con agua"}.get(tipo, tipo)
+		if tipo == "fuego" and not String(obj.get("nombre_fuego")).is_empty():
+			texto = "Apagar " + String(obj.get("nombre_fuego")).to_lower()
 		lista.append([texto + " · " + String(obj.get("codigo")) + (" (opcional)" if bool(obj.get("opcional")) else ""), bool(obj.call("completo"))])
 	lista.append(["Clasificar materiales recuperados (%d/%d)" % [clasificados, _residuos_extra_totales()], clasificados >= _residuos_extra_totales()])
 	lista.append(["EcoDatos (%d/%d)" % [_ecodatos_encontrados(), ecodatos.size()], _ecodatos_encontrados() >= ecodatos.size()])
@@ -383,7 +431,7 @@ func _actualizar_todo() -> void:
 	super._actualizar_todo()
 	if not _obligatorios_cumplidos():
 		var objetivo: String = "Restaura el sector %d" % maxi(1, fase)
-		if numero == 3:
+		if _usa_fases_tronchador():
 			objetivo = ["Prepárate para Tronchador", "Protege árboles y desactiva módulos de corte con agua", "Apaga incendios y desactiva módulos incendiarios con agua", "Reforesta para exponer el núcleo"][fase]
 		hud.set_paso(maxi(1, fase), fase_maxima, objetivo, "Q: modo · Clic: herramienta · E: interacción")
 	clave_guia = ""
@@ -392,7 +440,7 @@ func _actualizar_todo() -> void:
 	_actualizar_escudo()
 
 func _actualizar_barra() -> void:
-	if numero != 3 or fase == 0 or terminado:
+	if not _usa_fases_tronchador() or fase == 0 or terminado:
 		hud.ocultar_barra_jefe()
 		return
 	var total: int = 0
@@ -414,18 +462,29 @@ func _estado_extra() -> Dictionary:
 	for ed in ecodatos:
 		if bool(ed.get("tomado")):
 			datos_recogidos.append(String(ed.get("id_objeto")))
-	return {"ecodatos_partida": datos_recogidos, "version_bosque": 2, "fase_bosque": fase, "objetivos_bosque": estados, "danos_bosque": danos, "modo_forestal": int(jugador.get("modo_forestal")), "semillas": int(jugador.get("semillas")), "limpiador": float(jugador.get("carga"))}
+	return {"ecodatos_partida": datos_recogidos, "revision_mapa": _revision_mapa(), "incendios_dinamicos": incendios_dinamicos.duplicate(true), "impactos_fuego": impactos_fuego.duplicate(true), "version_bosque": 2, "fase_bosque": fase, "objetivos_bosque": estados, "danos_bosque": danos, "modo_forestal": int(jugador.get("modo_forestal")), "semillas": int(jugador.get("semillas")), "limpiador": float(jugador.get("carga"))}
 
 func _restaurar_extra(estado: Dictionary) -> void:
 	for ed in ecodatos:
 		if String(ed.get("id_objeto")) in estado.get("ecodatos_partida", []):
 			ed.call("retirar", false)
-	fase = clampi(int(estado.get("fase_bosque", 0 if numero == 3 else 1)), 0 if numero == 3 else 1, fase_maxima)
+	fase = clampi(int(estado.get("fase_bosque", 0 if _usa_fases_tronchador() else 1)), 0 if _usa_fases_tronchador() else 1, fase_maxima)
+	if _usa_base_incendios():
+		impactos_fuego = estado.get("impactos_fuego", {}).duplicate(true)
+		var guardados: Dictionary = estado.get("incendios_dinamicos", {})
+		for codigo in guardados:
+			var coordenadas: Array = guardados[codigo]
+			if coordenadas.size() == 3:
+				_crear_foco_dinamico(String(codigo), Vector3(float(coordenadas[0]), float(coordenadas[1]), float(coordenadas[2])))
 	var estados: Dictionary = estado.get("objetivos_bosque", {})
 	var danos: Dictionary = estado.get("danos_bosque", {})
 	for obj in objetivos_bosque:
 		var codigo: String = String(obj.get("codigo"))
 		var valor := int(estados.get(codigo, 0))
+		# El núcleo antiguo se completaba en un impacto. Conservar su victoria y
+		# regenerar solo el metal nuevo que aún no se hubiera recogido.
+		if String(obj.get("tipo")) == "nucleo_generador" and estado.get("revision_mapa", "") == "incendios_v2" and valor > 0:
+			valor = REGLAS.impactos_necesarios("nucleo_generador")
 		if int(estado.get("version_bosque", 1)) < 2 and String(obj.get("tipo")) == "cortadora" and valor == 2:
 			valor = 3
 		obj.call("restaurar", valor, bool(danos.get(codigo, false)))
@@ -583,9 +642,11 @@ func _refrescar_indicacion() -> void:
 		texto = "%s · %s" % [modo, String(n.get("codigo"))]
 		match tipo:
 			"plantar": indicacion = "Q: Sembrador. Clic sobre la parcela." if estado == 0 else "Q: Limpieza y riego. Clic sobre el brote."
+			"arbol_incendio": indicacion = ["Q: Limpieza y riego. Apaga las llamas.", "Q: Sembrador. Siembra la nueva parcela.", "Q: Limpieza y riego. Riega el brote."][mini(estado, 2)]
 			"fuego": indicacion = "Q: Limpieza y riego. Apunta al fuego desde una zona segura."
 			"joven": indicacion = "Q: Limpieza y riego. Protege o recupera el árbol."
 			"nucleo": indicacion = "Escudo abierto. Moja el núcleo con Limpieza y riego."
+			"nucleo_generador": indicacion = "Moja el núcleo para detener los bichitos; destrúyelo con %d impactos restantes." % (3 - estado)
 			"cortadora": indicacion = "Limpieza y riego: %d impactos restantes. Esquiva las sierras." % (3 - estado)
 			_: indicacion = "Q: Limpieza y riego. Moja la máquina para enfriarla." if estado == 0 else "Usa otro chorro de agua para desactivar la máquina."
 	if clave == clave_guia:
@@ -620,7 +681,7 @@ func _actualizar_escudo() -> void:
 			rotulo_nucleo.text = "Escudo cerrado: reforesta" if protegido else "Núcleo expuesto: mojar"
 
 func _al_activar_baliza(b: Node3D) -> void:
-	if numero == 3 and fase > 0 and arena != null and b != arena and baliza_actual != null:
+	if _usa_fases_tronchador() and fase > 0 and arena != null and b != arena and baliza_actual != null:
 		guardar_checkpoint()
 		hud.mostrar_mensaje("Baliza activada. La baliza de la arena conserva la fase.")
 		return
@@ -639,8 +700,19 @@ func _colisiones_mapa_remodelado() -> void:
 		var n := get_node_or_null(nombre) as Node3D
 		if n != null:
 			_colision_mallas_terreno(n)
+	if _usa_base_incendios():
+		for ruta in ["Decoracion/O01_Suelo_cesped", "O02_Suelo_tierra_expuesta4"]:
+			var n := get_node_or_null(ruta) as Node3D
+			if n != null:
+				_colision_mallas_terreno(n)
+		for ruta in ["N43_Roca_mediana", "N48_Raices_obstaculo", "O04_Arbol_quemado", "O04_Arbol_quemado2", "O04_Arbol_quemado3"]:
+			var obstaculo := get_node_or_null(ruta) as Node3D
+			if obstaculo != null:
+				_colision_del_modelo(obstaculo)
 
 func _colision_mallas_terreno(n: Node3D) -> void:
+	# Una malla de suelo escalada puede superar el umbral de altura visual.
+	n.add_to_group("suelo_no_ocultar")
 	_colision_del_modelo(n)
 	var cuerpo := n.get_node_or_null("ColisionModelo") as StaticBody3D
 	if cuerpo != null:
@@ -676,6 +748,8 @@ func _registrar_altos_sin_colision() -> void:
 			if not objeto is Node3D or objeto is Label3D:
 				continue
 			var n := objeto as Node3D
+			if n.is_in_group("suelo_no_ocultar") or String(n.name).begins_with("Suelo") or String(n.name).contains("_Suelo_") or String(n.name).contains("_Sendero_"):
+				continue
 			var caja: AABB = AABB()
 			var primera := true
 			for nodo in n.find_children("*", "MeshInstance3D", true, false):
@@ -687,3 +761,146 @@ func _registrar_altos_sin_colision() -> void:
 				primera = false
 			if not primera and caja.size.y > 1.4:
 				_altos_sin_colision.append([n, caja])
+	if _usa_base_incendios():
+		for ruta in ["O04_Arbol_quemado", "O04_Arbol_quemado2", "O04_Arbol_quemado3", "N48_Raices_obstaculo", "Estacion de Reciclaje"]:
+			var objeto := get_node_or_null(ruta) as Node3D
+			if objeto == null:
+				continue
+			var caja := AABB()
+			var primera := true
+			for nodo in objeto.find_children("*", "MeshInstance3D", true, false):
+				var m := nodo as MeshInstance3D
+				if m.mesh == null or not m.is_visible_in_tree():
+					continue
+				var limites: AABB = m.global_transform * m.get_aabb()
+				caja = limites if primera else caja.merge(limites)
+				primera = false
+			if not primera and caja.size.y > 1.4:
+				_altos_sin_colision.append([objeto, caja])
+
+# Cada incendiaria puede generar hasta dos focos nuevos por intento.
+# Los impactos contra muros o jugadores no producen focos en el suelo.
+func _al_fuego_en_suelo(obj: Node3D, punto: Vector3) -> void:
+	if not _usa_base_incendios() or terminado or bool(obj.call("completo")):
+		return
+	var origen_id: String = String(obj.get("codigo"))
+	var cuenta: int = int(impactos_fuego.get(origen_id, 0)) + 1
+	impactos_fuego[origen_id] = cuenta
+	if cuenta < 3:
+		return
+	var codigo: String = ""
+	for i in range(1, 3):
+		var candidato := "FD_%s_%d" % [origen_id, i]
+		if not incendios_dinamicos.has(candidato):
+			codigo = candidato
+			break
+	if codigo.is_empty():
+		return
+	# Evitar incendios superpuestos a objetivos o estaciones de recarga.
+	for otro in objetivos_bosque:
+		if not bool(otro.call("completo")) and otro.global_position.distance_to(punto) < 2.4:
+			return
+	for grupo in ["estacion", "baliza", "recarga_limpiador", "recarga_semillas", "salida"]:
+		for otro in get_tree().get_nodes_in_group(grupo):
+			if otro is Node3D and is_ancestor_of(otro) and otro.global_position.distance_to(punto) < 2.8:
+				return
+	impactos_fuego[origen_id] = 0
+	_crear_foco_dinamico(codigo, punto)
+	hud.mostrar_mensaje("¡Se ha propagado un incendio! Apágalo con agua.")
+	if not actualizacion_pendiente:
+		actualizacion_pendiente = true
+		call_deferred("_actualizar_fase")
+
+func _crear_foco_dinamico(codigo: String, punto: Vector3) -> Node3D:
+	if por_codigo.has(codigo):
+		return por_codigo[codigo] as Node3D
+	var carpeta := get_node("07_Juego/Objetivos") as Node3D
+	var foco := FOCO_DINAMICO.instantiate() as Node3D
+	foco.name = codigo
+	foco.set("codigo", codigo)
+	foco.set("fase", 1)
+	foco.set("fuego_sin_suelo", true)
+	foco.position = carpeta.to_local(punto)
+	carpeta.add_child(foco)
+	por_codigo[codigo] = foco
+	objetivos_bosque.append(foco)
+	foco.set("jugador", jugador)
+	foco.set("permiso", _dependencias_cumplidas)
+	foco.connect("cambiado", _al_cambiar_bosque)
+	foco.call("establecer_fase", true)
+	incendios_dinamicos[codigo] = [punto.x, punto.y, punto.z]
+	return foco
+
+func _ajustar_objetivos_incendios_suelo() -> void:
+	await get_tree().physics_frame
+	await get_tree().physics_frame
+	for obj in objetivos_bosque:
+		if not is_instance_valid(obj):
+			continue
+		var punto := obj.global_position
+		var consulta := PhysicsRayQueryParameters3D.create(punto + Vector3.UP * 6.0, punto - Vector3.UP * 6.0, CAPA_SUELO_M2)
+		var contacto := get_world_3d().direct_space_state.intersect_ray(consulta)
+		if not contacto.is_empty():
+			obj.global_position.y = float(contacto["position"].y) + 0.03
+			obj.set("origen", obj.position)
+
+
+# Bichitos temporales: no son objetivos obligatorios ni entregan materiales.
+# El núcleo es la fuente del metal, así no se puede cultivar XP o reciclaje infinito.
+func _actualizar_bichos_nucleo(delta: float) -> void:
+	var nucleo := por_codigo.get("N01") as Node3D
+	if not is_instance_valid(nucleo) or String(nucleo.get("tipo")) != "nucleo_generador":
+		return
+	if int(nucleo.get("estado")) > 0 or not bool(nucleo.get("habilitado")) or bool(jugador.get("muerto")) or bool(jugador.get("bloqueado")):
+		return
+	var distancia := jugador.global_position - nucleo.global_position
+	distancia.y = 0.0
+	if distancia.length() > RADIO_NUCLEO:
+		return
+	tiempo_bichos = maxf(0.0, tiempo_bichos - delta)
+	if tiempo_bichos > 0.0:
+		return
+	bichos_nucleo = bichos_nucleo.filter(func(b): return is_instance_valid(b) and not b.is_queued_for_deletion())
+	if bichos_nucleo.size() >= MAX_BICHOS:
+		return
+	tiempo_bichos = INTERVALO_BICHOS
+	_crear_bicho_nucleo(nucleo)
+
+func _crear_bicho_nucleo(nucleo: Node3D) -> void:
+	serie_bichos += 1
+	var contenedor := Node3D.new()
+	contenedor.name = "BichoNucleo_%d" % serie_bichos
+	juego.add_child(contenedor)
+	contenedor.global_position = nucleo.global_position
+	var bicho := BICHO_NUCLEO.instantiate() as CharacterBody3D
+	bicho.set("id_ala", "%s/N01/bicho/%d" % [id_nivel(), serie_bichos])
+	bicho.set("radio_vuelo", 2.2)
+	bicho.set("altura_vuelo", 1.7)
+	bicho.set("radio_zona", RADIO_NUCLEO)
+	bicho.set("impactos_necesarios", 2)
+	var sin_residuos: Array[String] = []
+	bicho.set("residuos", sin_residuos)
+	bicho.set("segundos_aviso", 1.1)
+	bicho.set("pausa_entre_ataques", 3.0)
+	bicho.get_node("Cuerpo/VisualAsset").set("tamano_objetivo", Vector3(1.3, 0.65, 0.9))
+	var colision := bicho.get_node("Colision") as CollisionShape3D
+	var forma_bicho := colision.shape.duplicate() as BoxShape3D
+	forma_bicho.size = Vector3(1.2, 0.7, 0.9)
+	colision.shape = forma_bicho
+	(bicho.get_node("Pips") as Node3D).position.y = 0.65
+	(bicho.get_node("Aviso") as Node3D).position.y = 0.9
+	bicho.add_to_group("bicho_nucleo")
+	contenedor.add_child(bicho)
+	bicho.set("jugador", jugador)
+	# Mantener la animación de destrucción; después retirar también sus marcas.
+	bicho.connect("neutralizado", _al_neutralizar_bicho_nucleo.bind(contenedor))
+	bichos_nucleo.append(contenedor)
+
+func _al_neutralizar_bicho_nucleo(_bicho: Node3D, contenedor: Node3D) -> void:
+	get_tree().create_timer(0.85, false).timeout.connect(contenedor.queue_free)
+
+func _retirar_bichos_nucleo() -> void:
+	for contenedor in bichos_nucleo:
+		if is_instance_valid(contenedor):
+			contenedor.queue_free()
+	bichos_nucleo.clear()

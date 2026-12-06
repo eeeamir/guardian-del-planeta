@@ -71,6 +71,7 @@ func _crear_panel() -> void:
 	var col := VBoxContainer.new()
 	panel_modos.add_child(col)
 	recursos = Label.new()
+	recursos.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf"))
 	recursos.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	col.add_child(recursos)
 	var fila := HBoxContainer.new()
@@ -78,6 +79,7 @@ func _crear_panel() -> void:
 	col.add_child(fila)
 	for i in range(MODOS_LOCAL.size()):
 		var b := Button.new()
+		b.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf"))
 		b.text = MODOS_LOCAL[i]
 		b.toggle_mode = true
 		b.focus_mode = Control.FOCUS_NONE

@@ -1,5 +1,9 @@
 [gd_scene format=3]
 
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Light.ttf" id="fredoka_light"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Regular.ttf" id="fredoka_regular"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf" id="fredoka_bold"]
+
 [ext_resource type="Texture2D" path="res://Img/Backgrounds/menu background.png" id="bg"]
 [ext_resource type="AudioStream" path="res://Audio/clic_menu.wav" id="click"]
 [ext_resource type="Script" path="res://Scripts/Mundo2/seleccion_bosque_desarrollo.gd" id="logic"]
@@ -8,6 +12,7 @@
 [ext_resource type="Texture2D" path="res://Img/Niveles/Mundo 2/Nivel 2.png" id="lvl2"]
 [ext_resource type="Texture2D" path="res://Img/Niveles/Mundo 2/Nivel 3.png" id="lvl3"]
 [ext_resource type="AudioStream" path="res://Audio/musica_menu.wav" id="music"]
+[ext_resource type="Texture2D" path="res://Img/Banners/mundo2.png" id="banner_img"]
 
 [sub_resource type="StyleBoxFlat" id="title_panel"]
 bg_color = Color(0.035, 0.25, 0.13, 0.96)
@@ -215,29 +220,19 @@ texture = ExtResource("logo")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="BannerMundo2" type="Panel" parent="."]
-layout_mode = 1
-offset_left = 302.0
-offset_top = 183.0
-offset_right = 1298.0
-offset_bottom = 269.0
+[node name="BannerMundo2" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 410.0
+offset_top = 130.0
+offset_right = 1201.0
+offset_bottom = 335.0
 mouse_filter = 2
-theme_override_styles/panel = SubResource("title_panel")
-
-[node name="TituloMundo2" type="Label" parent="BannerMundo2"]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_font_sizes/font_size = 39
-text = "MUNDO 2 - EL BOSQUE EN PELIGRO"
-horizontal_alignment = 1
-vertical_alignment = 1
+texture = ExtResource("banner_img")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="Subtitulo" type="Label" parent="."]
+theme_override_fonts/font = ExtResource("fredoka_light")
 layout_mode = 1
 offset_left = 500.0
 offset_top = 275.0
@@ -292,6 +287,7 @@ expand_mode = 1
 stretch_mode = 6
 
 [node name="Titulo" type="Label" parent="ContenedorNiveles/Nivel1/Margen/VBoxContainer"]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 custom_minimum_size = Vector2(0, 62)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -302,6 +298,7 @@ vertical_alignment = 1
 autowrap_mode = 3
 
 [node name="Estado" type="Label" parent="ContenedorNiveles/Nivel1/Margen/VBoxContainer"]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 custom_minimum_size = Vector2(0, 54)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.85, 1, 0.8, 1)
@@ -312,6 +309,7 @@ vertical_alignment = 1
 autowrap_mode = 3
 
 [node name="Seleccionar" type="Button" parent="ContenedorNiveles/Nivel1/Margen/VBoxContainer"]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 custom_minimum_size = Vector2(0, 59)
 layout_mode = 2
 mouse_default_cursor_shape = 2
@@ -349,6 +347,7 @@ expand_mode = 1
 stretch_mode = 6
 
 [node name="Titulo" type="Label" parent="ContenedorNiveles/Nivel2/Margen/VBoxContainer"]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 custom_minimum_size = Vector2(0, 62)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -359,6 +358,7 @@ vertical_alignment = 1
 autowrap_mode = 3
 
 [node name="Estado" type="Label" parent="ContenedorNiveles/Nivel2/Margen/VBoxContainer"]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 custom_minimum_size = Vector2(0, 54)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.85, 1, 0.8, 1)
@@ -369,6 +369,7 @@ vertical_alignment = 1
 autowrap_mode = 3
 
 [node name="Seleccionar" type="Button" parent="ContenedorNiveles/Nivel2/Margen/VBoxContainer"]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 custom_minimum_size = Vector2(0, 59)
 layout_mode = 2
 mouse_default_cursor_shape = 2
@@ -406,6 +407,7 @@ expand_mode = 1
 stretch_mode = 6
 
 [node name="Titulo" type="Label" parent="ContenedorNiveles/Nivel3/Margen/VBoxContainer"]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 custom_minimum_size = Vector2(0, 62)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -416,6 +418,7 @@ vertical_alignment = 1
 autowrap_mode = 3
 
 [node name="Estado" type="Label" parent="ContenedorNiveles/Nivel3/Margen/VBoxContainer"]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 custom_minimum_size = Vector2(0, 54)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.85, 1, 0.8, 1)
@@ -426,6 +429,7 @@ vertical_alignment = 1
 autowrap_mode = 3
 
 [node name="Seleccionar" type="Button" parent="ContenedorNiveles/Nivel3/Margen/VBoxContainer"]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 custom_minimum_size = Vector2(0, 59)
 layout_mode = 2
 mouse_default_cursor_shape = 2
@@ -439,6 +443,7 @@ theme_override_styles/focus = SubResource("red_focus")
 text = "JEFE FINAL"
 
 [node name="Volver" type="Button" parent="."]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 layout_mode = 1
 offset_left = 38.0
 offset_top = 808.0
@@ -470,6 +475,7 @@ stream = ExtResource("click")
 bus = &"Efectos"
 
 [node name="TextoXP" type="Label" parent="."]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 layout_mode = 0
 offset_left = 1220.0
 offset_top = 284.0

@@ -36,6 +36,7 @@ func _ready() -> void:
 			var escala: Vector3 = global_transform.basis.get_scale().abs()
 			radio_interaccion = maxf(0.8, maxf(caja.size.x * escala.x, caja.size.z * escala.z) * 0.5)
 		rotulo = Label3D.new()
+		rotulo.font = preload("res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf")
 		rotulo.name = "Rotulo"
 		rotulo.position.y = dimensiones.y + 0.35
 		rotulo.billboard = BaseMaterial3D.BILLBOARD_ENABLED

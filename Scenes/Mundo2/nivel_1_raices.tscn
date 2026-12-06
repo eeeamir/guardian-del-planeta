@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://dw85u3f3dmbmc"]
 
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf" id="fredoka_medium"]
+
 [ext_resource type="Texture2D" uid="uid://bc3mr5vkfqad7" path="res://Assets/Mundo 1/SkyBox.png" id="2_ei7qf"]
 [ext_resource type="PackedScene" uid="uid://bsa746om1u27o" path="res://Assets/Mundo 1/Decoracion/Valla de Metal.fbx" id="37_ei7qf"]
 [ext_resource type="PackedScene" uid="uid://odbu365goyd8" path="res://Assets/Mundo 1/Funcionales/Estacion de Reciclaje.fbx" id="38_442ua"]
@@ -359,6 +361,7 @@ recurso = ExtResource("rock2")
 dimensiones = Vector3(1.1, 0.8, 1.1)
 
 [node name="EntradaGuia" type="Label3D" parent="Decoracion" unique_id=1337412441]
+font = ExtResource("fredoka_medium")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.4, 2)
 pixel_size = 0.006
 billboard = 1
@@ -368,6 +371,7 @@ font_size = 45
 outline_size = 11
 
 [node name="SectorPrincipal" type="Label3D" parent="Decoracion" unique_id=63051246]
+font = ExtResource("fredoka_medium")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.4, -12)
 pixel_size = 0.006
 billboard = 1

@@ -1,5 +1,7 @@
 [gd_scene format=3]
 
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf" id="fredoka_medium"]
+
 [ext_resource type="Script" path="res://Scripts/Nivel/baliza.gd" id="1_lqdbm"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2bea2"]
@@ -77,6 +79,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
 shape = SubResource("BoxShape3D_s6oh2")
 
 [node name="Rotulo" type="Label3D" parent="." unique_id=600678622]
+font = ExtResource("fredoka_medium")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.8, 0)
 pixel_size = 0.008
 billboard = 1

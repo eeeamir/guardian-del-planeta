@@ -22,7 +22,7 @@
 [ext_resource type="PackedScene" uid="uid://ihe54aavo5qp" path="res://Assets/Mundo 1/Edificios/Edificio Comercial.fbx" id="22_gw8sg"]
 [ext_resource type="PackedScene" uid="uid://b40fpjpw6kwjo" path="res://Assets/Mundo 1/Edificios/Edificio.fbx" id="23_50x2q"]
 [ext_resource type="Texture2D" uid="uid://bc3mr5vkfqad7" path="res://Assets/Mundo 1/SkyBox.png" id="24_yjgxf"]
-[ext_resource type="Script" path="res://Scripts/Nivel/dispensador.gd" id="28_yjgxf"]
+[ext_resource type="Script" uid="uid://bgf6q4aigjl8s" path="res://Scripts/Nivel/dispensador.gd" id="28_yjgxf"]
 [ext_resource type="PackedScene" uid="uid://cwyi7lga8bscq" path="res://Assets/Mundo 2/Funcionales/N37_Deposito_agua.fbx" id="29_657pi"]
 [ext_resource type="Script" uid="uid://chocko8gtroel" path="res://Scripts/Nivel/estacion_reciclaje.gd" id="estacion_logica"]
 [ext_resource type="Script" uid="uid://be6hw0p3owle5" path="res://Scripts/Sistemas/visual_ajustable.gd" id="fit_visual"]
@@ -81,6 +81,9 @@ sky_material = SubResource("PanoramaSkyMaterial_02w3n")
 background_mode = 2
 background_energy_multiplier = 0.67
 sky = SubResource("Sky_1o2o0")
+ssao_enabled = true
+ssao_radius = 0.4
+ssao_intensity = 5.0
 
 [node name="Nivel1_PrimerProblemaComunidad" type="Node3D" unique_id=1079264817]
 script = ExtResource("logic")
@@ -1122,4 +1125,3 @@ environment = SubResource("Environment_lcdqc")
 transform = Transform3D(1.25, 0, -4.440892e-15, 0, 1.25, 0, 4.440892e-15, 0, 1.25, 15.05004, 0, -9.620382)
 script = ExtResource("28_yjgxf")
 recurso = ExtResource("29_657pi")
-dimensiones = Vector3(2, 2.5, 2)

@@ -71,6 +71,7 @@ func _ready() -> void:
 	visual = Node3D.new()
 	add_child(visual)
 	rotulo = Label3D.new()
+	rotulo.font = preload("res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf")
 	rotulo.billboard = BaseMaterial3D.BILLBOARD_ENABLED
 	rotulo.font_size = 40
 	rotulo.outline_size = 9

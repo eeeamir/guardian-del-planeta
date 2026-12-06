@@ -1,27 +1,17 @@
 [gd_scene format=3 uid="uid://b3kykpjxv44fw"]
 
+[ext_resource type="Texture2D" uid="uid://dtn722hfg4prd" path="res://Img/Banners/mundo1.png" id="3_reupq"]
 [ext_resource type="Texture2D" uid="uid://cxbv7f3xs26v5" path="res://Img/Backgrounds/menu background.png" id="bg"]
 [ext_resource type="AudioStream" uid="uid://p2jxcb6g3smf" path="res://Audio/clic_menu.wav" id="click"]
+[ext_resource type="FontFile" uid="uid://bn2uwtwgr8k7n" path="res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf" id="fredoka_bold"]
+[ext_resource type="FontFile" uid="uid://hm4yyarb0tdi" path="res://Assets/Fonts/Fredoka/Fredoka-Light.ttf" id="fredoka_light"]
+[ext_resource type="FontFile" uid="uid://d02aaekxm70ia" path="res://Assets/Fonts/Fredoka/Fredoka-Regular.ttf" id="fredoka_regular"]
 [ext_resource type="Script" uid="uid://cgdoxtswfnrkd" path="res://Scripts/niveles_mundo_1.gd" id="logic"]
 [ext_resource type="Texture2D" uid="uid://d1faecmtudogj" path="res://Img/Logo/Guardian del Planeta Logo.png" id="logo"]
 [ext_resource type="Texture2D" uid="uid://d24spb715xdts" path="res://Img/Niveles/Mundo 1/Nivel 1.png" id="lvl1"]
 [ext_resource type="Texture2D" uid="uid://bfrq6tjwbrqup" path="res://Img/Niveles/Mundo 1/Nivel 2.png" id="lvl2"]
 [ext_resource type="Texture2D" uid="uid://bu4eoge614hqe" path="res://Img/Niveles/Mundo 1/Nivel 3.png" id="lvl3"]
 [ext_resource type="AudioStream" uid="uid://brx0eo4bo2m8p" path="res://Audio/musica_menu.wav" id="music"]
-
-[sub_resource type="StyleBoxFlat" id="title_panel"]
-bg_color = Color(0.015, 0.18, 0.34, 0.96)
-border_width_left = 3
-border_width_top = 3
-border_width_right = 3
-border_width_bottom = 3
-border_color = Color(0.1, 0.87, 1, 1)
-corner_radius_top_left = 17
-corner_radius_top_right = 17
-corner_radius_bottom_right = 17
-corner_radius_bottom_left = 17
-shadow_color = Color(0, 0.07, 0.15, 0.6)
-shadow_size = 7
 
 [sub_resource type="StyleBoxFlat" id="panelbg"]
 bg_color = Color(0.01569, 0.09412, 0.16863, 0.54902)
@@ -204,6 +194,17 @@ grow_vertical = 2
 mouse_filter = 2
 color = Color(0.012, 0.09, 0.2, 0.42)
 
+[node name="Mundo 1" type="TextureRect" parent="." unique_id=1659456681]
+layout_mode = 0
+offset_left = 410.0
+offset_top = 130.0
+offset_right = 1201.0
+offset_bottom = 335.0
+mouse_filter = 2
+texture = ExtResource("3_reupq")
+expand_mode = 1
+stretch_mode = 5
+
 [node name="LogoGuardian" type="TextureRect" parent="." unique_id=1065854243]
 layout_mode = 1
 offset_left = 607.0
@@ -215,28 +216,6 @@ texture = ExtResource("logo")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="BannerMundo1" type="Panel" parent="." unique_id=1249444160]
-layout_mode = 1
-offset_left = 302.0
-offset_top = 183.0
-offset_right = 1298.0
-offset_bottom = 269.0
-mouse_filter = 2
-theme_override_styles/panel = SubResource("title_panel")
-
-[node name="TituloMundo1" type="Label" parent="BannerMundo1" unique_id=2013331390]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_font_sizes/font_size = 39
-text = "MUNDO 1 - RESIDUOS Y COMUNIDAD"
-horizontal_alignment = 1
-vertical_alignment = 1
-
 [node name="Subtitulo" type="Label" parent="." unique_id=1188425487]
 layout_mode = 1
 offset_left = 500.0
@@ -244,6 +223,7 @@ offset_top = 275.0
 offset_right = 1100.0
 offset_bottom = 323.0
 theme_override_colors/font_color = Color(0.95, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_light")
 theme_override_font_sizes/font_size = 25
 text = "Selecciona un nivel"
 horizontal_alignment = 1
@@ -295,6 +275,7 @@ stretch_mode = 6
 custom_minimum_size = Vector2(0, 62)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_bold")
 theme_override_font_sizes/font_size = 22
 text = "Primer problema en la comunidad"
 horizontal_alignment = 1
@@ -305,6 +286,7 @@ autowrap_mode = 3
 custom_minimum_size = Vector2(0, 54)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.85, 1, 0.8, 1)
+theme_override_fonts/font = ExtResource("fredoka_regular")
 theme_override_font_sizes/font_size = 17
 text = "Estado del nivel"
 horizontal_alignment = 1
@@ -317,6 +299,7 @@ layout_mode = 2
 mouse_default_cursor_shape = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_bold")
 theme_override_font_sizes/font_size = 27
 theme_override_styles/normal = SubResource("green_normal")
 theme_override_styles/pressed = SubResource("green_pressed")
@@ -352,6 +335,7 @@ stretch_mode = 6
 custom_minimum_size = Vector2(0, 62)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_bold")
 theme_override_font_sizes/font_size = 22
 text = "Basura desde el aire"
 horizontal_alignment = 1
@@ -362,6 +346,7 @@ autowrap_mode = 3
 custom_minimum_size = Vector2(0, 54)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.85, 1, 0.8, 1)
+theme_override_fonts/font = ExtResource("fredoka_regular")
 theme_override_font_sizes/font_size = 17
 text = "Estado del nivel"
 horizontal_alignment = 1
@@ -374,6 +359,7 @@ layout_mode = 2
 mouse_default_cursor_shape = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_bold")
 theme_override_font_sizes/font_size = 27
 theme_override_styles/normal = SubResource("green_normal")
 theme_override_styles/pressed = SubResource("green_pressed")
@@ -409,6 +395,7 @@ stretch_mode = 6
 custom_minimum_size = Vector2(0, 62)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_bold")
 theme_override_font_sizes/font_size = 22
 text = "JEFE FINAL - Rey Basurón"
 horizontal_alignment = 1
@@ -419,6 +406,7 @@ autowrap_mode = 3
 custom_minimum_size = Vector2(0, 54)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.85, 1, 0.8, 1)
+theme_override_fonts/font = ExtResource("fredoka_regular")
 theme_override_font_sizes/font_size = 17
 text = "Estado del nivel"
 horizontal_alignment = 1
@@ -431,6 +419,7 @@ layout_mode = 2
 mouse_default_cursor_shape = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_bold")
 theme_override_font_sizes/font_size = 27
 theme_override_styles/normal = SubResource("red_normal")
 theme_override_styles/pressed = SubResource("red_pressed")
@@ -447,6 +436,7 @@ offset_bottom = 878.0
 mouse_default_cursor_shape = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_bold")
 theme_override_font_sizes/font_size = 27
 theme_override_styles/normal = SubResource("red_normal")
 theme_override_styles/pressed = SubResource("red_pressed")
@@ -476,6 +466,7 @@ offset_top = 284.0
 offset_right = 1540.0
 offset_bottom = 324.0
 theme_override_colors/font_color = Color(0.75, 1, 0.6, 1)
+theme_override_fonts/font = ExtResource("fredoka_bold")
 theme_override_font_sizes/font_size = 22
 text = "XP total: 0"
 
