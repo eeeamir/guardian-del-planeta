@@ -266,6 +266,7 @@ func _crear_refuerzos() -> void:
 # ------------------------------------------------------------ Combate
 
 func _process(delta: float) -> void:
+	if fase >= 4: return
 	_t += delta
 	_torbellino.rotation.y += delta * (1.6 if fase == 2 else 0.9)
 	var s: float = lerpf(_torbellino.scale.x, _escala_objetivo, minf(1.0, delta * 2.0))
@@ -382,10 +383,18 @@ func _derrotar() -> void:
 	_blanco.queue_free()
 	_rotulo.visible = false
 	Sonidos.reproducir("victoria", -4.0)
-	var t: Tween = create_tween()
-	t.tween_property(_torbellino, "scale", Vector3.ONE * 0.01, 1.6).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_IN)
-	t.parallel().tween_property(_nucleo, "scale", Vector3.ONE * 0.01, 1.2)
-	t.tween_callback(hide)
+	# Each layer unravels upward; the nucleus fades as the atmosphere recovers.
+	for i in range(_torbellino.get_child_count()):
+		var capa := _torbellino.get_child(i) as Node3D
+		var t: Tween = create_tween()
+		t.tween_interval(i * 0.10)
+		t.tween_property(capa, "position", capa.position + Vector3(sin(i)*2.5, 3.0, cos(i)*2.5), 1.6)
+		t.parallel().tween_property(capa, "scale", Vector3.ONE * 0.01, 1.6)
+	var nucleo_t: Tween = create_tween()
+	nucleo_t.tween_property(_nucleo, "scale", Vector3.ONE * 0.01, 2.7)
+	nucleo_t.tween_interval(0.7)
+	nucleo_t.tween_callback(hide)
+
 	contaminacion_cambiada.emit(0.0)
 	fase_cambiada.emit(4)
 	derrotado.emit()

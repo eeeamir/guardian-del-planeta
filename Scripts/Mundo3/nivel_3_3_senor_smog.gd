@@ -21,6 +21,11 @@ var _restaurando: bool = false
 var _fov_base: float = 0.0
 var _origen_camara: Vector3 = Vector3.ZERO
 var _victoria: bool = false
+var en_cinematica: bool = false
+var _camara_cine: Camera3D
+var _pausados_cine: Dictionary = {}
+var _fisica_cine: bool = true
+var _bloqueo_cine: bool = false
 var _barrera: StaticBody3D
 
 
@@ -48,7 +53,7 @@ func frase_final() -> String:
 	return "El cielo se despeja cuando apagamos las fuentes de humo, no solo cuando lo filtramos."
 
 func siguiente_nivel() -> String:
-	return ""
+	return "res://Scenes/Mundo4/nivel_1_costa.tscn"
 
 
 func datos_mision() -> Dictionary:
@@ -149,6 +154,7 @@ func _actualizar_todo() -> void:
 # ================================================================== Jefe
 
 func _process(delta: float) -> void:
+	if en_cinematica: return
 	super._process(delta)
 	if terminado or presentado or jefe == null or not _repaso_listo():
 		return
@@ -159,14 +165,61 @@ func _process(delta: float) -> void:
 		_presentar_jefe()
 
 
+func _iniciar_cinematica() -> void:
+	en_cinematica = true
+	_fisica_cine = jugador.is_physics_processing()
+	_bloqueo_cine = bool(jugador.get("bloqueado"))
+	jugador.set("bloqueado", true)
+	jugador.set_physics_process(false)
+	jugador.set("accion_disparo", false)
+	jugador.set("proyectil_de_esta_animacion", true)
+	(jugador.get("clics_pendientes") as Array).clear()
+	(jugador.get("objetivos_en_cola") as Array).clear()
+	jugador.velocity = Vector3.ZERO
+	_pausados_cine.clear()
+	var actores: Array = enemigos.duplicate()
+	for grupo in ["proyectil_enemigo", "smog"]:
+		actores.append_array(get_tree().get_nodes_in_group(grupo))
+	for actor in actores:
+		if is_instance_valid(actor) and actor != jefe:
+			_pausados_cine[actor] = actor.process_mode
+			actor.process_mode = Node.PROCESS_MODE_DISABLED
+	_camara_cine = Camera3D.new()
+	add_child(_camara_cine)
+	_camara_cine.global_transform = camara.global_transform
+	_camara_cine.fov = camara.fov
+	_camara_cine.make_current()
+
+func _cerrar_cinematica() -> void:
+	camara.make_current()
+	_camara_cine.queue_free()
+	for actor in _pausados_cine:
+		if is_instance_valid(actor): actor.process_mode = _pausados_cine[actor]
+	_pausados_cine.clear()
+	jugador.set("bloqueado", _bloqueo_cine)
+	jugador.set_physics_process(_fisica_cine)
+	jugador.set("invulnerable", maxf(1.5, float(jugador.get("invulnerable"))))
+	en_cinematica = false
+
 func _presentar_jefe() -> void:
 	presentado = true
-	_encuadre_arena()
-	hud.mostrar_barra_jefe(TITULO_BARRA, 100.0, 100.0, "¡El Señor Smog despierta!")
-	hud.mostrar_mensaje("¡El SEÑOR SMOG! Absorbe las nubes que lanza con el PURIFICADOR.", 4.0)
+	_iniciar_cinematica()
+	hud.mostrar_mensaje("SEÑOR SMOG · Un desequilibrio alimentado por las emisiones", 4.0)
 	Sonidos.reproducir("rugido_basuron", -4.0, 0.8)
+	var centro: Vector3 = jefe.global_position + Vector3.UP * 3.8
+	var llegada: Vector3 = jefe.global_position + Vector3(10, 8, 15)
+	var destino := Transform3D(Basis.IDENTITY, llegada).looking_at(centro, Vector3.UP)
+	var t: Tween = create_tween()
+	t.tween_property(_camara_cine, "global_transform", destino, 1.6).set_trans(Tween.TRANS_SINE)
+	t.tween_interval(1.1)
+	await t.finished
+	_encuadre_arena()
+	var regreso: Tween = create_tween()
+	regreso.tween_property(_camara_cine, "global_transform", camara.global_transform, 0.8)
+	await regreso.finished
+	_cerrar_cinematica()
+	hud.mostrar_barra_jefe(TITULO_BARRA, 100.0, 100.0, "Purifica sus nubes")
 	jefe.empezar(1)
-
 
 ## En la arena la cámara se aleja para ver al jefe, las fuentes y las torres.
 ## Idempotente: no acumula al reaparecer.
@@ -217,6 +270,10 @@ func _al_derrotar_jefe() -> void:
 	if _victoria:
 		return
 	_victoria = true
+	_iniciar_cinematica()
+	var centro: Vector3 = jefe.global_position + Vector3.UP * 3.8
+	_camara_cine.global_position = jefe.global_position + Vector3(9,8,17)
+	_camara_cine.look_at(centro)
 	hud.ocultar_barra_jefe()
 	hud.mostrar_mensaje("¡El Señor Smog se deshace! El cielo vuelve a verse azul.", 4.0)
 	for e in emisores:
@@ -225,7 +282,8 @@ func _al_derrotar_jefe() -> void:
 	for r in jefe.refuerzos_pendientes():
 		r.call("restaurar_neutralizado", [])
 	_actualizar_todo()
-	await get_tree().create_timer(2.5, false).timeout
+	await get_tree().create_timer(3.8, false).timeout
+	_cerrar_cinematica()
 	terminar_nivel(int(D.XP["nivel_jefe"]))
 
 
@@ -347,6 +405,16 @@ func _tareas_extra_nivel() -> Array:
 	var trs: int = torres.filter(func(t): return t.get("activa")).size()
 	return [gens + trs + (1 if _fase() >= 4 else 0), generadores.size() + torres.size() + 1]
 
+
+func _actualizar_color_mundo() -> void:
+	if not _victoria:
+		super._actualizar_color_mundo()
+		return
+	if _entorno == null: return
+	var t: Tween = create_tween()
+	t.tween_property(_entorno,"fog_density",0.0,3.2)
+	t.parallel().tween_property(_entorno,"adjustment_saturation",1.05,3.2)
+	_entorno.background_color = Color(0.30,0.62,0.87)
 
 func densidad_smog_inicial() -> float:
 	return 0.03
