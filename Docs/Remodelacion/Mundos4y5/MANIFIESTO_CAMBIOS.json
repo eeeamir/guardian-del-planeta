@@ -1,0 +1,992 @@
+{
+  "rama": "integracion/juego-completo",
+  "head": "302a8958571986c4e6370b4643c36746fab8d9c4",
+  "archivos": [
+    {
+      "archivo": "Assets/Mundo 4/Terreno/oceano.gdshader",
+      "bytes": 845,
+      "sha256": "2f4323f55236dc2b33e417230d1df27d171827073a037a8a26f264602ca342e3"
+    },
+    {
+      "archivo": "Docs/Integracion/Mundos4y5/ejecutar_qa.py",
+      "bytes": 3596,
+      "sha256": "ca0f9a9f8fc3a24a22417689a299daa0083b8dbfa24b5441846d3b8957fbae2e"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/4-1_assets.json",
+      "bytes": 33858,
+      "sha256": "64662340a44e36e00d49f732972cf3aa0f255ba94d1c3af0ebaa3fa021e6cdd8"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/4-1_contratos.json",
+      "bytes": 17708,
+      "sha256": "858c84590b65be9cc133bd4b31a5b1959617741b346976639d09332a84e5950b"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/4-2_assets.json",
+      "bytes": 31872,
+      "sha256": "ee4a51ce2ec61ac51bf06dfaed5ca7ab795c5fde264984c8b591c7f0bab26eca"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/4-2_contratos.json",
+      "bytes": 17965,
+      "sha256": "4aa8ccc8c4474b0bca86754adaef0b08b3cb2a187fab601fa5cca33772b33bd9"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/4-3_assets.json",
+      "bytes": 33451,
+      "sha256": "414e98476bad2a08ea1f324adab12b67185fa7bf6b84c766af880c9bdae6d7a2"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/4-3_contratos.json",
+      "bytes": 26266,
+      "sha256": "e34f4d2ed4213b3a93bb91d8bf0d0d4e41560683d558217f3021664156c10a85"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/5-1_assets.json",
+      "bytes": 29291,
+      "sha256": "627c7c8d1d07d91d663a6e32217c9b933745c467d400b627a51fe8eb1778619d"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/5-1_contratos.json",
+      "bytes": 17282,
+      "sha256": "6bfe67f2bcded5a9db37b0df20327db0ff3e0d569ed57949debd61dedb89b943"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/5-2_assets.json",
+      "bytes": 33714,
+      "sha256": "fe9e5079fc66cc01bb2c14413a8cda0dd19a5ab99ff60fdbd333f1b2b0006937"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/5-2_contratos.json",
+      "bytes": 23539,
+      "sha256": "c6e443ee2c5b8e234a6072ae8f18ab62c9bf62ff4dd03690e757a2a194645046"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/5-3_assets.json",
+      "bytes": 35713,
+      "sha256": "cd55df20e20ff319e125d74799ea06e9e489d570d4a93919946fe5420235dde4"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/5-3_contratos.json",
+      "bytes": 34490,
+      "sha256": "8127bda7ee1ef480ca06f8ca6afb2b6ac7e3836bf80670cbf32995563e151959"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/CRITERIOS_ACEPTACION.md",
+      "bytes": 251000,
+      "sha256": "f8fa362c0a1389607dc8df68417fe12aec9e36c1ac7ce131653c1415df5727ad"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/DECISIONES.md",
+      "bytes": 3790,
+      "sha256": "ee554fec72afeaa3f7ba72cee7729f88a3193d028a040ba873aacff9d4af7d6b"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/DEFECTOS_Y_RETEST.md",
+      "bytes": 2528,
+      "sha256": "4ecef8dd3b22dafc0105b756159c0ac29a923da22f93b6b7343170e67282d38a"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-1_botas.png",
+      "bytes": 326874,
+      "sha256": "ceb5a0031d585561c5ef95f6ece7cf6a8312b60698a9012f8e391260922c2a5d"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-1_botas.png.import",
+      "bytes": 969,
+      "sha256": "8d3b7895891cffcf065f37c5c3d85dc7de80757443791f254b6b8bff4f1252c0"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-1_general.png",
+      "bytes": 275856,
+      "sha256": "336b5a22916471c8a3cf3eceac0c2915e36dcad0fc8e0d9831d70293bb9ee7b8"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-1_general.png.import",
+      "bytes": 976,
+      "sha256": "7f949ce3f9bac1b777a2b5f4dd8fffe7553e496191bb1a305c3fdcd414fc02f6"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-1_jugador.png",
+      "bytes": 271300,
+      "sha256": "c4243de88ed0100524cc79a6f2dc632bda00129179af0903c1ea11cd42988a4b"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-1_jugador.png.import",
+      "bytes": 976,
+      "sha256": "db4f1c38016620c95820e036be463d0f6b1bd8aada43df20f2c532a5d8bc2f51"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-1_planta.png",
+      "bytes": 76797,
+      "sha256": "a76435cc222a74420f7fd141b61a613472b05c9a40be8fb93a03fdd70cf8f32e"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-1_planta.png.import",
+      "bytes": 973,
+      "sha256": "9abc1ecbb1eb63afd43f0d39570be3e29f1722dea6a6d2f8723059a5ba0a79f5"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-1_qa.json",
+      "bytes": 2555,
+      "sha256": "023a78e1950800fb23561ecdb96184f01b145e47b3528f3c7ae0d40a5a1a92d8"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-1_restaurado.png",
+      "bytes": 260915,
+      "sha256": "d99c21208867890c74257cf4e0badff7a961699822696d7664c08c379b7932fd"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-1_restaurado.png.import",
+      "bytes": 985,
+      "sha256": "0467ab7f75ead84eab22c714875433db9702bbbe90951c6c8d41f49e22333ed5"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-1_revision_general.png",
+      "bytes": 275311,
+      "sha256": "69c21b28ad4cb81f43afa7104d958bed3373189561bd30896bcba53100d1385c"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-1_revision_general.png.import",
+      "bytes": 1003,
+      "sha256": "3a787d2fb3ab81286228cb171fc807544c2a5048caba662625c1f363a462a915"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-1_revision_jugador.png",
+      "bytes": 283401,
+      "sha256": "2c2babf10650cff2859e10d78eeab3f540375684e4015283805cbdefbdf18620"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-1_revision_jugador.png.import",
+      "bytes": 1003,
+      "sha256": "2f6e011665fc79252268eff0403d1bad9062a0ee130639181eabff3e94722372"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-1_revision_restaurado.png",
+      "bytes": 260894,
+      "sha256": "c5fd2df93634d6f924beef1a65a166395d73e1288d166474c70939b0252e8a03"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-1_revision_restaurado.png.import",
+      "bytes": 1011,
+      "sha256": "b7a8060a9a32da5778c11f8eb7ba3e676d887889b5976b80d9a37a51bf36d79d"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-2_botas.png",
+      "bytes": 306857,
+      "sha256": "281dc2066127a0c127dd411dc1781d75a669347ee9643b9a5aaba577f4420ad0"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-2_botas.png.import",
+      "bytes": 969,
+      "sha256": "3b2854349b65c737293b71c012c328f9240cc493a3ee562baca34b4a0d08659c"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-2_general.png",
+      "bytes": 269282,
+      "sha256": "29cc25f6dd684189d3f58593c405dafd5b26c5f6f1962e45071ba64a77a605d0"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-2_general.png.import",
+      "bytes": 976,
+      "sha256": "bceac23437b82038ab27ed6ad5cfbeb94fa4dffa3d795bf5f6fc5b1a19b68e67"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-2_jugador.png",
+      "bytes": 283232,
+      "sha256": "caf7d56da8180adc5b845d178b98c36b87e0e923f85c4c8475062547bca5968a"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-2_jugador.png.import",
+      "bytes": 976,
+      "sha256": "bc1ffa336ccefd09b5cbfa73b1397d1621d70189e0bfbaad39b9e0765cea99c7"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-2_planta.png",
+      "bytes": 73881,
+      "sha256": "a94b7dd89c3b3bcf9e7551a35482b884aa1a509c104a2d55c0df0be7e77f5137"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-2_planta.png.import",
+      "bytes": 973,
+      "sha256": "809f2d2c411e49c737978a17f88658ceba336a9029186021c88dca7ac97b2f24"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-2_qa.json",
+      "bytes": 2645,
+      "sha256": "76315a376508f30ccffc961116e1b7e27e6cad869cc0abbd108d751011af0b61"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-2_restaurado.png",
+      "bytes": 270520,
+      "sha256": "84284f135521215edcc64ba9cb02c116f978bda83e8e5d4ea64702a85bb9622b"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-2_restaurado.png.import",
+      "bytes": 985,
+      "sha256": "47bab3f0b4ed8c1a8e28a9f569bb13f75e1f97c93c5bc3d9b296d2c6ff551547"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-2_revision_general.png",
+      "bytes": 274645,
+      "sha256": "585187169f48d56a627e39e3caae1e1bee3ab3a589ad1358f66f6b0576a9b3b2"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-2_revision_general.png.import",
+      "bytes": 1002,
+      "sha256": "ddd8d1b1dd463951535bc714e14aa48b2f51a5ccc6d884192308de35cdc2666f"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-2_revision_jugador.png",
+      "bytes": 295135,
+      "sha256": "f073d9407eb0e74f9fda54b3410248a8bd61491722b2202440458856c1fb8640"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-2_revision_jugador.png.import",
+      "bytes": 1002,
+      "sha256": "fa3425b15fd15d8511f223a81412836c0a5bb374663094af225dc1c93b61b3e3"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-2_revision_restaurado.png",
+      "bytes": 271079,
+      "sha256": "4a1e007650e735fbdd5561c9072e6e563a9581ce28e0b1aef7372c6099f3d76a"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-2_revision_restaurado.png.import",
+      "bytes": 1012,
+      "sha256": "839a0b2b14d2944333df05ee4861b03343f84b87f224ded820854ccf7305e75f"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_botas.png",
+      "bytes": 354333,
+      "sha256": "66777604294cc296043ddfc00f8e98be9c72b0ae9e1637d2ee9d09830762ffb9"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_botas.png.import",
+      "bytes": 970,
+      "sha256": "276638d29c9808ef4af31f67004c8dd7b667e993a056e8970e8c27bf9fd3fad8"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_general.png",
+      "bytes": 303536,
+      "sha256": "895e82d0ada256ba58401f0e5973fc00d7e73ea0d5f8d33f0165633c20d138e6"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_general.png.import",
+      "bytes": 976,
+      "sha256": "70b340cf4a4f5ad65e3a17e0d0e82194e822806ef51f663ce446855746330cfc"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_jugador.png",
+      "bytes": 309567,
+      "sha256": "e42fa70b0b68b8e783f8fad9c9984ab926ef69b22fbcf100d541a3fe894e0444"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_jugador.png.import",
+      "bytes": 976,
+      "sha256": "43199fd7aa2b25b1dcb95ad2700d0da15dff90155d8205809de769cae6adf1ea"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_planta.png",
+      "bytes": 86986,
+      "sha256": "385ca640e53fa30d6e7dc7bf81b8e680194b48a6f03f1e109d05cb0e7e946a3e"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_planta.png.import",
+      "bytes": 972,
+      "sha256": "f750edd8f43ad9d4d09e8962e28d703626e1d76a5a2daedd0282b865d897f162"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_presentacion.png",
+      "bytes": 344577,
+      "sha256": "cbb38b8ddab4ab774708de11ceba62fd083b3d5af7b132625167a74c77e3822c"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_presentacion.png.import",
+      "bytes": 991,
+      "sha256": "a1f4e5a8db9007387188b7d07e68d7c9d0b2f09949a8c32fa379dabd09a831ff"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_qa.json",
+      "bytes": 6959,
+      "sha256": "5832a149cbdff7e8e95084c259dd1a6bf4e958b49fba303a352e3de2b4f63bee"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_restaurado.png",
+      "bytes": 281700,
+      "sha256": "b3e10f2efe0cc542378b4a3911d447fe91f564fe5358867e60d82e30f416fb77"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_restaurado.png.import",
+      "bytes": 984,
+      "sha256": "19a09bde9408a43dfa23284b25f4d25f2277563f7214c37b0fc163da15df3edc"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_revision_general.png",
+      "bytes": 296689,
+      "sha256": "0b44b3a7cfee1a8f733ef2e50270954b4b77516db6a84847d9f45aaaca4927f0"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_revision_general.png.import",
+      "bytes": 1003,
+      "sha256": "3427728e5582542979aa972fcf1e6fd702dbe4845442f42b7046d126624509a1"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_revision_jugador.png",
+      "bytes": 331145,
+      "sha256": "f0ad00d37af39edeaea22326b91713d12e35ed955c69d93fb2427829edd13c5a"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_revision_jugador.png.import",
+      "bytes": 1002,
+      "sha256": "4ced6185abea43b2f6a65b5a182e5e734c9ae8f74ea1db84f045cd4011ceed24"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_revision_restaurado.png",
+      "bytes": 275075,
+      "sha256": "7ef1c73962dfeccbf264cc91c6870f3af77d7ed942143a2aaa1b484d318041c2"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/4-3_revision_restaurado.png.import",
+      "bytes": 1011,
+      "sha256": "7788943eaf58cd655661e183d99630df5de37067bf4e33e6ebc9d9073ec67d6e"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-1_general.png",
+      "bytes": 167533,
+      "sha256": "118b57a9b894aec846365a149d362350873c546da8da4a92c9330831e2636c6e"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-1_general.png.import",
+      "bytes": 976,
+      "sha256": "88a65c6795d2beaa2c616c80bcb17361311fe62f87ff355941474518d25dbe2b"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-1_jugador.png",
+      "bytes": 259472,
+      "sha256": "864aae896179ac774b04a21494fb58e16affb275623f4510e6b74c0685a91491"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-1_jugador.png.import",
+      "bytes": 976,
+      "sha256": "d946e104d20ab1a8775b445c6bc994f082701053e09508fc71b72ca032ea9b2f"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-1_planta.png",
+      "bytes": 41382,
+      "sha256": "fdfb91d123289efa99dedb4402e0b5bd5960c2f2e684d80e01dae2e4273ab49d"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-1_planta.png.import",
+      "bytes": 973,
+      "sha256": "c6c58441c348563231bb9ed0299af7116667365fb0c05560d1a4637d897c2e83"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-1_qa.json",
+      "bytes": 4820,
+      "sha256": "fdcc853c497169058233fcd190106d907b20010c5075c40ab075783751eb18eb"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-1_restaurado.png",
+      "bytes": 153365,
+      "sha256": "11a2e07682371dec1e5f13861f4c8d37cb08efddad7b86efc5659dd799581153"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-1_restaurado.png.import",
+      "bytes": 985,
+      "sha256": "05022d05bf632bc98b6da5d49ce6c0b3976481989d2cf004bebf8aab0feb69f0"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-1_revision_general.png",
+      "bytes": 164792,
+      "sha256": "d8fe4555780d61dcd219fba197ac5de85573850794692060d29530f0ebdb4c63"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-1_revision_general.png.import",
+      "bytes": 1002,
+      "sha256": "e3cd3a3004c6d415acd4262b4f453b81590da06bce61bef689e05f506521f5fa"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-1_revision_jugador.png",
+      "bytes": 265385,
+      "sha256": "7efe9f23338fc83acb23de5fcc3b14768857bc1d2d76e3d9d1cc37f1e70bbeb3"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-1_revision_jugador.png.import",
+      "bytes": 1002,
+      "sha256": "81004834fcfc45915efc0964102c2afa90f0e0adee6cca526ccb691dc20c7901"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-1_revision_restaurado.png",
+      "bytes": 160388,
+      "sha256": "d194bed6812da2d2dec4d1d7d69f7b4cdf6de591131d151b719729c4fa89df72"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-1_revision_restaurado.png.import",
+      "bytes": 1012,
+      "sha256": "8dcca3faef1587d5332a43b2d39598f41a3498c8608f64a64bfdfb5796ea52e5"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-2_general.png",
+      "bytes": 187835,
+      "sha256": "1f65480a92df1af5f85855859e3a46b9c77302be0aace0f80d9c4f996e2f2936"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-2_general.png.import",
+      "bytes": 976,
+      "sha256": "87d97609c2eb251b673e5b3ab016e5fd34e69581dce3f86e01f4b71a172af7b3"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-2_jugador.png",
+      "bytes": 270849,
+      "sha256": "1cf4cfdc07f04eed20e01788f1d966d6c908b8b9c684f3d11fee1af5c5ca6136"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-2_jugador.png.import",
+      "bytes": 976,
+      "sha256": "2026200981cfcfa7d1132feb790bc7902b21c5121a69509aea69d603e133c025"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-2_planta.png",
+      "bytes": 45482,
+      "sha256": "d1454a62c435f29625f45ea7fb37d71eb421848870445c7e37da58dabe7fb827"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-2_planta.png.import",
+      "bytes": 973,
+      "sha256": "ca55c0e9474d5f243b13424115fa3467013b1d4308e4ec86f24a2fe946ca61b8"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-2_qa.json",
+      "bytes": 4819,
+      "sha256": "4f9cefca1ae58709efc7e4064462b01d430118abf65d94cf4a61aa904d634754"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-2_restaurado.png",
+      "bytes": 163754,
+      "sha256": "d2e5bb2d529a6381431697e1db4d7b181a8521ef53d477f737d4bfe65471bd0c"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-2_restaurado.png.import",
+      "bytes": 985,
+      "sha256": "cb5616a4e06d795bffbcac09095f93af5bee2af7d92d98e68e9d7f8b73182038"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-2_revision_general.png",
+      "bytes": 177694,
+      "sha256": "ce1b12430404932c2d2eeed53f139997bc5b5624f6c7898e78d2b6eee29e9ee7"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-2_revision_general.png.import",
+      "bytes": 1003,
+      "sha256": "cf5e5f259ada5fac50c52d8db2ebd2ccc8e0ad5af5b20108146018abda0c4222"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-2_revision_jugador.png",
+      "bytes": 278551,
+      "sha256": "c9fa3a32c083fe9afefcdc0846f45e3b8a704c8d2b3cb876e20a2823fb503474"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-2_revision_jugador.png.import",
+      "bytes": 1003,
+      "sha256": "7e0273ce3a4c8527bc60c85228004f94e81d3d2b18e88f9c056abe69014697f6"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-2_revision_restaurado.png",
+      "bytes": 167447,
+      "sha256": "b6f7fbf6742c6740c8f141b8e9839b6a4eec8c8ad0600f61b2783a7a431574d1"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-2_revision_restaurado.png.import",
+      "bytes": 1012,
+      "sha256": "0334f6e9829bbc0043112f2d3366ad20ea87cb18e970bcbd8eb05efadd43f328"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-3_general.png",
+      "bytes": 197885,
+      "sha256": "a81162c0c47070d213f26735cd932cd25064b8cd440bd18ff58f3ef22bfe59cc"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-3_general.png.import",
+      "bytes": 976,
+      "sha256": "6e82813e47478ce44d6ca8a4047361d24e1a008dcc6adb1ed1f981a66f9c02f4"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-3_jugador.png",
+      "bytes": 295046,
+      "sha256": "70d281053a04d7b28a1d6a157e4ef500bc32c18d683217261facacbddbf3336c"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-3_jugador.png.import",
+      "bytes": 976,
+      "sha256": "5717f771f60fa8cf9ebdd8a76196292b04333f7f04468cdb6026949bdb3cb01d"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-3_planta.png",
+      "bytes": 47215,
+      "sha256": "a9b424e7eff9cef9bbdb697b638c64cd048af46d410cd2e15cb5d8c57bb1f622"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-3_planta.png.import",
+      "bytes": 973,
+      "sha256": "2c881bd19801109cc4595b0e1c50ebd319cd21bbedfff11d83b952be4d8377e3"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-3_presentacion.png",
+      "bytes": 223257,
+      "sha256": "233f112e7d03b05f9698ff984f434e645af834ea0d5ce3aa339d29f475f9f860"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-3_presentacion.png.import",
+      "bytes": 991,
+      "sha256": "ecc98a51fb772a4d4cf6da711171832ce0a47a73d4fd3924415579c04e269186"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-3_qa.json",
+      "bytes": 7001,
+      "sha256": "feb27b29d4966bc43bed6c6245de08ee509db88f476124751bf2b76a3cd4b2bc"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-3_restaurado.png",
+      "bytes": 167540,
+      "sha256": "c7f1f3a5a38a7c6fad58b54196c7ed4ba745e24fc0b8588c95f36094993b180f"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-3_restaurado.png.import",
+      "bytes": 985,
+      "sha256": "7b74af38b35cec166cc6b6cecd5754fcfde2d01da707414c2288ad3f95e741a4"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-3_revision_general.png",
+      "bytes": 188562,
+      "sha256": "b8e08c2bb05940d66a94949c9131964c1b079170dc614164f23ed983e1aac4d9"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-3_revision_general.png.import",
+      "bytes": 1003,
+      "sha256": "81599061a7e97b76f41b3b35c663b43a632ae10b4f5feaea0411c9cd3bae928b"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-3_revision_jugador.png",
+      "bytes": 307772,
+      "sha256": "16f6d0b54d65ab72b316b71f2787cc5b8a01f5cacc16d0e7206dfd25c266d285"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-3_revision_jugador.png.import",
+      "bytes": 1003,
+      "sha256": "2410be10c3282f13a5990e9e2c202ee76657d6422556d0208e75f60432a9e73e"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-3_revision_restaurado.png",
+      "bytes": 162954,
+      "sha256": "485dd1b870919ea47c5069cefd56f47e769cec2650053b97050d6d7a1924029c"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/5-3_revision_restaurado.png.import",
+      "bytes": 1010,
+      "sha256": "29f0f6153101ec2798607721a3ded5e30a979595de045c5058ea29f83942c8cb"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/integracion.json",
+      "bytes": 38192,
+      "sha256": "43dd5e6ec2a2a656b7b31fcffb1dc5e6e1fb1d5ef3126d7aabfa32aab50125db"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/integracion_visual.json",
+      "bytes": 39669,
+      "sha256": "741ed8f075a6298d33974ee4aad4492aa780ce03ab3f922b92c3a228f40801cb"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/perfil_solaris.json",
+      "bytes": 1508,
+      "sha256": "1a090064f484e26595e2857d9345b21987dd3e1f5b3274c7c474c83f9c157ce2"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/perfil_solaris_fase4_previo.json",
+      "bytes": 1005,
+      "sha256": "bc9cec1d42e596be7681fa82d00b0f58e4c1cfffc5627cb32fd31f8863716500"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/perfil_solaris_inicial.json",
+      "bytes": 975,
+      "sha256": "c5b09eb90def4778adafc609d0991e7bae20c529d1986e4016fe4618d3fd3dce"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/perfil_solaris_intermedio.json",
+      "bytes": 973,
+      "sha256": "b8289cd5881ba907408af6c4b42dc83161d9d10460ab095a86f97a23bbe97d71"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_2.json",
+      "bytes": 435,
+      "sha256": "19e78ddf937b5906eaa5c959389bfc06dfc2f1712bc2989af13810a43abc0ee3"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_2.log",
+      "bytes": 11242,
+      "sha256": "1b433c13b9d7a1226f51c87e8c01f449eef4d8417668e833ec7c8a046292fd81"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_4.json",
+      "bytes": 428,
+      "sha256": "049622b012b768dd39baa081d7b37113e35e0b1e090d18fcbffda1cc897f678c"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_4.log",
+      "bytes": 3658,
+      "sha256": "852f814ec870e18c3d8e9139f9a2767f2f0926903539b19c990b8fe158a07053"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_5.json",
+      "bytes": 428,
+      "sha256": "c53077cfd5222b9c9075d8200ee6803158d7fe2e1c2204fd1c2057ef367fc81f"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_5.log",
+      "bytes": 4478,
+      "sha256": "0be49f980401030747fc8a41078094c3996a2e5b684996a1836d948d9614553c"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_blancos4-1.json",
+      "bytes": 474,
+      "sha256": "8cae3e55e217c82ede2ccd7a44f74b167cb6a794bc7d25b09df963adbfae8fb2"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_blancos4-1.log",
+      "bytes": 641,
+      "sha256": "f97de7b8fbeabb9dad81758e0f1938a62f15167a4e671b514a11193dcfe87850"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_blancos4-2.json",
+      "bytes": 474,
+      "sha256": "f0d88edd6c49a71b8b77bc840e9ed56430d9f216ab77f0aaddf35f52d5228bcb"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_blancos4-2.log",
+      "bytes": 641,
+      "sha256": "dc7152066f167ab8c61b72deec2d4b318a484aee1010b9237f11ffd560dbebd4"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_blancos4-3.json",
+      "bytes": 474,
+      "sha256": "f9caae267190b476201b9bb16cc33dd40ba0813e3d972f4c9945b7fc5871ac38"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_blancos4-3.log",
+      "bytes": 771,
+      "sha256": "ae86ef1222bd6dbaa0f45bf3339b53a2677aea59d18716f4dcecade5f3f26cc0"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_blancos4-3_pre_retest.log",
+      "bytes": 944,
+      "sha256": "6b5e1485cf21d7da8d5992a6b79c09dae25edc50c9daa73d7d7509f0b17522e1"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_blancos5-3.json",
+      "bytes": 474,
+      "sha256": "3a558af36d6a08e24c34123ff92cc728878735c72d7985f936b1548ea3448de6"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_blancos5-3.log",
+      "bytes": 1323,
+      "sha256": "8d5becdae6b7cc4fd33c87969dbf9fdb38533fcdd5638253b9296349c3eb4ce7"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_galeria.json",
+      "bytes": 428,
+      "sha256": "c941362e77b36b7526b251ccc6b244b1f6277d2acadd40f5386a9aa6a421f17b"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_galeria.log",
+      "bytes": 819,
+      "sha256": "c30a152b87689e0ff461a964f79ccce95e67d80eb5cefeb2bebc1a27e0904718"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_import.json",
+      "bytes": 432,
+      "sha256": "edc47635d1d00c617d6b8cde7b148ad8559f7e64053934232223e1c4d97a7aa0"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_import.log",
+      "bytes": 8508,
+      "sha256": "f261943abc71b539fb7196bce90beb14631d3a76b41c839a66756b8d71742c6f"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_integracion.json",
+      "bytes": 453,
+      "sha256": "e7048435c01801df77c844189b7a98f0d9e5a42c63152f1f7548552c746429d6"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_integracion.log",
+      "bytes": 17237,
+      "sha256": "d1d607025faee55733cd817a00c06f64b99e44aebe1b319b88819fe42a20cd55"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_integracion_pre_retest.log",
+      "bytes": 17237,
+      "sha256": "d1d607025faee55733cd817a00c06f64b99e44aebe1b319b88819fe42a20cd55"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_mapa4-1.json",
+      "bytes": 449,
+      "sha256": "5a736a2c1046ff3f3284e9a770095e240d3f3336aab350dff4df558304d03c35"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_mapa4-1.log",
+      "bytes": 1443,
+      "sha256": "2e65395ac41ea70b2c072164816ab7dd4df1856064b399ccded86ec58758f988"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_mapa4-2.json",
+      "bytes": 449,
+      "sha256": "dccb1cf5e287dcce11a9ea535eb424cbac256b2525bd4938c642eb38e40295cf"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_mapa4-2.log",
+      "bytes": 1479,
+      "sha256": "c491ce7b576ca833d4af743b8eae4ca72ceffb8df15d353e05eb55fd8e796448"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_mapa4-3.json",
+      "bytes": 449,
+      "sha256": "c927fcaa83b76883b23842f53c68e3700df192f77d3d8f2204a2aec396bf332c"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_mapa4-3.log",
+      "bytes": 3531,
+      "sha256": "f33ff6195758a4d4f7c05ea6a00aac2d213f9d31a2b9b5f59390622f67417afa"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_mapa5-1.json",
+      "bytes": 449,
+      "sha256": "25d25d9f4312d02ccaa9f5f84f373304769db4e7345d45e7321360e3515301b6"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_mapa5-1.log",
+      "bytes": 2520,
+      "sha256": "149bb895e758f2a29e6a29e28b3fc912b6a6f7f52d6817c311ffc4763bf948fe"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_mapa5-2.json",
+      "bytes": 449,
+      "sha256": "431d715655f35040f05ad57393dc17eb6cabe4cd2052ffbda85ddd71bb4532d8"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_mapa5-2.log",
+      "bytes": 2519,
+      "sha256": "caeda8dcb990640d2fe9aa60d13939a940a8122538492fea20577df4a71df8a4"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_mapa5-3.json",
+      "bytes": 449,
+      "sha256": "870b6aff87eca7fde54fef15055f9245fd4cce0f44d0a566511754368c83dba7"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_mapa5-3.log",
+      "bytes": 3520,
+      "sha256": "8bb1c3b234ef2555a464aea9b681b7c3b9e27fd983f1eccdc45c56f6950e9c4e"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_perfil.json",
+      "bytes": 427,
+      "sha256": "3f31a932da0087f876d5e1fccd9be420114184829918c65effb93cfe4f67fa81"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_perfil.log",
+      "bytes": 1729,
+      "sha256": "a69fb5f298308aa3c7faad1800de24e68ae77e099ef92b1ce7ecf7eed74554d7"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_regresion.json",
+      "bytes": 448,
+      "sha256": "fab01f202f26b919ce59b48eecc4922e39ac465c37785a5b71c3cadea7ac3b24"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_regresion.log",
+      "bytes": 2787,
+      "sha256": "07a2c321a24e42d715d52d4220940f1f85a309312367bedeb610f2e8cd0a481d"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_visual.json",
+      "bytes": 429,
+      "sha256": "ab4872ccce8126d11230007310698a408185614f766cd465098ae594e7e8ef90"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/Evidencias/qa_visual.log",
+      "bytes": 17891,
+      "sha256": "833343d40256a6bc39549ad0f500938cbba72e136a2bdea4162b29035f61c156"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/INFORME_ENTREGA.md",
+      "bytes": 11987,
+      "sha256": "aad2f1a359fa3d365aa754dc6940ade35ba1853b436912a22fb253fe17c4b54e"
+    },
+    {
+      "archivo": "Docs/Remodelacion/Mundos4y5/QA_180_REMODELACION.md",
+      "bytes": 43658,
+      "sha256": "600d40df7fbcc2204cc6beb5afb2c8b794c516021635cd907d3d603e8a2ad5e0"
+    },
+    {
+      "archivo": "Scenes/Mundo4/nivel_1_costa.tscn",
+      "bytes": 70060,
+      "sha256": "ed979a2f89b47096bd3c19ebe0ad0ad5b25a9cc9395a4e9a76039ba782b09fe0"
+    },
+    {
+      "archivo": "Scenes/Mundo4/nivel_2_amenazas.tscn",
+      "bytes": 68028,
+      "sha256": "ca2aa447eccf9ff278fdde99a33b279c674b83927e2eabaf02f9e77373afa9bc"
+    },
+    {
+      "archivo": "Scenes/Mundo4/nivel_3_kraken.tscn",
+      "bytes": 74529,
+      "sha256": "1108d071a6c00c4a55b843fedce8fe3e9f6543da04b722f5779c867d2fd7c300"
+    },
+    {
+      "archivo": "Scenes/Mundo5/nivel_1_vuelo.tscn",
+      "bytes": 66742,
+      "sha256": "a06535863c6626c4550b7c1f3e4a49a205b5f30fd25de06b895ab1449f08c2ca"
+    },
+    {
+      "archivo": "Scenes/Mundo5/nivel_2_escudos.tscn",
+      "bytes": 73836,
+      "sha256": "94befb3ded294fb12a58e5daf52d3ec1eb26b050a459e5a4c210b8f40d2896f9"
+    },
+    {
+      "archivo": "Scenes/Mundo5/nivel_3_solaris.tscn",
+      "bytes": 81192,
+      "sha256": "b98618a4d96c8095bfac42491da1020bff5c8284231f9a7234f3e8ad7cc34e84"
+    },
+    {
+      "archivo": "Scripts/Sistemas/Avanzados/compuerta.gd",
+      "bytes": 661,
+      "sha256": "b42d91f335253f0927d723442b6b446345b93a8438a33d0c0fbc079c407aedac"
+    },
+    {
+      "archivo": "Scripts/Sistemas/Avanzados/compuerta.gd.uid",
+      "bytes": 20,
+      "sha256": "76927e09f756ae959f645d4f7bd89029168cff8561b361112fed70e7a68731e3"
+    },
+    {
+      "archivo": "Scripts/Sistemas/Avanzados/decoracion_agrupada.gd",
+      "bytes": 2732,
+      "sha256": "eb381028ed1fbe3e960bd923d58847c25ba2c71aeb0c55facbc01d06fb07e7dd"
+    },
+    {
+      "archivo": "Scripts/Sistemas/Avanzados/decoracion_tematica.gd",
+      "bytes": 1039,
+      "sha256": "6eeffbf5c2e1f11b745b6ca25b1fa7c1dce51a5af15b59184acac23274876ae7"
+    },
+    {
+      "archivo": "Scripts/Sistemas/Avanzados/decoracion_tematica.gd.uid",
+      "bytes": 20,
+      "sha256": "85753d98709810e86731108a40d4e06fcbc4f0bc7a88603a952277c411323a54"
+    },
+    {
+      "archivo": "Scripts/Sistemas/Avanzados/dispensador.gd",
+      "bytes": 2531,
+      "sha256": "f4bd5159c25be4e34db33973bec0cbcc88fec9a5d61fd90d5b9b6cdfb5d84c81"
+    },
+    {
+      "archivo": "Scripts/Sistemas/Avanzados/nivel.gd",
+      "bytes": 29818,
+      "sha256": "2fc4fdacb918a0d8cd94d0a9fb09f158f7d4e26f0585884ecdeb5ff58e682aaf"
+    },
+    {
+      "archivo": "Scripts/Sistemas/Avanzados/objetivo.gd",
+      "bytes": 18414,
+      "sha256": "c640b6a5f23c28d5f7ffef5802bc2dd9d48c50ee405892469796d7757e43800f"
+    },
+    {
+      "archivo": "Scripts/Sistemas/Avanzados/riesgo_ambiental.gd",
+      "bytes": 3426,
+      "sha256": "c8c97574f903209452b473e5ec45fceedfe8be0f19f3a2c6fd4172261f760599"
+    },
+    {
+      "archivo": "Scripts/Sistemas/jefe_ambiental.gd",
+      "bytes": 13312,
+      "sha256": "e15dfa3d273de54c578a1fc4ef2ff1b0e30e382f6b6b6c1a53757b9aa6532dbf"
+    },
+    {
+      "archivo": "Tests/Integracion/qa_mundos45.gd",
+      "bytes": 24382,
+      "sha256": "ae0ccd03ee56878a6d338204148e8e3f5943c9ebb8fcc6e92b662388a0a9c522"
+    },
+    {
+      "archivo": "Tests/Remodelacion/qa_blancos.gd",
+      "bytes": 912,
+      "sha256": "ffbdd15a63587bc298fda05945dc8f84e4eb5c9174a9fcc5d26a412d897e6aa6"
+    },
+    {
+      "archivo": "Tests/Remodelacion/qa_blancos.gd.uid",
+      "bytes": 19,
+      "sha256": "b09529adda445968ea8fff90935de448be8e8791c97400c452cd5dfc8f10a457"
+    },
+    {
+      "archivo": "Tests/Remodelacion/qa_blancos.tscn",
+      "bytes": 174,
+      "sha256": "03654bfae75b36f297e47a5692e53c0a8c7b986c86d7d3357683d808d918ee1e"
+    },
+    {
+      "archivo": "Tests/Remodelacion/qa_galeria.gd",
+      "bytes": 1960,
+      "sha256": "f7d4b663f75658d1d8ffa4413f9ffffb097b04d78ce57cb3c089543c0fc8fea8"
+    },
+    {
+      "archivo": "Tests/Remodelacion/qa_galeria.gd.uid",
+      "bytes": 20,
+      "sha256": "8a7ce0a82866823a31c5499a985a40698d0b279067ce934973e93d45270b79c6"
+    },
+    {
+      "archivo": "Tests/Remodelacion/qa_galeria.tscn",
+      "bytes": 174,
+      "sha256": "a338d6e4c968853ad4d1a19200d8f2a3f80b3876ba6b9859c34a0d18a9bf304d"
+    },
+    {
+      "archivo": "Tests/Remodelacion/qa_mapa.gd",
+      "bytes": 3812,
+      "sha256": "8a108f509d047fbe40d815fe843eef568bc5038df1eec0468afceb18f0995542"
+    },
+    {
+      "archivo": "Tests/Remodelacion/qa_mapa.gd.uid",
+      "bytes": 20,
+      "sha256": "0a4584ede5e8ea04cc07da306d576daa6f997934f324daf91eecc2f395c0deb6"
+    },
+    {
+      "archivo": "Tests/Remodelacion/qa_mapa.tscn",
+      "bytes": 171,
+      "sha256": "1348d5233e5c3a7de43ae5e5cb0fce9be2d440493ba5c1a74842d591c9fae1ef"
+    },
+    {
+      "archivo": "Tests/Remodelacion/qa_perfil.gd",
+      "bytes": 2383,
+      "sha256": "9dd8a3ebb910f3afdf5002169c4947012ba61169636c4f4b6f335a21be293df3"
+    },
+    {
+      "archivo": "Tests/Remodelacion/qa_perfil.gd.uid",
+      "bytes": 20,
+      "sha256": "ed7ffea874c72d69bc1f3b61511fb19713a515b343116b7f039d911623712fea"
+    },
+    {
+      "archivo": "Tests/Remodelacion/qa_perfil.tscn",
+      "bytes": 173,
+      "sha256": "d2899343648ab6c2b37e531a4643a3f6a88ec9cee5e9ac73625de69f0c396d8e"
+    },
+    {
+      "archivo": "Tools/Remodelacion/catalogo.json",
+      "bytes": 64461,
+      "sha256": "ffe9361f11144ed00a09c61518509df68481a03c99539b190c517b53d217c856"
+    },
+    {
+      "archivo": "Tools/Remodelacion/documentar.py",
+      "bytes": 11965,
+      "sha256": "b3dd5b42d1c48439ec31d95de402522e0651e34efcfe9077cfd7ba09eb7361ec"
+    },
+    {
+      "archivo": "Tools/Remodelacion/generar_nivel.py",
+      "bytes": 20800,
+      "sha256": "6e67e1d26af8f4563264f6654a085fc7975b89c296c8a7df6e637de5035564e7"
+    }
+  ],
+  "nota": "No incluye su propio hash. Cambios locales sin commit; ninguna publicación."
+}

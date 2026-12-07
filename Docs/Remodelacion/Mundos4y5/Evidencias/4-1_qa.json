@@ -1,0 +1,144 @@
+{
+	"fallos": 0,
+	"fps_muestra": 25.0,
+	"nivel": "4-1",
+	"nota": "Muestra breve, no sustituye 20 minutos ni prueba humana",
+	"pruebas": 27,
+	"registros": [
+		{
+			"aprobado": true,
+			"caso": "entrada sobre suelo a altura cero",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 consumo Limpieza",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 independencia Limpieza",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 consumo Sembrador",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 independencia Sembrador",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 consumo Riego",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 independencia Riego",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 consumo Desarmador",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 independencia Desarmador",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 consumo Purificador",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 independencia Purificador",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 consumo Red",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 independencia Red",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 consumo Hielo",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 independencia Hielo",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 Q conserva herramientas disponibles",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 botón disponible Red",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 botón disponible Desarmador",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "pausa con entrada",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "reanuda con entrada",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "recorrido físico inicial libre",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "límite físico visible x=-13.0",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "límite físico visible x=13.0",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "EcoDato dentro del perímetro",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "EcoDato dentro del perímetro",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "EcoDato dentro del perímetro",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 clic real / animación / raycast R01",
+			"nivel": "4-1"
+		}
+	]
+}

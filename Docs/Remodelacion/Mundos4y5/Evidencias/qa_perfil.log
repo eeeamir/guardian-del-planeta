@@ -1,0 +1,11 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Your video card drivers are known to have low quality OpenGL 3.3 support, switching to ANGLE.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8229)
+OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: aaebda1c5a40) - Compatibility - Using Device: Google Inc. (Intel) - ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)
+
+{ "caso": "Solaris fase 4 con HUD y sombras principales", "fps_promedio": 25.92998902962, "frame_mediana_ms": 38.742, "frame_p95_ms": 47.463, "segundos": 10.027, "cuadros": 260, "draw_calls": 473.0, "triangulos": 101856.0 }
+{ "caso": "Solaris fase 4 con atlas de sombras 1024", "fps_promedio": 32.0167564332735, "frame_mediana_ms": 30.851, "frame_p95_ms": 34.77, "segundos": 10.026, "cuadros": 321, "draw_calls": 473.0, "triangulos": 101856.0 }
+{ "caso": "Solaris sin HUD", "fps_promedio": 43.209260552839, "frame_mediana_ms": 23.063, "frame_p95_ms": 26.382, "segundos": 10.021, "cuadros": 433, "draw_calls": 360.0, "triangulos": 91236.0 }
+{ "caso": "Solaris sin sombras", "fps_promedio": 38.1732787049066, "frame_mediana_ms": 25.896, "frame_p95_ms": 32.937, "segundos": 10.007, "cuadros": 382, "draw_calls": 227.0, "triangulos": 59188.0 }
+{ "caso": "Solaris sin animar jefe", "fps_promedio": 41.5916816636673, "frame_mediana_ms": 23.228, "frame_p95_ms": 30.28, "segundos": 10.002, "cuadros": 416, "draw_calls": 227.0, "triangulos": 59188.0 }
+{ "caso": "Solaris sin decoración", "fps_promedio": 50.1899620075985, "frame_mediana_ms": 19.01, "frame_p95_ms": 24.953, "segundos": 10.002, "cuadros": 502, "draw_calls": 200.0, "triangulos": 22194.0 }

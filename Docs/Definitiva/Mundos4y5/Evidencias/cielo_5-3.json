@@ -1,0 +1,47 @@
+{
+	"alcance": "Escenarios físicos preparados; no partida completa.",
+	"fallos": 4,
+	"pruebas": 8,
+	"registros": [
+		{
+			"aprobado": true,
+			"caso": "5-3 vacío real sin puente invisible",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": false,
+			"caso": "5-3 E inicia vuelo físico",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": false,
+			"caso": "5-3 vuelo consume 30 energía",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 pose aérea articulada sobre esqueleto original",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": false,
+			"caso": "5-3 vuelo inclina el cuerpo",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": false,
+			"caso": "5-3 aterrizaje seguro sin caída",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 caer al vacío termina el intento",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 vacío obliga a reiniciar el nivel",
+			"nivel": "5-3"
+		}
+	]
+}

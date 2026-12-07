@@ -1,0 +1,17 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Your video card drivers are known to have low quality OpenGL 3.3 support, switching to ANGLE.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8229)
+OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: aaebda1c5a40) - Compatibility - Using Device: Google Inc. (Intel) - ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)
+
+QA CARGA inicio res://Scenes/Mundo5/nivel_3_solaris.tscn
+QA CARGA recursos ms=5762
+QA CARGA instancia ms=5945
+QA CARGA ready ms=6502
+PASS | 5-3 vacío real sin puente invisible
+FAIL | 5-3 E inicia vuelo físico
+FAIL | 5-3 vuelo consume 30 energía
+PASS | 5-3 pose aérea articulada sobre esqueleto original
+FAIL | 5-3 vuelo inclina el cuerpo
+FAIL | 5-3 aterrizaje seguro sin caída
+PASS | 5-3 caer al vacío termina el intento
+PASS | 5-3 vacío obliga a reiniciar el nivel

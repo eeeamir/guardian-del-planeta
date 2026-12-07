@@ -1,0 +1,41 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Your video card drivers are known to have low quality OpenGL 3.3 support, switching to ANGLE.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8229)
+OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: aaebda1c5a40) - Compatibility - Using Device: Google Inc. (Intel) - ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)
+
+QA CARGA inicio res://Scenes/Mundo4/nivel_1_costa.tscn
+QA CARGA recursos ms=1911
+QA CARGA instancia ms=1952
+QA CARGA ready ms=2224
+PASS | entrada jugable 4-1
+OBJETIVOS ["R01", "R02", "R03", "B01", "R04", "F01", "R05", "BX00", "BX01", "BX02", "BX03", "BX04", "BX05", "AX01", "AX02"]
+QA CARGA inicio res://Scenes/Mundo4/nivel_2_amenazas.tscn
+QA CARGA recursos ms=725
+QA CARGA instancia ms=764
+QA CARGA ready ms=1242
+PASS | entrada jugable 4-2
+OBJETIVOS ["H01", "H02", "H01R", "H02R", "F01", "R01", "F02", "S01", "R02", "R03", "F03", "BN01", "BX00", "BX01", "BX02", "BX03", "BX04", "BX05", "AX01", "AX02", "AX03", "AX04"]
+QA CARGA inicio res://Scenes/Mundo4/nivel_3_kraken.tscn
+QA CARGA recursos ms=897
+QA CARGA instancia ms=934
+QA CARGA ready ms=1264
+PASS | entrada jugable 4-3
+OBJETIVOS ["H01", "H02", "H01R", "H02R", "B01", "B02", "B03", "F01", "F02", "F03", "N01", "R01", "ACCESO", "BX00", "BX01", "BX02", "BX03", "BX04", "BX05", "AX01", "AX02"]
+QA CARGA inicio res://Scenes/Mundo5/nivel_1_vuelo.tscn
+QA CARGA recursos ms=1365
+QA CARGA instancia ms=1463
+QA CARGA ready ms=1803
+PASS | entrada jugable 5-1
+OBJETIVOS ["V01", "V01R", "V02", "V02R", "N01", "N02", "N03", "N04", "E01", "N05", "BX00", "BX01", "BX02", "BX03", "AX01", "AX02"]
+QA CARGA inicio res://Scenes/Mundo5/nivel_2_escudos.tscn
+QA CARGA recursos ms=642
+QA CARGA instancia ms=694
+QA CARGA ready ms=908
+PASS | entrada jugable 5-2
+OBJETIVOS ["V01", "V01R", "V02", "V02R", "S01", "N01", "S02", "E01", "S03", "N02", "BX00", "BX01", "BX02", "BX03", "AX01", "AX02", "AX03"]
+QA CARGA inicio res://Scenes/Mundo5/nivel_3_solaris.tscn
+QA CARGA recursos ms=947
+QA CARGA instancia ms=1012
+QA CARGA ready ms=1258
+PASS | entrada jugable 5-3
+OBJETIVOS ["V01", "V01R", "V02", "V02R", "R01", "R02", "R03", "P01", "P02", "N01", "A01", "A02", "W01", "W02", "N02", "N03", "S01", "N04", "BX00", "BX01", "BX02", "BX03", "AX01", "AX02", "AX03", "AX04"]

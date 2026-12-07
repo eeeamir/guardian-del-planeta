@@ -1,0 +1,2643 @@
+[
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO0",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      4
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO0"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO1",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      2
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO1"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO2",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      0
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO2"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO3",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      -2
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO3"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO4",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      -4
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO4"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO5",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      -6
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO5"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO6",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      -8
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO6"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO7",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      -10
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO7"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO8",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      -12
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO8"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO9",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      -14
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO9"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO10",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      -16
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO10"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO11",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      -18
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO11"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO12",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      -20
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO12"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO13",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      -22
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO13"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO14",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      -24
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO14"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO15",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      -26
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO15"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO16",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      -28
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO16"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO17",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      -30
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO17"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO18",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      -32
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO18"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaO19",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -14,
+      0,
+      -34
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaO19"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE0",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      4
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE0"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE1",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      2
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE1"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE2",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      0
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE2"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE3",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      -2
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE3"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE4",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      -4
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE4"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE5",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      -6
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE5"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE6",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      -8
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE6"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE7",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      -10
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE7"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE8",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      -12
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE8"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE9",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      -14
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE9"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE10",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      -16
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE10"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE11",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      -18
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE11"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE12",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      -20
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE12"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE13",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      -22
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE13"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE14",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      -24
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE14"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE15",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      -26
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE15"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE16",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      -28
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE16"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE17",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      -30
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE17"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE18",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      -32
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE18"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaE19",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      14,
+      0,
+      -34
+    ],
+    "dimensiones": [
+      2.03,
+      1.5,
+      0.35
+    ],
+    "giro_y": 90,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaE19"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaEntrada0",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -13,
+      0,
+      5
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaEntrada0"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaEntrada1",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -11,
+      0,
+      5
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaEntrada1"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaEntrada2",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -9,
+      0,
+      5
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaEntrada2"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaEntrada3",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -7,
+      0,
+      5
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaEntrada3"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaEntrada4",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -5,
+      0,
+      5
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaEntrada4"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaEntrada5",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      5,
+      0,
+      5
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaEntrada5"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaEntrada6",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      7,
+      0,
+      5
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaEntrada6"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaEntrada7",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      9,
+      0,
+      5
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaEntrada7"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaEntrada8",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      11,
+      0,
+      5
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaEntrada8"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaEntrada9",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      13,
+      0,
+      5
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaEntrada9"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaSalida0",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -13,
+      0,
+      -36
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaSalida0"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaSalida1",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -11,
+      0,
+      -36
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaSalida1"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaSalida2",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -9,
+      0,
+      -36
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaSalida2"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaSalida3",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -7,
+      0,
+      -36
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaSalida3"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaSalida4",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -5,
+      0,
+      -36
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaSalida4"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaSalida5",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      5,
+      0,
+      -36
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaSalida5"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaSalida6",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      7,
+      0,
+      -36
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaSalida6"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaSalida7",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      9,
+      0,
+      -36
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaSalida7"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaSalida8",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      11,
+      0,
+      -36
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaSalida8"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/VallaSalida9",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      13,
+      0,
+      -36
+    ],
+    "dimensiones": [
+      2.04,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "VallaSalida9"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/ArcoSalida",
+    "id": "RD-portal_marino",
+    "ruta": "res://Assets/RemodelacionDefinitiva/portal_marino.glb",
+    "posicion": [
+      0,
+      0,
+      -35.5
+    ],
+    "dimensiones": [
+      4.8,
+      3.4,
+      1.0
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "ArcoSalida"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/EstacionEntradaLevitador0",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      -8.64,
+      -1.2,
+      -2.88
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "EstacionEntradaLevitador0"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/EstacionEntradaLevitador1",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      8.64,
+      -1.2,
+      -2.88
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "EstacionEntradaLevitador1"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/EstacionEntradaLevitador2",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      -8.64,
+      -1.2,
+      2.88
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "EstacionEntradaLevitador2"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/EstacionEntradaLevitador3",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      8.64,
+      -1.2,
+      2.88
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "EstacionEntradaLevitador3"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/NodoDistribuidorLevitador0",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      -2.688,
+      -1.2,
+      -17.599999999999998
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NodoDistribuidorLevitador0"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/NodoDistribuidorLevitador1",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      2.688,
+      -1.2,
+      -17.599999999999998
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NodoDistribuidorLevitador1"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/NodoDistribuidorLevitador2",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      -2.688,
+      -1.2,
+      -12.799999999999999
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NodoDistribuidorLevitador2"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/NodoDistribuidorLevitador3",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      2.688,
+      -1.2,
+      -12.799999999999999
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NodoDistribuidorLevitador3"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/PodOLevitador0",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      -10.592,
+      -1.2,
+      -16.939999999999998
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "PodOLevitador0"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/PodOLevitador1",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      -7.008000000000001,
+      -1.2,
+      -16.939999999999998
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "PodOLevitador1"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/PodOLevitador2",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      -10.592,
+      -1.2,
+      -13.459999999999999
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "PodOLevitador2"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/PodOLevitador3",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      -7.008000000000001,
+      -1.2,
+      -13.459999999999999
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "PodOLevitador3"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/ConexionOLevitador0",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      -6.328,
+      -1.2,
+      -15.68
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "ConexionOLevitador0"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/ConexionOLevitador1",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      -4.408,
+      -1.2,
+      -15.68
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "ConexionOLevitador1"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/ConexionOLevitador2",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      -6.328,
+      -1.2,
+      -14.719999999999999
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "ConexionOLevitador2"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/ConexionOLevitador3",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      -4.408,
+      -1.2,
+      -14.719999999999999
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "ConexionOLevitador3"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/PodELevitador0",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      7.008000000000001,
+      -1.2,
+      -16.939999999999998
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "PodELevitador0"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/PodELevitador1",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      10.592,
+      -1.2,
+      -16.939999999999998
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "PodELevitador1"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/PodELevitador2",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      7.008000000000001,
+      -1.2,
+      -13.459999999999999
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "PodELevitador2"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/PodELevitador3",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      10.592,
+      -1.2,
+      -13.459999999999999
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "PodELevitador3"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/ConexionELevitador0",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      4.408,
+      -1.2,
+      -15.68
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "ConexionELevitador0"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/ConexionELevitador1",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      6.328,
+      -1.2,
+      -15.68
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "ConexionELevitador1"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/ConexionELevitador2",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      4.408,
+      -1.2,
+      -14.719999999999999
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "ConexionELevitador2"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/ConexionELevitador3",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      6.328,
+      -1.2,
+      -14.719999999999999
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "ConexionELevitador3"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/EstacionFinalLevitador0",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      -8.32,
+      -1.2,
+      -33.2
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "EstacionFinalLevitador0"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/EstacionFinalLevitador1",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      8.32,
+      -1.2,
+      -33.2
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "EstacionFinalLevitador1"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/EstacionFinalLevitador2",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      -8.32,
+      -1.2,
+      -26.0
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "EstacionFinalLevitador2"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/EstacionFinalLevitador3",
+    "id": "RD-levitador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/levitador.glb",
+    "posicion": [
+      8.32,
+      -1.2,
+      -26.0
+    ],
+    "dimensiones": [
+      1.1,
+      1.2,
+      1.1
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "EstacionFinalLevitador3"
+  },
+  {
+    "nodo": "07_Juego/CompuertaEscudos/Visual/Hoja/Puerta",
+    "id": "RD-barrera_hoja",
+    "ruta": "res://Assets/RemodelacionDefinitiva/barrera_hoja.glb",
+    "posicion": [
+      0,
+      0,
+      0
+    ],
+    "dimensiones": [
+      3.6,
+      2.2,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "Puerta"
+  },
+  {
+    "nodo": "07_Juego/CompuertaEscudos/Visual/Arco",
+    "id": "RD-portal_marino",
+    "ruta": "res://Assets/RemodelacionDefinitiva/portal_marino.glb",
+    "posicion": [
+      0,
+      0,
+      0
+    ],
+    "dimensiones": [
+      4.8,
+      3.2,
+      0.9
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "Arco"
+  },
+  {
+    "nodo": "07_Juego/CompuertaEscudos/Visual/Baranda-1_0",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -3.3,
+      0,
+      0
+    ],
+    "dimensiones": [
+      2.05,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "Baranda-1_0"
+  },
+  {
+    "nodo": "07_Juego/CompuertaEscudos/Visual/Baranda-1_1",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -5.3,
+      0,
+      0
+    ],
+    "dimensiones": [
+      2.05,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "Baranda-1_1"
+  },
+  {
+    "nodo": "07_Juego/CompuertaEscudos/Visual/Baranda-1_2",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -7.3,
+      0,
+      0
+    ],
+    "dimensiones": [
+      2.05,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "Baranda-1_2"
+  },
+  {
+    "nodo": "07_Juego/CompuertaEscudos/Visual/Baranda-1_3",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -9.3,
+      0,
+      0
+    ],
+    "dimensiones": [
+      2.05,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "Baranda-1_3"
+  },
+  {
+    "nodo": "07_Juego/CompuertaEscudos/Visual/Baranda-1_4",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      -11.3,
+      0,
+      0
+    ],
+    "dimensiones": [
+      2.05,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "Baranda-1_4"
+  },
+  {
+    "nodo": "07_Juego/CompuertaEscudos/Visual/Baranda1_0",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      3.3,
+      0,
+      0
+    ],
+    "dimensiones": [
+      2.05,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "Baranda1_0"
+  },
+  {
+    "nodo": "07_Juego/CompuertaEscudos/Visual/Baranda1_1",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      5.3,
+      0,
+      0
+    ],
+    "dimensiones": [
+      2.05,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "Baranda1_1"
+  },
+  {
+    "nodo": "07_Juego/CompuertaEscudos/Visual/Baranda1_2",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      7.3,
+      0,
+      0
+    ],
+    "dimensiones": [
+      2.05,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "Baranda1_2"
+  },
+  {
+    "nodo": "07_Juego/CompuertaEscudos/Visual/Baranda1_3",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      9.3,
+      0,
+      0
+    ],
+    "dimensiones": [
+      2.05,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "Baranda1_3"
+  },
+  {
+    "nodo": "07_Juego/CompuertaEscudos/Visual/Baranda1_4",
+    "id": "RD-valla_celeste",
+    "ruta": "res://Assets/RemodelacionDefinitiva/valla_celeste.glb",
+    "posicion": [
+      11.3,
+      0,
+      0
+    ],
+    "dimensiones": [
+      2.05,
+      1.5,
+      0.35
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "Baranda1_4"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/ControlAereoO",
+    "id": "RD-estacion_aerea",
+    "ruta": "res://Assets/RemodelacionDefinitiva/estacion_aerea.glb",
+    "posicion": [
+      -9.3,
+      0,
+      -1.7
+    ],
+    "dimensiones": [
+      3.0,
+      3.1,
+      3.0
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "ControlAereoO"
+  },
+  {
+    "nodo": "Decoracion/Vegetacion/Jardin70",
+    "id": "RD-vegetacion_floral",
+    "ruta": "res://Assets/RemodelacionDefinitiva/vegetacion_floral.glb",
+    "posicion": [
+      -11.3,
+      0,
+      2.5
+    ],
+    "dimensiones": [
+      1.7,
+      1.1,
+      1.5
+    ],
+    "giro_y": 5110,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "Jardin70"
+  },
+  {
+    "nodo": "Decoracion/Vegetacion/Palmera70",
+    "id": "RD-palmera_costera",
+    "ruta": "res://Assets/RemodelacionDefinitiva/palmera_costera.glb",
+    "posicion": [
+      -11.3,
+      0,
+      2.5
+    ],
+    "dimensiones": [
+      3.4,
+      4.3,
+      3.4
+    ],
+    "giro_y": 3010,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "Palmera70"
+  },
+  {
+    "nodo": "Decoracion/Vegetacion/Jardin71",
+    "id": "RD-vegetacion_floral",
+    "ruta": "res://Assets/RemodelacionDefinitiva/vegetacion_floral.glb",
+    "posicion": [
+      -11.3,
+      0,
+      -3.4
+    ],
+    "dimensiones": [
+      1.7,
+      1.1,
+      1.5
+    ],
+    "giro_y": 5183,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "Jardin71"
+  },
+  {
+    "nodo": "Decoracion/Vegetacion/Jardin72",
+    "id": "RD-vegetacion_floral",
+    "ruta": "res://Assets/RemodelacionDefinitiva/vegetacion_floral.glb",
+    "posicion": [
+      -11.3,
+      0,
+      -26
+    ],
+    "dimensiones": [
+      1.7,
+      1.1,
+      1.5
+    ],
+    "giro_y": 5256,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "Jardin72"
+  },
+  {
+    "nodo": "Decoracion/Vegetacion/Jardin73",
+    "id": "RD-vegetacion_floral",
+    "ruta": "res://Assets/RemodelacionDefinitiva/vegetacion_floral.glb",
+    "posicion": [
+      -11.3,
+      0,
+      -33
+    ],
+    "dimensiones": [
+      1.7,
+      1.1,
+      1.5
+    ],
+    "giro_y": 5329,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "Jardin73"
+  },
+  {
+    "nodo": "Decoracion/Vegetacion/Palmera73",
+    "id": "RD-palmera_costera",
+    "ruta": "res://Assets/RemodelacionDefinitiva/palmera_costera.glb",
+    "posicion": [
+      -11.3,
+      0,
+      -33
+    ],
+    "dimensiones": [
+      3.4,
+      4.3,
+      3.4
+    ],
+    "giro_y": 3139,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "Palmera73"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/GeneradorArenaO",
+    "id": "M5-A026",
+    "ruta": "res://Assets/Mundo 5/Funcionales/N19_Generador_escudo_atmosferico.fbx",
+    "posicion": [
+      -9.3,
+      0,
+      -29.0
+    ],
+    "dimensiones": [
+      2.2,
+      3.1,
+      2.2
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "GeneradorArenaO"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/ControlAereoE",
+    "id": "RD-estacion_aerea",
+    "ruta": "res://Assets/RemodelacionDefinitiva/estacion_aerea.glb",
+    "posicion": [
+      9.3,
+      0,
+      -1.7
+    ],
+    "dimensiones": [
+      3.0,
+      3.1,
+      3.0
+    ],
+    "giro_y": 180,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "ControlAereoE"
+  },
+  {
+    "nodo": "Decoracion/Vegetacion/Jardin80",
+    "id": "RD-vegetacion_floral",
+    "ruta": "res://Assets/RemodelacionDefinitiva/vegetacion_floral.glb",
+    "posicion": [
+      11.3,
+      0,
+      2.5
+    ],
+    "dimensiones": [
+      1.7,
+      1.1,
+      1.5
+    ],
+    "giro_y": 5840,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "Jardin80"
+  },
+  {
+    "nodo": "Decoracion/Vegetacion/Palmera80",
+    "id": "RD-palmera_costera",
+    "ruta": "res://Assets/RemodelacionDefinitiva/palmera_costera.glb",
+    "posicion": [
+      11.3,
+      0,
+      2.5
+    ],
+    "dimensiones": [
+      3.4,
+      4.3,
+      3.4
+    ],
+    "giro_y": 3440,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "Palmera80"
+  },
+  {
+    "nodo": "Decoracion/Vegetacion/Jardin81",
+    "id": "RD-vegetacion_floral",
+    "ruta": "res://Assets/RemodelacionDefinitiva/vegetacion_floral.glb",
+    "posicion": [
+      11.3,
+      0,
+      -3.4
+    ],
+    "dimensiones": [
+      1.7,
+      1.1,
+      1.5
+    ],
+    "giro_y": 5913,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "Jardin81"
+  },
+  {
+    "nodo": "Decoracion/Vegetacion/Jardin82",
+    "id": "RD-vegetacion_floral",
+    "ruta": "res://Assets/RemodelacionDefinitiva/vegetacion_floral.glb",
+    "posicion": [
+      11.3,
+      0,
+      -26
+    ],
+    "dimensiones": [
+      1.7,
+      1.1,
+      1.5
+    ],
+    "giro_y": 5986,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "Jardin82"
+  },
+  {
+    "nodo": "Decoracion/Vegetacion/Jardin83",
+    "id": "RD-vegetacion_floral",
+    "ruta": "res://Assets/RemodelacionDefinitiva/vegetacion_floral.glb",
+    "posicion": [
+      11.3,
+      0,
+      -33
+    ],
+    "dimensiones": [
+      1.7,
+      1.1,
+      1.5
+    ],
+    "giro_y": 6059,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "Jardin83"
+  },
+  {
+    "nodo": "Decoracion/Vegetacion/Palmera83",
+    "id": "RD-palmera_costera",
+    "ruta": "res://Assets/RemodelacionDefinitiva/palmera_costera.glb",
+    "posicion": [
+      11.3,
+      0,
+      -33
+    ],
+    "dimensiones": [
+      3.4,
+      4.3,
+      3.4
+    ],
+    "giro_y": 3569,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "Palmera83"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/GeneradorArenaE",
+    "id": "M5-A026",
+    "ruta": "res://Assets/Mundo 5/Funcionales/N19_Generador_escudo_atmosferico.fbx",
+    "posicion": [
+      9.3,
+      0,
+      -29.0
+    ],
+    "dimensiones": [
+      2.2,
+      3.1,
+      2.2
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "GeneradorArenaE"
+  },
+  {
+    "nodo": "Decoracion/Animados/AerogeneradorO",
+    "id": "RD-aerogenerador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/aerogenerador.glb",
+    "posicion": [
+      -11.0,
+      0,
+      -26
+    ],
+    "dimensiones": [
+      2.8,
+      3.6,
+      1.2
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "AerogeneradorO"
+  },
+  {
+    "nodo": "Decoracion/Animados/AerogeneradorE",
+    "id": "RD-aerogenerador",
+    "ruta": "res://Assets/RemodelacionDefinitiva/aerogenerador.glb",
+    "posicion": [
+      11.0,
+      0,
+      -26
+    ],
+    "dimensiones": [
+      2.8,
+      3.6,
+      1.2
+    ],
+    "giro_y": 0,
+    "colision": true,
+    "variante": "instancia oficial",
+    "proposito": "AerogeneradorE"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/NubeExterior0",
+    "id": "RD-nube_cubica",
+    "ruta": "res://Assets/RemodelacionDefinitiva/nube_cubica.glb",
+    "posicion": [
+      -17,
+      -2.5,
+      3
+    ],
+    "dimensiones": [
+      6.5,
+      3.2,
+      5.5
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NubeExterior0"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/NubeExterior1",
+    "id": "RD-nube_cubica",
+    "ruta": "res://Assets/RemodelacionDefinitiva/nube_cubica.glb",
+    "posicion": [
+      17,
+      -2.5,
+      -4
+    ],
+    "dimensiones": [
+      6.5,
+      3.2,
+      5.5
+    ],
+    "giro_y": 39,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NubeExterior1"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/NubeExterior2",
+    "id": "RD-nube_cubica",
+    "ruta": "res://Assets/RemodelacionDefinitiva/nube_cubica.glb",
+    "posicion": [
+      -16,
+      -2.5,
+      -10
+    ],
+    "dimensiones": [
+      6.5,
+      3.2,
+      5.5
+    ],
+    "giro_y": 78,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NubeExterior2"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/NubeExterior3",
+    "id": "RD-nube_cubica",
+    "ruta": "res://Assets/RemodelacionDefinitiva/nube_cubica.glb",
+    "posicion": [
+      17,
+      -2.5,
+      -15
+    ],
+    "dimensiones": [
+      6.5,
+      3.2,
+      5.5
+    ],
+    "giro_y": 117,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NubeExterior3"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/NubeExterior4",
+    "id": "RD-nube_cubica",
+    "ruta": "res://Assets/RemodelacionDefinitiva/nube_cubica.glb",
+    "posicion": [
+      -17,
+      -2.5,
+      -21
+    ],
+    "dimensiones": [
+      6.5,
+      3.2,
+      5.5
+    ],
+    "giro_y": 156,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NubeExterior4"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/NubeExterior5",
+    "id": "RD-nube_cubica",
+    "ruta": "res://Assets/RemodelacionDefinitiva/nube_cubica.glb",
+    "posicion": [
+      17,
+      -2.5,
+      -29
+    ],
+    "dimensiones": [
+      6.5,
+      3.2,
+      5.5
+    ],
+    "giro_y": 195,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NubeExterior5"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/NubeExterior6",
+    "id": "RD-nube_cubica",
+    "ruta": "res://Assets/RemodelacionDefinitiva/nube_cubica.glb",
+    "posicion": [
+      -8,
+      -2.5,
+      -39
+    ],
+    "dimensiones": [
+      6.5,
+      3.2,
+      5.5
+    ],
+    "giro_y": 234,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NubeExterior6"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/NubeExterior7",
+    "id": "RD-nube_cubica",
+    "ruta": "res://Assets/RemodelacionDefinitiva/nube_cubica.glb",
+    "posicion": [
+      8,
+      -2.5,
+      10
+    ],
+    "dimensiones": [
+      6.5,
+      3.2,
+      5.5
+    ],
+    "giro_y": 273,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NubeExterior7"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/NubeCruce0",
+    "id": "RD-nube_cubica",
+    "ruta": "res://Assets/RemodelacionDefinitiva/nube_cubica.glb",
+    "posicion": [
+      -5,
+      -2.5,
+      -8
+    ],
+    "dimensiones": [
+      3,
+      1.8,
+      2.7
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NubeCruce0"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/NubeCruce1",
+    "id": "RD-nube_cubica",
+    "ruta": "res://Assets/RemodelacionDefinitiva/nube_cubica.glb",
+    "posicion": [
+      5,
+      -2.5,
+      -8
+    ],
+    "dimensiones": [
+      3,
+      1.8,
+      2.7
+    ],
+    "giro_y": 45,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NubeCruce1"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/NubeCruce2",
+    "id": "RD-nube_cubica",
+    "ruta": "res://Assets/RemodelacionDefinitiva/nube_cubica.glb",
+    "posicion": [
+      -5,
+      -2.5,
+      -21
+    ],
+    "dimensiones": [
+      3,
+      1.8,
+      2.7
+    ],
+    "giro_y": 90,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NubeCruce2"
+  },
+  {
+    "nodo": "Decoracion/Arquitectura/NubeCruce3",
+    "id": "RD-nube_cubica",
+    "ruta": "res://Assets/RemodelacionDefinitiva/nube_cubica.glb",
+    "posicion": [
+      5,
+      -2.5,
+      -21
+    ],
+    "dimensiones": [
+      3,
+      1.8,
+      2.7
+    ],
+    "giro_y": 135,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NubeCruce3"
+  },
+  {
+    "nodo": "Decoracion/Contaminacion0/NubeToxica633",
+    "id": "M5-A004",
+    "ruta": "res://Assets/Mundo 5/Decoracion/N14_Nube_tormenta_energetica.fbx",
+    "posicion": [
+      -11,
+      1.1,
+      -2
+    ],
+    "dimensiones": [
+      3.3,
+      2.0,
+      2.8
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NubeToxica633"
+  },
+  {
+    "nodo": "Decoracion/Contaminacion0/NubeToxica636",
+    "id": "M5-A004",
+    "ruta": "res://Assets/Mundo 5/Decoracion/N14_Nube_tormenta_energetica.fbx",
+    "posicion": [
+      11,
+      1.1,
+      -2
+    ],
+    "dimensiones": [
+      3.3,
+      2.0,
+      2.8
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NubeToxica636"
+  },
+  {
+    "nodo": "Decoracion/Contaminacion1/NubeToxica640",
+    "id": "M5-A004",
+    "ruta": "res://Assets/Mundo 5/Decoracion/N14_Nube_tormenta_energetica.fbx",
+    "posicion": [
+      -11,
+      1.1,
+      -15
+    ],
+    "dimensiones": [
+      3.3,
+      2.0,
+      2.8
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NubeToxica640"
+  },
+  {
+    "nodo": "Decoracion/Contaminacion1/NubeToxica643",
+    "id": "M5-A004",
+    "ruta": "res://Assets/Mundo 5/Decoracion/N14_Nube_tormenta_energetica.fbx",
+    "posicion": [
+      11,
+      1.1,
+      -15
+    ],
+    "dimensiones": [
+      3.3,
+      2.0,
+      2.8
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NubeToxica643"
+  },
+  {
+    "nodo": "Decoracion/Contaminacion2/NubeToxica647",
+    "id": "M5-A004",
+    "ruta": "res://Assets/Mundo 5/Decoracion/N14_Nube_tormenta_energetica.fbx",
+    "posicion": [
+      -11,
+      1.1,
+      -29
+    ],
+    "dimensiones": [
+      3.3,
+      2.0,
+      2.8
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NubeToxica647"
+  },
+  {
+    "nodo": "Decoracion/Contaminacion2/NubeToxica650",
+    "id": "M5-A004",
+    "ruta": "res://Assets/Mundo 5/Decoracion/N14_Nube_tormenta_energetica.fbx",
+    "posicion": [
+      11,
+      1.1,
+      -29
+    ],
+    "dimensiones": [
+      3.3,
+      2.0,
+      2.8
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "NubeToxica650"
+  },
+  {
+    "nodo": "Decoracion/Detalles/TutorialVueloPanel",
+    "id": "RD-cartel_tutorial",
+    "ruta": "res://Assets/RemodelacionDefinitiva/cartel_tutorial.glb",
+    "posicion": [
+      -4.1,
+      0,
+      2.0
+    ],
+    "dimensiones": [
+      3.1,
+      2.0,
+      0.45
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "TutorialVueloPanel"
+  },
+  {
+    "nodo": "Decoracion/Detalles/PeligroVacioPanel",
+    "id": "RD-cartel_tutorial",
+    "ruta": "res://Assets/RemodelacionDefinitiva/cartel_tutorial.glb",
+    "posicion": [
+      4.1,
+      0,
+      2.0
+    ],
+    "dimensiones": [
+      3.1,
+      2.0,
+      0.45
+    ],
+    "giro_y": 0,
+    "colision": false,
+    "variante": "instancia oficial",
+    "proposito": "PeligroVacioPanel"
+  }
+]

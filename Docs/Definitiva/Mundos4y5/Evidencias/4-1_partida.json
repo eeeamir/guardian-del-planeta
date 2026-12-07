@@ -1,0 +1,229 @@
+{
+	"fps": [],
+	"limite": "Agente instrumental; no sustituye evaluación humana. Sin teletransporte ni recargas artificiales. En modo sin ventana no mide rendimiento gráfico.",
+	"recorrido": [
+		{
+			"criogenia": 100.0,
+			"objetivo": "R01Red",
+			"segundo": 0.00771233333333358,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "AX01Red",
+			"segundo": 0.0737026666666669,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "AX01Desarmador",
+			"segundo": 1.283103,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "R01Red",
+			"segundo": 1.75234903174603,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "R02Red",
+			"segundo": 3.09089351659453,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "R03Red",
+			"segundo": 4.29428436507938,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "R04Red",
+			"segundo": 5.49112642568547,
+			"vida": 5
+		},
+		{
+			"criogenia": 88.0,
+			"objetivo": "B01Red",
+			"segundo": 7.9751556984128,
+			"vida": 5
+		},
+		{
+			"criogenia": 88.0,
+			"objetivo": "B01Desarmador",
+			"segundo": 9.1801750923522,
+			"vida": 5
+		},
+		{
+			"criogenia": 88.0,
+			"objetivo": "ReciclajeFinal",
+			"segundo": 10.4892660014431,
+			"vida": 5
+		},
+		{
+			"criogenia": 73.0,
+			"objetivo": "AX02Red",
+			"segundo": 16.5955031832612,
+			"vida": 5
+		},
+		{
+			"criogenia": 73.0,
+			"objetivo": "AX02Desarmador",
+			"segundo": 20.2118954559884,
+			"vida": 5
+		},
+		{
+			"criogenia": 73.0,
+			"objetivo": "F01Red",
+			"segundo": 21.4065924256853,
+			"vida": 5
+		},
+		{
+			"criogenia": 64.0,
+			"objetivo": "ReciclajeFinal",
+			"segundo": 22.8884106075034,
+			"vida": 5
+		},
+		{
+			"criogenia": 64.0,
+			"objetivo": "R05Red",
+			"segundo": 25.8134106075033,
+			"vida": 5
+		},
+		{
+			"criogenia": 64.0,
+			"objetivo": "ReciclajeFinal",
+			"segundo": 26.96259127417,
+			"vida": 5
+		},
+		{
+			"criogenia": 64.0,
+			"objetivo": "BX04Red",
+			"segundo": 27.8225192741701,
+			"vida": 5
+		},
+		{
+			"criogenia": 64.0,
+			"objetivo": "ReciclajeFinal",
+			"segundo": 28.297603183261,
+			"vida": 5
+		},
+		{
+			"criogenia": 64.0,
+			"objetivo": "BX05Red",
+			"segundo": 29.8333591832609,
+			"vida": 5
+		},
+		{
+			"criogenia": 64.0,
+			"objetivo": "BX03Red",
+			"segundo": 30.9313201832609,
+			"vida": 5
+		},
+		{
+			"criogenia": 52.0,
+			"objetivo": "ReciclajeFinal",
+			"segundo": 32.6647686075033,
+			"vida": 5
+		},
+		{
+			"criogenia": 52.0,
+			"objetivo": "BX05Red",
+			"segundo": 35.6796702135634,
+			"vida": 5
+		},
+		{
+			"criogenia": 49.0,
+			"objetivo": "ReciclajeFinal",
+			"segundo": 38.1640217893209,
+			"vida": 5
+		},
+		{
+			"criogenia": 43.0,
+			"objetivo": "BX02Red",
+			"segundo": 40.8487942741693,
+			"vida": 5
+		},
+		{
+			"criogenia": 34.0,
+			"objetivo": "ReciclajeFinal",
+			"segundo": 43.9079611832601,
+			"vida": 5
+		},
+		{
+			"criogenia": 25.0,
+			"objetivo": "BX00Red",
+			"segundo": 46.9200823953813,
+			"vida": 5
+		},
+		{
+			"criogenia": 25.0,
+			"objetivo": "BX01Red",
+			"segundo": 47.6752737893207,
+			"vida": 5
+		},
+		{
+			"criogenia": 16.0,
+			"objetivo": "ReciclajeEntrada",
+			"segundo": 51.0412945165933,
+			"vida": 5
+		},
+		{
+			"criogenia": 1.0,
+			"objetivo": "BalizaEntrada",
+			"segundo": 54.9731126984114,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "BX00Red",
+			"segundo": 55.268567243866,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "ReciclajeEntrada",
+			"segundo": 56.6292486075023,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "EcoDato1",
+			"segundo": 57.7988291226538,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "EcoDato2",
+			"segundo": 58.402288365078,
+			"vida": 5
+		},
+		{
+			"criogenia": 85.0,
+			"objetivo": "EcoDato3",
+			"segundo": 60.3344351832598,
+			"vida": 5
+		}
+	],
+	"registros": [
+		{
+			"aprobado": true,
+			"caso": "4-1 partida con ataques activos: supervivencia",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": false,
+			"caso": "4-1 partida con entradas: salida alcanzada",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 partida con entradas: 100 % de restauración",
+			"nivel": "4-1"
+		}
+	],
+	"renderizado": false,
+	"segundos": 240.000231183227
+}

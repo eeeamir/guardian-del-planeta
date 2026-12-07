@@ -1,0 +1,254 @@
+{
+	"fallos": 0,
+	"fps_muestra": 21.0,
+	"nivel": "5-1",
+	"nota": "Muestra breve, no sustituye 20 minutos ni prueba humana",
+	"pruebas": 49,
+	"registros": [
+		{
+			"aprobado": true,
+			"caso": "entrada sobre suelo a altura cero",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 consumo Limpieza",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 independencia Limpieza",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 consumo Sembrador",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 independencia Sembrador",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 consumo Riego",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 independencia Riego",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 consumo Desarmador",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 independencia Desarmador",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 consumo Purificador",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 independencia Purificador",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 consumo Red",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 independencia Red",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 consumo Hielo",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 independencia Hielo",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 consumo Estabilizador",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 independencia Estabilizador",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 Q conserva herramientas disponibles",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 botón disponible Estabilizador",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 botón disponible Desarmador",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "pausa con entrada",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "reanuda con entrada",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "recorrido físico inicial libre",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "límite físico visible x=-13.0",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "límite físico visible x=13.0",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "EcoDato dentro del perímetro",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "EcoDato dentro del perímetro",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "EcoDato dentro del perímetro",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 clic real / animación / raycast N01",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 E activa baliza",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 E no reutiliza baliza",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 reserva configurada sin monedas: criogenia",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 reserva configurada sin monedas: filtro",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 reserva configurada sin monedas: red",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 reserva configurada sin monedas: estabilizacion",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 reserva configurada sin monedas: semillas",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 reserva configurada sin monedas: energia",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 espera de recarga impide duplicación",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 inventario respeta capacidad",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 clasificación incorrecta conserva material y XP",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 clasificación correcta por HUD",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 despegue/costo V01",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 vuelo físico y aterrizaje V01 real=(0.0, 0.855104, -18.0)",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 despegue/costo V01R",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 vuelo físico y aterrizaje V01R real=(-0.0, 0.855104, -8.0)",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 despegue/costo V02",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 vuelo físico y aterrizaje V02 real=(0.0, 0.855104, -38.0)",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 despegue/costo V02R",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 vuelo físico y aterrizaje V02R real=(0.0, 0.855104, -27.0)",
+			"nivel": "5-1"
+		}
+	]
+}

@@ -1,0 +1,296 @@
+{
+	"fallos": 0,
+	"pruebas": 58,
+	"registros": [
+		{
+			"aprobado": true,
+			"caso": "4-1 CapsulaEntrada libre de obstáculos []",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 Ficha1 libre de obstáculos []",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 Ficha2 libre de obstáculos []",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 Ficha3 libre de obstáculos []",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 EcoDato1 libre de obstáculos []",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 EcoDato2 libre de obstáculos []",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 EcoDato3 libre de obstáculos []",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 CapsulaFinal libre de obstáculos []",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 CapsulaEntrada libre de obstáculos []",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 Ficha1 libre de obstáculos []",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 Ficha2 libre de obstáculos []",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 Ficha3 libre de obstáculos []",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 EcoDato1 libre de obstáculos []",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 EcoDato2 libre de obstáculos []",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 EcoDato3 libre de obstáculos []",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 Ficha4 libre de obstáculos []",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 Ficha5 libre de obstáculos []",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 CapsulaMar libre de obstáculos []",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 CapsulaEntrada libre de obstáculos []",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 Ficha1 libre de obstáculos []",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 Ficha2 libre de obstáculos []",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 Ficha3 libre de obstáculos []",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 EcoDato1 libre de obstáculos []",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 EcoDato2 libre de obstáculos []",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 EcoDato3 libre de obstáculos []",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 Ficha4 libre de obstáculos []",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 Ficha5 libre de obstáculos []",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 CapsulaMar libre de obstáculos []",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 Ficha1 libre de obstáculos []",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 Ficha2 libre de obstáculos []",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 Ficha3 libre de obstáculos []",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 Ficha4 libre de obstáculos []",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 Ficha5 libre de obstáculos []",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 Capsula1 libre de obstáculos []",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 Capsula2 libre de obstáculos []",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 EcoDato1 libre de obstáculos []",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 EcoDato2 libre de obstáculos []",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 EcoDato3 libre de obstáculos []",
+			"nivel": "5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 Ficha1 libre de obstáculos []",
+			"nivel": "5-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 Ficha2 libre de obstáculos []",
+			"nivel": "5-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 Ficha3 libre de obstáculos []",
+			"nivel": "5-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 Ficha4 libre de obstáculos []",
+			"nivel": "5-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 Ficha5 libre de obstáculos []",
+			"nivel": "5-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 Capsula1 libre de obstáculos []",
+			"nivel": "5-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 Capsula2 libre de obstáculos []",
+			"nivel": "5-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 EcoDato1 libre de obstáculos []",
+			"nivel": "5-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 EcoDato2 libre de obstáculos []",
+			"nivel": "5-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 EcoDato3 libre de obstáculos []",
+			"nivel": "5-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 Ficha1 libre de obstáculos []",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 Ficha2 libre de obstáculos []",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 Ficha3 libre de obstáculos []",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 Ficha4 libre de obstáculos []",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 Ficha5 libre de obstáculos []",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 Capsula1 libre de obstáculos []",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 Capsula2 libre de obstáculos []",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 EcoDato1 libre de obstáculos []",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 EcoDato2 libre de obstáculos []",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 EcoDato3 libre de obstáculos []",
+			"nivel": "5-3"
+		}
+	]
+}

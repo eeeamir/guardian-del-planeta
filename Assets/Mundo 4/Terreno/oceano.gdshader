@@ -10,12 +10,12 @@ void vertex() {
 }
 
 void fragment() {
-	vec2 celda = floor(mundo.xz * 1.6);
+	vec2 celda = floor(mundo.xz * 0.6);
 	float faceta = fract(sin(dot(celda, vec2(12.9898, 78.233))) * 43758.5453);
-	vec3 sucio = mix(vec3(0.08, 0.24, 0.25), vec3(0.14, 0.39, 0.37), faceta);
-	vec3 limpio = mix(vec3(0.035, 0.34, 0.55), vec3(0.08, 0.62, 0.72), faceta);
-	float ola = sin(mundo.x * 0.9 + mundo.z * 0.6 + TIME * 0.8);
-	float espuma = smoothstep(0.97, 1.0, ola) * step(0.72, faceta) * 0.18;
+	vec3 sucio = mix(vec3(0.025, 0.43, 0.51), vec3(0.03, 0.455, 0.54), faceta);
+	vec3 limpio = mix(vec3(0.035, 0.49, 0.61), vec3(0.04, 0.515, 0.64), faceta);
+	float ola = sin(mundo.x * 0.9 + mundo.z * 0.6 + sin(mundo.z * 1.4 + TIME * 0.4) * 0.65 + TIME * 0.8);
+	float espuma = smoothstep(0.97, 1.0, ola) * step(0.72, faceta) * 0.075;
 	ALBEDO = mix(sucio, limpio, restauracion) + vec3(espuma);
 	ROUGHNESS = 0.72;
 	SPECULAR = 0.18;

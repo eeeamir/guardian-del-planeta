@@ -1,0 +1,108 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+PARTIDA: iniciando carga
+QA CARGA inicio res://Scenes/Mundo4/nivel_1_costa.tscn
+QA CARGA recursos ms=1290
+QA CARGA instancia ms=1314
+QA CARGA ready ms=1515
+PARTIDA: carga lista, bloqueado=false pausa=false
+RUTA 0.0 R01Red vida=5 hielo=100.0 posicion=(0.0, 0.855625, 2.0) pasos=1
+RUTA 0.1 AX01Red vida=5 hielo=100.0 posicion=(0.0, 0.855625, 2.0) pasos=1
+JUGADOR Siguiente acción: Desarmador
+RUTA 1.3 AX01Desarmador vida=5 hielo=100.0 posicion=(0.0, 0.855625, 2.0) pasos=1
+JUGADOR Modo: Desarmador
+JUGADOR ¡Objetivo recuperado!
+RUTA 1.8 R01Red vida=5 hielo=100.0 posicion=(0.0, 0.855625, 2.0) pasos=1
+JUGADOR Modo: Red
+JUGADOR ¡Objetivo recuperado!
+RUTA 3.1 R02Red vida=5 hielo=100.0 posicion=(0.0, 0.855625, 2.0) pasos=5
+JUGADOR ¡Objetivo recuperado!
+RUTA 4.3 R03Red vida=5 hielo=100.0 posicion=(-1.93821, 0.855234, 0.113045) pasos=5
+JUGADOR ¡Objetivo recuperado!
+RUTA 5.5 R04Red vida=5 hielo=100.0 posicion=(0.407396, 0.855233, -2.433912) pasos=16
+JUGADOR ¡Objetivo recuperado!
+RUTA 8.0 B01Red vida=5 hielo=88.0 posicion=(0.000001, 0.855949, -14.44614) pasos=5
+JUGADOR Siguiente acción: Desarmador
+RUTA 9.2 B01Desarmador vida=5 hielo=88.0 posicion=(-1.36214, 0.855233, -15.76606) pasos=4
+JUGADOR Modo: Desarmador
+JUGADOR ¡Objetivo recuperado!
+RUTA 10.5 ReciclajeFinal vida=5 hielo=88.0 posicion=(-2.642863, 0.855233, -15.95212) pasos=14
+RUTA 16.6 AX02Red vida=5 hielo=73.0 posicion=(-5.089322, 0.855234, -28.76283) pasos=5
+JUGADOR Modo: Red
+JUGADOR Apunta al objetivo señalado y acércate si está lejos.
+JUGADOR Siguiente acción: Desarmador
+RUTA 20.2 AX02Desarmador vida=5 hielo=73.0 posicion=(2.218873, 0.855235, -25.15625) pasos=1
+JUGADOR Modo: Desarmador
+JUGADOR ¡Objetivo recuperado!
+RUTA 21.4 F01Red vida=5 hielo=73.0 posicion=(2.218873, 0.855235, -25.15625) pasos=6
+JUGADOR Modo: Red
+JUGADOR ¡Objetivo recuperado!
+RUTA 22.9 ReciclajeFinal vida=5 hielo=64.0 posicion=(4.974909, 0.855949, -21.09962) pasos=12
+RUTA 25.8 R05Red vida=5 hielo=64.0 posicion=(-5.107065, 0.85595, -28.77502) pasos=1
+JUGADOR ¡Objetivo recuperado!
+RUTA 27.0 ReciclajeFinal vida=5 hielo=64.0 posicion=(-5.107065, 0.85595, -28.77502) pasos=2
+RUTA 27.8 BX04Red vida=5 hielo=64.0 posicion=(-5.107065, 0.85595, -28.77502) pasos=3
+JUGADOR ¡Objetivo recuperado!
+RUTA 28.3 ReciclajeFinal vida=5 hielo=64.0 posicion=(-3.905308, 0.85595, -27.85314) pasos=3
+RUTA 29.8 BX05Red vida=5 hielo=64.0 posicion=(-5.071693, 0.85595, -28.74963) pasos=10
+RUTA 30.9 BX03Red vida=5 hielo=64.0 posicion=(0.451566, 0.855951, -24.37425) pasos=6
+JUGADOR ¡Objetivo recuperado!
+RUTA 32.7 ReciclajeFinal vida=5 hielo=52.0 posicion=(4.290456, 0.85511, -20.67606) pasos=11
+RUTA 35.7 BX05Red vida=5 hielo=52.0 posicion=(-5.098354, 0.855234, -28.76912) pasos=10
+JUGADOR ¡Objetivo recuperado!
+RUTA 38.2 ReciclajeFinal vida=5 hielo=49.0 posicion=(3.330494, 0.855347, -23.13468) pasos=10
+RUTA 40.8 BX02Red vida=5 hielo=43.0 posicion=(-5.096427, 0.85595, -28.76779) pasos=17
+JUGADOR ¡Objetivo recuperado!
+RUTA 43.9 ReciclajeFinal vida=5 hielo=34.0 posicion=(-1.000044, 0.855084, -16.13725) pasos=13
+RUTA 46.9 BX00Red vida=5 hielo=25.0 posicion=(-6.060053, 0.855234, -26.74021) pasos=18
+RUTA 47.7 BX01Red vida=5 hielo=25.0 posicion=(-2.9539, 0.855346, -23.02212) pasos=16
+JUGADOR Tu vida está completa: guarda la cápsula para después.
+JUGADOR ¡Objetivo recuperado!
+RUTA 51.0 ReciclajeEntrada vida=5 hielo=16.0 posicion=(5.234385, 0.855949, -11.52226) pasos=17
+JUGADOR Botas sin criogenia. Regresa al muelle o busca suministros.
+JUGADOR Tu vida está completa: guarda la cápsula para después.
+RUTA 55.0 BalizaEntrada vida=5 hielo=1.0 posicion=(-6.31867, 0.855234, 0.350068) pasos=2
+RUTA 55.3 BX00Red vida=5 hielo=100.0 posicion=(-5.638467, 0.85595, 0.685319) pasos=3
+JUGADOR ¡Objetivo recuperado!
+RUTA 56.6 ReciclajeEntrada vida=5 hielo=100.0 posicion=(-5.638467, 0.85595, 0.685319) pasos=2
+RUTA 57.8 EcoDato1 vida=5 hielo=100.0 posicion=(-6.166221, 0.855234, 0.807295) pasos=5
+RUTA 58.4 EcoDato2 vida=5 hielo=100.0 posicion=(-9.033433, 0.855949, -1.986929) pasos=13
+RUTA 60.3 EcoDato3 vida=5 hielo=85.0 posicion=(-10.06003, 0.855234, -12.9946) pasos=0
+PASS | 4-1 partida con ataques activos: supervivencia
+FAIL | 4-1 partida con entradas: salida alcanzada
+PASS | 4-1 partida con entradas: 100 % de restauración
+QA CARGA inicio res://Scenes/Mundo4/nivel_2_amenazas.tscn
+QA CARGA recursos ms=852
+QA CARGA instancia ms=909
+QA CARGA ready ms=1516
+PARTIDA: carga lista, bloqueado=false pausa=false
+RUTA 0.0 AX01Red vida=5 hielo=100.0 posicion=(0.0, 0.855625, 2.0) pasos=2
+JUGADOR Modo: Desarmador
+JUGADOR Modo: Red
+JUGADOR Siguiente acción: Desarmador
+RUTA 1.2 AX01Desarmador vida=5 hielo=100.0 posicion=(0.216667, 0.855951, 2.0) pasos=1
+JUGADOR Modo: Hielo
+JUGADOR Modo: Desarmador
+JUGADOR ¡Objetivo recuperado!
+RUTA 2.2 R01Red vida=5 hielo=100.0 posicion=(0.216667, 0.855951, 2.0) pasos=2
+JUGADOR ¡Oleaje! Sal de la zona marcada.
+RUTA 3.5 F01Red vida=5 hielo=100.0 posicion=(3.033334, 0.85595, 2.0) pasos=4
+JUGADOR Modo: Red
+JUGADOR ¡Objetivo recuperado!
+RUTA 5.8 R01Red vida=5 hielo=100.0 posicion=(3.353328, 0.855234, 1.128968) pasos=3
+JUGADOR ¡Objetivo recuperado!
+RUTA 6.7 AX02Red vida=5 hielo=100.0 posicion=(2.693974, 0.85595, 0.5665) pasos=5
+JUGADOR Siguiente acción: Desarmador
+RUTA 9.1 AX02Desarmador vida=5 hielo=100.0 posicion=(6.884468, 0.855233, -1.010185) pasos=3
+JUGADOR Modo: Hielo
+JUGADOR Modo: Desarmador
+JUGADOR ¡Objetivo recuperado!
+RUTA 9.7 S01Red vida=5 hielo=100.0 posicion=(6.884468, 0.855233, -1.010185) pasos=18
+JUGADOR Modo: Red
+JUGADOR Apunta al objetivo señalado y acércate si está lejos.
+JUGADOR Siguiente acción: Desarmador
+RUTA 16.9 S01Desarmador vida=5 hielo=61.0 posicion=(11.461, 0.855268, -15.30498) pasos=3
+JUGADOR Modo: Hielo
+JUGADOR Modo: Desarmador
+JUGADOR ¡Objetivo recuperado!
+RUTA 17.4 F02Red vida=5 hielo=61.0 posicion=(11.461, 0.855268, -15.30498) pasos=13

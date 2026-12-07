@@ -227,7 +227,7 @@ func establecer_fase(activo: bool) -> void:
 func refrescar() -> void:
 	if visual == null:
 		return
-	visible = habilitado or completo()
+	visible = true # Los sectores futuros se ven, pero no aceptan herramientas ni atacan antes de su fase.
 	if punto_debil != null:
 		punto_debil.visible = habilitado and not completo() and modo_requerido() != "Clasificar"
 		mat_debil.albedo_color = Color(0.20, 0.95, 1.0) if estado > 0 else Color(1, 0.32, 0.09)
@@ -235,7 +235,7 @@ func refrescar() -> void:
 	if anillo != null:
 		anillo.hide()
 	if tipo != "hielo":
-		forma.set_deferred("disabled", not visible or completo() or modo_requerido() == "Clasificar")
+		forma.set_deferred("disabled", not habilitado or completo() or modo_requerido() == "Clasificar")
 		var cuerpo := forma.get_parent() as CollisionObject3D
 		cuerpo.set_deferred("collision_layer", 3 if tipo in ["barco", "submarino", "emisor", "escudo", "solar", "nodo", "brazo"] else 2)
 	for h in visual.get_children():
@@ -249,6 +249,10 @@ func refrescar() -> void:
 		VISUAL.instalar(visual, escena, tamano)
 	elif not completo():
 		_caja(visual, tamano * 0.8, Color.GOLD if tipo == "solar" else Color.SLATE_GRAY, Vector3.UP * tamano.y * 0.4)
+	# Los generadores luminosos y sus campos no necesitan duplicar sus superficies en el mapa de sombras.
+	if MUNDO == 5 and tipo in ["nodo","escudo"]:
+		for pieza in visual.find_children("*","MeshInstance3D",true,false):
+			(pieza as MeshInstance3D).cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	rotulo.modulate = Color.GREEN_YELLOW if completo() else Color.WHITE
 	rotulo.text = nombre_jugable() + " · " + ("Restaurado" if completo() else modo_requerido())
 	if tipo == "hielo":
@@ -328,6 +332,8 @@ func _crear_aviso() -> void:
 	anillo.hide()
 
 func _physics_process(delta: float) -> void:
+	if jugador != null:
+		rotulo.visible = habilitado and not completo() and not bool(jugador.get("bloqueado")) and (advertencia or jugador.global_position.distance_to(global_position) < 7.0)
 	_actualizar_proyectiles(delta)
 	if punto_debil != null:
 		pulso_visual = maxf(0.0, pulso_visual - delta)
@@ -367,7 +373,13 @@ func _physics_process(delta: float) -> void:
 		return
 	ataque -= delta
 	if ataque <= 1.2 and not advertencia:
+		var director: Node = get_parent().get_parent().get_parent()
+		if director.has_method("reservar_ataque") and not bool(director.call("reservar_ataque", 2.8)):
+			ataque = 1.2
+			return
 		advertencia = true
+		var jefe: Node = director.get("jefe")
+		if jefe != null and tipo in ["brazo", "solar"]: jefe.call("anticipar")
 		impacto_centro = jugador.global_position
 		impacto_centro.y = maxf(0.03, jugador.global_position.y - 1.05)
 		anillo.global_position = impacto_centro
@@ -378,6 +390,8 @@ func _physics_process(delta: float) -> void:
 		anillo.hide()
 		advertencia = false
 		ataque = intervalo
+		var jefe: Node = get_parent().get_parent().get_parent().get("jefe")
+		if jefe != null and tipo in ["brazo", "solar"]: jefe.call("golpear")
 		var d: Vector3 = jugador.global_position - impacto_centro
 		if (MUNDO == 4 and tipo in ["barco", "submarino", "volador"]) or (MUNDO == 5 and tipo in ["volador", "emisor"]):
 			_lanzar_residuo(impacto_centro)

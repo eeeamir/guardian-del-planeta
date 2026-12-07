@@ -1,0 +1,2738 @@
+[
+  {
+    "id": "M4-A001",
+    "path": "res://Assets/Mundo 4/Contaminacion/N20_Botella_plastica.fbx",
+    "dimensiones": [
+      0.622500002384186,
+      0.287512868642807,
+      0.290545672178268
+    ],
+    "file": "N20_Botella_plastica.fbx",
+    "category": "Contaminacion",
+    "mallas": 5
+  },
+  {
+    "id": "M4-A002",
+    "path": "res://Assets/Mundo 4/Contaminacion/N21_Lata.fbx",
+    "dimensiones": [
+      0.273535877466202,
+      0.316810786724091,
+      0.274767935276031
+    ],
+    "file": "N21_Lata.fbx",
+    "category": "Contaminacion",
+    "mallas": 5
+  },
+  {
+    "id": "M4-A003",
+    "path": "res://Assets/Mundo 4/Contaminacion/N22_Bolsa_plastica.fbx",
+    "dimensiones": [
+      0.422532051801682,
+      0.568583846092224,
+      0.286461651325226
+    ],
+    "file": "N22_Bolsa_plastica.fbx",
+    "category": "Contaminacion",
+    "mallas": 12
+  },
+  {
+    "id": "M4-A004",
+    "path": "res://Assets/Mundo 4/Contaminacion/N23_Red_enredada.fbx",
+    "dimensiones": [
+      1.24000000953674,
+      0.161496669054031,
+      1.24000000953674
+    ],
+    "file": "N23_Red_enredada.fbx",
+    "category": "Contaminacion",
+    "mallas": 68
+  },
+  {
+    "id": "M4-A005",
+    "path": "res://Assets/Mundo 4/Contaminacion/N24_Cabo_enrollado.fbx",
+    "dimensiones": [
+      0.869797110557556,
+      0.121000081300735,
+      0.701326847076416
+    ],
+    "file": "N24_Cabo_enrollado.fbx",
+    "category": "Contaminacion",
+    "mallas": 4
+  },
+  {
+    "id": "M4-A006",
+    "path": "res://Assets/Mundo 4/Contaminacion/N25_Cajon_plastico.fbx",
+    "dimensiones": [
+      0.615000009536743,
+      0.387320756912231,
+      0.469999969005585
+    ],
+    "file": "N25_Cajon_plastico.fbx",
+    "category": "Contaminacion",
+    "mallas": 13
+  },
+  {
+    "id": "M4-A007",
+    "path": "res://Assets/Mundo 4/Contaminacion/N26_Contenedor_flotante.fbx",
+    "dimensiones": [
+      0.799508213996887,
+      0.614499986171722,
+      0.799508154392242
+    ],
+    "file": "N26_Contenedor_flotante.fbx",
+    "category": "Contaminacion",
+    "mallas": 7
+  },
+  {
+    "id": "M4-A008",
+    "path": "res://Assets/Mundo 4/Contaminacion/N50_Contaminacion_extensa.fbx",
+    "dimensiones": [
+      3.08002948760986,
+      0.0385001450777054,
+      2.00177073478699
+    ],
+    "file": "N50_Contaminacion_extensa.fbx",
+    "category": "Contaminacion",
+    "mallas": 10
+  },
+  {
+    "id": "M4-A009",
+    "path": "res://Assets/Mundo 4/Contaminacion/O07_Residuos_marinos_flotantes.fbx",
+    "dimensiones": [
+      1.24000000953674,
+      0.517042875289917,
+      1.24000000953674
+    ],
+    "file": "O07_Residuos_marinos_flotantes.fbx",
+    "category": "Contaminacion",
+    "mallas": 90
+  },
+  {
+    "id": "M4-A010",
+    "path": "res://Assets/Mundo 4/Contaminacion/O08_Mancha_contaminacion_marina.fbx",
+    "dimensiones": [
+      1.92421066761017,
+      0.0325000882148743,
+      1.25046944618225
+    ],
+    "file": "O08_Mancha_contaminacion_marina.fbx",
+    "category": "Contaminacion",
+    "mallas": 7
+  },
+  {
+    "id": "M4-A011",
+    "path": "res://Assets/Mundo 4/Enemigos/O15_Barco_contaminante.fbx",
+    "dimensiones": [
+      1.5,
+      1.45011675357819,
+      2.29701995849609
+    ],
+    "file": "O15_Barco_contaminante.fbx",
+    "category": "Enemigos",
+    "mallas": 47
+  },
+  {
+    "id": "M4-A012",
+    "path": "res://Assets/Mundo 4/Enemigos/O16_Maquina_submarina_contaminante.fbx",
+    "dimensiones": [
+      1.6797616481781,
+      1.09286236763,
+      0.837499916553497
+    ],
+    "file": "O16_Maquina_submarina_contaminante.fbx",
+    "category": "Enemigos",
+    "mallas": 36
+  },
+  {
+    "id": "M4-A013",
+    "path": "res://Assets/Mundo 4/Fauna/N27_Tortuga_atrapada.fbx",
+    "dimensiones": [
+      1.20083391666412,
+      0.699415922164917,
+      1.46539998054504
+    ],
+    "file": "N27_Tortuga_atrapada.fbx",
+    "category": "Fauna",
+    "mallas": 70
+  },
+  {
+    "id": "M4-A014",
+    "path": "res://Assets/Mundo 4/Fauna/N28_Tortuga_liberada.fbx",
+    "dimensiones": [
+      1.20083391666412,
+      0.639999985694885,
+      1.46539998054504
+    ],
+    "file": "N28_Tortuga_liberada.fbx",
+    "category": "Fauna",
+    "mallas": 30
+  },
+  {
+    "id": "M4-A015",
+    "path": "res://Assets/Mundo 4/Fauna/N29_Peces_ambientacion.fbx",
+    "dimensiones": [
+      1.01509594917297,
+      0.542499840259552,
+      1.22355127334595
+    ],
+    "file": "N29_Peces_ambientacion.fbx",
+    "category": "Fauna",
+    "mallas": 21
+  },
+  {
+    "id": "M4-A016",
+    "path": "res://Assets/Mundo 4/Fauna/O09_Tortuga_marina.fbx",
+    "dimensiones": [
+      1.20083391666412,
+      0.699415922164917,
+      1.46539998054504
+    ],
+    "file": "O09_Tortuga_marina.fbx",
+    "category": "Fauna",
+    "mallas": 70
+  },
+  {
+    "id": "M4-A017",
+    "path": "res://Assets/Mundo 4/Funcionales/N39_Estacion_reciclaje_ampliada.fbx",
+    "dimensiones": [
+      1.99928295612335,
+      1.28252029418945,
+      1.99860572814941
+    ],
+    "file": "N39_Estacion_reciclaje_ampliada.fbx",
+    "category": "Funcionales",
+    "mallas": 15
+  },
+  {
+    "id": "M4-A018",
+    "path": "res://Assets/Mundo 4/Funcionales/N40_Zona_clasificacion_modular.fbx",
+    "dimensiones": [
+      1.47615385055542,
+      0.723154067993164,
+      0.657307744026184
+    ],
+    "file": "N40_Zona_clasificacion_modular.fbx",
+    "category": "Funcionales",
+    "mallas": 20
+  },
+  {
+    "id": "M4-A019",
+    "path": "res://Assets/Mundo 4/Funcionales/N41_Panel_control_activacion.fbx",
+    "dimensiones": [
+      0.779999971389771,
+      0.937320709228516,
+      0.699999928474426
+    ],
+    "file": "N41_Panel_control_activacion.fbx",
+    "category": "Funcionales",
+    "mallas": 9
+  },
+  {
+    "id": "M4-A020",
+    "path": "res://Assets/Mundo 4/Funcionales/N42_Contenedor_reciclaje_agua.fbx",
+    "dimensiones": [
+      0.769999980926514,
+      0.990000009536743,
+      0.689999938011169
+    ],
+    "file": "N42_Contenedor_reciclaje_agua.fbx",
+    "category": "Funcionales",
+    "mallas": 6
+  },
+  {
+    "id": "M4-A021",
+    "path": "res://Assets/Mundo 4/Funcionales/N43_Grua_recolectora.fbx",
+    "dimensiones": [
+      1.55373930931091,
+      1.6931539773941,
+      0.549999952316284
+    ],
+    "file": "N43_Grua_recolectora.fbx",
+    "category": "Funcionales",
+    "mallas": 17
+  },
+  {
+    "id": "M4-A022",
+    "path": "res://Assets/Mundo 4/Funcionales/N44_Recuperacion_marina.fbx",
+    "dimensiones": [
+      1.05999994277954,
+      1.41014504432678,
+      1.05999994277954
+    ],
+    "file": "N44_Recuperacion_marina.fbx",
+    "category": "Funcionales",
+    "mallas": 19
+  },
+  {
+    "id": "M4-A023",
+    "path": "res://Assets/Mundo 4/Funcionales/N51_Plataforma_central_combate.fbx",
+    "dimensiones": [
+      1.99928295612335,
+      0.401498258113861,
+      1.99860572814941
+    ],
+    "file": "N51_Plataforma_central_combate.fbx",
+    "category": "Funcionales",
+    "mallas": 11
+  },
+  {
+    "id": "M4-A024",
+    "path": "res://Assets/Mundo 4/Funcionales/N52_Pilar_soporte_arena.fbx",
+    "dimensiones": [
+      0.689999997615814,
+      1.43464148044586,
+      0.649999916553497
+    ],
+    "file": "N52_Pilar_soporte_arena.fbx",
+    "category": "Funcionales",
+    "mallas": 5
+  },
+  {
+    "id": "M4-A025",
+    "path": "res://Assets/Mundo 4/Funcionales/N53_Barrera_contencion_modular.fbx",
+    "dimensiones": [
+      2.0,
+      1.18999981880188,
+      0.400000005960464
+    ],
+    "file": "N53_Barrera_contencion_modular.fbx",
+    "category": "Funcionales",
+    "mallas": 14
+  },
+  {
+    "id": "M4-A026",
+    "path": "res://Assets/Mundo 4/Funcionales/N54_Generador_limpieza_arena.fbx",
+    "dimensiones": [
+      1.05790114402771,
+      1.27409720420837,
+      1.06499993801117
+    ],
+    "file": "N54_Generador_limpieza_arena.fbx",
+    "category": "Funcionales",
+    "mallas": 12
+  },
+  {
+    "id": "M4-A027",
+    "path": "res://Assets/Mundo 4/Funcionales/N55_Nodo_recuperacion_aliados.fbx",
+    "dimensiones": [
+      1.05999994277954,
+      1.33499991893768,
+      1.05999994277954
+    ],
+    "file": "N55_Nodo_recuperacion_aliados.fbx",
+    "category": "Funcionales",
+    "mallas": 14
+  },
+  {
+    "id": "M4-A028",
+    "path": "res://Assets/Mundo 4/Funcionales/N56_Barrera_energetica_arena.fbx",
+    "dimensiones": [
+      2.0,
+      1.3549998998642,
+      0.400000005960464
+    ],
+    "file": "N56_Barrera_energetica_arena.fbx",
+    "category": "Funcionales",
+    "mallas": 20
+  },
+  {
+    "id": "M4-A029",
+    "path": "res://Assets/Mundo 4/Funcionales/O10_Red_recolectora.fbx",
+    "dimensiones": [
+      1.27317118644714,
+      0.942246735095978,
+      0.692915201187134
+    ],
+    "file": "O10_Red_recolectora.fbx",
+    "category": "Funcionales",
+    "mallas": 42
+  },
+  {
+    "id": "M4-A030",
+    "path": "res://Assets/Mundo 4/Funcionales/O11_Botas_criogenicas.fbx",
+    "dimensiones": [
+      0.840000033378601,
+      0.969422340393066,
+      0.59499990940094
+    ],
+    "file": "O11_Botas_criogenicas.fbx",
+    "category": "Funcionales",
+    "mallas": 62
+  },
+  {
+    "id": "M4-A031",
+    "path": "res://Assets/Mundo 4/Funcionales/O13_Estacion_flotante_reciclaje.fbx",
+    "dimensiones": [
+      2.99230766296387,
+      2.07447862625122,
+      2.24499988555908
+    ],
+    "file": "O13_Estacion_flotante_reciclaje.fbx",
+    "category": "Funcionales",
+    "mallas": 65
+  },
+  {
+    "id": "M4-A032",
+    "path": "res://Assets/Mundo 4/Funcionales/O14_Checkpoint_acuatico.fbx",
+    "dimensiones": [
+      1.20890581607819,
+      1.46086359024048,
+      1.2089056968689
+    ],
+    "file": "O14_Checkpoint_acuatico.fbx",
+    "category": "Funcionales",
+    "mallas": 22
+  },
+  {
+    "id": "M4-A033",
+    "path": "res://Assets/Mundo 4/Jefes/O17_Original.glb",
+    "dimensiones": [
+      5.16008329391479,
+      2.33627557754517,
+      5.00933027267456
+    ],
+    "file": "O17_Original.glb",
+    "category": "Jefes",
+    "mallas": 68
+  },
+  {
+    "id": "M4-A034",
+    "path": "res://Assets/Mundo 4/Materiales/acero.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "acero.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A035",
+    "path": "res://Assets/Mundo 4/Materiales/agua.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "agua.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A036",
+    "path": "res://Assets/Mundo 4/Materiales/agua_luz.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "agua_luz.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A037",
+    "path": "res://Assets/Mundo 4/Materiales/agua_oscura.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "agua_oscura.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A038",
+    "path": "res://Assets/Mundo 4/Materiales/agua_sucia.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "agua_sucia.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A039",
+    "path": "res://Assets/Mundo 4/Materiales/alga.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "alga.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A040",
+    "path": "res://Assets/Mundo 4/Materiales/alga_clara.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "alga_clara.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A041",
+    "path": "res://Assets/Mundo 4/Materiales/amarillo.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "amarillo.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A042",
+    "path": "res://Assets/Mundo 4/Materiales/amarillo_luz.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "amarillo_luz.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A043",
+    "path": "res://Assets/Mundo 4/Materiales/arena.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "arena.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A044",
+    "path": "res://Assets/Mundo 4/Materiales/arena_clara.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "arena_clara.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A045",
+    "path": "res://Assets/Mundo 4/Materiales/azul.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "azul.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A046",
+    "path": "res://Assets/Mundo 4/Materiales/azul_claro.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "azul_claro.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A047",
+    "path": "res://Assets/Mundo 4/Materiales/blanco.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "blanco.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A048",
+    "path": "res://Assets/Mundo 4/Materiales/bolsa.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "bolsa.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A049",
+    "path": "res://Assets/Mundo 4/Materiales/caparazon.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "caparazon.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A050",
+    "path": "res://Assets/Mundo 4/Materiales/caparazon_luz.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "caparazon_luz.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A051",
+    "path": "res://Assets/Mundo 4/Materiales/cian.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "cian.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A052",
+    "path": "res://Assets/Mundo 4/Materiales/cian_interior.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "cian_interior.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A053",
+    "path": "res://Assets/Mundo 4/Materiales/contaminacion.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "contaminacion.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A054",
+    "path": "res://Assets/Mundo 4/Materiales/coral_amarillo.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "coral_amarillo.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A055",
+    "path": "res://Assets/Mundo 4/Materiales/coral_danado.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "coral_danado.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A056",
+    "path": "res://Assets/Mundo 4/Materiales/coral_lila.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "coral_lila.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A057",
+    "path": "res://Assets/Mundo 4/Materiales/coral_rosa.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "coral_rosa.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A058",
+    "path": "res://Assets/Mundo 4/Materiales/cuerda.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "cuerda.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A059",
+    "path": "res://Assets/Mundo 4/Materiales/espuma.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "espuma.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A060",
+    "path": "res://Assets/Mundo 4/Materiales/hielo.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "hielo.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A061",
+    "path": "res://Assets/Mundo 4/Materiales/hielo_claro.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "hielo_claro.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A062",
+    "path": "res://Assets/Mundo 4/Materiales/holograma.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "holograma.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A063",
+    "path": "res://Assets/Mundo 4/Materiales/madera.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "madera.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A064",
+    "path": "res://Assets/Mundo 4/Materiales/madera_clara.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "madera_clara.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A065",
+    "path": "res://Assets/Mundo 4/Materiales/madera_vieja.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "madera_vieja.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A066",
+    "path": "res://Assets/Mundo 4/Materiales/metal.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "metal.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A067",
+    "path": "res://Assets/Mundo 4/Materiales/metal_oscuro.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "metal_oscuro.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A068",
+    "path": "res://Assets/Mundo 4/Materiales/musgo.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "musgo.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A069",
+    "path": "res://Assets/Mundo 4/Materiales/naranja.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "naranja.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A070",
+    "path": "res://Assets/Mundo 4/Materiales/petroleo.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "petroleo.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A071",
+    "path": "res://Assets/Mundo 4/Materiales/petroleo_luz.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "petroleo_luz.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A072",
+    "path": "res://Assets/Mundo 4/Materiales/red.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "red.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A073",
+    "path": "res://Assets/Mundo 4/Materiales/roca.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "roca.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A074",
+    "path": "res://Assets/Mundo 4/Materiales/roca_clara.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "roca_clara.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A075",
+    "path": "res://Assets/Mundo 4/Materiales/rojo.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "rojo.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A076",
+    "path": "res://Assets/Mundo 4/Materiales/rojo_luz.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "rojo_luz.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A077",
+    "path": "res://Assets/Mundo 4/Materiales/tortuga.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "tortuga.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A078",
+    "path": "res://Assets/Mundo 4/Materiales/tortuga_luz.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "tortuga_luz.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A079",
+    "path": "res://Assets/Mundo 4/Materiales/turquesa.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "turquesa.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A080",
+    "path": "res://Assets/Mundo 4/Materiales/verde.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "verde.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A081",
+    "path": "res://Assets/Mundo 4/Materiales/verde_luz.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "verde_luz.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A082",
+    "path": "res://Assets/Mundo 4/Obstaculos/N45_Boya_senalizacion_alternativa.fbx",
+    "dimensiones": [
+      0.970000028610229,
+      1.25999999046326,
+      0.969999969005585
+    ],
+    "file": "N45_Boya_senalizacion_alternativa.fbx",
+    "category": "Obstaculos",
+    "mallas": 7
+  },
+  {
+    "id": "M4-A083",
+    "path": "res://Assets/Mundo 4/Obstaculos/N46_Faro_pequeno.fbx",
+    "dimensiones": [
+      0.774182319641113,
+      1.39999985694885,
+      0.637205600738525
+    ],
+    "file": "N46_Faro_pequeno.fbx",
+    "category": "Obstaculos",
+    "mallas": 10
+  },
+  {
+    "id": "M4-A084",
+    "path": "res://Assets/Mundo 4/Obstaculos/N47_Senal_marina.fbx",
+    "dimensiones": [
+      0.579999983310699,
+      1.084641456604,
+      0.153353556990623
+    ],
+    "file": "N47_Senal_marina.fbx",
+    "category": "Obstaculos",
+    "mallas": 8
+  },
+  {
+    "id": "M4-A085",
+    "path": "res://Assets/Mundo 4/Obstaculos/N48_Barrera_flotante_antirresiduos.fbx",
+    "dimensiones": [
+      1.99920308589935,
+      0.328146934509277,
+      0.327657222747803
+    ],
+    "file": "N48_Barrera_flotante_antirresiduos.fbx",
+    "category": "Obstaculos",
+    "mallas": 10
+  },
+  {
+    "id": "M4-A086",
+    "path": "res://Assets/Mundo 4/Obstaculos/N49_Roca_con_coral.fbx",
+    "dimensiones": [
+      1.13021039962769,
+      0.748499631881714,
+      0.871067881584167
+    ],
+    "file": "N49_Roca_con_coral.fbx",
+    "category": "Obstaculos",
+    "mallas": 25
+  },
+  {
+    "id": "M4-A087",
+    "path": "res://Assets/Mundo 4/Obstaculos/O06_Boya_marina.fbx",
+    "dimensiones": [
+      0.970000028610229,
+      1.25999999046326,
+      0.969999969005585
+    ],
+    "file": "O06_Boya_marina.fbx",
+    "category": "Obstaculos",
+    "mallas": 7
+  },
+  {
+    "id": "M4-A088",
+    "path": "res://Assets/Mundo 4/Pisos modulares/N10_Muelle_recto.fbx",
+    "dimensiones": [
+      1.31800007820129,
+      1.07732093334198,
+      2.0
+    ],
+    "file": "N10_Muelle_recto.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A089",
+    "path": "res://Assets/Mundo 4/Pisos modulares/N11_Muelle_esquina.fbx",
+    "dimensiones": [
+      1.65900003910065,
+      1.07732081413269,
+      1.55900001525879
+    ],
+    "file": "N11_Muelle_esquina.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A090",
+    "path": "res://Assets/Mundo 4/Pisos modulares/N12_Muelle_T.fbx",
+    "dimensiones": [
+      2.0,
+      1.07732081413269,
+      1.64900016784668
+    ],
+    "file": "N12_Muelle_T.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A091",
+    "path": "res://Assets/Mundo 4/Pisos modulares/N13_Extremo_muelle.fbx",
+    "dimensiones": [
+      1.31800007820129,
+      1.07732093334198,
+      2.0
+    ],
+    "file": "N13_Extremo_muelle.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A092",
+    "path": "res://Assets/Mundo 4/Pisos modulares/N14_Plataforma_amplia_muelle.fbx",
+    "dimensiones": [
+      2.01799988746643,
+      1.07732105255127,
+      2.01799988746643
+    ],
+    "file": "N14_Plataforma_amplia_muelle.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A093",
+    "path": "res://Assets/Mundo 4/Pisos modulares/N15_Plataforma_salto_flotante.fbx",
+    "dimensiones": [
+      1.99928295612335,
+      0.391373038291931,
+      1.99928283691406
+    ],
+    "file": "N15_Plataforma_salto_flotante.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A094",
+    "path": "res://Assets/Mundo 4/Pisos modulares/N16_Hielo_temporal.fbx",
+    "dimensiones": [
+      1.02300608158112,
+      0.309341311454773,
+      1.02297496795654
+    ],
+    "file": "N16_Hielo_temporal.fbx",
+    "category": "Pisos modulares",
+    "mallas": 66
+  },
+  {
+    "id": "M4-A095",
+    "path": "res://Assets/Mundo 4/Pisos modulares/N17_Hielo_grande.fbx",
+    "dimensiones": [
+      2.02243089675903,
+      0.458888649940491,
+      2.02266597747803
+    ],
+    "file": "N17_Hielo_grande.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A096",
+    "path": "res://Assets/Mundo 4/Pisos modulares/N18_Plataforma_descanso.fbx",
+    "dimensiones": [
+      2.01312494277954,
+      0.391373097896576,
+      2.01312470436096
+    ],
+    "file": "N18_Plataforma_descanso.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A097",
+    "path": "res://Assets/Mundo 4/Pisos modulares/N19_Activacion_hielo.fbx",
+    "dimensiones": [
+      1.05999994277954,
+      1.13000011444092,
+      1.05999994277954
+    ],
+    "file": "N19_Activacion_hielo.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A098",
+    "path": "res://Assets/Mundo 4/Pisos modulares/O05_Muelle_madera.fbx",
+    "dimensiones": [
+      1.31800007820129,
+      1.07732093334198,
+      2.0
+    ],
+    "file": "O05_Muelle_madera.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A099",
+    "path": "res://Assets/Mundo 4/Pisos modulares/O12_Plataforma_hielo.fbx",
+    "dimensiones": [
+      2.02270483970642,
+      0.308888673782349,
+      2.02270460128784
+    ],
+    "file": "O12_Plataforma_hielo.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A100",
+    "path": "res://Assets/Mundo 4/Terreno/N01_Arena_recta.fbx",
+    "dimensiones": [
+      2.0,
+      0.7128786444664,
+      2.0
+    ],
+    "file": "N01_Arena_recta.fbx",
+    "category": "Terreno",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A101",
+    "path": "res://Assets/Mundo 4/Terreno/N02_Arena_esquina.fbx",
+    "dimensiones": [
+      2.0,
+      0.490000218153,
+      2.0
+    ],
+    "file": "N02_Arena_esquina.fbx",
+    "category": "Terreno",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A102",
+    "path": "res://Assets/Mundo 4/Terreno/N03_Borde_costero_arena_agua.fbx",
+    "dimensiones": [
+      2.01410531997681,
+      0.806865751743317,
+      2.0
+    ],
+    "file": "N03_Borde_costero_arena_agua.fbx",
+    "category": "Terreno",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A103",
+    "path": "res://Assets/Mundo 4/Terreno/N04_Costa_rocosa_baja.fbx",
+    "dimensiones": [
+      2.0,
+      1.19000017642975,
+      2.0
+    ],
+    "file": "N04_Costa_rocosa_baja.fbx",
+    "category": "Terreno",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A104",
+    "path": "res://Assets/Mundo 4/Terreno/N05_Acantilado_bajo.fbx",
+    "dimensiones": [
+      2.04033470153809,
+      1.47738814353943,
+      1.94314742088318
+    ],
+    "file": "N05_Acantilado_bajo.fbx",
+    "category": "Terreno",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A105",
+    "path": "res://Assets/Mundo 4/Terreno/N06_Agua_limpia.fbx",
+    "dimensiones": [
+      2.0,
+      0.326817274093628,
+      2.0
+    ],
+    "file": "N06_Agua_limpia.fbx",
+    "category": "Terreno",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A106",
+    "path": "res://Assets/Mundo 4/Terreno/N07_Agua_contaminada.fbx",
+    "dimensiones": [
+      2.0,
+      0.361400216817856,
+      2.0
+    ],
+    "file": "N07_Agua_contaminada.fbx",
+    "category": "Terreno",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A107",
+    "path": "res://Assets/Mundo 4/Terreno/N08_Agua_olas_superficiales.fbx",
+    "dimensiones": [
+      2.0,
+      0.408344149589539,
+      2.0
+    ],
+    "file": "N08_Agua_olas_superficiales.fbx",
+    "category": "Terreno",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A108",
+    "path": "res://Assets/Mundo 4/Terreno/N09_Borde_agua_rompiente.fbx",
+    "dimensiones": [
+      2.01410555839539,
+      0.408344149589539,
+      2.0
+    ],
+    "file": "N09_Borde_agua_rompiente.fbx",
+    "category": "Terreno",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A109",
+    "path": "res://Assets/Mundo 4/Terreno/N33_Roca_costera_mediana.fbx",
+    "dimensiones": [
+      1.1554126739502,
+      0.648499608039856,
+      0.625330567359924
+    ],
+    "file": "N33_Roca_costera_mediana.fbx",
+    "category": "Terreno",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A110",
+    "path": "res://Assets/Mundo 4/Terreno/N34_Roca_costera_grande.fbx",
+    "dimensiones": [
+      1.60688984394073,
+      1.02849960327148,
+      0.740000069141388
+    ],
+    "file": "N34_Roca_costera_grande.fbx",
+    "category": "Terreno",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A111",
+    "path": "res://Assets/Mundo 4/Terreno/N36_Arrecife_decorativo.fbx",
+    "dimensiones": [
+      1.30265784263611,
+      0.896500110626221,
+      0.866543531417847
+    ],
+    "file": "N36_Arrecife_decorativo.fbx",
+    "category": "Terreno",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A112",
+    "path": "res://Assets/Mundo 4/Terreno/N37_Borde_arrecife.fbx",
+    "dimensiones": [
+      2.0,
+      0.502500176429749,
+      2.0
+    ],
+    "file": "N37_Borde_arrecife.fbx",
+    "category": "Terreno",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A113",
+    "path": "res://Assets/Mundo 4/Terreno/N38_Roca_salto_obstaculo.fbx",
+    "dimensiones": [
+      1.14427411556244,
+      0.748499691486359,
+      0.889999985694885
+    ],
+    "file": "N38_Roca_salto_obstaculo.fbx",
+    "category": "Terreno",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A114",
+    "path": "res://Assets/Mundo 4/Terreno/O01_Segmento_playa_con_agua.fbx",
+    "dimensiones": [
+      2.01410531997681,
+      0.806865751743317,
+      2.0
+    ],
+    "file": "O01_Segmento_playa_con_agua.fbx",
+    "category": "Terreno",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A115",
+    "path": "res://Assets/Mundo 4/Terreno/O02_Bloque_agua_cubico.fbx",
+    "dimensiones": [
+      2.0,
+      0.408344149589539,
+      2.0
+    ],
+    "file": "O02_Bloque_agua_cubico.fbx",
+    "category": "Terreno",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A116",
+    "path": "res://Assets/Mundo 4/Terreno/O03_Rocas_marinas_con_coral.fbx",
+    "dimensiones": [
+      1.82576656341553,
+      0.908499717712402,
+      1.55284631252289
+    ],
+    "file": "O03_Rocas_marinas_con_coral.fbx",
+    "category": "Terreno",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A117",
+    "path": "res://Assets/Mundo 4/Terreno/oceano.gdshader",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "oceano.gdshader",
+    "category": "Terreno",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A118",
+    "path": "res://Assets/Mundo 4/Vegetacion/N30_Coral_sano.fbx",
+    "dimensiones": [
+      1.07457900047302,
+      0.796332716941834,
+      0.365000337362289
+    ],
+    "file": "N30_Coral_sano.fbx",
+    "category": "Vegetacion",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A119",
+    "path": "res://Assets/Mundo 4/Vegetacion/N31_Coral_contaminado.fbx",
+    "dimensiones": [
+      1.07457900047302,
+      0.796332657337189,
+      0.365000337362289
+    ],
+    "file": "N31_Coral_contaminado.fbx",
+    "category": "Vegetacion",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A120",
+    "path": "res://Assets/Mundo 4/Vegetacion/N32_Coral_recuperado.fbx",
+    "dimensiones": [
+      1.07457900047302,
+      0.796332716941834,
+      0.365000337362289
+    ],
+    "file": "N32_Coral_recuperado.fbx",
+    "category": "Vegetacion",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A121",
+    "path": "res://Assets/Mundo 4/Vegetacion/N35_Alga_marina.fbx",
+    "dimensiones": [
+      0.901743948459625,
+      1.09271335601807,
+      0.373898893594742
+    ],
+    "file": "N35_Alga_marina.fbx",
+    "category": "Vegetacion",
+    "mallas": 1
+  },
+  {
+    "id": "M4-A122",
+    "path": "res://Assets/Mundo 4/Vegetacion/O04_Corales_plantas_acuaticas.fbx",
+    "dimensiones": [
+      1.41040372848511,
+      0.800333261489868,
+      0.805803060531616
+    ],
+    "file": "O04_Corales_plantas_acuaticas.fbx",
+    "category": "Vegetacion",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A001",
+    "path": "res://Assets/Mundo 5/Decoracion/N11_Nube_pequena.fbx",
+    "dimensiones": [
+      1.0118613243103,
+      0.452553391456604,
+      0.79925537109375
+    ],
+    "file": "N11_Nube_pequena.fbx",
+    "category": "Decoracion",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A002",
+    "path": "res://Assets/Mundo 5/Decoracion/N12_Nube_mediana.fbx",
+    "dimensiones": [
+      1.40807163715363,
+      0.756814122200012,
+      1.16585898399353
+    ],
+    "file": "N12_Nube_mediana.fbx",
+    "category": "Decoracion",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A003",
+    "path": "res://Assets/Mundo 5/Decoracion/N13_Nube_grande.fbx",
+    "dimensiones": [
+      2.25309872627258,
+      1.18593060970306,
+      1.50633239746094
+    ],
+    "file": "N13_Nube_grande.fbx",
+    "category": "Decoracion",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A004",
+    "path": "res://Assets/Mundo 5/Decoracion/N14_Nube_tormenta_energetica.fbx",
+    "dimensiones": [
+      1.87762951850891,
+      1.12871766090393,
+      1.3794196844101
+    ],
+    "file": "N14_Nube_tormenta_energetica.fbx",
+    "category": "Decoracion",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A005",
+    "path": "res://Assets/Mundo 5/Decoracion/N45_Barandilla_tecnologica.fbx",
+    "dimensiones": [
+      2.0,
+      0.897320747375488,
+      0.300000071525574
+    ],
+    "file": "N45_Barandilla_tecnologica.fbx",
+    "category": "Decoracion",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A006",
+    "path": "res://Assets/Mundo 5/Decoracion/N46_Columna_soporte.fbx",
+    "dimensiones": [
+      1.01950788497925,
+      1.49000012874603,
+      1.01950812339783
+    ],
+    "file": "N46_Columna_soporte.fbx",
+    "category": "Decoracion",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A007",
+    "path": "res://Assets/Mundo 5/Decoracion/N47_Bandera_programa_ambiental.fbx",
+    "dimensiones": [
+      0.809548556804657,
+      1.68999993801117,
+      0.350000143051147
+    ],
+    "file": "N47_Bandera_programa_ambiental.fbx",
+    "category": "Decoracion",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A008",
+    "path": "res://Assets/Mundo 5/Decoracion/N48_Jardinera_tecnologica.fbx",
+    "dimensiones": [
+      1.24391722679138,
+      0.78232079744339,
+      0.556958675384521
+    ],
+    "file": "N48_Jardinera_tecnologica.fbx",
+    "category": "Decoracion",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A009",
+    "path": "res://Assets/Mundo 5/Decoracion/N49_Pantalla_informativa_holografica.fbx",
+    "dimensiones": [
+      1.24596881866455,
+      1.37732076644897,
+      1.2335193157196
+    ],
+    "file": "N49_Pantalla_informativa_holografica.fbx",
+    "category": "Decoracion",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A010",
+    "path": "res://Assets/Mundo 5/Decoracion/N50_Contenedor_tecnologico.fbx",
+    "dimensiones": [
+      0.800000011920929,
+      0.70232081413269,
+      0.565000057220459
+    ],
+    "file": "N50_Contenedor_tecnologico.fbx",
+    "category": "Decoracion",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A011",
+    "path": "res://Assets/Mundo 5/Decoracion/N51_Caja_suministros_abrible.fbx",
+    "dimensiones": [
+      0.899999976158142,
+      0.61000007390976,
+      0.688469171524048
+    ],
+    "file": "N51_Caja_suministros_abrible.fbx",
+    "category": "Decoracion",
+    "mallas": 12
+  },
+  {
+    "id": "M5-A012",
+    "path": "res://Assets/Mundo 5/Decoracion/O02_Nube_cubica_blanca.fbx",
+    "dimensiones": [
+      1.40807163715363,
+      0.756814122200012,
+      1.16585898399353
+    ],
+    "file": "O02_Nube_cubica_blanca.fbx",
+    "category": "Decoracion",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A013",
+    "path": "res://Assets/Mundo 5/Decoracion/O04_Nube_con_cristales_energeticos.fbx",
+    "dimensiones": [
+      1.83650994300842,
+      1.40914177894592,
+      1.19029188156128
+    ],
+    "file": "O04_Nube_con_cristales_energeticos.fbx",
+    "category": "Decoracion",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A014",
+    "path": "res://Assets/Mundo 5/Edificios/N22_Torre_comunicaciones_extendida.fbx",
+    "dimensiones": [
+      1.4094033241272,
+      1.9664134979248,
+      1.40940356254578
+    ],
+    "file": "N22_Torre_comunicaciones_extendida.fbx",
+    "category": "Edificios",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A015",
+    "path": "res://Assets/Mundo 5/Edificios/N23_Antena_parabolica_grande.fbx",
+    "dimensiones": [
+      1.53170228004456,
+      1.89325416088104,
+      1.59208726882935
+    ],
+    "file": "N23_Antena_parabolica_grande.fbx",
+    "category": "Edificios",
+    "mallas": 2
+  },
+  {
+    "id": "M5-A016",
+    "path": "res://Assets/Mundo 5/Edificios/N24_Centro_control.fbx",
+    "dimensiones": [
+      2.41115379333496,
+      2.10512232780457,
+      1.71230792999268
+    ],
+    "file": "N24_Centro_control.fbx",
+    "category": "Edificios",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A017",
+    "path": "res://Assets/Mundo 5/Edificios/N25_Laboratorio_atmosferico.fbx",
+    "dimensiones": [
+      2.45380878448486,
+      1.11047840118408,
+      2.45409679412842
+    ],
+    "file": "N25_Laboratorio_atmosferico.fbx",
+    "category": "Edificios",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A018",
+    "path": "res://Assets/Mundo 5/Edificios/N26_Generador_principal_energia.fbx",
+    "dimensiones": [
+      1.1223076581955,
+      1.22820770740509,
+      0.892307758331299
+    ],
+    "file": "N26_Generador_principal_energia.fbx",
+    "category": "Edificios",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A019",
+    "path": "res://Assets/Mundo 5/Edificios/N27_Hangar_mantenimiento.fbx",
+    "dimensiones": [
+      2.01999998092651,
+      1.95464158058167,
+      1.60000014305115
+    ],
+    "file": "N27_Hangar_mantenimiento.fbx",
+    "category": "Edificios",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A020",
+    "path": "res://Assets/Mundo 5/Edificios/O08_Torre_comunicaciones.fbx",
+    "dimensiones": [
+      1.4094033241272,
+      2.05293679237366,
+      1.40940356254578
+    ],
+    "file": "O08_Torre_comunicaciones.fbx",
+    "category": "Edificios",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A021",
+    "path": "res://Assets/Mundo 5/Edificios/O09_Antena_parabolica.fbx",
+    "dimensiones": [
+      1.19695067405701,
+      1.67617058753967,
+      1.24463403224945
+    ],
+    "file": "O09_Antena_parabolica.fbx",
+    "category": "Edificios",
+    "mallas": 2
+  },
+  {
+    "id": "M5-A022",
+    "path": "res://Assets/Mundo 5/Enemigos/O17_Enemigo_volador_atmosferico.fbx",
+    "dimensiones": [
+      1.84074687957764,
+      0.922999978065491,
+      1.27071928977966
+    ],
+    "file": "O17_Enemigo_volador_atmosferico.fbx",
+    "category": "Enemigos",
+    "mallas": 35
+  },
+  {
+    "id": "M5-A023",
+    "path": "res://Assets/Mundo 5/Funcionales/N16_Nodo_inestable.fbx",
+    "dimensiones": [
+      1.30330157279968,
+      1.37063980102539,
+      1.30303645133972
+    ],
+    "file": "N16_Nodo_inestable.fbx",
+    "category": "Funcionales",
+    "mallas": 44
+  },
+  {
+    "id": "M5-A024",
+    "path": "res://Assets/Mundo 5/Funcionales/N17_Nodo_en_reparacion.fbx",
+    "dimensiones": [
+      1.30330157279968,
+      1.37063980102539,
+      1.30303645133972
+    ],
+    "file": "N17_Nodo_en_reparacion.fbx",
+    "category": "Funcionales",
+    "mallas": 18
+  },
+  {
+    "id": "M5-A025",
+    "path": "res://Assets/Mundo 5/Funcionales/N18_Nodo_estabilizado.fbx",
+    "dimensiones": [
+      1.30330157279968,
+      1.37063980102539,
+      1.30303645133972
+    ],
+    "file": "N18_Nodo_estabilizado.fbx",
+    "category": "Funcionales",
+    "mallas": 18
+  },
+  {
+    "id": "M5-A026",
+    "path": "res://Assets/Mundo 5/Funcionales/N19_Generador_escudo_atmosferico.fbx",
+    "dimensiones": [
+      1.35584759712219,
+      0.740000009536743,
+      1.3550478219986
+    ],
+    "file": "N19_Generador_escudo_atmosferico.fbx",
+    "category": "Funcionales",
+    "mallas": 11
+  },
+  {
+    "id": "M5-A027",
+    "path": "res://Assets/Mundo 5/Funcionales/N20_Emisor_proteccion_UV.fbx",
+    "dimensiones": [
+      1.35584759712219,
+      1.0900000333786,
+      1.3550478219986
+    ],
+    "file": "N20_Emisor_proteccion_UV.fbx",
+    "category": "Funcionales",
+    "mallas": 17
+  },
+  {
+    "id": "M5-A028",
+    "path": "res://Assets/Mundo 5/Funcionales/N21_Panel_estabilizacion.fbx",
+    "dimensiones": [
+      0.779999971389771,
+      0.937320709228516,
+      0.699999928474426
+    ],
+    "file": "N21_Panel_estabilizacion.fbx",
+    "category": "Funcionales",
+    "mallas": 40
+  },
+  {
+    "id": "M5-A029",
+    "path": "res://Assets/Mundo 5/Funcionales/N33_Celda_energia_coleccionable.fbx",
+    "dimensiones": [
+      0.413846135139465,
+      0.413392513990402,
+      0.412692338228226
+    ],
+    "file": "N33_Celda_energia_coleccionable.fbx",
+    "category": "Funcionales",
+    "mallas": 17
+  },
+  {
+    "id": "M5-A030",
+    "path": "res://Assets/Mundo 5/Funcionales/N34_Bateria_recarga.fbx",
+    "dimensiones": [
+      0.416000008583069,
+      0.519999921321869,
+      0.395639538764954
+    ],
+    "file": "N34_Bateria_recarga.fbx",
+    "category": "Funcionales",
+    "mallas": 7
+  },
+  {
+    "id": "M5-A031",
+    "path": "res://Assets/Mundo 5/Funcionales/N35_Cristal_atmosferico.fbx",
+    "dimensiones": [
+      0.987470746040344,
+      0.888032734394073,
+      0.658590912818909
+    ],
+    "file": "N35_Cristal_atmosferico.fbx",
+    "category": "Funcionales",
+    "mallas": 5
+  },
+  {
+    "id": "M5-A032",
+    "path": "res://Assets/Mundo 5/Funcionales/N36_Modulo_energia_mejora.fbx",
+    "dimensiones": [
+      0.620000004768372,
+      0.498945713043213,
+      0.517499923706055
+    ],
+    "file": "N36_Modulo_energia_mejora.fbx",
+    "category": "Funcionales",
+    "mallas": 7
+  },
+  {
+    "id": "M5-A033",
+    "path": "res://Assets/Mundo 5/Funcionales/N37_Caja_suministros_herramientas.fbx",
+    "dimensiones": [
+      0.899999976158142,
+      0.604641497135162,
+      0.689078390598297
+    ],
+    "file": "N37_Caja_suministros_herramientas.fbx",
+    "category": "Funcionales",
+    "mallas": 12
+  },
+  {
+    "id": "M5-A034",
+    "path": "res://Assets/Mundo 5/Funcionales/N38_Dispensador_energia.fbx",
+    "dimensiones": [
+      0.810000002384186,
+      1.3146413564682,
+      0.794999837875366
+    ],
+    "file": "N38_Dispensador_energia.fbx",
+    "category": "Funcionales",
+    "mallas": 11
+  },
+  {
+    "id": "M5-A035",
+    "path": "res://Assets/Mundo 5/Funcionales/N52_Plataforma_central_combate.fbx",
+    "dimensiones": [
+      4.11538505554199,
+      0.499005198478699,
+      4.11538457870483
+    ],
+    "file": "N52_Plataforma_central_combate.fbx",
+    "category": "Funcionales",
+    "mallas": 30
+  },
+  {
+    "id": "M5-A036",
+    "path": "res://Assets/Mundo 5/Funcionales/N53_Pilares_control_activacion.fbx",
+    "dimensiones": [
+      2.00183010101318,
+      1.20873427391052,
+      0.701830089092255
+    ],
+    "file": "N53_Pilares_control_activacion.fbx",
+    "category": "Funcionales",
+    "mallas": 17
+  },
+  {
+    "id": "M5-A037",
+    "path": "res://Assets/Mundo 5/Funcionales/N54_Generador_escudo_jefe.fbx",
+    "dimensiones": [
+      1.35584759712219,
+      0.740000009536743,
+      1.3550478219986
+    ],
+    "file": "N54_Generador_escudo_jefe.fbx",
+    "category": "Funcionales",
+    "mallas": 12
+  },
+  {
+    "id": "M5-A038",
+    "path": "res://Assets/Mundo 5/Funcionales/N55_Nucleo_energia_expuesto.fbx",
+    "dimensiones": [
+      1.19832408428192,
+      1.0574963092804,
+      1.19832396507263
+    ],
+    "file": "N55_Nucleo_energia_expuesto.fbx",
+    "category": "Funcionales",
+    "mallas": 15
+  },
+  {
+    "id": "M5-A039",
+    "path": "res://Assets/Mundo 5/Funcionales/N56_Cobertura_modular.fbx",
+    "dimensiones": [
+      1.99615383148193,
+      0.694641590118408,
+      0.716153800487518
+    ],
+    "file": "N56_Cobertura_modular.fbx",
+    "category": "Funcionales",
+    "mallas": 4
+  },
+  {
+    "id": "M5-A040",
+    "path": "res://Assets/Mundo 5/Funcionales/N57_Limite_arena_barrera_energetica.fbx",
+    "dimensiones": [
+      2.0,
+      1.51999986171722,
+      0.400000005960464
+    ],
+    "file": "N57_Limite_arena_barrera_energetica.fbx",
+    "category": "Funcionales",
+    "mallas": 11
+  },
+  {
+    "id": "M5-A041",
+    "path": "res://Assets/Mundo 5/Funcionales/O05_Escudo_atmosferico_fracturado.fbx",
+    "dimensiones": [
+      1.63948965072632,
+      1.62999999523163,
+      0.27000018954277
+    ],
+    "file": "O05_Escudo_atmosferico_fracturado.fbx",
+    "category": "Funcionales",
+    "mallas": 21
+  },
+  {
+    "id": "M5-A042",
+    "path": "res://Assets/Mundo 5/Funcionales/O06_Cupula_protectora_atmosferica.fbx",
+    "dimensiones": [
+      2.84505367279053,
+      1.14892816543579,
+      2.84478378295898
+    ],
+    "file": "O06_Cupula_protectora_atmosferica.fbx",
+    "category": "Funcionales",
+    "mallas": 215
+  },
+  {
+    "id": "M5-A043",
+    "path": "res://Assets/Mundo 5/Funcionales/O07_Contencion_cubo_energetico.fbx",
+    "dimensiones": [
+      0.920000016689301,
+      1.167320728302,
+      0.5
+    ],
+    "file": "O07_Contencion_cubo_energetico.fbx",
+    "category": "Funcionales",
+    "mallas": 14
+  },
+  {
+    "id": "M5-A044",
+    "path": "res://Assets/Mundo 5/Funcionales/O10_Generador_simbolico_calor.fbx",
+    "dimensiones": [
+      1.61734771728516,
+      1.15500009059906,
+      1.61680674552917
+    ],
+    "file": "O10_Generador_simbolico_calor.fbx",
+    "category": "Funcionales",
+    "mallas": 21
+  },
+  {
+    "id": "M5-A045",
+    "path": "res://Assets/Mundo 5/Funcionales/O11_Estabilizador_nucleo_violeta.fbx",
+    "dimensiones": [
+      1.74708080291748,
+      1.38873434066772,
+      1.7470805644989
+    ],
+    "file": "O11_Estabilizador_nucleo_violeta.fbx",
+    "category": "Funcionales",
+    "mallas": 24
+  },
+  {
+    "id": "M5-A046",
+    "path": "res://Assets/Mundo 5/Funcionales/O12_Propulsor_avanzado.fbx",
+    "dimensiones": [
+      1.14000022411346,
+      0.689999938011169,
+      0.659999966621399
+    ],
+    "file": "O12_Propulsor_avanzado.fbx",
+    "category": "Funcionales",
+    "mallas": 11
+  },
+  {
+    "id": "M5-A047",
+    "path": "res://Assets/Mundo 5/Funcionales/O13_Botas_propulsoras_avanzadas.fbx",
+    "dimensiones": [
+      1.67830395698547,
+      0.555500030517578,
+      0.618722915649414
+    ],
+    "file": "O13_Botas_propulsoras_avanzadas.fbx",
+    "category": "Funcionales",
+    "mallas": 26
+  },
+  {
+    "id": "M5-A048",
+    "path": "res://Assets/Mundo 5/Funcionales/O14_Herramienta_estabilizacion.fbx",
+    "dimensiones": [
+      0.80881142616272,
+      0.62219649553299,
+      0.346410155296326
+    ],
+    "file": "O14_Herramienta_estabilizacion.fbx",
+    "category": "Funcionales",
+    "mallas": 11
+  },
+  {
+    "id": "M5-A049",
+    "path": "res://Assets/Mundo 5/Funcionales/O15_Cubo_energia_coleccionable.fbx",
+    "dimensiones": [
+      0.474999994039536,
+      0.475000023841858,
+      0.475000023841858
+    ],
+    "file": "O15_Cubo_energia_coleccionable.fbx",
+    "category": "Funcionales",
+    "mallas": 25
+  },
+  {
+    "id": "M5-A050",
+    "path": "res://Assets/Mundo 5/Funcionales/O16_Nodo_con_anillos_energeticos.fbx",
+    "dimensiones": [
+      1.48649787902832,
+      1.62616193294525,
+      1.48570156097412
+    ],
+    "file": "O16_Nodo_con_anillos_energeticos.fbx",
+    "category": "Funcionales",
+    "mallas": 9
+  },
+  {
+    "id": "M5-A051",
+    "path": "res://Assets/Mundo 5/Jefes/O19_Original.glb",
+    "dimensiones": [
+      4.37732887268066,
+      3.27674603462219,
+      1.84399998188019
+    ],
+    "file": "O19_Original.glb",
+    "category": "Jefes",
+    "mallas": 17
+  },
+  {
+    "id": "M5-A052",
+    "path": "res://Assets/Mundo 5/Materiales/acero.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "acero.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A053",
+    "path": "res://Assets/Mundo 5/Materiales/amarillo.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "amarillo.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A054",
+    "path": "res://Assets/Mundo 5/Materiales/azul.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "azul.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A055",
+    "path": "res://Assets/Mundo 5/Materiales/azul_claro.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "azul_claro.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A056",
+    "path": "res://Assets/Mundo 5/Materiales/blanco.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "blanco.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A057",
+    "path": "res://Assets/Mundo 5/Materiales/blanco_luz.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "blanco_luz.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A058",
+    "path": "res://Assets/Mundo 5/Materiales/cian.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "cian.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A059",
+    "path": "res://Assets/Mundo 5/Materiales/cian_base.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "cian_base.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A060",
+    "path": "res://Assets/Mundo 5/Materiales/claro.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "claro.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A061",
+    "path": "res://Assets/Mundo 5/Materiales/dorado.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "dorado.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A062",
+    "path": "res://Assets/Mundo 5/Materiales/energia_azul.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "energia_azul.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A063",
+    "path": "res://Assets/Mundo 5/Materiales/energia_naranja.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "energia_naranja.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A064",
+    "path": "res://Assets/Mundo 5/Materiales/energia_oro.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "energia_oro.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A065",
+    "path": "res://Assets/Mundo 5/Materiales/energia_violeta.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "energia_violeta.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A066",
+    "path": "res://Assets/Mundo 5/Materiales/escudo.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "escudo.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A067",
+    "path": "res://Assets/Mundo 5/Materiales/escudo_violeta.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "escudo_violeta.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A068",
+    "path": "res://Assets/Mundo 5/Materiales/goma.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "goma.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A069",
+    "path": "res://Assets/Mundo 5/Materiales/hoja.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "hoja.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A070",
+    "path": "res://Assets/Mundo 5/Materiales/magenta.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "magenta.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A071",
+    "path": "res://Assets/Mundo 5/Materiales/metal.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "metal.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A072",
+    "path": "res://Assets/Mundo 5/Materiales/metal_oscuro.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "metal_oscuro.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A073",
+    "path": "res://Assets/Mundo 5/Materiales/nube.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "nube.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A074",
+    "path": "res://Assets/Mundo 5/Materiales/nube_clara.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "nube_clara.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A075",
+    "path": "res://Assets/Mundo 5/Materiales/nube_tormenta.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "nube_tormenta.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A076",
+    "path": "res://Assets/Mundo 5/Materiales/piso.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "piso.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A077",
+    "path": "res://Assets/Mundo 5/Materiales/piso_claro.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "piso_claro.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A078",
+    "path": "res://Assets/Mundo 5/Materiales/rojo.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "rojo.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A079",
+    "path": "res://Assets/Mundo 5/Materiales/rojo_luz.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "rojo_luz.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A080",
+    "path": "res://Assets/Mundo 5/Materiales/verde.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "verde.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A081",
+    "path": "res://Assets/Mundo 5/Materiales/verde_luz.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "verde_luz.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A082",
+    "path": "res://Assets/Mundo 5/Materiales/violeta.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "violeta.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A083",
+    "path": "res://Assets/Mundo 5/Materiales/violeta_claro.tres",
+    "dimensiones": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "file": "violeta_claro.tres",
+    "category": "Materiales",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A084",
+    "path": "res://Assets/Mundo 5/Obstaculos/N39_Ventilador_alta_velocidad.fbx",
+    "dimensiones": [
+      1.24000000953674,
+      1.292320728302,
+      0.549999952316284
+    ],
+    "file": "N39_Ventilador_alta_velocidad.fbx",
+    "category": "Obstaculos",
+    "mallas": 17
+  },
+  {
+    "id": "M5-A085",
+    "path": "res://Assets/Mundo 5/Obstaculos/N40_Dispositivo_descarga_electrica.fbx",
+    "dimensiones": [
+      1.18786978721619,
+      1.4099999666214,
+      1.17349469661713
+    ],
+    "file": "N40_Dispositivo_descarga_electrica.fbx",
+    "category": "Obstaculos",
+    "mallas": 23
+  },
+  {
+    "id": "M5-A086",
+    "path": "res://Assets/Mundo 5/Obstaculos/N41_Torbellino_atmosferico_movil.fbx",
+    "dimensiones": [
+      0.772261500358582,
+      0.870000004768372,
+      0.807299256324768
+    ],
+    "file": "N41_Torbellino_atmosferico_movil.fbx",
+    "category": "Obstaculos",
+    "mallas": 4
+  },
+  {
+    "id": "M5-A087",
+    "path": "res://Assets/Mundo 5/Obstaculos/N42_Emisor_rafagas_viento.fbx",
+    "dimensiones": [
+      1.70717132091522,
+      0.748894870281219,
+      0.549999952316284
+    ],
+    "file": "N42_Emisor_rafagas_viento.fbx",
+    "category": "Obstaculos",
+    "mallas": 15
+  },
+  {
+    "id": "M5-A088",
+    "path": "res://Assets/Mundo 5/Obstaculos/N43_Barrera_temporal_energia.fbx",
+    "dimensiones": [
+      2.0,
+      1.51999986171722,
+      0.400000005960464
+    ],
+    "file": "N43_Barrera_temporal_energia.fbx",
+    "category": "Obstaculos",
+    "mallas": 19
+  },
+  {
+    "id": "M5-A089",
+    "path": "res://Assets/Mundo 5/Obstaculos/N44_Pilar_energia_inestable.fbx",
+    "dimensiones": [
+      1.04281604290009,
+      1.08711552619934,
+      1.0428159236908
+    ],
+    "file": "N44_Pilar_energia_inestable.fbx",
+    "category": "Obstaculos",
+    "mallas": 9
+  },
+  {
+    "id": "M5-A090",
+    "path": "res://Assets/Mundo 5/Pisos modulares/N01_Plataforma_recta.fbx",
+    "dimensiones": [
+      2.01750016212463,
+      0.484641700983047,
+      2.05839729309082
+    ],
+    "file": "N01_Plataforma_recta.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A091",
+    "path": "res://Assets/Mundo 5/Pisos modulares/N02_Plataforma_esquina.fbx",
+    "dimensiones": [
+      2.01750016212463,
+      0.484641700983047,
+      2.01749992370605
+    ],
+    "file": "N02_Plataforma_esquina.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A092",
+    "path": "res://Assets/Mundo 5/Pisos modulares/N03_Plataforma_T.fbx",
+    "dimensiones": [
+      2.0,
+      0.484641641378403,
+      1.64999985694885
+    ],
+    "file": "N03_Plataforma_T.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A093",
+    "path": "res://Assets/Mundo 5/Pisos modulares/N04_Interseccion_cuatro.fbx",
+    "dimensiones": [
+      2.01750016212463,
+      0.502626299858093,
+      2.01749992370605
+    ],
+    "file": "N04_Interseccion_cuatro.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A094",
+    "path": "res://Assets/Mundo 5/Pisos modulares/N05_Plataforma_amplia_operativa.fbx",
+    "dimensiones": [
+      3.11999988555908,
+      0.505000591278076,
+      3.11999988555908
+    ],
+    "file": "N05_Plataforma_amplia_operativa.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A095",
+    "path": "res://Assets/Mundo 5/Pisos modulares/N06_Puente_recto.fbx",
+    "dimensiones": [
+      1.02999997138977,
+      0.567321062088013,
+      2.00499987602234
+    ],
+    "file": "N06_Puente_recto.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A096",
+    "path": "res://Assets/Mundo 5/Pisos modulares/N07_Puente_curvo.fbx",
+    "dimensiones": [
+      1.51820421218872,
+      0.550000071525574,
+      1.53720259666443
+    ],
+    "file": "N07_Puente_curvo.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A097",
+    "path": "res://Assets/Mundo 5/Pisos modulares/N08_Pasarela_suspendida.fbx",
+    "dimensiones": [
+      1.00499999523163,
+      0.812936186790466,
+      2.00500011444092
+    ],
+    "file": "N08_Pasarela_suspendida.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A098",
+    "path": "res://Assets/Mundo 5/Pisos modulares/N09_Plataforma_salto.fbx",
+    "dimensiones": [
+      1.0,
+      0.891366839408875,
+      1.06000006198883
+    ],
+    "file": "N09_Plataforma_salto.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A099",
+    "path": "res://Assets/Mundo 5/Pisos modulares/N10_Conector_flotante_islas.fbx",
+    "dimensiones": [
+      1.0,
+      0.379539579153061,
+      2.00171875953674
+    ],
+    "file": "N10_Conector_flotante_islas.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A100",
+    "path": "res://Assets/Mundo 5/Pisos modulares/N28_Plataforma_despegue.fbx",
+    "dimensiones": [
+      2.01750016212463,
+      0.984794437885284,
+      2.05839729309082
+    ],
+    "file": "N28_Plataforma_despegue.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A101",
+    "path": "res://Assets/Mundo 5/Pisos modulares/N29_Plataforma_aterrizaje.fbx",
+    "dimensiones": [
+      2.01750016212463,
+      0.487641721963882,
+      2.05839729309082
+    ],
+    "file": "N29_Plataforma_aterrizaje.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A102",
+    "path": "res://Assets/Mundo 5/Pisos modulares/N30_Estacion_recarga_propulsor.fbx",
+    "dimensiones": [
+      0.839999973773956,
+      1.3146413564682,
+      0.800000071525574
+    ],
+    "file": "N30_Estacion_recarga_propulsor.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A103",
+    "path": "res://Assets/Mundo 5/Pisos modulares/N31_Anillo_impulso_aereo.fbx",
+    "dimensiones": [
+      1.89273822307587,
+      1.87999999523163,
+      1.58556580543518
+    ],
+    "file": "N31_Anillo_impulso_aereo.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A104",
+    "path": "res://Assets/Mundo 5/Pisos modulares/N32_Torre_orientacion.fbx",
+    "dimensiones": [
+      1.18367457389832,
+      1.92949283123016,
+      1.18367469310761
+    ],
+    "file": "N32_Torre_orientacion.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A105",
+    "path": "res://Assets/Mundo 5/Pisos modulares/O01_Plataforma_flotante_principal.fbx",
+    "dimensiones": [
+      2.31874990463257,
+      1.94500017166138,
+      2.0583975315094
+    ],
+    "file": "O01_Plataforma_flotante_principal.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  },
+  {
+    "id": "M5-A106",
+    "path": "res://Assets/Mundo 5/Pisos modulares/O03_Plataforma_tecnologica_rectangular.fbx",
+    "dimensiones": [
+      3.01750087738037,
+      1.28000009059906,
+      2.05839729309082
+    ],
+    "file": "O03_Plataforma_tecnologica_rectangular.fbx",
+    "category": "Pisos modulares",
+    "mallas": 1
+  }
+]

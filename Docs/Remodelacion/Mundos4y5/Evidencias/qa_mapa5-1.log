@@ -1,0 +1,55 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Your video card drivers are known to have low quality OpenGL 3.3 support, switching to ANGLE.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8229)
+OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: aaebda1c5a40) - Compatibility - Using Device: Google Inc. (Intel) - ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)
+
+PASS | entrada sobre suelo a altura cero
+PASS | 5-1 consumo Limpieza
+PASS | 5-1 independencia Limpieza
+PASS | 5-1 consumo Sembrador
+PASS | 5-1 independencia Sembrador
+PASS | 5-1 consumo Riego
+PASS | 5-1 independencia Riego
+PASS | 5-1 consumo Desarmador
+PASS | 5-1 independencia Desarmador
+PASS | 5-1 consumo Purificador
+PASS | 5-1 independencia Purificador
+PASS | 5-1 consumo Red
+PASS | 5-1 independencia Red
+PASS | 5-1 consumo Hielo
+PASS | 5-1 independencia Hielo
+PASS | 5-1 consumo Estabilizador
+PASS | 5-1 independencia Estabilizador
+PASS | 5-1 Q conserva herramientas disponibles
+PASS | 5-1 botón disponible Estabilizador
+PASS | 5-1 botón disponible Desarmador
+PASS | pausa con entrada
+PASS | reanuda con entrada
+PASS | recorrido físico inicial libre
+PASS | límite físico visible x=-13.0
+PASS | límite físico visible x=13.0
+PASS | EcoDato dentro del perímetro
+PASS | EcoDato dentro del perímetro
+PASS | EcoDato dentro del perímetro
+PASS | 5-1 clic real / animación / raycast N01
+PASS | 5-1 E activa baliza
+PASS | 5-1 E no reutiliza baliza
+PASS | 5-1 reserva configurada sin monedas: criogenia
+PASS | 5-1 reserva configurada sin monedas: filtro
+PASS | 5-1 reserva configurada sin monedas: red
+PASS | 5-1 reserva configurada sin monedas: estabilizacion
+PASS | 5-1 reserva configurada sin monedas: semillas
+PASS | 5-1 reserva configurada sin monedas: energia
+PASS | 5-1 espera de recarga impide duplicación
+PASS | 5-1 inventario respeta capacidad
+PASS | 5-1 clasificación incorrecta conserva material y XP
+PASS | 5-1 clasificación correcta por HUD
+PASS | 5-1 despegue/costo V01
+PASS | 5-1 vuelo físico y aterrizaje V01 real=(0.0, 0.855104, -18.0)
+PASS | 5-1 despegue/costo V01R
+PASS | 5-1 vuelo físico y aterrizaje V01R real=(-0.0, 0.855104, -8.0)
+PASS | 5-1 despegue/costo V02
+PASS | 5-1 vuelo físico y aterrizaje V02 real=(0.0, 0.855104, -38.0)
+PASS | 5-1 despegue/costo V02R
+PASS | 5-1 vuelo físico y aterrizaje V02R real=(0.0, 0.855104, -27.0)
+RESULTADO MAPA 5-1: 49/49

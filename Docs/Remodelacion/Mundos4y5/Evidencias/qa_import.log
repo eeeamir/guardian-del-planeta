@@ -1,0 +1,117 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Inicialización del proyecto (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Escaneando la estructura del archivo...[39m[0m
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Cargando nombres de clases globales...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verificando GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creando scripts de carga automática...[39m[0m
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Inicializando plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Iniciando escaneo de archivos...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | Started Registrando clases globales... (5 steps)[39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  16% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  33% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  50% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  66% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[92m[ DONE ][39m [1mupdate_scripts_classes[22m
+[0m
+[   0% ] [90m[1m_update_scan_actions[22m | Started Escaneando acciones... (27 steps)[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | 4-1_revision_general.png[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | 4-1_revision_jugador.png[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | 4-1_revision_restaurado.png[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | 4-2_revision_general.png[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | 4-2_revision_jugador.png[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | 4-2_revision_restaurado.png[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | 4-3_botas.png[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | 4-3_general.png[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | 4-3_jugador.png[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | 4-3_planta.png[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | 4-3_presentacion.png[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | 4-3_revision_general.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | 4-3_revision_jugador.png[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | 4-3_revision_restaurado.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | 5-1_revision_general.png[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | 5-1_revision_jugador.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | 5-1_revision_restaurado.png[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | 5-2_revision_general.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | 5-2_revision_jugador.png[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | 5-2_revision_restaurado.png[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | 5-3_general.png[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | 5-3_jugador.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | 5-3_planta.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | 5-3_presentacion.png[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m | 5-3_revision_general.png[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | 5-3_revision_jugador.png[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | 5-3_revision_restaurado.png[39m[0m
+[92m[ DONE ][39m [1m_update_scan_actions[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importación de Assets (27 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[   3% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[   7% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  10% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  14% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  17% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  21% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  25% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  28% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  32% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  35% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  39% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  42% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  46% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  50% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  53% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  57% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  60% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  64% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  67% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  71% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  75% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  78% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  82% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  85% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  89% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  92% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[   0% ] [90m[1mreimport[22m | Ejecutando operaciones de pre-reimportación...[39m[0m
+[   0% ] [90m[1mreimport[22m | 5-3_revision_restaurado.png[39m[0m
+[   3% ] [90m[1mreimport[22m | 5-3_revision_jugador.png[39m[0m
+[   7% ] [90m[1mreimport[22m | 5-3_revision_general.png[39m[0m
+[  10% ] [90m[1mreimport[22m | 5-3_presentacion.png[39m[0m
+[  14% ] [90m[1mreimport[22m | 5-3_planta.png[39m[0m
+[  17% ] [90m[1mreimport[22m | 5-3_jugador.png[39m[0m
+[  21% ] [90m[1mreimport[22m | 5-3_general.png[39m[0m
+[  25% ] [90m[1mreimport[22m | 5-2_revision_restaurado.png[39m[0m
+[  28% ] [90m[1mreimport[22m | 5-2_revision_jugador.png[39m[0m
+[  32% ] [90m[1mreimport[22m | 5-2_revision_general.png[39m[0m
+[  35% ] [90m[1mreimport[22m | 5-1_revision_restaurado.png[39m[0m
+[  39% ] [90m[1mreimport[22m | 5-1_revision_jugador.png[39m[0m
+[  42% ] [90m[1mreimport[22m | 5-1_revision_general.png[39m[0m
+[  46% ] [90m[1mreimport[22m | 4-3_revision_restaurado.png[39m[0m
+[  50% ] [90m[1mreimport[22m | 4-3_revision_jugador.png[39m[0m
+[  53% ] [90m[1mreimport[22m | 4-3_revision_general.png[39m[0m
+[  57% ] [90m[1mreimport[22m | 4-3_presentacion.png[39m[0m
+[  60% ] [90m[1mreimport[22m | 4-3_planta.png[39m[0m
+[  64% ] [90m[1mreimport[22m | 4-3_jugador.png[39m[0m
+[  67% ] [90m[1mreimport[22m | 4-3_general.png[39m[0m
+[  71% ] [90m[1mreimport[22m | 4-3_botas.png[39m[0m
+[  75% ] [90m[1mreimport[22m | 4-2_revision_restaurado.png[39m[0m
+[  78% ] [90m[1mreimport[22m | 4-2_revision_jugador.png[39m[0m
+[  82% ] [90m[1mreimport[22m | 4-2_revision_general.png[39m[0m
+[  85% ] [90m[1mreimport[22m | 4-1_revision_restaurado.png[39m[0m
+[  89% ] [90m[1mreimport[22m | 4-1_revision_jugador.png[39m[0m
+[  92% ] [90m[1mreimport[22m | 4-1_revision_general.png[39m[0m
+[  96% ] [90m[1mreimport[22m | Finalizando la importación de recursos...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importación de Assets (27 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Ejecutando operaciones post-reimportación...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Started Cargando editor (5 steps)[39m[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Cargando diseño del editor...[39m[0m
+[  16% ] [90m[1mloading_editor_layout[22m | Cargando docks...[39m[0m
+[92m[ DONE ][39m [1mloading_editor_layout[22m
+[0m

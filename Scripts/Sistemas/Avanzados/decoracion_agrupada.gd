@@ -4,7 +4,7 @@ extends RefCounted
 static func aplicar(carpeta: Node3D) -> int:
 	var reducidas: int = 0
 	for raiz in carpeta.get_children():
-		if not raiz is Node3D or raiz.name == "Restaurado" or String(raiz.name).begins_with("Coral"):
+		if not raiz is Node3D or raiz.name in ["Restaurado","Vegetacion","Detalles","Animados"] or String(raiz.name).begins_with("Coral"):
 			continue
 		var grupos: Dictionary = {}
 		var originales: Array[MeshInstance3D] = []
@@ -12,12 +12,24 @@ static func aplicar(carpeta: Node3D) -> int:
 			var malla := nodo as MeshInstance3D
 			if not malla.is_visible_in_tree() or not malla.mesh is ArrayMesh or malla.global_basis.determinant() <= 0.0:
 				continue
+			# No ocultar una superficie sin material al agrupar las restantes.
+			var completa: bool = true
+			for i in range(malla.mesh.get_surface_count()):
+				completa = completa and malla.get_active_material(i) != null
+			if not completa:
+				continue
 			originales.append(malla)
 			for superficie in range(malla.mesh.get_surface_count()):
 				var material: Material = malla.get_active_material(superficie)
 				if material == null:
 					continue
-				var clave: String = str(material.get_instance_id()) + "/" + str(malla.cast_shadow)
+				var clave: String = str(material.get_instance_id())
+				# Los FBX oficiales repiten los mismos colores como recursos embebidos.
+				# Agrupar solo materiales físicamente equivalentes, sin tocar los originales.
+				if material is StandardMaterial3D:
+					var mat := material as StandardMaterial3D
+					clave = str([mat.albedo_color, mat.albedo_texture, mat.roughness, mat.metallic, mat.transparency, mat.shading_mode, mat.emission_enabled, mat.emission, mat.emission_energy_multiplier, mat.cull_mode, mat.vertex_color_use_as_albedo, mat.vertex_color_is_srgb])
+				clave += "/" + str(malla.cast_shadow)
 				if not grupos.has(clave):
 					grupos[clave] = {"material": material, "sombras": malla.cast_shadow, "superficies": []}
 				grupos[clave]["superficies"].append([malla, superficie])

@@ -1,0 +1,19 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+QA CARGA inicio res://Scenes/Mundo4/nivel_1_costa.tscn
+QA CARGA recursos ms=1266
+QA CARGA instancia ms=1289
+QA CARGA ready ms=1491
+CAMINO [(-5.0, -29.0), (-4.0, -28.0), (-3.0, -27.0), (-2.0, -26.0), (-1.0, -26.0), (0.0, -26.0), (1.0, -26.0), (2.0, -25.0), (3.0, -25.0), (4.0, -24.0), (5.0, -24.0)] destino=(9.0, 0.05, -25.0)
+FISICA 0 p=(-5.13, 0.855404, -28.77) siguiente=(-4.0, -28.0) choques=["/root/Nivel/Decoracion/Arquitectura/CostaFinal"]
+FISICA 30 p=(-2.648283, 0.85595, -26.68496) siguiente=(-2.0, -26.0) choques=["/root/Nivel/Decoracion/Arquitectura/CostaFinal", "/root/Nivel/Decoracion/Arquitectura/CostaFinal"]
+FISICA 60 p=(0.430685, 0.85595, -26.01868) siguiente=(1.0, -26.0) choques=["/root/Nivel/Decoracion/Arquitectura/CostaFinal", "/root/Nivel/Decoracion/Arquitectura/CostaFinal"]
+FISICA 90 p=(3.227631, 0.855345, -24.53163) siguiente=(4.0, -24.0) choques=["/root/Nivel/Decoracion/Arquitectura/CostaFinal", "/root/Nivel/Decoracion/Arquitectura/CostaFinal"]
+FISICA 120 p=(4.540275, 0.855347, -24.09287) siguiente=(0.0, 0.0) choques=["/root/Nivel/Decoracion/Arquitectura/CostaFinal"]
+FISICA 150 p=(4.540275, 0.855347, -24.09287) siguiente=(0.0, 0.0) choques=["/root/Nivel/Decoracion/Arquitectura/CostaFinal"]
+FISICA 180 p=(4.540275, 0.855347, -24.09287) siguiente=(0.0, 0.0) choques=["/root/Nivel/Decoracion/Arquitectura/CostaFinal"]
+FISICA 210 p=(4.540275, 0.855347, -24.09287) siguiente=(0.0, 0.0) choques=["/root/Nivel/Decoracion/Arquitectura/CostaFinal"]
+FISICA 240 p=(4.540275, 0.855347, -24.09287) siguiente=(0.0, 0.0) choques=["/root/Nivel/Decoracion/Arquitectura/CostaFinal"]
+FISICA 270 p=(4.540275, 0.855347, -24.09287) siguiente=(0.0, 0.0) choques=["/root/Nivel/Decoracion/Arquitectura/CostaFinal"]
+BLANCO linea=true cursor=(1189.346, 816.5839) libre=true
+PASS | BX05 accesible caminando y disparando sin mover el cursor del sistema

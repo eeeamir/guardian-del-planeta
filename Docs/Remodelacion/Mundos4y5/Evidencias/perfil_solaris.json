@@ -1,0 +1,65 @@
+{
+	"limite": "Comparativa breve; no certifica rendimiento sostenido",
+	"muestras": [
+		{
+			"caso": "Solaris fase 4 con HUD y sombras principales",
+			"cuadros": 260,
+			"draw_calls": 473.0,
+			"fps_promedio": 25.92998902962,
+			"frame_mediana_ms": 38.742,
+			"frame_p95_ms": 47.463,
+			"segundos": 10.027,
+			"triangulos": 101856.0
+		},
+		{
+			"caso": "Solaris fase 4 con atlas de sombras 1024",
+			"cuadros": 321,
+			"draw_calls": 473.0,
+			"fps_promedio": 32.0167564332735,
+			"frame_mediana_ms": 30.851,
+			"frame_p95_ms": 34.77,
+			"segundos": 10.026,
+			"triangulos": 101856.0
+		},
+		{
+			"caso": "Solaris sin HUD",
+			"cuadros": 433,
+			"draw_calls": 360.0,
+			"fps_promedio": 43.209260552839,
+			"frame_mediana_ms": 23.063,
+			"frame_p95_ms": 26.382,
+			"segundos": 10.021,
+			"triangulos": 91236.0
+		},
+		{
+			"caso": "Solaris sin sombras",
+			"cuadros": 382,
+			"draw_calls": 227.0,
+			"fps_promedio": 38.1732787049066,
+			"frame_mediana_ms": 25.896,
+			"frame_p95_ms": 32.937,
+			"segundos": 10.007,
+			"triangulos": 59188.0
+		},
+		{
+			"caso": "Solaris sin animar jefe",
+			"cuadros": 416,
+			"draw_calls": 227.0,
+			"fps_promedio": 41.5916816636673,
+			"frame_mediana_ms": 23.228,
+			"frame_p95_ms": 30.28,
+			"segundos": 10.002,
+			"triangulos": 59188.0
+		},
+		{
+			"caso": "Solaris sin decoración",
+			"cuadros": 502,
+			"draw_calls": 200.0,
+			"fps_promedio": 50.1899620075985,
+			"frame_mediana_ms": 19.01,
+			"frame_p95_ms": 24.953,
+			"segundos": 10.002,
+			"triangulos": 22194.0
+		}
+	]
+}

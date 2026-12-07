@@ -1,0 +1,361 @@
+{
+	"draw_calls": 547.0,
+	"fallos": 0,
+	"fps_muestra": 22.0,
+	"nivel": "5-3",
+	"nota": "Muestra breve, no sustituye 20 minutos ni prueba humana",
+	"pruebas": 70,
+	"registros": [
+		{
+			"aprobado": true,
+			"caso": "entrada sobre suelo a altura cero",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "videos narrativos generales desactivados",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "compuerta cerrada sin hueco BarreraAcceso x=-11.0",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "compuerta cerrada sin hueco BarreraAcceso x=0.0",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "compuerta cerrada sin hueco BarreraAcceso x=11.0",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "compuerta cerrada sin hueco BarreraFinal x=-11.0",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "compuerta cerrada sin hueco BarreraFinal x=0.0",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "compuerta cerrada sin hueco BarreraFinal x=11.0",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "primer aviso reserva el turno",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "segundo aviso espera el turno",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 consumo Limpieza",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 independencia Limpieza",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 consumo Sembrador",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 independencia Sembrador",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 consumo Riego",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 independencia Riego",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 consumo Desarmador",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 independencia Desarmador",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 consumo Purificador",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 independencia Purificador",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 consumo Red",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 independencia Red",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 consumo Hielo",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 independencia Hielo",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 consumo Estabilizador",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 independencia Estabilizador",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 Q conserva herramientas disponibles",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 botón disponible Limpieza",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 botón disponible Red",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 botón disponible Sembrador",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 botón disponible Riego",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 botón disponible Estabilizador",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 botón disponible Purificador",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 botón disponible Desarmador",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "pausa con entrada",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "pausa conserva el turno de ataque",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "reanuda con entrada",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "recorrido físico inicial libre",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "límite físico visible x=-13.0",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "límite físico visible x=13.0",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "EcoDato dentro del perímetro",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "EcoDato dentro del perímetro",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "EcoDato dentro del perímetro",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 clic real / animación / raycast R01",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 E activa baliza",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 E no reutiliza baliza",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 reserva configurada sin monedas: criogenia",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 reserva configurada sin monedas: filtro",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 reserva configurada sin monedas: red",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 reserva configurada sin monedas: estabilizacion",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 reserva configurada sin monedas: semillas",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 reserva configurada sin monedas: energia",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 espera de recarga impide duplicación",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 inventario respeta capacidad",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 clasificación incorrecta conserva material y XP",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 clasificación correcta por HUD",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 despegue/costo V01",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 vuelo físico y aterrizaje V01 real=(0.0, 0.855104, -18.0)",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 despegue/costo V01R",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 vuelo físico y aterrizaje V01R real=(0.0, 0.855104, -8.0)",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 despegue/costo V02",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 vuelo físico y aterrizaje V02 real=(0.0, 0.855104, -38.0)",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 despegue/costo V02R",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 vuelo físico y aterrizaje V02R real=(0.0, 0.855104, -27.0)",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 presentación bloquea controles",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 presentación sin rótulos que distraigan",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 presentación devuelve cámara y controles",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 sin daño durante presentación",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 presentación guardada en checkpoint",
+			"nivel": "5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 clic real alcanza núcleo del modelo original",
+			"nivel": "5-3"
+		}
+	],
+	"triangulos": 111730.0
+}

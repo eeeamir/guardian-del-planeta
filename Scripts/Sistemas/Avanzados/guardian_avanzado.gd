@@ -16,6 +16,7 @@ var red: float = 100.0
 var estabilizacion: float = 100.0
 var modos_disponibles: Array[int] = []
 var botas_criogenicas: Node
+var pose_aerea: Node3D
 signal semillas_cambiadas(valor: int, maxima: int)
 @export var semillas_maximas: int = 4
 
@@ -30,6 +31,10 @@ func _ready() -> void:
 		modelo_guardian.position.y = -0.729907
 	floor_snap_length = 0.3
 	super._ready()
+	if MUNDO == 5:
+		pose_aerea=preload("res://Scripts/Sistemas/Avanzados/pose_aerea.gd").new()
+		pose_aerea.set("actor",self)
+		add_child(pose_aerea)
 	if MUNDO == 4:
 		botas_criogenicas = preload("res://Scripts/Sistemas/Avanzados/botas_criogenicas.gd").new()
 		botas_criogenicas.set("actor", self)
@@ -183,6 +188,7 @@ func iniciar_vuelo(destino: Vector3, al_llegar: Callable) -> bool:
 	vuelo_fin = al_llegar
 	volando = true
 	velocity = Vector3.ZERO
+	_guardar_arma_sin_animacion()
 	_mirar_hacia(destino, "saltar")
 	_reproducir("saltar", 0.12, true)
 	accion_tutorial.emit("saltar")

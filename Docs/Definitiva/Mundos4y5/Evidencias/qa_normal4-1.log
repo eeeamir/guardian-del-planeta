@@ -1,0 +1,44 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Your video card drivers are known to have low quality OpenGL 3.3 support, switching to ANGLE.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8229)
+OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: aaebda1c5a40) - Compatibility - Using Device: Google Inc. (Intel) - ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)
+
+PARTIDA: iniciando carga
+QA CARGA inicio res://Scenes/Mundo4/nivel_1_costa.tscn
+QA CARGA recursos ms=1934
+QA CARGA instancia ms=1970
+QA CARGA ready ms=2194
+PARTIDA: carga lista, bloqueado=false pausa=false
+RUTA 0.1 AX01Red vida=5 hielo=100.0 posicion=(0.0, 0.855625, 2.0) pasos=1
+JUGADOR Siguiente acción: Desarmador
+RUTA 1.3 AX01Desarmador vida=5 hielo=100.0 posicion=(0.0, 0.855625, 2.0) pasos=1
+JUGADOR Modo: Desarmador
+JUGADOR ¡Objetivo recuperado!
+RUTA 1.8 R01Red vida=5 hielo=100.0 posicion=(0.0, 0.855625, 2.0) pasos=1
+JUGADOR Modo: Red
+JUGADOR ¡Objetivo recuperado!
+RUTA 3.3 R02Red vida=5 hielo=100.0 posicion=(0.0, 0.855625, 2.0) pasos=5
+JUGADOR ¡Objetivo recuperado!
+RUTA 4.4 R03Red vida=5 hielo=100.0 posicion=(-2.429481, 0.855234, -0.308904) pasos=5
+JUGADOR ¡Objetivo recuperado!
+RUTA 5.7 R04Red vida=5 hielo=100.0 posicion=(0.549138, 0.855233, -2.584566) pasos=15
+JUGADOR ¡Objetivo recuperado!
+RUTA 8.1 F01Red vida=5 hielo=88.0 posicion=(1.0, 0.855206, -14.27132) pasos=7
+JUGADOR ¡Objetivo recuperado!
+RUTA 9.3 B01Red vida=5 hielo=88.0 posicion=(2.194842, 0.855233, -16.08352) pasos=6
+JUGADOR Siguiente acción: Desarmador
+JUGADOR Modo: Desarmador
+RUTA 11.8 B01Desarmador vida=5 hielo=79.0 posicion=(-2.288883, 0.855345, -19.23079) pasos=3
+JUGADOR ¡Objetivo recuperado!
+RUTA 12.1 ReciclajeFinal vida=5 hielo=79.0 posicion=(-2.288883, 0.855345, -19.23079) pasos=10
+RUTA 16.3 AX02Red vida=5 hielo=67.0 posicion=(-5.516899, 0.85595, -27.4907) pasos=10
+JUGADOR Modo: Red
+JUGADOR Siguiente acción: Desarmador
+JUGADOR Modo: Desarmador
+JUGADOR ¡Objetivo recuperado!
+RUTA 19.8 ReciclajeFinal vida=5 hielo=67.0 posicion=(2.854575, 0.85595, -26.90284) pasos=10
+RUTA 22.5 R05Red vida=5 hielo=67.0 posicion=(-5.112322, 0.85595, -28.77992) pasos=1
+JUGADOR Modo: Red
+JUGADOR ¡Objetivo recuperado!
+RUTA 23.6 ReciclajeFinal vida=5 hielo=67.0 posicion=(-5.112322, 0.85595, -28.77992) pasos=2
+RUTA 24.7 BX04Red vida=5 hielo=67.0 posicion=(-5.112322, 0.85595, -28.77992) pasos=2

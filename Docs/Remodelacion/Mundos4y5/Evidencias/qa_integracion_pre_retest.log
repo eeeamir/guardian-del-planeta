@@ -1,0 +1,392 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+PASS | adaptadores del mundo 4-1
+PASS | 4-1 costa física a altura cero
+PASS | pausa mediante entrada 4-1
+PASS | reanudar mediante entrada 4-1
+PASS | movimiento físico con entrada 4-1
+PASS | 4-1 consumo Limpieza
+PASS | 4-1 independencia Limpieza
+PASS | 4-1 consumo Sembrador
+PASS | 4-1 independencia Sembrador
+PASS | 4-1 consumo Riego
+PASS | 4-1 independencia Riego
+PASS | 4-1 consumo Desarmador
+PASS | 4-1 independencia Desarmador
+PASS | 4-1 consumo Purificador
+PASS | 4-1 independencia Purificador
+PASS | 4-1 consumo Red
+PASS | 4-1 independencia Red
+PASS | 4-1 consumo Hielo
+PASS | 4-1 independencia Hielo
+PASS | 4-1 Q conserva herramientas disponibles
+PASS | 4-1 botón disponible Red
+PASS | 4-1 botón disponible Desarmador
+PASS | 4-1 clic real / animación / raycast R01
+PASS | 4-1 E activa baliza
+PASS | 4-1 E no reutiliza baliza
+PASS | 4-1 reserva configurada sin monedas: criogenia
+PASS | 4-1 reserva configurada sin monedas: filtro
+PASS | 4-1 reserva configurada sin monedas: red
+PASS | 4-1 reserva configurada sin monedas: estabilizacion
+PASS | 4-1 reserva configurada sin monedas: semillas
+PASS | 4-1 reserva configurada sin monedas: energia
+PASS | 4-1 espera de recarga impide duplicación
+PASS | 4-1 inventario respeta capacidad
+PASS | 4-1 clasificación incorrecta conserva material y XP
+PASS | 4-1 clasificación correcta por HUD
+PASS | 4-1 botas crean apoyo y consumen criogenia
+PASS | 4-1 caminar libre sobre océano con Red activa
+PASS | 4-1 botas independientes del modo Red
+PASS | 4-1 placas de botas expiran y liberan cuerpos
+PASS | 4-1 agotamiento en agua recupera punto seguro
+PASS | 4-1 blanco accesible con clic R01 · Red
+PASS | 4-1 blanco accesible con clic R02 · Red
+PASS | 4-1 blanco accesible con clic R03 · Red
+PASS | 4-1 blanco accesible con clic B01 · Red
+PASS | 4-1 blanco accesible con clic B01 · Desarmador
+PASS | 4-1 blanco accesible con clic R04 · Red
+PASS | 4-1 blanco accesible con clic F01 · Red
+PASS | 4-1 blanco accesible con clic R05 · Red
+PASS | 4-1 blancos/reciclaje alcanzan 100 % en escenarios preparados
+PASS | reinicio 1 IDs únicos 4-1
+PASS | reinicio 2 IDs únicos 4-1
+PASS | reinicio 3 IDs únicos 4-1
+PASS | reinicio 4 IDs únicos 4-1
+PASS | reinicio 5 IDs únicos 4-1
+PASS | adaptadores del mundo 4-2
+PASS | 4-2 costa física a altura cero
+PASS | pausa mediante entrada 4-2
+PASS | reanudar mediante entrada 4-2
+PASS | movimiento físico con entrada 4-2
+PASS | 4-2 consumo Limpieza
+PASS | 4-2 independencia Limpieza
+PASS | 4-2 consumo Sembrador
+PASS | 4-2 independencia Sembrador
+PASS | 4-2 consumo Riego
+PASS | 4-2 independencia Riego
+PASS | 4-2 consumo Desarmador
+PASS | 4-2 independencia Desarmador
+PASS | 4-2 consumo Purificador
+PASS | 4-2 independencia Purificador
+PASS | 4-2 consumo Red
+PASS | 4-2 independencia Red
+PASS | 4-2 consumo Hielo
+PASS | 4-2 independencia Hielo
+PASS | 4-2 Q conserva herramientas disponibles
+PASS | 4-2 botón disponible Hielo
+PASS | 4-2 botón disponible Red
+PASS | 4-2 botón disponible Desarmador
+PASS | 4-2 clic real / animación / raycast F01
+PASS | 4-2 E activa baliza
+PASS | 4-2 E no reutiliza baliza
+PASS | 4-2 reserva configurada sin monedas: criogenia
+PASS | 4-2 reserva configurada sin monedas: filtro
+PASS | 4-2 reserva configurada sin monedas: red
+PASS | 4-2 reserva configurada sin monedas: estabilizacion
+PASS | 4-2 reserva configurada sin monedas: semillas
+PASS | 4-2 reserva configurada sin monedas: energia
+PASS | 4-2 espera de recarga impide duplicación
+PASS | 4-2 inventario respeta capacidad
+PASS | 4-2 clasificación incorrecta conserva material y XP
+PASS | 4-2 clasificación correcta por HUD
+PASS | 4-2 botas crean apoyo y consumen criogenia
+PASS | 4-2 caminar libre sobre océano con Red activa
+PASS | 4-2 botas independientes del modo Red
+PASS | 4-2 placas de botas expiran y liberan cuerpos
+PASS | 4-2 agotamiento en agua recupera punto seguro
+PASS | 4-2 hielo físico/costo H01
+PASS | 4-2 caminar sobre hielo H01 real=(0.0, 0.855235, -17.76668)
+PASS | 4-2 hielo derretido sin colisión H01
+PASS | 4-2 hielo físico/costo H02
+PASS | 4-2 caminar sobre hielo H02 real=(0.0, 0.855235, -37.85832)
+PASS | 4-2 hielo derretido sin colisión H02
+PASS | 4-2 hielo físico/costo H01R
+PASS | 4-2 caminar sobre hielo H01R real=(0.0, 0.855233, -4.233322)
+PASS | 4-2 hielo derretido sin colisión H01R
+PASS | 4-2 hielo físico/costo H02R
+PASS | 4-2 caminar sobre hielo H02R real=(0.0, 0.855233, -26.94168)
+PASS | 4-2 hielo derretido sin colisión H02R
+PASS | 4-2 blanco accesible con clic F01 · Red
+PASS | 4-2 blanco accesible con clic R01 · Red
+PASS | 4-2 blanco accesible con clic F02 · Red
+PASS | 4-2 blanco accesible con clic S01 · Red
+PASS | 4-2 blanco accesible con clic S01 · Desarmador
+PASS | 4-2 blanco accesible con clic R02 · Red
+PASS | 4-2 blanco accesible con clic R03 · Red
+PASS | 4-2 blanco accesible con clic F03 · Red
+PASS | 4-2 blancos/reciclaje alcanzan 100 % en escenarios preparados
+PASS | reinicio 1 IDs únicos 4-2
+PASS | reinicio 2 IDs únicos 4-2
+PASS | reinicio 3 IDs únicos 4-2
+PASS | reinicio 4 IDs únicos 4-2
+PASS | reinicio 5 IDs únicos 4-2
+PASS | adaptadores del mundo 4-3
+PASS | 4-3 costa física a altura cero
+PASS | pausa mediante entrada 4-3
+PASS | reanudar mediante entrada 4-3
+PASS | movimiento físico con entrada 4-3
+PASS | 4-3 consumo Limpieza
+PASS | 4-3 independencia Limpieza
+PASS | 4-3 consumo Sembrador
+PASS | 4-3 independencia Sembrador
+PASS | 4-3 consumo Riego
+PASS | 4-3 independencia Riego
+PASS | 4-3 consumo Desarmador
+PASS | 4-3 independencia Desarmador
+PASS | 4-3 consumo Purificador
+PASS | 4-3 independencia Purificador
+PASS | 4-3 consumo Red
+PASS | 4-3 independencia Red
+PASS | 4-3 consumo Hielo
+PASS | 4-3 independencia Hielo
+PASS | 4-3 Q conserva herramientas disponibles
+PASS | 4-3 botón disponible Hielo
+PASS | 4-3 botón disponible Red
+PASS | 4-3 clic real / animación / raycast ACCESO
+PASS | 4-3 E activa baliza
+PASS | 4-3 E no reutiliza baliza
+PASS | 4-3 reserva configurada sin monedas: criogenia
+PASS | 4-3 reserva configurada sin monedas: filtro
+PASS | 4-3 reserva configurada sin monedas: red
+PASS | 4-3 reserva configurada sin monedas: estabilizacion
+PASS | 4-3 reserva configurada sin monedas: semillas
+PASS | 4-3 reserva configurada sin monedas: energia
+PASS | 4-3 espera de recarga impide duplicación
+PASS | 4-3 inventario respeta capacidad
+PASS | 4-3 clasificación incorrecta conserva material y XP
+PASS | 4-3 clasificación correcta por HUD
+PASS | 4-3 botas crean apoyo y consumen criogenia
+PASS | 4-3 caminar libre sobre océano con Red activa
+PASS | 4-3 botas independientes del modo Red
+PASS | 4-3 placas de botas expiran y liberan cuerpos
+PASS | 4-3 agotamiento en agua recupera punto seguro
+PASS | 4-3 hielo físico/costo H01
+PASS | 4-3 caminar sobre hielo H01 real=(0.0, 0.855234, -16.79166)
+PASS | 4-3 hielo derretido sin colisión H01
+PASS | 4-3 hielo físico/costo H02
+PASS | 4-3 caminar sobre hielo H02 real=(0.0, 0.85595, -39.25003)
+PASS | 4-3 hielo derretido sin colisión H02
+PASS | 4-3 hielo físico/costo H01R
+PASS | 4-3 caminar sobre hielo H01R real=(-0.0, 0.855233, -4.208369)
+PASS | 4-3 hielo derretido sin colisión H01R
+PASS | 4-3 hielo físico/costo H02R
+PASS | 4-3 caminar sobre hielo H02R real=(-0.0, 0.855234, -33.64167)
+PASS | 4-3 hielo derretido sin colisión H02R
+PASS | 4-3 presentación bloquea controles
+PASS | 4-3 presentación devuelve cámara y controles
+FAIL | 4-3 sin daño durante presentación
+PASS | 4-3 presentación guardada en checkpoint
+PASS | 4-3 clic real alcanza núcleo del modelo original
+PASS | 4-3 blanco accesible con clic B01 · Red
+PASS | 4-3 blanco accesible con clic B01 · Red
+PASS | 4-3 blanco accesible con clic B02 · Red
+FAIL | 4-3 blanco accesible con clic B02 · Red
+PASS | 4-3 blanco accesible con clic B03 · Red
+PASS | 4-3 blanco accesible con clic B03 · Red
+PASS | 4-3 blanco accesible con clic F01 · Red
+PASS | 4-3 blanco accesible con clic F02 · Red
+PASS | 4-3 blanco accesible con clic F03 · Red
+PASS | 4-3 blanco accesible con clic N01 · Red
+PASS | 4-3 blanco accesible con clic R01 · Red
+FAIL | 4-3 blancos/reciclaje alcanzan 100 % en escenarios preparados
+PASS | reinicio 1 IDs únicos 4-3
+PASS | reinicio 2 IDs únicos 4-3
+PASS | reinicio 3 IDs únicos 4-3
+PASS | reinicio 4 IDs únicos 4-3
+PASS | reinicio 5 IDs únicos 4-3
+PASS | adaptadores del mundo 5-1
+PASS | pausa mediante entrada 5-1
+PASS | reanudar mediante entrada 5-1
+PASS | movimiento físico con entrada 5-1
+PASS | 5-1 consumo Limpieza
+PASS | 5-1 independencia Limpieza
+PASS | 5-1 consumo Sembrador
+PASS | 5-1 independencia Sembrador
+PASS | 5-1 consumo Riego
+PASS | 5-1 independencia Riego
+PASS | 5-1 consumo Desarmador
+PASS | 5-1 independencia Desarmador
+PASS | 5-1 consumo Purificador
+PASS | 5-1 independencia Purificador
+PASS | 5-1 consumo Red
+PASS | 5-1 independencia Red
+PASS | 5-1 consumo Hielo
+PASS | 5-1 independencia Hielo
+PASS | 5-1 consumo Estabilizador
+PASS | 5-1 independencia Estabilizador
+PASS | 5-1 Q conserva herramientas disponibles
+PASS | 5-1 botón disponible Estabilizador
+PASS | 5-1 botón disponible Desarmador
+PASS | 5-1 clic real / animación / raycast N01
+PASS | 5-1 E activa baliza
+PASS | 5-1 E no reutiliza baliza
+PASS | 5-1 reserva configurada sin monedas: criogenia
+PASS | 5-1 reserva configurada sin monedas: filtro
+PASS | 5-1 reserva configurada sin monedas: red
+PASS | 5-1 reserva configurada sin monedas: estabilizacion
+PASS | 5-1 reserva configurada sin monedas: semillas
+PASS | 5-1 reserva configurada sin monedas: energia
+PASS | 5-1 espera de recarga impide duplicación
+PASS | 5-1 inventario respeta capacidad
+PASS | 5-1 clasificación incorrecta conserva material y XP
+PASS | 5-1 clasificación correcta por HUD
+PASS | 5-1 despegue/costo V01
+PASS | 5-1 vuelo físico y aterrizaje V01 real=(0.0, 0.855104, -18.0)
+PASS | 5-1 despegue/costo V01R
+PASS | 5-1 vuelo físico y aterrizaje V01R real=(-0.0, 0.855104, -8.0)
+PASS | 5-1 despegue/costo V02
+PASS | 5-1 vuelo físico y aterrizaje V02 real=(0.0, 0.855104, -38.0)
+PASS | 5-1 despegue/costo V02R
+PASS | 5-1 vuelo físico y aterrizaje V02R real=(-0.0, 0.855104, -27.0)
+PASS | 5-1 blanco accesible con clic N01 · Estabilizador
+PASS | 5-1 blanco accesible con clic N02 · Estabilizador
+PASS | 5-1 blanco accesible con clic N03 · Estabilizador
+PASS | 5-1 blanco accesible con clic N04 · Estabilizador
+PASS | 5-1 blanco accesible con clic E01 · Estabilizador
+PASS | 5-1 blanco accesible con clic E01 · Desarmador
+PASS | 5-1 blanco accesible con clic N05 · Estabilizador
+PASS | 5-1 blancos/reciclaje alcanzan 100 % en escenarios preparados
+PASS | reinicio 1 IDs únicos 5-1
+PASS | reinicio 2 IDs únicos 5-1
+PASS | reinicio 3 IDs únicos 5-1
+PASS | reinicio 4 IDs únicos 5-1
+PASS | reinicio 5 IDs únicos 5-1
+PASS | adaptadores del mundo 5-2
+PASS | pausa mediante entrada 5-2
+PASS | reanudar mediante entrada 5-2
+PASS | movimiento físico con entrada 5-2
+PASS | 5-2 consumo Limpieza
+PASS | 5-2 independencia Limpieza
+PASS | 5-2 consumo Sembrador
+PASS | 5-2 independencia Sembrador
+PASS | 5-2 consumo Riego
+PASS | 5-2 independencia Riego
+PASS | 5-2 consumo Desarmador
+PASS | 5-2 independencia Desarmador
+PASS | 5-2 consumo Purificador
+PASS | 5-2 independencia Purificador
+PASS | 5-2 consumo Red
+PASS | 5-2 independencia Red
+PASS | 5-2 consumo Hielo
+PASS | 5-2 independencia Hielo
+PASS | 5-2 consumo Estabilizador
+PASS | 5-2 independencia Estabilizador
+PASS | 5-2 Q conserva herramientas disponibles
+PASS | 5-2 botón disponible Estabilizador
+PASS | 5-2 botón disponible Desarmador
+PASS | 5-2 clic real / animación / raycast S01
+PASS | 5-2 E activa baliza
+PASS | 5-2 E no reutiliza baliza
+PASS | 5-2 reserva configurada sin monedas: criogenia
+PASS | 5-2 reserva configurada sin monedas: filtro
+PASS | 5-2 reserva configurada sin monedas: red
+PASS | 5-2 reserva configurada sin monedas: estabilizacion
+PASS | 5-2 reserva configurada sin monedas: semillas
+PASS | 5-2 reserva configurada sin monedas: energia
+PASS | 5-2 espera de recarga impide duplicación
+PASS | 5-2 inventario respeta capacidad
+PASS | 5-2 clasificación incorrecta conserva material y XP
+PASS | 5-2 clasificación correcta por HUD
+PASS | 5-2 despegue/costo V01
+PASS | 5-2 vuelo físico y aterrizaje V01 real=(0.0, 0.855104, -18.0)
+PASS | 5-2 despegue/costo V01R
+PASS | 5-2 vuelo físico y aterrizaje V01R real=(-0.0, 0.855104, -8.0)
+PASS | 5-2 despegue/costo V02
+PASS | 5-2 vuelo físico y aterrizaje V02 real=(0.0, 0.855104, -38.0)
+PASS | 5-2 despegue/costo V02R
+PASS | 5-2 vuelo físico y aterrizaje V02R real=(-0.0, 0.855104, -27.0)
+PASS | 5-2 blanco accesible con clic S01 · Estabilizador
+PASS | 5-2 blanco accesible con clic S01 · Estabilizador
+PASS | 5-2 blanco accesible con clic N01 · Estabilizador
+PASS | 5-2 blanco accesible con clic S02 · Estabilizador
+PASS | 5-2 blanco accesible con clic S02 · Estabilizador
+PASS | 5-2 blanco accesible con clic E01 · Estabilizador
+PASS | 5-2 blanco accesible con clic E01 · Desarmador
+PASS | 5-2 blanco accesible con clic S03 · Estabilizador
+PASS | 5-2 blanco accesible con clic S03 · Estabilizador
+PASS | 5-2 blanco accesible con clic N02 · Estabilizador
+PASS | 5-2 blancos/reciclaje alcanzan 100 % en escenarios preparados
+PASS | reinicio 1 IDs únicos 5-2
+PASS | reinicio 2 IDs únicos 5-2
+PASS | reinicio 3 IDs únicos 5-2
+PASS | reinicio 4 IDs únicos 5-2
+PASS | reinicio 5 IDs únicos 5-2
+PASS | adaptadores del mundo 5-3
+PASS | pausa mediante entrada 5-3
+PASS | reanudar mediante entrada 5-3
+PASS | movimiento físico con entrada 5-3
+PASS | 5-3 consumo Limpieza
+PASS | 5-3 independencia Limpieza
+PASS | 5-3 consumo Sembrador
+PASS | 5-3 independencia Sembrador
+PASS | 5-3 consumo Riego
+PASS | 5-3 independencia Riego
+PASS | 5-3 consumo Desarmador
+PASS | 5-3 independencia Desarmador
+PASS | 5-3 consumo Purificador
+PASS | 5-3 independencia Purificador
+PASS | 5-3 consumo Red
+PASS | 5-3 independencia Red
+PASS | 5-3 consumo Hielo
+PASS | 5-3 independencia Hielo
+PASS | 5-3 consumo Estabilizador
+PASS | 5-3 independencia Estabilizador
+PASS | 5-3 Q conserva herramientas disponibles
+PASS | 5-3 botón disponible Limpieza
+PASS | 5-3 botón disponible Red
+PASS | 5-3 botón disponible Sembrador
+PASS | 5-3 botón disponible Riego
+PASS | 5-3 botón disponible Estabilizador
+PASS | 5-3 botón disponible Purificador
+PASS | 5-3 botón disponible Desarmador
+PASS | 5-3 clic real / animación / raycast R01
+PASS | 5-3 E activa baliza
+PASS | 5-3 E no reutiliza baliza
+PASS | 5-3 reserva configurada sin monedas: criogenia
+PASS | 5-3 reserva configurada sin monedas: filtro
+PASS | 5-3 reserva configurada sin monedas: red
+PASS | 5-3 reserva configurada sin monedas: estabilizacion
+PASS | 5-3 reserva configurada sin monedas: semillas
+PASS | 5-3 reserva configurada sin monedas: energia
+PASS | 5-3 espera de recarga impide duplicación
+PASS | 5-3 inventario respeta capacidad
+PASS | 5-3 clasificación incorrecta conserva material y XP
+PASS | 5-3 clasificación correcta por HUD
+PASS | 5-3 despegue/costo V01
+PASS | 5-3 vuelo físico y aterrizaje V01 real=(0.0, 0.855104, -18.0)
+PASS | 5-3 despegue/costo V01R
+PASS | 5-3 vuelo físico y aterrizaje V01R real=(-0.0, 0.855104, -8.0)
+PASS | 5-3 despegue/costo V02
+PASS | 5-3 vuelo físico y aterrizaje V02 real=(0.0, 0.855104, -38.0)
+PASS | 5-3 despegue/costo V02R
+PASS | 5-3 vuelo físico y aterrizaje V02R real=(-0.0, 0.855104, -27.0)
+PASS | 5-3 presentación bloquea controles
+PASS | 5-3 presentación devuelve cámara y controles
+PASS | 5-3 sin daño durante presentación
+PASS | 5-3 presentación guardada en checkpoint
+PASS | 5-3 clic real alcanza núcleo del modelo original
+PASS | 5-3 blanco accesible con clic R01 · Limpieza
+PASS | 5-3 blanco accesible con clic R01 · Red
+PASS | 5-3 blanco accesible con clic R02 · Limpieza
+PASS | 5-3 blanco accesible con clic R02 · Red
+PASS | 5-3 blanco accesible con clic R03 · Limpieza
+PASS | 5-3 blanco accesible con clic R03 · Red
+PASS | 5-3 blanco accesible con clic N01 · Estabilizador
+PASS | 5-3 blanco accesible con clic A01 · Purificador
+PASS | 5-3 blanco accesible con clic A02 · Purificador
+PASS | 5-3 blanco accesible con clic A02 · Desarmador
+PASS | 5-3 blanco accesible con clic W01 · Red
+PASS | 5-3 blanco accesible con clic W02 · Red
+PASS | 5-3 blanco accesible con clic N02 · Estabilizador
+PASS | 5-3 blanco accesible con clic N03 · Estabilizador
+PASS | 5-3 blanco accesible con clic S01 · Estabilizador
+PASS | 5-3 blanco accesible con clic S01 · Estabilizador
+FAIL | 5-3 blanco accesible con clic N04 · Estabilizador
+PASS | 5-3 blancos/reciclaje alcanzan 100 % en escenarios preparados
+PASS | reinicio 1 IDs únicos 5-3
+PASS | reinicio 2 IDs únicos 5-3
+PASS | reinicio 3 IDs únicos 5-3
+PASS | reinicio 4 IDs únicos 5-3
+PASS | reinicio 5 IDs únicos 5-3
+RESULTADO INTEGRACION: 385/389 PASS; fallos=4

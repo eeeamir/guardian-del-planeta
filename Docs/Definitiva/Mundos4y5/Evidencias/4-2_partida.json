@@ -1,0 +1,333 @@
+{
+	"fps": [
+		17.0,
+		15.0,
+		11.0,
+		11.0,
+		18.0,
+		15.0,
+		7.0,
+		13.0,
+		11.0,
+		10.0,
+		9.0,
+		14.0,
+		20.0,
+		18.0,
+		20.0,
+		19.0,
+		19.0,
+		29.0,
+		23.0,
+		20.0,
+		23.0,
+		22.0,
+		21.0,
+		29.0,
+		30.0,
+		24.0,
+		25.0,
+		26.0,
+		21.0,
+		21.0,
+		24.0,
+		21.0,
+		26.0,
+		23.0,
+		23.0
+	],
+	"limite": "Agente instrumental; no sustituye evaluación humana. Sin teletransporte ni recargas artificiales.",
+	"recorrido": [
+		{
+			"criogenia": 100.0,
+			"objetivo": "AX01Red",
+			"segundo": 0.066958,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "AX01Desarmador",
+			"segundo": 1.34535366666667,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "R01Red",
+			"segundo": 2.34056700000001,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "F01Red",
+			"segundo": 3.23834700000001,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "R01Red",
+			"segundo": 4.55546722222223,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "AX02Red",
+			"segundo": 5.78819633333334,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "AX02Desarmador",
+			"segundo": 8.213905,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "S01Red",
+			"segundo": 8.779999,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "F02Red",
+			"segundo": 9.61689700000001,
+			"vida": 5
+		},
+		{
+			"criogenia": 76.0,
+			"objetivo": "AX03Red",
+			"segundo": 13.6104223333333,
+			"vida": 5
+		},
+		{
+			"criogenia": 70.0,
+			"objetivo": "AX03Desarmador",
+			"segundo": 16.1473922222222,
+			"vida": 5
+		},
+		{
+			"criogenia": 70.0,
+			"objetivo": "BN01Red",
+			"segundo": 16.5503766666667,
+			"vida": 5
+		},
+		{
+			"criogenia": 70.0,
+			"objetivo": "AX03Desarmador",
+			"segundo": 16.9165856666667,
+			"vida": 5
+		},
+		{
+			"criogenia": 70.0,
+			"objetivo": "BN01Red",
+			"segundo": 17.9281333333333,
+			"vida": 5
+		},
+		{
+			"criogenia": 70.0,
+			"objetivo": "AX03Desarmador",
+			"segundo": 18.7006423333333,
+			"vida": 5
+		},
+		{
+			"criogenia": 70.0,
+			"objetivo": "BN01Red",
+			"segundo": 21.237444,
+			"vida": 4
+		},
+		{
+			"criogenia": 70.0,
+			"objetivo": "S01Red",
+			"segundo": 22.0207428888889,
+			"vida": 4
+		},
+		{
+			"criogenia": 70.0,
+			"objetivo": "S01Desarmador",
+			"segundo": 26.9300644444445,
+			"vida": 4
+		},
+		{
+			"criogenia": 70.0,
+			"objetivo": "BN01Red",
+			"segundo": 31.9403694444445,
+			"vida": 4
+		},
+		{
+			"criogenia": 70.0,
+			"objetivo": "BN01Desarmador",
+			"segundo": 35.6247128888889,
+			"vida": 4
+		},
+		{
+			"criogenia": 70.0,
+			"objetivo": "ReciclajeIsla",
+			"segundo": 36.5054661111111,
+			"vida": 4
+		},
+		{
+			"criogenia": 70.0,
+			"objetivo": "R02Red",
+			"segundo": 40.5056567777778,
+			"vida": 4
+		},
+		{
+			"criogenia": 49.0,
+			"objetivo": "R03Red",
+			"segundo": 43.3838975555555,
+			"vida": 4
+		},
+		{
+			"criogenia": 49.0,
+			"objetivo": "ReciclajeFlotante",
+			"segundo": 44.2952697777778,
+			"vida": 4
+		},
+		{
+			"criogenia": 49.0,
+			"objetivo": "AX04Red",
+			"segundo": 47.3627621111111,
+			"vida": 4
+		},
+		{
+			"criogenia": 49.0,
+			"objetivo": "AX04Desarmador",
+			"segundo": 48.5829204444444,
+			"vida": 4
+		},
+		{
+			"criogenia": 49.0,
+			"objetivo": "ReciclajeFlotante",
+			"segundo": 49.5569837777778,
+			"vida": 4
+		},
+		{
+			"criogenia": 49.0,
+			"objetivo": "BX05Red",
+			"segundo": 51.2673111111111,
+			"vida": 4
+		},
+		{
+			"criogenia": 49.0,
+			"objetivo": "ReciclajeFlotante",
+			"segundo": 51.7980957777778,
+			"vida": 4
+		},
+		{
+			"criogenia": 49.0,
+			"objetivo": "F03Red",
+			"segundo": 53.5432633968254,
+			"vida": 4
+		},
+		{
+			"criogenia": 49.0,
+			"objetivo": "BX03Red",
+			"segundo": 53.8837390634921,
+			"vida": 4
+		},
+		{
+			"criogenia": 43.0,
+			"objetivo": "ReciclajeIsla",
+			"segundo": 55.0739910634921,
+			"vida": 4
+		},
+		{
+			"criogenia": 19.0,
+			"objetivo": "BX04Red",
+			"segundo": 58.1145393968254,
+			"vida": 4
+		},
+		{
+			"criogenia": 13.0,
+			"objetivo": "DispensadorMar",
+			"segundo": 59.3026070634921,
+			"vida": 4
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "BX04Red",
+			"segundo": 61.3225747301587,
+			"vida": 4
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "ReciclajeIsla",
+			"segundo": 62.7549987301587,
+			"vida": 4
+		},
+		{
+			"criogenia": 85.0,
+			"objetivo": "BX01Red",
+			"segundo": 65.5816007301587,
+			"vida": 5
+		},
+		{
+			"criogenia": 82.0,
+			"objetivo": "ReciclajeIsla",
+			"segundo": 66.7954606190476,
+			"vida": 5
+		},
+		{
+			"criogenia": 82.0,
+			"objetivo": "BX02Red",
+			"segundo": 67.9925520634921,
+			"vida": 5
+		},
+		{
+			"criogenia": 79.0,
+			"objetivo": "ReciclajeIsla",
+			"segundo": 69.0534443968254,
+			"vida": 5
+		},
+		{
+			"criogenia": 79.0,
+			"objetivo": "BX00Red",
+			"segundo": 70.9064630634921,
+			"vida": 5
+		},
+		{
+			"criogenia": 70.0,
+			"objetivo": "ReciclajeEntrada",
+			"segundo": 73.0213907301587,
+			"vida": 5
+		},
+		{
+			"criogenia": 43.0,
+			"objetivo": "EcoDato1",
+			"segundo": 76.0570793968254,
+			"vida": 5
+		}
+	],
+	"registros": [
+		{
+			"aprobado": true,
+			"caso": "4-1 partida con ataques activos: supervivencia",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": false,
+			"caso": "4-1 partida con entradas: salida alcanzada",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": false,
+			"caso": "4-1 partida con entradas: 100 % de restauración",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 partida con ataques activos: supervivencia",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": false,
+			"caso": "4-2 partida con entradas: salida alcanzada",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 partida con entradas: 100 % de restauración",
+			"nivel": "4-2"
+		}
+	],
+	"segundos": 220.012357063491
+}

@@ -5,3 +5,7 @@ Cinematicas/Exportados/*.json
 Cinematicas/__pycache__/
 Cinematicas/Evidencias/prueba_qsv.mp4
 /android/
+__pycache__/
+*.pyc
+*.blend1
+Docs/Definitiva/**/*.import

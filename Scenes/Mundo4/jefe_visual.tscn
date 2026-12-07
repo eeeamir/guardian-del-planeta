@@ -1,10 +1,18 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene load_steps=4 format=3]
 
 [ext_resource type="PackedScene" path="res://Assets/Mundo 4/Jefes/O17_Original.glb" id="original"]
 
+[ext_resource type="PackedScene" path="res://Assets/RemodelacionDefinitiva/kraken_residuos.glb" id="extra"]
+
+[ext_resource type="Script" path="res://Scripts/Sistemas/Avanzados/acabado_original.gd" id="acabado"]
+
 [node name="ModeloRecuperado" type="Node3D"]
+script = ExtResource("acabado")
 
 [node name="Pose" type="Node3D" parent="."]
+scale = Vector3(1.65, 1.65, 1.65)
 
 [node name="Original" parent="Pose" instance=ExtResource("original")]
 scale = Vector3(1.55, 1.55, 1.55)
+
+[node name="CargaBasura" parent="Pose" instance=ExtResource("extra")]

@@ -1,0 +1,17 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+PASS | 4-1 agua sin suelo invisible
+PASS | 4-1 caer al agua consume un corazón
+PASS | 4-1 agua no produce derrota por vacío
+PASS | 4-1 rescate devuelve a costa segura
+PASS | 4-1 botas crean apoyo real y consumen criogenia
+PASS | 4-2 agua sin suelo invisible
+PASS | 4-2 caer al agua consume un corazón
+PASS | 4-2 agua no produce derrota por vacío
+PASS | 4-2 rescate devuelve a costa segura
+PASS | 4-2 botas crean apoyo real y consumen criogenia
+PASS | 4-3 agua sin suelo invisible
+PASS | 4-3 caer al agua consume un corazón
+PASS | 4-3 agua no produce derrota por vacío
+PASS | 4-3 rescate devuelve a costa segura
+PASS | 4-3 botas crean apoyo real y consumen criogenia

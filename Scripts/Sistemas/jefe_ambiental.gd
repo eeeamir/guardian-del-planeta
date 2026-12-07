@@ -21,12 +21,17 @@ var inicializado: bool = false
 var aspecto_restaurado: bool = false
 var _hud_oculto: bool = false
 var _bloqueo_previo: bool = false
+var _fisica_previa: bool = true
 var _menu_previo: bool = false
 var _rotulo: Label3D
 var articulaciones: Array[Dictionary] = []
 var brazos_objetivo: Array[Node3D] = []
 var nucleo_original: Node3D
 var estados_actuales: Dictionary = {}
+var recuperacion: float = 0.0
+var transicion_fase: float = 0.0
+var ultima_fase_animada: int = 1
+var _rotulos_cine: Dictionary = {}
 
 func _ready() -> void:
 	nivel = get_parent().get_parent()
@@ -45,9 +50,9 @@ func _ready() -> void:
 	add_child(cuerpo)
 	forma = CollisionShape3D.new()
 	var caja := BoxShape3D.new()
-	caja.size = Vector3(2.1, 1.8, 1.5) if mundo == 4 else Vector3(1.8, 2.8, 1.3)
+	caja.size = Vector3(2.8, 2.4, 2.0) if mundo == 4 else Vector3(2.7, 4.2, 1.95)
 	forma.shape = caja
-	forma.position = Vector3(0, 0.95, -0.3) if mundo == 4 else Vector3(0, 3.0, 0)
+	forma.position = Vector3(0, 1.25, -0.3) if mundo == 4 else Vector3(0, 4.5, 0)
 	cuerpo.add_child(forma)
 	inicializado = true
 
@@ -56,7 +61,7 @@ func _registrar_original() -> void:
 		var parte := nodo as Node3D
 		var nombre: String = String(parte.name)
 		if "Tentaculo" in nombre or "_Ala_" in nombre or "_Brazo_" in nombre:
-			articulaciones.append({"nodo": parte, "base": parte.rotation, "ala": "_Ala_" in nombre})
+			articulaciones.append({"nodo": parte, "base": parte.rotation, "ala": "_Ala_" in nombre, "lado": -1.0 if parte.global_position.x < global_position.x else 1.0})
 	if mundo == 4:
 		for rama in ["08", "01", "07"]:
 			brazos_objetivo.append(pose.find_child("O17_Tentaculo_%s_Segmento_3_PIVOTE" % rama, true, false) as Node3D)
@@ -80,6 +85,10 @@ func _alinear_objetivos() -> void:
 func actualizar(fase: int, completo: bool, estados: Dictionary) -> void:
 	if not inicializado:
 		return
+	if presentado and fase != ultima_fase_animada and not completo:
+		transicion_fase=1.5
+		_onda(Color(.3,.85,1,.5) if mundo==4 else Color(1,.75,.2,.5))
+	ultima_fase_animada=fase
 	fase_actual = fase
 	estados_actuales = estados
 	derrotado = completo
@@ -120,33 +129,52 @@ func reaccion() -> void:
 	impacto = 0.24
 
 func anticipar() -> void:
-	carga = 0.9
+	carga = 1.4
 
 func golpear() -> void:
 	carga = 0.0
 	impacto = 0.35
+	recuperacion = 0.8
+	_onda(Color(0.15,0.65,0.85,0.32) if mundo == 4 else Color(1.0,0.65,0.14,0.35))
 
 func _process(delta: float) -> void:
 	if not inicializado or en_cinematica or derrotado:
 		return
 	tiempo += delta
+	transicion_fase=maxf(0.0,transicion_fase-delta)
 	impacto = maxf(0.0, impacto - delta)
 	carga = maxf(0.0, carga - delta)
+	recuperacion = maxf(0.0, recuperacion - delta)
 	var j := nivel.get("jugador") as Node3D
 	if j == null:
 		return
-	var cerca: bool = j.global_position.z < (-16.8 if mundo == 4 else -36.0) and j.global_position.distance_to(global_position) < 11.0 and not bool(j.get("muerto")) and not bool(j.get("bloqueado"))
+	var cerca: bool = j.global_position.z < global_position.z + 6.0 and j.global_position.distance_to(global_position) < 11.0 and not bool(j.get("muerto")) and not bool(j.get("bloqueado"))
+	if mundo==4 and not _entrada_recuperada(): cerca=false
+	if mundo==5 and int(nivel.get("fase"))<4: cerca=false
 	if cerca and not presentado and not bool(j.get("volando")) and bool(nivel.get("_empezo")):
-		_presentacion.call_deferred()
 		presentado = true
+		_presentacion()
 	var golpe: float = sin(impacto * 55.0) * impacto * 0.35
+	pose.position.x=sin(tiempo*.6)*(0.10 if mundo==4 else .28)
+	var carga_basura:=pose.get_node_or_null("CargaBasura") as Node3D
+	if carga_basura!=null: carga_basura.scale=Vector3.ONE*(1.0 if fase_actual==1 else .82 if fase_actual==2 else .58)
+	var halo:=pose.get_node_or_null("HaloEnergetico") as Node3D
+	if halo!=null: halo.rotation.z=sin(tiempo*(.6+fase_actual*.15))*.06
 	pose.position.y = sin(tiempo * 1.7) * (0.08 if mundo == 4 else 0.16) + carga * 0.12
-	pose.rotation.z = golpe
+	pose.rotation.z = golpe+sin(transicion_fase*4)*transicion_fase*.05
+	pose.rotation.x = -sin(minf(carga,1.2)/1.2 * PI * 0.5) * (0.08 if mundo == 4 else 0.12) + sin(recuperacion*PI/0.8)*0.06
 	for i in range(articulaciones.size()):
 		var registro: Dictionary = articulaciones[i]
 		var parte: Node3D = registro["nodo"]
 		var base: Vector3 = registro["base"]
-		parte.rotation = base + Vector3(sin(tiempo * 1.7 + i) * 0.045 - carga * 0.06, 0, sin(tiempo * 1.4 + i) * (0.055 if registro["ala"] else 0.018))
+		var esfuerzo: float = sin(minf(carga,1.2)/1.2 * PI * 0.5)
+		var retorno: float = sin(recuperacion*PI/0.8)
+		if mundo == 4:
+			# Ocho ramas conservan su articulación original; onda escalonada y golpe/retorno.
+			parte.rotation = base + Vector3(sin(tiempo*1.7+i*0.65)*0.07 - esfuerzo*0.16 + retorno*0.11, sin(tiempo*0.7+i)*0.025, sin(tiempo*1.4+i)*0.035)
+		else:
+			var lado: float = registro["lado"]
+			parte.rotation = base + Vector3(sin(tiempo*1.6)*0.035-esfuerzo*0.12+retorno*0.09,0,lado*(sin(tiempo*1.4)*0.07+esfuerzo*(0.24 if registro["ala"] else 0.1)))
 	_alinear_objetivos()
 
 func _bloquear() -> bool:
@@ -157,6 +185,8 @@ func _bloquear() -> bool:
 		return false
 	en_cinematica = true
 	_bloqueo_previo = bool(j.get("bloqueado"))
+	_fisica_previa = j.is_physics_processing()
+	j.set_physics_process(false)
 	j.set("bloqueado", true)
 	j.set("accion_disparo", false)
 	j.set("proyectil_de_esta_animacion", true)
@@ -172,6 +202,10 @@ func _bloquear() -> bool:
 	var raiz := hud.get_node("Raiz") as Control
 	_hud_oculto = not raiz.visible
 	raiz.hide()
+	for etiqueta in nivel.find_children("*","Label3D",true,false):
+		if etiqueta != _rotulo:
+			_rotulos_cine[etiqueta]=etiqueta.visible
+			etiqueta.hide()
 	for nombre in ["flecha", "marcador", "faro"]:
 		var guia := nivel.get(nombre) as Node3D
 		if guia != null: guia.hide()
@@ -188,8 +222,8 @@ func _encuadrar() -> void:
 	camara_jefe.h_offset = cam.h_offset
 	camara_jefe.v_offset = cam.v_offset
 	camara_jefe.current = true
-	var foco: Vector3 = global_position + Vector3.UP * (2.0 if mundo == 4 else 3.0)
-	var origen: Vector3 = foco + Vector3(7.0, 5.5, 9.5)
+	var foco: Vector3 = global_position + Vector3.UP * (3.0 if mundo == 4 else 5.0)
+	var origen: Vector3 = foco + Vector3(8.5, 8.5, 15.0)
 	var objetivo := Transform3D(Basis.IDENTITY, origen).looking_at(foco, Vector3.UP)
 	var t := create_tween().set_parallel(true).set_trans(Tween.TRANS_SINE)
 	t.tween_property(camara_jefe, "global_transform", objetivo, 1.05)
@@ -213,7 +247,12 @@ func _devolver() -> void:
 	(hud.get_node("Raiz") as Control).visible = not _hud_oculto
 	hud.set("menu_final_abierto", _menu_previo)
 	var j: Node3D = nivel.get("jugador")
+	for etiqueta in _rotulos_cine:
+		if is_instance_valid(etiqueta): etiqueta.visible=_rotulos_cine[etiqueta]
+	_rotulos_cine.clear()
 	j.set("bloqueado", _bloqueo_previo)
+	j.set_physics_process(_fisica_previa)
+	j.set("invulnerable", maxf(1.0,float(j.get("invulnerable"))))
 	en_cinematica = false
 
 func _presentacion() -> void:
@@ -225,8 +264,13 @@ func _presentacion() -> void:
 	var t := create_tween().set_trans(Tween.TRANS_SINE)
 	t.tween_property(pose, "position:y", 0.8 if mundo == 4 else 1.25, 0.55)
 	t.parallel().tween_property(pose, "rotation:z", -0.12 if mundo == 4 else 0.24, 0.55)
+	for registro in articulaciones:
+		var apertura := Vector3(-0.14 if mundo == 4 else -0.10,0,float(registro["lado"])*(0.08 if mundo == 4 else 0.30 if registro["ala"] else 0.18))
+		t.parallel().tween_property(registro["nodo"],"rotation",registro["base"]+apertura,0.55)
 	t.tween_property(pose, "position:y", 0.0, 0.38)
 	t.parallel().tween_property(pose, "rotation:z", 0.0, 0.38)
+	for registro in articulaciones:
+		t.parallel().tween_property(registro["nodo"],"rotation",registro["base"],0.38)
 	await t.finished
 	_onda(Color(0.18, 0.75, 0.96, 0.65) if mundo == 4 else Color(1, 0.58, 0.12, 0.65))
 	await get_tree().create_timer(0.55, false).timeout
@@ -246,6 +290,7 @@ func iniciar_derrota() -> void:
 	cierre = true
 	await _encuadrar()
 	Sonidos.reproducir("foco_limpio", -2.0, 0.7)
+	_liberar_contaminacion_visual()
 	var t := create_tween().set_trans(Tween.TRANS_SINE)
 	if mundo == 4:
 		t.tween_property(pose, "position:y", 0.45, 0.4)
@@ -254,7 +299,8 @@ func iniciar_derrota() -> void:
 		t.parallel().tween_property(pose, "scale", Vector3.ONE * 0.18, 1.1)
 	else:
 		for registro in articulaciones:
-			t.parallel().tween_property(registro["nodo"], "rotation", registro["base"], 1.0)
+			var reposo: Vector3=registro["base"]+Vector3(0,0,float(registro["lado"])*.16 if registro["ala"] else 0.0)
+			t.parallel().tween_property(registro["nodo"], "rotation", reposo, 1.0)
 		t.tween_property(pose, "position:y", 0.0, 0.5)
 	await t.finished
 	_pose_restaurada()
@@ -264,6 +310,29 @@ func iniciar_derrota() -> void:
 	nivel.call("_actualizar_todo")
 	if nivel.get("baliza_actual") != null: nivel.call("guardar_checkpoint")
 	(nivel.get("hud") as CanvasLayer).call("mostrar_mensaje", "¡Océano recuperado! Completa el reciclaje y llega a la salida." if mundo == 4 else "¡Atmósfera estabilizada! El Sol no es el enemigo. Completa la restauración.")
+
+func _liberar_contaminacion_visual() -> void:
+	# Fragmentos escénicos: no entregan materiales ni alteran el progreso real.
+	var raiz:=Node3D.new()
+	nivel.add_child(raiz)
+	raiz.global_position=global_position+Vector3.UP*(1.7 if mundo==4 else 3.0)
+	var mat:=StandardMaterial3D.new()
+	mat.shading_mode=BaseMaterial3D.SHADING_MODE_UNSHADED
+	mat.albedo_color=Color(.24,.7,.85) if mundo==4 else Color(1,.65,.12)
+	for i in range(12):
+		var parte:=MeshInstance3D.new()
+		var m:=BoxMesh.new();m.size=Vector3(.16,.23,.16);m.material=mat
+		parte.mesh=m;parte.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		raiz.add_child(parte)
+		var angulo: float=TAU*i/12
+		parte.position=Vector3(cos(angulo),0,sin(angulo))*.8
+		var t:=parte.create_tween().set_parallel(true).set_trans(Tween.TRANS_SINE)
+		t.tween_property(parte,"position",Vector3(cos(angulo)*3.2,2.7+float(i%3)*.25,sin(angulo)*3.2),1.25)
+		t.tween_property(parte,"rotation",Vector3(i*.4,TAU,i*.2),1.25)
+		t.tween_property(parte,"scale",Vector3.ONE*.05,.45).set_delay(.8)
+	var limpieza:=create_tween()
+	limpieza.tween_interval(1.5)
+	limpieza.tween_callback(raiz.queue_free)
 
 func _onda(color: Color) -> void:
 	var onda := MeshInstance3D.new()
@@ -284,3 +353,8 @@ func _onda(color: Color) -> void:
 	t.tween_property(onda, "scale", Vector3(7, 0.35, 7), 0.8)
 	t.tween_property(mat, "albedo_color:a", 0.0, 0.8)
 	t.chain().tween_callback(onda.queue_free)
+
+func _entrada_recuperada() -> bool:
+	for id in ["ACCESO","AX01","AX02"]:
+		if estados_actuales.has(id) and not bool(estados_actuales[id].call("completo")): return false
+	return true

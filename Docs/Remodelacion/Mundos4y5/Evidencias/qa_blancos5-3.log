@@ -1,0 +1,25 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+PASS | 5-3 blanco accesible con clic R01 · Limpieza
+PASS | 5-3 blanco accesible con clic R01 · Red
+PASS | 5-3 blanco accesible con clic R02 · Limpieza
+PASS | 5-3 blanco accesible con clic R02 · Red
+PASS | 5-3 blanco accesible con clic R03 · Limpieza
+PASS | 5-3 blanco accesible con clic R03 · Red
+PASS | 5-3 blanco accesible con clic N01 · Estabilizador
+PASS | 5-3 blanco accesible con clic P02 · Sembrador
+PASS | 5-3 blanco accesible con clic P02 · Riego
+PASS | 5-3 blanco accesible con clic P01 · Sembrador
+PASS | 5-3 blanco accesible con clic P01 · Riego
+PASS | 5-3 blanco accesible con clic A01 · Purificador
+PASS | 5-3 blanco accesible con clic A02 · Purificador
+PASS | 5-3 blanco accesible con clic A02 · Desarmador
+PASS | 5-3 blanco accesible con clic W01 · Red
+PASS | 5-3 blanco accesible con clic W02 · Red
+PASS | 5-3 blanco accesible con clic N02 · Estabilizador
+PASS | 5-3 blanco accesible con clic N03 · Estabilizador
+PASS | 5-3 blanco accesible con clic S01 · Estabilizador
+PASS | 5-3 blanco accesible con clic S01 · Estabilizador
+PASS | 5-3 blanco accesible con clic N04 · Estabilizador
+PASS | 5-3 blancos/reciclaje alcanzan 100 % en escenarios preparados
+RESULTADO BLANCOS 5-3: 22/22

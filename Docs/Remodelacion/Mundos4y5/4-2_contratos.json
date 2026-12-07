@@ -1,0 +1,1089 @@
+[
+  {
+    "nodo": "07_Juego/Objetivos",
+    "declaracion": "name=\"Objetivos\" type=\"Node3D\" parent=\"07_Juego\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/BalizaEntrada",
+    "declaracion": "name=\"BalizaEntrada\" parent=\"07_Juego\" instance=ExtResource(\"s_baliza\")",
+    "propiedades": {
+      "position": "Vector3(-3.8, 0, 2.4)",
+      "script": "ExtResource(\"cp\")",
+      "id_baliza": "\"CP01\""
+    }
+  },
+  {
+    "nodo": "07_Juego/ReciclajeEntrada",
+    "declaracion": "name=\"ReciclajeEntrada\" type=\"Node3D\" parent=\"07_Juego\"",
+    "propiedades": {
+      "position": "Vector3(-9, 0, 1.5)",
+      "id_estacion": "\"RC01\"",
+      "script": "ExtResource(\"station\")"
+    }
+  },
+  {
+    "nodo": "07_Juego/ReciclajeEntrada/ReciclajeEntradaEquipo",
+    "declaracion": "name=\"ReciclajeEntradaEquipo\" type=\"Node3D\" parent=\"07_Juego/ReciclajeEntrada\"",
+    "propiedades": {
+      "position": "Vector3(0, 0, 0)",
+      "rotation_degrees": "Vector3(0, 0, 0)",
+      "script": "ExtResource(\"tema\")",
+      "dimensiones": "Vector3(1.8, 1.6, 1.7)",
+      "exacto": "false"
+    }
+  },
+  {
+    "nodo": "07_Juego/ReciclajeEntrada/ReciclajeEntradaEquipo/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/ReciclajeEntrada/ReciclajeEntradaEquipo\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/ReciclajeEntrada/ReciclajeEntradaEquipo/ModeloAsset/Asset",
+    "declaracion": "name=\"Asset\" parent=\"07_Juego/ReciclajeEntrada/ReciclajeEntradaEquipo/ModeloAsset\" instance=ExtResource(\"r_M4_A017\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Dispensador",
+    "declaracion": "name=\"Dispensador\" type=\"Node3D\" parent=\"07_Juego\"",
+    "propiedades": {
+      "position": "Vector3(9, 0, 1.6)",
+      "script": "ExtResource(\"supply\")",
+      "recursos": "PackedStringArray(\"criogenia\",\"red\",\"energia\")"
+    }
+  },
+  {
+    "nodo": "07_Juego/Dispensador/Equipo",
+    "declaracion": "name=\"Equipo\" type=\"Node3D\" parent=\"07_Juego/Dispensador\"",
+    "propiedades": {
+      "position": "Vector3(0, 0, 0)",
+      "rotation_degrees": "Vector3(0, 0, 0)",
+      "script": "ExtResource(\"decor_edit\")",
+      "dimensiones": "Vector3(1.8, 1.6, 1.7)",
+      "exacto": "false"
+    }
+  },
+  {
+    "nodo": "07_Juego/Dispensador/Equipo/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Dispensador/Equipo\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Dispensador/Equipo/ModeloAsset/Asset",
+    "declaracion": "name=\"Asset\" parent=\"07_Juego/Dispensador/Equipo/ModeloAsset\" instance=ExtResource(\"a_supply\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/CapsulaEntrada",
+    "declaracion": "name=\"CapsulaEntrada\" parent=\"07_Juego\" instance=ExtResource(\"s_capsula_reparacion\")",
+    "propiedades": {
+      "position": "Vector3(-6.5, 0, 1.4)",
+      "id_objeto": "\"4-2/vida/1\""
+    }
+  },
+  {
+    "nodo": "07_Juego/Ficha1",
+    "declaracion": "name=\"Ficha1\" parent=\"07_Juego\" instance=ExtResource(\"s_moneda_nitrogeno\")",
+    "propiedades": {
+      "position": "Vector3(-2, 0, 1)",
+      "tipo_moneda": "\"calor\"",
+      "id_objeto": "\"4-2/moneda/1\""
+    }
+  },
+  {
+    "nodo": "07_Juego/Ficha2",
+    "declaracion": "name=\"Ficha2\" parent=\"07_Juego\" instance=ExtResource(\"s_moneda_nitrogeno\")",
+    "propiedades": {
+      "position": "Vector3(2, 0, -1)",
+      "tipo_moneda": "\"calor\"",
+      "id_objeto": "\"4-2/moneda/2\""
+    }
+  },
+  {
+    "nodo": "07_Juego/Ficha3",
+    "declaracion": "name=\"Ficha3\" parent=\"07_Juego\" instance=ExtResource(\"s_moneda_nitrogeno\")",
+    "propiedades": {
+      "position": "Vector3(5, 0, -2.5)",
+      "tipo_moneda": "\"oxigeno\"",
+      "id_objeto": "\"4-2/moneda/3\""
+    }
+  },
+  {
+    "nodo": "07_Juego/EcoDato1",
+    "declaracion": "name=\"EcoDato1\" parent=\"07_Juego\" instance=ExtResource(\"s_ecodato\")",
+    "propiedades": {
+      "position": "Vector3(-10, 0, -2.5)",
+      "id_objeto": "\"4-2/ed/1\"",
+      "titulo": "\"Residuos marinos\"",
+      "texto": "\"Las redes y bolsas abandonadas pueden atrapar fauna marina.\""
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/H01",
+    "declaracion": "name=\"H01\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(0, 0, -4.4)",
+      "script": "ExtResource(\"obj\")",
+      "codigo": "\"H01\"",
+      "tipo": "\"hielo\"",
+      "fase": "1",
+      "opcional": "false",
+      "transito": "true",
+      "dependencias": "Array[String]([])",
+      "tamano": "Vector3(1.55, 1.6, 1.55)",
+      "modelo": "ExtResource(\"a_ice\")",
+      "centro_hielo": "Vector3(0, -0.14, -3.4)",
+      "longitud_hielo": "7.4"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/H02",
+    "declaracion": "name=\"H02\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(0, 0, -16)",
+      "script": "ExtResource(\"obj\")",
+      "codigo": "\"H02\"",
+      "tipo": "\"hielo\"",
+      "fase": "1",
+      "opcional": "false",
+      "transito": "true",
+      "dependencias": "Array[String]([])",
+      "tamano": "Vector3(1.55, 1.6, 1.55)",
+      "modelo": "ExtResource(\"a_ice\")",
+      "centro_hielo": "Vector3(0, -0.14, -4)",
+      "longitud_hielo": "9.4"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/H01R",
+    "declaracion": "name=\"H01R\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(2, 0, -12)",
+      "script": "ExtResource(\"obj\")",
+      "codigo": "\"H01R\"",
+      "tipo": "\"hielo\"",
+      "fase": "1",
+      "opcional": "false",
+      "transito": "true",
+      "dependencias": "Array[String]([])",
+      "tamano": "Vector3(1.55, 1.6, 1.55)",
+      "modelo": "ExtResource(\"a_ice\")",
+      "centro_hielo": "Vector3(-2, -0.14, 4.2)",
+      "longitud_hielo": "7.4"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/H02R",
+    "declaracion": "name=\"H02R\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(2, 0, -25)",
+      "script": "ExtResource(\"obj\")",
+      "codigo": "\"H02R\"",
+      "tipo": "\"hielo\"",
+      "fase": "1",
+      "opcional": "false",
+      "transito": "true",
+      "dependencias": "Array[String]([])",
+      "tamano": "Vector3(1.55, 1.6, 1.55)",
+      "modelo": "ExtResource(\"a_ice\")",
+      "centro_hielo": "Vector3(-2, -0.14, 5)",
+      "longitud_hielo": "9.4"
+    }
+  },
+  {
+    "nodo": "07_Juego/BalizaArena",
+    "declaracion": "name=\"BalizaArena\" parent=\"07_Juego\" instance=ExtResource(\"s_baliza\")",
+    "propiedades": {
+      "position": "Vector3(-10.5, 0, -14)",
+      "script": "ExtResource(\"cp\")",
+      "id_baliza": "\"CP02\""
+    }
+  },
+  {
+    "nodo": "07_Juego/ReciclajeFlotante",
+    "declaracion": "name=\"ReciclajeFlotante\" type=\"Node3D\" parent=\"07_Juego\"",
+    "propiedades": {
+      "position": "Vector3(7, 0, -31)",
+      "id_estacion": "\"RC02\"",
+      "script": "ExtResource(\"station\")"
+    }
+  },
+  {
+    "nodo": "07_Juego/ReciclajeFlotante/ReciclajeFlotanteEquipo",
+    "declaracion": "name=\"ReciclajeFlotanteEquipo\" type=\"Node3D\" parent=\"07_Juego/ReciclajeFlotante\"",
+    "propiedades": {
+      "position": "Vector3(0, 0, 0)",
+      "rotation_degrees": "Vector3(0, 0, 0)",
+      "script": "ExtResource(\"tema\")",
+      "dimensiones": "Vector3(1.8, 1.6, 1.7)",
+      "exacto": "false"
+    }
+  },
+  {
+    "nodo": "07_Juego/ReciclajeFlotante/ReciclajeFlotanteEquipo/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/ReciclajeFlotante/ReciclajeFlotanteEquipo\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/ReciclajeFlotante/ReciclajeFlotanteEquipo/ModeloAsset/Asset",
+    "declaracion": "name=\"Asset\" parent=\"07_Juego/ReciclajeFlotante/ReciclajeFlotanteEquipo/ModeloAsset\" instance=ExtResource(\"r_M4_A031\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/DispensadorMar",
+    "declaracion": "name=\"DispensadorMar\" type=\"Node3D\" parent=\"07_Juego\"",
+    "propiedades": {
+      "position": "Vector3(-7, 0, -13.8)",
+      "script": "ExtResource(\"supply\")",
+      "recursos": "PackedStringArray(\"criogenia\",\"red\",\"energia\")"
+    }
+  },
+  {
+    "nodo": "07_Juego/DispensadorMar/Equipo",
+    "declaracion": "name=\"Equipo\" type=\"Node3D\" parent=\"07_Juego/DispensadorMar\"",
+    "propiedades": {
+      "position": "Vector3(0, 0, 0)",
+      "rotation_degrees": "Vector3(0, 0, 0)",
+      "script": "ExtResource(\"decor_edit\")",
+      "dimensiones": "Vector3(1.8, 1.6, 1.7)",
+      "exacto": "false"
+    }
+  },
+  {
+    "nodo": "07_Juego/DispensadorMar/Equipo/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/DispensadorMar/Equipo\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/DispensadorMar/Equipo/ModeloAsset/Asset",
+    "declaracion": "name=\"Asset\" parent=\"07_Juego/DispensadorMar/Equipo/ModeloAsset\" instance=ExtResource(\"a_supply\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/EcoDato2",
+    "declaracion": "name=\"EcoDato2\" parent=\"07_Juego\" instance=ExtResource(\"s_ecodato\")",
+    "propiedades": {
+      "position": "Vector3(-9, 0, -13)",
+      "id_objeto": "\"4-2/ed/2\"",
+      "titulo": "\"Fauna marina\"",
+      "texto": "\"Las tortugas deben liberarse sin dañar a los animales.\""
+    }
+  },
+  {
+    "nodo": "07_Juego/EcoDato3",
+    "declaracion": "name=\"EcoDato3\" parent=\"07_Juego\" instance=ExtResource(\"s_ecodato\")",
+    "propiedades": {
+      "position": "Vector3(8, 0, -32.7)",
+      "id_objeto": "\"4-2/ed/3\"",
+      "titulo": "\"Hielo temporal\"",
+      "texto": "\"Las placas de hielo son una mecánica ficticia; no una solución real a la contaminación.\""
+    }
+  },
+  {
+    "nodo": "07_Juego/Ficha4",
+    "declaracion": "name=\"Ficha4\" parent=\"07_Juego\" instance=ExtResource(\"s_moneda_nitrogeno\")",
+    "propiedades": {
+      "position": "Vector3(4, 0, -13.6)",
+      "tipo_moneda": "\"calor\"",
+      "id_objeto": "\"4-2/moneda/4\""
+    }
+  },
+  {
+    "nodo": "07_Juego/Ficha5",
+    "declaracion": "name=\"Ficha5\" parent=\"07_Juego\" instance=ExtResource(\"s_moneda_nitrogeno\")",
+    "propiedades": {
+      "position": "Vector3(-4, 0, -28.56)",
+      "tipo_moneda": "\"calor\"",
+      "id_objeto": "\"4-2/moneda/5\""
+    }
+  },
+  {
+    "nodo": "07_Juego/CapsulaMar",
+    "declaracion": "name=\"CapsulaMar\" parent=\"07_Juego\" instance=ExtResource(\"s_capsula_reparacion\")",
+    "propiedades": {
+      "position": "Vector3(6, 0, -13)",
+      "id_objeto": "\"4-2/vida/2\""
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/F01",
+    "declaracion": "name=\"F01\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(4, 0, -6.2)",
+      "script": "ExtResource(\"obj\")",
+      "codigo": "\"F01\"",
+      "tipo": "\"fauna\"",
+      "fase": "1",
+      "opcional": "false",
+      "transito": "false",
+      "dependencias": "Array[String]([])",
+      "tamano": "Vector3(0.9, 0.7, 0.85)",
+      "modelo": "ExtResource(\"a_turtle\")",
+      "modelo_restaurado": "ExtResource(\"a_freed\")"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/R01",
+    "declaracion": "name=\"R01\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(-4, 0, -2.5)",
+      "script": "ExtResource(\"obj\")",
+      "codigo": "\"R01\"",
+      "tipo": "\"residuo\"",
+      "fase": "1",
+      "opcional": "false",
+      "transito": "false",
+      "dependencias": "Array[String]([])",
+      "tamano": "Vector3(0.34, 0.42, 0.34)",
+      "modelo": "ExtResource(\"a_net\")",
+      "residuo_tipo": "\"bolsa_plastico\""
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/F02",
+    "declaracion": "name=\"F02\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(-6, 0, -18.2)",
+      "script": "ExtResource(\"obj\")",
+      "codigo": "\"F02\"",
+      "tipo": "\"fauna\"",
+      "fase": "2",
+      "opcional": "false",
+      "transito": "false",
+      "dependencias": "Array[String]([])",
+      "tamano": "Vector3(0.9, 0.7, 0.85)",
+      "modelo": "ExtResource(\"a_turtle\")",
+      "modelo_restaurado": "ExtResource(\"a_freed\")"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/S01",
+    "declaracion": "name=\"S01\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(7, -0.25, -20.8)",
+      "script": "ExtResource(\"obj\")",
+      "codigo": "\"S01\"",
+      "tipo": "\"submarino\"",
+      "fase": "2",
+      "opcional": "false",
+      "transito": "false",
+      "dependencias": "Array[String]([])",
+      "tamano": "Vector3(3.2, 2, 3.2)",
+      "modelo": "ExtResource(\"a_sub\")",
+      "residuo_tipo": "\"tapa_metal\"",
+      "intervalo": "5.8"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/R02",
+    "declaracion": "name=\"R02\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(-4, 0, -27)",
+      "script": "ExtResource(\"obj\")",
+      "codigo": "\"R02\"",
+      "tipo": "\"residuo\"",
+      "fase": "2",
+      "opcional": "false",
+      "transito": "false",
+      "dependencias": "Array[String]([])",
+      "tamano": "Vector3(0.34, 0.42, 0.34)",
+      "modelo": "ExtResource(\"a_bottle\")",
+      "residuo_tipo": "\"botella_plastico\""
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/R03",
+    "declaracion": "name=\"R03\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(4, 0, -31)",
+      "script": "ExtResource(\"obj\")",
+      "codigo": "\"R03\"",
+      "tipo": "\"residuo\"",
+      "fase": "2",
+      "opcional": "false",
+      "transito": "false",
+      "dependencias": "Array[String]([])",
+      "tamano": "Vector3(0.34, 0.42, 0.34)",
+      "modelo": "ExtResource(\"a_can\")",
+      "residuo_tipo": "\"lata\""
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/F03",
+    "declaracion": "name=\"F03\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(7, 0, -23)",
+      "script": "ExtResource(\"obj\")",
+      "codigo": "\"F03\"",
+      "tipo": "\"fauna\"",
+      "fase": "2",
+      "opcional": "true",
+      "transito": "false",
+      "dependencias": "Array[String]([])",
+      "tamano": "Vector3(0.9, 0.7, 0.85)",
+      "modelo": "ExtResource(\"a_turtle\")",
+      "modelo_restaurado": "ExtResource(\"a_freed\")"
+    }
+  },
+  {
+    "nodo": "07_Juego/Salida",
+    "declaracion": "name=\"Salida\" parent=\"07_Juego\" instance=ExtResource(\"s_salida_nivel\")",
+    "propiedades": {
+      "position": "Vector3(0, 0, -34)"
+    }
+  },
+  {
+    "nodo": "07_Juego/BalizaFinal",
+    "declaracion": "name=\"BalizaFinal\" parent=\"07_Juego\" instance=ExtResource(\"s_baliza\")",
+    "propiedades": {
+      "position": "Vector3(-4.3, 0, -30.7)",
+      "script": "ExtResource(\"cp\")",
+      "id_baliza": "\"CP03\""
+    }
+  },
+  {
+    "nodo": "07_Juego/OleajeCruce",
+    "declaracion": "name=\"OleajeCruce\" type=\"Node3D\" parent=\"07_Juego\"",
+    "propiedades": {
+      "position": "Vector3(0, 0, -8)",
+      "script": "ExtResource(\"riesgo\")",
+      "tipo": "\"oleaje\"",
+      "fase_desde": "1",
+      "intervalo": "9.0",
+      "desactivar_con": "Array[String]([\"S01\"])"
+    }
+  },
+  {
+    "nodo": "07_Juego/ReservaFlotante",
+    "declaracion": "name=\"ReservaFlotante\" type=\"Node3D\" parent=\"07_Juego\"",
+    "propiedades": {
+      "position": "Vector3(9, 0, -30)",
+      "script": "ExtResource(\"supply\")",
+      "recursos": "PackedStringArray(\"criogenia\",\"red\",\"energia\")"
+    }
+  },
+  {
+    "nodo": "07_Juego/ReservaFlotante/Equipo",
+    "declaracion": "name=\"Equipo\" type=\"Node3D\" parent=\"07_Juego/ReservaFlotante\"",
+    "propiedades": {
+      "position": "Vector3(0, 0, 0)",
+      "rotation_degrees": "Vector3(0, 0, 0)",
+      "script": "ExtResource(\"decor_edit\")",
+      "dimensiones": "Vector3(1.8, 1.6, 1.7)",
+      "exacto": "false"
+    }
+  },
+  {
+    "nodo": "07_Juego/ReservaFlotante/Equipo/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/ReservaFlotante/Equipo\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/ReservaFlotante/Equipo/ModeloAsset/Asset",
+    "declaracion": "name=\"Asset\" parent=\"07_Juego/ReservaFlotante/Equipo/ModeloAsset\" instance=ExtResource(\"a_supply\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/ReciclajeIsla",
+    "declaracion": "name=\"ReciclajeIsla\" type=\"Node3D\" parent=\"07_Juego\"",
+    "propiedades": {
+      "position": "Vector3(8, 0, -14)",
+      "id_estacion": "\"RC_ISLA\"",
+      "recarga_habilitada": "true",
+      "script": "ExtResource(\"station\")"
+    }
+  },
+  {
+    "nodo": "07_Juego/ReciclajeIsla/ReciclajeIslaEquipo",
+    "declaracion": "name=\"ReciclajeIslaEquipo\" type=\"Node3D\" parent=\"07_Juego/ReciclajeIsla\"",
+    "propiedades": {
+      "position": "Vector3(0, 0, 0)",
+      "rotation_degrees": "Vector3(0, 0, 0)",
+      "script": "ExtResource(\"tema\")",
+      "dimensiones": "Vector3(1.8, 1.6, 1.7)",
+      "exacto": "false"
+    }
+  },
+  {
+    "nodo": "07_Juego/ReciclajeIsla/ReciclajeIslaEquipo/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/ReciclajeIsla/ReciclajeIslaEquipo\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/ReciclajeIsla/ReciclajeIslaEquipo/ModeloAsset/Asset",
+    "declaracion": "name=\"Asset\" parent=\"07_Juego/ReciclajeIsla/ReciclajeIslaEquipo/ModeloAsset\" instance=ExtResource(\"r_M4_A017\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BN01",
+    "declaracion": "name=\"BN01\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(-8, -0.2, -20.2)",
+      "script": "ExtResource(\"obj\")",
+      "codigo": "\"BN01\"",
+      "tipo": "\"barco\"",
+      "fase": "2",
+      "opcional": "false",
+      "modelo": "ExtResource(\"modelo_BN01\")",
+      "residuo_tipo": "\"lata\"",
+      "tamano": "Vector3(0.34, 0.42, 0.34)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX00",
+    "declaracion": "name=\"BX00\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(-7, 0.05, -6.3)",
+      "script": "ExtResource(\"obj\")",
+      "codigo": "\"BX00\"",
+      "tipo": "\"residuo\"",
+      "fase": "1",
+      "opcional": "true",
+      "modelo": "ExtResource(\"modelo_BX00\")",
+      "residuo_tipo": "\"botella_plastico\"",
+      "tamano": "Vector3(0.34, 0.42, 0.34)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX01",
+    "declaracion": "name=\"BX01\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(7.5, 0.05, -9.4)",
+      "script": "ExtResource(\"obj\")",
+      "codigo": "\"BX01\"",
+      "tipo": "\"residuo\"",
+      "fase": "1",
+      "opcional": "true",
+      "modelo": "ExtResource(\"modelo_BX01\")",
+      "residuo_tipo": "\"lata\"",
+      "tamano": "Vector3(0.34, 0.42, 0.34)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX02",
+    "declaracion": "name=\"BX02\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(-5.7, 0.05, -10.4)",
+      "script": "ExtResource(\"obj\")",
+      "codigo": "\"BX02\"",
+      "tipo": "\"residuo\"",
+      "fase": "1",
+      "opcional": "true",
+      "modelo": "ExtResource(\"modelo_BX02\")",
+      "residuo_tipo": "\"botella_plastico\"",
+      "tamano": "Vector3(0.34, 0.42, 0.34)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX03",
+    "declaracion": "name=\"BX03\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(5.8, 0.05, -17.7)",
+      "script": "ExtResource(\"obj\")",
+      "codigo": "\"BX03\"",
+      "tipo": "\"residuo\"",
+      "fase": "1",
+      "opcional": "true",
+      "modelo": "ExtResource(\"modelo_BX03\")",
+      "residuo_tipo": "\"lata\"",
+      "tamano": "Vector3(0.34, 0.42, 0.34)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX04",
+    "declaracion": "name=\"BX04\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(-4.4, 0.05, -22.6)",
+      "script": "ExtResource(\"obj\")",
+      "codigo": "\"BX04\"",
+      "tipo": "\"residuo\"",
+      "fase": "1",
+      "opcional": "true",
+      "modelo": "ExtResource(\"modelo_BX04\")",
+      "residuo_tipo": "\"botella_plastico\"",
+      "tamano": "Vector3(0.34, 0.42, 0.34)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX05",
+    "declaracion": "name=\"BX05\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(9, 0.05, -25)",
+      "script": "ExtResource(\"obj\")",
+      "codigo": "\"BX05\"",
+      "tipo": "\"residuo\"",
+      "fase": "1",
+      "opcional": "true",
+      "modelo": "ExtResource(\"modelo_BX05\")",
+      "residuo_tipo": "\"lata\"",
+      "tamano": "Vector3(0.34, 0.42, 0.34)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/AX01",
+    "declaracion": "name=\"AX01\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(-6, 0, -1)",
+      "script": "ExtResource(\"aux\")",
+      "codigo": "\"AX01\"",
+      "tipo": "\"auxiliar\"",
+      "fase": "1",
+      "opcional": "false",
+      "modelo": "ExtResource(\"modelo_AX01\")",
+      "residuo_tipo": "\"lata\"",
+      "tamano": "Vector3(1.45, 1.35, 1.3)",
+      "familia": "\"costero\"",
+      "herramientas": "PackedStringArray(\"Red\",\"Desarmador\")",
+      "amplitud": "1.25",
+      "intervalo": "6.0"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/AX02",
+    "declaracion": "name=\"AX02\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(7, 0.1, -8)",
+      "script": "ExtResource(\"aux\")",
+      "codigo": "\"AX02\"",
+      "tipo": "\"auxiliar\"",
+      "fase": "1",
+      "opcional": "false",
+      "modelo": "ExtResource(\"modelo_AX02\")",
+      "residuo_tipo": "\"lata\"",
+      "tamano": "Vector3(1.45, 1.35, 1.3)",
+      "familia": "\"marino\"",
+      "herramientas": "PackedStringArray(\"Red\",\"Desarmador\")",
+      "amplitud": "1.25",
+      "intervalo": "5.2"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/AX03",
+    "declaracion": "name=\"AX03\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(-7, 0.1, -20)",
+      "script": "ExtResource(\"aux\")",
+      "codigo": "\"AX03\"",
+      "tipo": "\"auxiliar\"",
+      "fase": "2",
+      "opcional": "false",
+      "modelo": "ExtResource(\"modelo_AX03\")",
+      "residuo_tipo": "\"lata\"",
+      "tamano": "Vector3(1.45, 1.35, 1.3)",
+      "familia": "\"marino\"",
+      "herramientas": "PackedStringArray(\"Red\",\"Desarmador\")",
+      "amplitud": "1.25",
+      "intervalo": "5.2"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/AX04",
+    "declaracion": "name=\"AX04\" type=\"Node3D\" parent=\"07_Juego/Objetivos\"",
+    "propiedades": {
+      "position": "Vector3(7, 0, -29)",
+      "script": "ExtResource(\"aux\")",
+      "codigo": "\"AX04\"",
+      "tipo": "\"auxiliar\"",
+      "fase": "2",
+      "opcional": "true",
+      "modelo": "ExtResource(\"modelo_AX04\")",
+      "residuo_tipo": "\"lata\"",
+      "tamano": "Vector3(1.45, 1.35, 1.3)",
+      "familia": "\"costero\"",
+      "herramientas": "PackedStringArray(\"Red\",\"Desarmador\")",
+      "amplitud": "1.25",
+      "intervalo": "6.0"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/H01/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/H01\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(1.6, 1.9, 1.6)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/H01/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/H01/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/H01/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/H01/VisualEditor/ModeloAsset\" instance=ExtResource(\"a_ice\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/H02/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/H02\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(1.6, 1.9, 1.6)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/H02/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/H02/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/H02/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/H02/VisualEditor/ModeloAsset\" instance=ExtResource(\"a_ice\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/H01R/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/H01R\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(1.6, 1.9, 1.6)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/H01R/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/H01R/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/H01R/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/H01R/VisualEditor/ModeloAsset\" instance=ExtResource(\"a_ice\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/H02R/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/H02R\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(1.6, 1.9, 1.6)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/H02R/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/H02R/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/H02R/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/H02R/VisualEditor/ModeloAsset\" instance=ExtResource(\"a_ice\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/F01/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/F01\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(0.9, 0.7, 0.85)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/F01/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/F01/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/F01/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/F01/VisualEditor/ModeloAsset\" instance=ExtResource(\"a_turtle\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/R01/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/R01\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(0.34, 0.42, 0.34)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/R01/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/R01/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/R01/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/R01/VisualEditor/ModeloAsset\" instance=ExtResource(\"a_net\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/F02/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/F02\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(0.9, 0.7, 0.85)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/F02/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/F02/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/F02/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/F02/VisualEditor/ModeloAsset\" instance=ExtResource(\"a_turtle\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/S01/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/S01\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(1.6, 1.9, 1.6)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/S01/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/S01/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/S01/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/S01/VisualEditor/ModeloAsset\" instance=ExtResource(\"a_sub\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/R02/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/R02\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(0.34, 0.42, 0.34)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/R02/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/R02/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/R02/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/R02/VisualEditor/ModeloAsset\" instance=ExtResource(\"a_bottle\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/R03/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/R03\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(0.34, 0.42, 0.34)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/R03/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/R03/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/R03/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/R03/VisualEditor/ModeloAsset\" instance=ExtResource(\"a_can\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/F03/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/F03\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(0.9, 0.7, 0.85)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/F03/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/F03/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/F03/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/F03/VisualEditor/ModeloAsset\" instance=ExtResource(\"a_turtle\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BN01/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/BN01\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(0.34, 0.42, 0.34)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BN01/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/BN01/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BN01/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/BN01/VisualEditor/ModeloAsset\" instance=ExtResource(\"modelo_BN01\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX00/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/BX00\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(0.34, 0.42, 0.34)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX00/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/BX00/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX00/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/BX00/VisualEditor/ModeloAsset\" instance=ExtResource(\"modelo_BX00\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX01/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/BX01\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(0.34, 0.42, 0.34)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX01/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/BX01/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX01/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/BX01/VisualEditor/ModeloAsset\" instance=ExtResource(\"modelo_BX01\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX02/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/BX02\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(0.34, 0.42, 0.34)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX02/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/BX02/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX02/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/BX02/VisualEditor/ModeloAsset\" instance=ExtResource(\"modelo_BX02\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX03/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/BX03\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(0.34, 0.42, 0.34)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX03/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/BX03/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX03/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/BX03/VisualEditor/ModeloAsset\" instance=ExtResource(\"modelo_BX03\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX04/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/BX04\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(0.34, 0.42, 0.34)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX04/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/BX04/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX04/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/BX04/VisualEditor/ModeloAsset\" instance=ExtResource(\"modelo_BX04\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX05/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/BX05\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(0.34, 0.42, 0.34)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX05/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/BX05/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/BX05/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/BX05/VisualEditor/ModeloAsset\" instance=ExtResource(\"modelo_BX05\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/AX01/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/AX01\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(1.45, 1.35, 1.3)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/AX01/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/AX01/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/AX01/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/AX01/VisualEditor/ModeloAsset\" instance=ExtResource(\"modelo_AX01\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/AX02/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/AX02\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(1.45, 1.35, 1.3)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/AX02/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/AX02/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/AX02/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/AX02/VisualEditor/ModeloAsset\" instance=ExtResource(\"modelo_AX02\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/AX03/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/AX03\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(1.45, 1.35, 1.3)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/AX03/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/AX03/VisualEditor\"",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/AX03/VisualEditor/ModeloAsset/Modelo",
+    "declaracion": "name=\"Modelo\" parent=\"07_Juego/Objetivos/AX03/VisualEditor/ModeloAsset\" instance=ExtResource(\"modelo_AX03\")",
+    "propiedades": {}
+  },
+  {
+    "nodo": "07_Juego/Objetivos/AX04/VisualEditor",
+    "declaracion": "name=\"VisualEditor\" type=\"Node3D\" parent=\"07_Juego/Objetivos/AX04\"",
+    "propiedades": {
+      "script": "ExtResource(\"preview\")",
+      "dimensiones": "Vector3(1.45, 1.35, 1.3)"
+    }
+  },
+  {
+    "nodo": "07_Juego/Objetivos/AX04/VisualEditor/ModeloAsset",
+    "declaracion": "name=\"ModeloAsset\" type=\"Node3D\" parent=\"07_Juego/Objetivos/AX04/VisualEditor\"",
+    "propiedades": {}
+  }
+]

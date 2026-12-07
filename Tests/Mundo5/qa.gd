@@ -46,6 +46,17 @@ func _ejecutar() -> void:
 			avance += 1
 			var f: int = int(nivel.get("fase"))
 			var cambio: bool = false
+			# Escenario lógico: preparar el aterrizaje que habilita los objetivos de cada isla.
+			# La trayectoria física y la entrada E se prueban aparte en qa_cielo.
+			for cruce in nivel.get("objetivos"):
+				if String(cruce.get("tipo"))!="vuelo" or bool(cruce.call("completo")) or not bool(nivel.call("_dependencias",cruce)):continue
+				var necesario: bool=false
+				for destino in nivel.get("objetivos"):
+					if int(destino.get("fase"))==f and not bool(destino.call("completo")) and String(cruce.get("codigo")) in destino.get("dependencias"):necesario=true
+				if necesario:
+					cruce.call("_al_aterrizar")
+					verificar(bool(cruce.call("completo")),id+" aterrizaje lógico requerido "+String(cruce.get("codigo")))
+					cambio=true
 			for obj in nivel.get("objetivos"):
 				if int(obj.get("fase")) != f or bool(obj.get("transito")) or bool(obj.get("opcional")) or bool(obj.call("completo")) or not bool(nivel.call("_dependencias",obj)):
 					continue

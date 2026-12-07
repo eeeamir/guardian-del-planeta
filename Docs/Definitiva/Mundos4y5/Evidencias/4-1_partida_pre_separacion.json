@@ -1,0 +1,89 @@
+{
+	"fps": [
+		18.0,
+		25.0,
+		23.0,
+		28.0,
+		29.0,
+		14.0,
+		17.0,
+		23.0,
+		25.0,
+		17.0,
+		13.0,
+		14.0,
+		17.0,
+		14.0,
+		19.0,
+		17.0,
+		17.0,
+		16.0,
+		18.0,
+		21.0,
+		29.0,
+		19.0,
+		17.0,
+		18.0,
+		19.0,
+		24.0,
+		23.0,
+		21.0,
+		16.0,
+		21.0,
+		21.0,
+		29.0,
+		23.0,
+		26.0,
+		16.0,
+		21.0,
+		22.0,
+		25.0,
+		15.0
+	],
+	"limite": "Agente instrumental; no sustituye evaluación humana. Sin teletransporte ni recargas artificiales.",
+	"recorrido": [
+		{
+			"criogenia": 100.0,
+			"objetivo": "R01Red",
+			"segundo": 0.0527777777777778,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "AX01Red",
+			"segundo": 0.114536111111111,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "AX01Desarmador",
+			"segundo": 1.35225577777778,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "R01Red",
+			"segundo": 1.81294911111111,
+			"vida": 5
+		},
+		{
+			"criogenia": 100.0,
+			"objetivo": "R02Red",
+			"segundo": 3.19409522222222,
+			"vida": 5
+		}
+	],
+	"registros": [
+		{
+			"aprobado": true,
+			"caso": "4-1 partida con ataques activos: supervivencia",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": false,
+			"caso": "4-1 partida con entradas: salida alcanzada",
+			"nivel": "4-1"
+		}
+	],
+	"segundos": 220.010761888889
+}

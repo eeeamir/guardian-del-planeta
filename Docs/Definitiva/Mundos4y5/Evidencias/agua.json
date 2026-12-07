@@ -1,0 +1,82 @@
+{
+	"alcance": "Escenarios físicos preparados; no partida completa.",
+	"fallos": 0,
+	"pruebas": 15,
+	"registros": [
+		{
+			"aprobado": true,
+			"caso": "4-1 agua sin suelo invisible",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 caer al agua consume un corazón",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 agua no produce derrota por vacío",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 rescate devuelve a costa segura",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 botas crean apoyo real y consumen criogenia",
+			"nivel": "4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 agua sin suelo invisible",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 caer al agua consume un corazón",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 agua no produce derrota por vacío",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 rescate devuelve a costa segura",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 botas crean apoyo real y consumen criogenia",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 agua sin suelo invisible",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 caer al agua consume un corazón",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 agua no produce derrota por vacío",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 rescate devuelve a costa segura",
+			"nivel": "4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 botas crean apoyo real y consumen criogenia",
+			"nivel": "4-3"
+		}
+	]
+}

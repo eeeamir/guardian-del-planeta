@@ -1,0 +1,50 @@
+{
+	"limite": "Comparativa breve; no certifica rendimiento sostenido",
+	"muestras": [
+		{
+			"caso": "Solaris completo",
+			"draw_calls": 456.0,
+			"fisica_ms": 2.156,
+			"fps": 31.0,
+			"objetos": 931.0,
+			"proceso_ms": 33.251,
+			"triangulos": 106204.0
+		},
+		{
+			"caso": "Solaris sin HUD",
+			"draw_calls": 345.0,
+			"fisica_ms": 4.167,
+			"fps": 39.0,
+			"objetos": 348.0,
+			"proceso_ms": 27.4,
+			"triangulos": 88572.0
+		},
+		{
+			"caso": "Solaris sin sombras",
+			"draw_calls": 179.0,
+			"fisica_ms": 4.027,
+			"fps": 57.0,
+			"objetos": 182.0,
+			"proceso_ms": 19.583,
+			"triangulos": 55724.0
+		},
+		{
+			"caso": "Solaris sin animar jefe",
+			"draw_calls": 179.0,
+			"fisica_ms": 3.655,
+			"fps": 60.0,
+			"objetos": 182.0,
+			"proceso_ms": 16.378,
+			"triangulos": 55724.0
+		},
+		{
+			"caso": "Solaris sin decoración",
+			"draw_calls": 152.0,
+			"fisica_ms": 4.077,
+			"fps": 60.0,
+			"objetos": 155.0,
+			"proceso_ms": 15.085,
+			"triangulos": 18730.0
+		}
+	]
+}

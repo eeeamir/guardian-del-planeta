@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:/Users/allan/OneDrive/Documents/GODOT/Godot_v4.7.2-stable_mono_win64_console.exe",
+    "--path",
+    "C:\\Users\\allan\\.codex\\worktrees\\mundos45\\guardian-del-planeta",
+    "res://Tests/Definitiva/qa_partida.tscn",
+    "--",
+    "4-1"
+  ],
+  "process_exit_code": 4294967295,
+  "exit_code": 4294967295,
+  "engine_errors": 0,
+  "timed_out": false,
+  "seconds": 215.72,
+  "isolated_user_dir": "GuardianCodexQA/20261206/Mnormal4-1"
+}

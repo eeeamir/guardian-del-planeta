@@ -1,0 +1,14 @@
+{
+  "command": [
+    "C:/Users/allan/OneDrive/Documents/GODOT/Godot_v4.7.2-stable_mono_win64_console.exe",
+    "--path",
+    "C:\\Users\\allan\\.codex\\worktrees\\mundos45\\guardian-del-planeta",
+    "res://Tests/Remodelacion/qa_perfil.tscn"
+  ],
+  "process_exit_code": 0,
+  "exit_code": 0,
+  "engine_errors": 0,
+  "timed_out": false,
+  "seconds": 86.95,
+  "isolated_user_dir": "GuardianCodexQA/20261206/Mperfil"
+}

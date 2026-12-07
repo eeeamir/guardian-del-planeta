@@ -1,0 +1,75 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Your video card drivers are known to have low quality OpenGL 3.3 support, switching to ANGLE.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8229)
+OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: aaebda1c5a40) - Compatibility - Using Device: Google Inc. (Intel) - ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)
+
+PASS | entrada sobre suelo a altura cero
+PASS | videos narrativos generales desactivados
+PASS | compuerta cerrada sin hueco BarreraAcceso x=-11.0
+PASS | compuerta cerrada sin hueco BarreraAcceso x=0.0
+PASS | compuerta cerrada sin hueco BarreraAcceso x=11.0
+PASS | primer aviso reserva el turno
+PASS | segundo aviso espera el turno
+PASS | 4-3 consumo Limpieza
+PASS | 4-3 independencia Limpieza
+PASS | 4-3 consumo Sembrador
+PASS | 4-3 independencia Sembrador
+PASS | 4-3 consumo Riego
+PASS | 4-3 independencia Riego
+PASS | 4-3 consumo Desarmador
+PASS | 4-3 independencia Desarmador
+PASS | 4-3 consumo Purificador
+PASS | 4-3 independencia Purificador
+PASS | 4-3 consumo Red
+PASS | 4-3 independencia Red
+PASS | 4-3 consumo Hielo
+PASS | 4-3 independencia Hielo
+PASS | 4-3 Q conserva herramientas disponibles
+PASS | 4-3 botón disponible Hielo
+PASS | 4-3 botón disponible Red
+PASS | pausa con entrada
+PASS | pausa conserva el turno de ataque
+PASS | reanuda con entrada
+PASS | recorrido físico inicial libre
+PASS | límite físico visible x=-13.0
+PASS | límite físico visible x=13.0
+PASS | EcoDato dentro del perímetro
+PASS | EcoDato dentro del perímetro
+PASS | EcoDato dentro del perímetro
+PASS | 4-3 clic real / animación / raycast ACCESO
+PASS | 4-3 E activa baliza
+PASS | 4-3 E no reutiliza baliza
+PASS | 4-3 reserva configurada sin monedas: criogenia
+PASS | 4-3 reserva configurada sin monedas: filtro
+PASS | 4-3 reserva configurada sin monedas: red
+PASS | 4-3 reserva configurada sin monedas: estabilizacion
+PASS | 4-3 reserva configurada sin monedas: semillas
+PASS | 4-3 reserva configurada sin monedas: energia
+PASS | 4-3 espera de recarga impide duplicación
+PASS | 4-3 inventario respeta capacidad
+PASS | 4-3 clasificación incorrecta conserva material y XP
+PASS | 4-3 clasificación correcta por HUD
+PASS | 4-3 botas crean apoyo y consumen criogenia
+PASS | 4-3 caminar libre sobre océano con Red activa
+PASS | 4-3 botas independientes del modo Red
+PASS | 4-3 placas de botas expiran y liberan cuerpos
+PASS | 4-3 agotamiento en agua recupera punto seguro
+PASS | 4-3 hielo físico/costo H01
+PASS | 4-3 caminar sobre hielo H01 real=(0.0, 0.855234, -16.79166)
+PASS | 4-3 hielo derretido sin colisión H01
+PASS | 4-3 hielo físico/costo H02
+PASS | 4-3 caminar sobre hielo H02 real=(0.0, 0.85595, -39.25003)
+PASS | 4-3 hielo derretido sin colisión H02
+PASS | 4-3 hielo físico/costo H01R
+PASS | 4-3 caminar sobre hielo H01R real=(-0.0, 0.855233, -4.208352)
+PASS | 4-3 hielo derretido sin colisión H01R
+PASS | 4-3 hielo físico/costo H02R
+PASS | 4-3 caminar sobre hielo H02R real=(-0.0, 0.855234, -33.64167)
+PASS | 4-3 hielo derretido sin colisión H02R
+PASS | 4-3 presentación bloquea controles
+PASS | 4-3 presentación sin rótulos que distraigan
+PASS | 4-3 presentación devuelve cámara y controles
+PASS | 4-3 sin daño durante presentación
+PASS | 4-3 presentación guardada en checkpoint
+PASS | 4-3 clic real alcanza núcleo del modelo original
+RESULTADO MAPA 4-3: 69/69

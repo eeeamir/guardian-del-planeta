@@ -11,7 +11,7 @@ var actor: CharacterBody3D
 var registros: Array[Dictionary] = []
 var rendimiento: Array[Dictionary] = []
 var visual: bool
-const EVIDENCIAS: String = "res://Docs/Integracion/Mundos4y5/Evidencias/"
+var EVIDENCIAS: String = "res://" + OS.get_environment("QA_EVIDENCE_DIR").trim_suffix("/") + "/" if not OS.get_environment("QA_EVIDENCE_DIR").is_empty() else "res://Docs/Integracion/Mundos4y5/Evidencias/"
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
@@ -44,9 +44,20 @@ func accion(nombre: String) -> void:
 	await get_tree().process_frame
 
 func cargar(ruta: String) -> void:
+	var reloj_carga: int=Time.get_ticks_msec()
+	print("QA CARGA inicio ",ruta)
 	Progreso.reanudar_desde_baliza = false
-	nivel = (load(ruta) as PackedScene).instantiate()
+	var escena:=load(ruta) as PackedScene
+	print("QA CARGA recursos ms=",Time.get_ticks_msec()-reloj_carga)
+	if escena==null:
+		verificar(false,"carga de escena "+ruta)
+		get_tree().quit(2)
+		await get_tree().process_frame
+		return
+	nivel = escena.instantiate()
+	print("QA CARGA instancia ms=",Time.get_ticks_msec()-reloj_carga)
 	get_tree().root.add_child(nivel)
+	print("QA CARGA ready ms=",Time.get_ticks_msec()-reloj_carga)
 	get_tree().current_scene = nivel
 	actor = nivel.get("jugador")
 	await esperar(0.2)
@@ -86,12 +97,23 @@ func _ejecutar() -> void:
 			var cam := Camera3D.new()
 			nivel.add_child(cam)
 			cam.projection = Camera3D.PROJECTION_ORTHOGONAL
-			cam.size = 48.0
-			cam.position = Vector3(25, 46, 22)
+			cam.size = 49.0
+			cam.position = Vector3(32, 65, 36)
 			cam.look_at(Vector3(0, 0, -22))
 			cam.current = true
 			nivel.get("hud").get_node("Raiz").hide()
+			var visibilidad: Dictionary = {}
+			for nombre_guia in ["flecha","marcador","faro"]:
+				var guia: Node3D = nivel.get(nombre_guia)
+				if guia != null:
+					visibilidad[guia]=guia.visible
+					guia.hide()
 			await captura(id + "_general")
+			cam.position=Vector3(0,85,-21.99)
+			cam.look_at(Vector3(0,0,-22))
+			cam.size=106.0
+			await captura(id + "_planta")
+			for guia in visibilidad: guia.visible=visibilidad[guia]
 			nivel.get("hud").get_node("Raiz").show()
 			cam.queue_free()
 			(actor.get("camara") as Camera3D).current = true
@@ -111,6 +133,21 @@ func _ejecutar() -> void:
 		await probar_transporte(id)
 		await probar_presentacion(id)
 		await probar_nucleo_original(id)
+		await probar_todos_los_blancos(id)
+		if visual:
+			await esperar(1)
+			var cam_final := Camera3D.new()
+			nivel.add_child(cam_final)
+			cam_final.projection=Camera3D.PROJECTION_ORTHOGONAL
+			cam_final.size=49.0
+			cam_final.position=Vector3(32,65,36)
+			cam_final.look_at(Vector3(0,0,-22))
+			cam_final.current=true
+			nivel.get("hud").get_node("Raiz").hide()
+			for nombre_guia in ["flecha","marcador","faro"]:
+				var guia: Node3D=nivel.get(nombre_guia)
+				if guia != null: guia.hide()
+			await captura(id+"_restaurado")
 		await descargar()
 		# Cinco instancias nuevas, sin dejar nodos de intentos anteriores.
 		for intento in range(5):
@@ -175,7 +212,10 @@ func probar_estaciones(id: String) -> void:
 		Progreso.datos["monedas"]["calor"] = 0
 		Progreso.datos["monedas"]["oxigeno"] = 0
 		proveedor.call("interactuar", actor)
-		verificar(float(actor.get("criogenia")) >= 15 and float(actor.get("filtro")) >= 10 and float(actor.get("red")) >= 5 and float(actor.get("estabilizacion")) >= 5 and int(actor.get("semillas")) > 0 and float(actor.get("energia")) >= 30, id + " reserva esencial sin monedas")
+		for propiedad in ["criogenia", "filtro", "red", "estabilizacion", "semillas", "energia"]:
+			var entrega: bool = bool(proveedor.call("_entrega", propiedad))
+			var minimo: float = {"criogenia":15.0,"filtro":10.0,"red":5.0,"estabilizacion":5.0,"semillas":1.0,"energia":30.0}[propiedad]
+			verificar(float(actor.get(propiedad)) >= minimo if entrega else is_zero_approx(float(actor.get(propiedad))), id + " reserva configurada sin monedas: " + propiedad)
 		var antes: float = actor.get("criogenia")
 		proveedor.call("interactuar", actor)
 		verificar(is_equal_approx(float(actor.get("criogenia")), antes), id + " espera de recarga impide duplicación")
@@ -209,11 +249,19 @@ func probar_presentacion(id: String) -> void:
 	actor.velocity = Vector3.ZERO
 	await esperar(0.3)
 	verificar(bool(jefe.get("en_cinematica")) and bool(actor.get("bloqueado")), id + " presentación bloquea controles")
+	var sin_danio: bool = int(actor.get("vida")) == vida
 	await esperar(1.2)
 	await captura(id + "_presentacion")
-	await esperar(4.0)
+	var rotulos_ocultos: bool = true
+	for etiqueta in nivel.find_children("*","Label3D",true,false):
+		if etiqueta != jefe.get("_rotulo"): rotulos_ocultos = rotulos_ocultos and not etiqueta.is_visible_in_tree()
+	verificar(rotulos_ocultos,id+" presentación sin rótulos que distraigan")
+	var limite: int = Time.get_ticks_msec() + 9000
+	while bool(jefe.get("en_cinematica")) and Time.get_ticks_msec() < limite:
+		sin_danio = sin_danio and int(actor.get("vida")) == vida
+		await get_tree().process_frame
 	verificar(not bool(jefe.get("en_cinematica")) and not bool(actor.get("bloqueado")) and bool(actor.get("camara").current), id + " presentación devuelve cámara y controles")
-	verificar(int(actor.get("vida")) == vida, id + " sin daño durante presentación")
+	verificar(sin_danio, id + " sin daño durante presentación")
 	verificar(bool(Progreso.checkpoint_de(id).get("estado", {}).get("extra", {}).get("jefe_presentado", false)), id + " presentación guardada en checkpoint")
 
 func probar_botas(id: String) -> void:
@@ -221,12 +269,16 @@ func probar_botas(id: String) -> void:
 		return
 	actor.call("recargar_todo")
 	actor.set("modo_local", 5)
-	actor.global_position = Vector3(10.0, 0.94, -4.0)
+	if nivel.get("por_id").has("ACCESO"):
+		var acceso: Node = nivel.get("por_id")["ACCESO"]
+		acceso.call("restaurar", (acceso.call("secuencia") as Array).size())
+		nivel.call("_actualizar_acceso")
+	actor.global_position = Vector3(3.0, 0.94, -7.0)
 	actor.velocity = Vector3.ZERO
 	await esperar(0.25)
 	var botas: Node = actor.get("botas_criogenicas")
 	verificar(not (botas.get("placas") as Dictionary).is_empty() and float(actor.get("criogenia")) < 100.0, id + " botas crean apoyo y consumen criogenia")
-	verificar(await caminar_hacia(Vector3(10.0, 0.94, -10.0)), id + " caminar libre sobre océano con Red activa")
+	verificar(await caminar_hacia(Vector3(3.0, 0.94, -14.0)), id + " caminar libre sobre océano con Red activa")
 	verificar(int(actor.get("modo_local")) == 5, id + " botas independientes del modo Red")
 	await captura(id + "_botas")
 	actor.global_position = Vector3(0, 0.94, 2)
@@ -237,7 +289,7 @@ func probar_botas(id: String) -> void:
 	verificar((botas.get("placas") as Dictionary).is_empty(), id + " placas de botas expiran y liberan cuerpos")
 	actor.set("criogenia", 0.0)
 	actor.set("invulnerable", 100.0)
-	actor.global_position = Vector3(10.0, 0.94, -6.0)
+	actor.global_position = Vector3(3.0, 0.94, -7.0)
 	actor.velocity = Vector3.ZERO
 	await esperar(2.0)
 	verificar(actor.global_position.y > 0.0 and actor.is_on_floor(), id + " agotamiento en agua recupera punto seguro")
@@ -381,3 +433,81 @@ func probar_transporte(id: String) -> void:
 			obj.set("hielo_t", 0.01)
 			await esperar(0.1)
 			verificar(bool(obj.get("hielo_col").disabled), id + " hielo derretido sin colisión " + codigo)
+
+# Escenarios aislados por blanco: posiciona al actor y prepara fases/dependencias.
+# Comprueba alcance real con clic, colisiones y HUD; no equivale a una partida continua.
+func probar_todos_los_blancos(id: String) -> void:
+	var jefe: Node = nivel.get("jefe")
+	if jefe != null: jefe.set("presentado", true)
+	# This suite isolates target reachability. Combat timing is exercised separately.
+	for riesgo in nivel.get_node("07_Juego").get_children():
+		if riesgo.get_script() != null and String(riesgo.get_script().resource_path).ends_with("riesgo_ambiental.gd"):
+			riesgo.set_physics_process(false)
+	var lista: Array = nivel.get("objetivos").duplicate()
+	for obj in lista: obj.set("amenaza",false)
+	if jefe != null:
+		jefe.set("carga",0.0)
+		jefe.set("recuperacion",0.0)
+	lista.sort_custom(func(a: Node,b: Node): return int(a.get("fase")) < int(b.get("fase")))
+	for obj in lista:
+		if bool(obj.get("transito")) or obj.get("tipo") in ["vuelo","hielo"]: continue
+		obj.call("restaurar", 0)
+	for obj in lista:
+		if bool(obj.get("transito")) or obj.get("tipo") in ["vuelo","hielo"]: continue
+		preparar_dependencias(obj)
+		obj.call("restaurar", 0)
+		nivel.set("fase",int(obj.get("fase")))
+		nivel.call("_aplicar_fase")
+		nivel.call("_actualizar_acceso")
+		for paso in range((obj.call("secuencia") as Array).size()):
+			var espera_jefe: int = Time.get_ticks_msec()+10000
+			while jefe != null and bool(jefe.get("en_cinematica")) and Time.get_ticks_msec()<espera_jefe:
+				await get_tree().process_frame
+			var modo: String = obj.call("modo_requerido")
+			if modo == "" or modo == "Clasificar": break
+			actor.call("recargar_todo")
+			actor.set("invulnerable",100.0)
+			var cerca: float = 1.8 if int(nivel.get("MUNDO"))==5 and int(nivel.call("_sector",obj.global_position))==1 else 3.8
+			actor.global_position = Vector3(obj.global_position.x,0.94,obj.global_position.z+cerca)
+			actor.velocity = Vector3.ZERO
+			await esperar(0.35)
+			espera_jefe = Time.get_ticks_msec()+10000
+			while jefe != null and bool(jefe.get("en_cinematica")) and Time.get_ticks_msec()<espera_jefe:
+				await get_tree().process_frame
+			if obj.get("tipo")=="submarino":
+				var limite: int = Time.get_ticks_msec()+7000
+				while not bool(obj.get("superficie")) and Time.get_ticks_msec()<limite: await esperar(0.1)
+			actor.call("seleccionar_modo", (actor.get("MODOS_LOCAL") as Array).find(modo))
+			var antes: int = obj.get("estado")
+			var cam: Camera3D = actor.get("camara")
+			var punto: Vector2 = get_viewport().get_final_transform()*cam.unproject_position(obj.call("punto_de_mira"))
+			for presionado in [true,false]:
+				var evento := InputEventMouseButton.new()
+				evento.button_index=MOUSE_BUTTON_LEFT
+				evento.position=punto
+				evento.global_position=punto
+				evento.pressed=presionado
+				Input.parse_input_event(evento)
+				await get_tree().process_frame
+			await esperar(1.8)
+			verificar(int(obj.get("estado"))==antes+1,id+" blanco accesible con clic "+String(obj.get("codigo"))+" · "+modo)
+			if int(obj.get("estado"))==antes:
+				var rayo := PhysicsRayQueryParameters3D.create(actor.global_position+Vector3.UP*0.5,obj.call("punto_de_mira"),3)
+				rayo.exclude=[actor.get_rid()]
+				var hit: Dictionary = actor.get_world_3d().direct_space_state.intersect_ray(rayo)
+				print("DETALLE BLANCO ",obj.get("codigo")," actor=",actor.global_position," objetivo=",obj.global_position," hit=",(hit.get("collider").get_path() if hit.has("collider") else "vacío")," bloqueado=",actor.get("bloqueado")," modo=",actor.get("modo_local"))
+				break
+		# Empty inventory through the actual shared classification UI.
+		var inventario: Array = actor.get("inventario")
+		if not inventario.is_empty():
+			nivel.call("_abrir_clasificacion",nivel.call("_estacion_material"))
+			var hud: CanvasLayer = nivel.get("hud")
+			var limite: int = 8
+			while not inventario.is_empty() and limite>0:
+				limite-=1
+				hud.call("_clasificar",CatalogoResiduos.categoria_de(String(inventario[0]["tipo"])))
+			hud.call("cerrar_clasificacion")
+			await get_tree().process_frame
+	if int(nivel.call("_porcentaje_restauracion"))!=100:
+		print("DETALLE RESTAURACION ", nivel.call("_tareas_extra"), " clasificados=",nivel.get("clasificados")," residuos=",nivel.call("_residuos_extra_totales"))
+	verificar(int(nivel.call("_porcentaje_restauracion"))==100,id+" blancos/reciclaje alcanzan 100 % en escenarios preparados")

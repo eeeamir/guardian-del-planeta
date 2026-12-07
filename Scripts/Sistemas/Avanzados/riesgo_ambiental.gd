@@ -62,13 +62,16 @@ func _physics_process(delta: float) -> void:
 		return
 	tiempo -= delta
 	if tiempo <= 1.4 and not preparando:
+		if nivel.has_method("reservar_ataque") and not bool(nivel.call("reservar_ataque", 2.8)):
+			tiempo = 1.4
+			return
 		preparando = true
 		fijado = jugador.global_position
 		fijado.y = 0.08
 		aviso.global_position = fijado
 		aviso.show()
 		var jefe: Node3D = nivel.get("jefe") as Node3D
-		if jefe != null and global_position.distance_to(jefe.global_position) < 12.0:
+		if jefe != null and (global_position.distance_to(jefe.global_position) < 12.0 or int(nivel.get("MUNDO"))==5 and int(nivel.get("numero"))==3):
 			jefe.call("anticipar")
 		jugador.emit_signal("mensaje", "¡Oleaje! Sal de la zona marcada." if tipo == "oleaje" else ("¡Tentáculo! Esquiva el golpe." if tipo == "tentaculo" else "¡Pulso atmosférico! Aléjate de la zona marcada."))
 		Sonidos.reproducir("aviso_mugrin",-10.0)
@@ -78,7 +81,7 @@ func _physics_process(delta: float) -> void:
 		marca.global_position = fijado
 		marca.show()
 		var jefe: Node3D = nivel.get("jefe") as Node3D
-		if jefe != null and global_position.distance_to(jefe.global_position) < 12.0:
+		if jefe != null and (global_position.distance_to(jefe.global_position) < 12.0 or int(nivel.get("MUNDO"))==5 and int(nivel.get("numero"))==3):
 			jefe.call("golpear")
 		get_tree().create_timer(0.25,false).timeout.connect(_ocultar_marca)
 		var distancia: Vector3 = jugador.global_position-fijado

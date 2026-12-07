@@ -1,0 +1,149 @@
+{
+	"fallos": 0,
+	"fps_muestra": 18.0,
+	"nivel": "4-2",
+	"nota": "Muestra breve, no sustituye 20 minutos ni prueba humana",
+	"pruebas": 28,
+	"registros": [
+		{
+			"aprobado": true,
+			"caso": "entrada sobre suelo a altura cero",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 consumo Limpieza",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 independencia Limpieza",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 consumo Sembrador",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 independencia Sembrador",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 consumo Riego",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 independencia Riego",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 consumo Desarmador",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 independencia Desarmador",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 consumo Purificador",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 independencia Purificador",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 consumo Red",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 independencia Red",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 consumo Hielo",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 independencia Hielo",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 Q conserva herramientas disponibles",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 botón disponible Hielo",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 botón disponible Red",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 botón disponible Desarmador",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "pausa con entrada",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "reanuda con entrada",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "recorrido físico inicial libre",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "límite físico visible x=-13.0",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "límite físico visible x=13.0",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "EcoDato dentro del perímetro",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "EcoDato dentro del perímetro",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "EcoDato dentro del perímetro",
+			"nivel": "4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 clic real / animación / raycast F01",
+			"nivel": "4-2"
+		}
+	]
+}

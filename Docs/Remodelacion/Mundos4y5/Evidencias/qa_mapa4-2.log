@@ -1,0 +1,34 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Your video card drivers are known to have low quality OpenGL 3.3 support, switching to ANGLE.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8229)
+OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: aaebda1c5a40) - Compatibility - Using Device: Google Inc. (Intel) - ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)
+
+PASS | entrada sobre suelo a altura cero
+PASS | 4-2 consumo Limpieza
+PASS | 4-2 independencia Limpieza
+PASS | 4-2 consumo Sembrador
+PASS | 4-2 independencia Sembrador
+PASS | 4-2 consumo Riego
+PASS | 4-2 independencia Riego
+PASS | 4-2 consumo Desarmador
+PASS | 4-2 independencia Desarmador
+PASS | 4-2 consumo Purificador
+PASS | 4-2 independencia Purificador
+PASS | 4-2 consumo Red
+PASS | 4-2 independencia Red
+PASS | 4-2 consumo Hielo
+PASS | 4-2 independencia Hielo
+PASS | 4-2 Q conserva herramientas disponibles
+PASS | 4-2 botón disponible Hielo
+PASS | 4-2 botón disponible Red
+PASS | 4-2 botón disponible Desarmador
+PASS | pausa con entrada
+PASS | reanuda con entrada
+PASS | recorrido físico inicial libre
+PASS | límite físico visible x=-13.0
+PASS | límite físico visible x=13.0
+PASS | EcoDato dentro del perímetro
+PASS | EcoDato dentro del perímetro
+PASS | EcoDato dentro del perímetro
+PASS | 4-2 clic real / animación / raycast F01
+RESULTADO MAPA 4-2: 28/28
