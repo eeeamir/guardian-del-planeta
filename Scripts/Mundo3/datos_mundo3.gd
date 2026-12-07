@@ -69,11 +69,9 @@ const ESCENAS: Dictionary = {
 }
 const MAPA: String = "res://Scenes/Mundo3/niveles_mundo_3.tscn"
 
-## Desbloqueo PROPUESTO mientras el Mundo 2 no esté integrado:
-## 3-1 se abre al completar el Rey Basurón (1-3); cada nivel abre el siguiente.
-## Cuando el Mundo 2 esté integrado, 3-1 debería pedir el Tronchador (2-3).
+## Progresión: vencer al Tronchador abre Ciudad sin aire.
 const REQUISITO: Dictionary = {
-	"3-1": "1-3",
+	"3-1": "2-3",
 	"3-2": "3-1",
 	"3-3": "3-2",
 }
@@ -89,8 +87,8 @@ static func nivel_desbloqueado(id: String) -> bool:
 static func requisito_texto(id: String) -> String:
 	var previo: String = String(REQUISITO.get(id, ""))
 	match previo:
-		"1-3":
-			return "Vence al Rey Basurón (Mundo 1)"
+		"2-3":
+			return "Vence al Tronchador (Mundo 2)"
 		"3-1":
 			return "Completa Ciudad entre humo"
 		"3-2":
@@ -105,12 +103,6 @@ static func id_de_escena(ruta: String) -> String:
 	return ""
 
 
-## Herramientas obtenidas. Limpieza siempre; Purificador al entrar al Mundo 3.
-## El Sembrador se considera obtenido solo si el Mundo 2 lo registró en el
-## guardado (contrato propuesto: Progreso.datos["herramientas"]).
+## En la ciudad solo se usan Limpieza y Purificador.
 static func herramientas_obtenidas() -> Array[String]:
-	var lista: Array[String] = [LIMPIEZA, PURIFICADOR]
-	var guardadas: Array = Progreso.datos.get("herramientas", []) if Progreso.datos is Dictionary else []
-	if SEMBRADOR in guardadas:
-		lista.append(SEMBRADOR)
-	return lista
+	return [LIMPIEZA, PURIFICADOR]
