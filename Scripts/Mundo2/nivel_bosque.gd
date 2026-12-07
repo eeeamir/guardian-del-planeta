@@ -581,10 +581,14 @@ func terminar_nivel(_xp_cierre: int = -1) -> void:
 	_florecer()
 	jugador.call("celebrar")
 	await get_tree().create_timer(2.8).timeout
-	hud.mostrar_victoria({"xp_ganada":xp_nivel, "xp_total":Progreso.xp_total(), "medallas":medallas, "restauracion":restauracion, "materiales":materiales, "frase":frase_final(), "siguiente_disponible":numero < 3 and Progreso.nivel_desbloqueado("2-%d" % (numero + 1)), "xp_faltante":0, "hay_siguiente":numero < 3})
+	hud.mostrar_victoria({"xp_ganada":xp_nivel, "xp_total":Progreso.xp_total(), "medallas":medallas, "restauracion":restauracion, "materiales":materiales, "frase":frase_final(), "siguiente_disponible":numero == 3 or Progreso.nivel_desbloqueado("2-%d" % (numero + 1)), "xp_faltante":0, "hay_siguiente":true})
 
 func _ir_siguiente() -> void:
-	if numero < 3 and Progreso.nivel_desbloqueado("2-%d" % (numero + 1)):
+	if numero == 3 and bool(Progreso.info_nivel("2-3").get("completado", false)):
+		get_tree().paused = false
+		Progreso.reanudar_desde_baliza = not Progreso.checkpoint_de("3-1").is_empty()
+		get_tree().change_scene_to_file("res://Scenes/Mundo3/nivel_3_1_ciudad_humo.tscn")
+	elif numero < 3 and Progreso.nivel_desbloqueado("2-%d" % (numero + 1)):
 		get_tree().paused = false
 		Progreso.reanudar_desde_baliza = not Progreso.checkpoint_de("2-%d" % (numero+1)).is_empty()
 		get_tree().change_scene_to_file(siguiente_nivel())
