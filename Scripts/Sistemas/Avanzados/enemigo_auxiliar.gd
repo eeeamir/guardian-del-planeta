@@ -2,7 +2,7 @@ extends "res://Scripts/Sistemas/Avanzados/objetivo.gd"
 ## IA de estados de la misma familia que Mugrín: patrulla, aviso, ejecución,
 ## recuperación y neutralización. Conserva inventario, modos, XP y checkpoint.
 @export_enum("costero","marino","aereo","tormenta") var familia: String = "costero"
-@export var herramientas: PackedStringArray = ["Red","Desarmador"]
+@export var herramientas: PackedStringArray = ["Limpieza","Limpieza"]
 var etapa: String = "patrulla"
 var reloj_ia: float = 0.0
 var reloj_pose: float = 0.0
@@ -17,8 +17,16 @@ var neutralizado_animado: bool = false
 var viga: MeshInstance3D
 var nivel_aux: Node
 
-func secuencia() -> Array:
+func secuencia_original() -> Array:
 	return Array(herramientas)
+
+func secuencia() -> Array:
+	if not pasos_actuales.is_empty(): return pasos_actuales
+	var pasos: Array = ["Estabilizador", "Limpieza"] if MUNDO == 5 and "Estabilizador" in herramientas else ["Limpieza", "Limpieza"]
+	if not residuo_tipo.is_empty(): pasos.append("Red" if recogida_marina else "Recoger")
+	pasos_actuales = pasos
+	return pasos_actuales
+
 func nombre_jugable() -> String:
 	return {"costero":"Cangrejo de chatarra","marino":"Dron contaminante marino","aereo":"Dron atmosférico","tormenta":"Dron de tormenta"}.get(familia,"Contaminante")
 func _ready() -> void:
@@ -32,6 +40,18 @@ func _ready() -> void:
 
 func refrescar() -> void:
 	if visual == null: return
+	if preparando_material():
+		if not neutralizado_animado and not visual.get_children().is_empty():
+			neutralizado_animado = true
+			var restos := visual.duplicate() as Node3D
+			add_child(restos)
+			var t: Tween = create_tween()
+			t.tween_property(restos,"scale",Vector3(1.2,0.15,1.2),0.45)
+			t.parallel().tween_property(restos,"rotation:z",0.35,0.45)
+			t.tween_callback(restos.queue_free)
+		super.refrescar()
+		forma.set_deferred("disabled",modo_requerido() != "Red")
+		return
 	if completo():
 		forma.set_deferred("disabled",true)
 		rotulo.hide()
@@ -67,7 +87,7 @@ func _physics_process(delta: float) -> void:
 	_actualizar_proyectiles(delta)
 	if jugador == null or visual == null: return
 	rotulo.visible = habilitado and not completo() and not bool(jugador.get("bloqueado")) and global_position.distance_to(jugador.global_position)<6.0
-	if completo() or not habilitado or not amenaza or bool(jugador.get("muerto")) or bool(jugador.get("bloqueado")) or (permiso.is_valid() and not bool(permiso.call(self))):
+	if completo() or preparando_material() or not habilitado or not amenaza or bool(jugador.get("muerto")) or bool(jugador.get("bloqueado")) or (permiso.is_valid() and not bool(permiso.call(self))):
 		if anillo != null: anillo.hide()
 		if viga != null: viga.hide()
 		if not completo():

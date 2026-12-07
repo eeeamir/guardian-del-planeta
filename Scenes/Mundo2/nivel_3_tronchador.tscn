@@ -251,7 +251,7 @@ eje_patrulla = Vector3(0, 0, 1)
 
 [node name="C04" parent="07_Juego/Objetivos" unique_id=814009420 instance=ExtResource("obj_cortadora")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -0.08173871, 0.6478357, -16.187336)
-codigo = "C03"
+codigo = "C04"
 amplitud_patrulla = 1.8
 eje_patrulla = Vector3(0, 0, 1)
 

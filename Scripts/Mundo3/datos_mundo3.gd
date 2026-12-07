@@ -81,7 +81,7 @@ static func nivel_desbloqueado(id: String) -> bool:
 	var previo: String = String(REQUISITO.get(id, ""))
 	if previo == "":
 		return false
-	return bool(Progreso.info_nivel(previo).get("completado", false))
+	return Progreso.nivel_desbloqueado(id)
 
 
 static func requisito_texto(id: String) -> String:
@@ -97,6 +97,7 @@ static func requisito_texto(id: String) -> String:
 
 
 static func id_de_escena(ruta: String) -> String:
+	if ruta == "res://Scenes/Mundo4/nivel_1_costa.tscn": return "4-1"
 	for id in ESCENAS:
 		if String(ESCENAS[id]) == ruta:
 			return id

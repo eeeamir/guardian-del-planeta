@@ -122,10 +122,6 @@ func _tareas_extra() -> Array:
 # ================================================================== Inicio
 
 func _ready() -> void:
-	if not (id_nivel().begins_with("1-") or id_nivel().begins_with("2-") or id_nivel().begins_with("3-")):
-		var etiqueta_carga := hud.get_node_or_null("Raiz/PanelEstado/Columna/FilaCarga/Etiqueta") as Label
-		if etiqueta_carga != null:
-			etiqueta_carga.text = "ECOBLÁSTER"
 	camara.look_at(jugador.global_position + Vector3(0, 1.4, 0), Vector3.UP)
 	punto_inicio = jugador.global_position
 	if ambiente.environment != null:
@@ -900,7 +896,7 @@ func terminar_nivel(xp_cierre: int = -1) -> void:
 	Sonidos.reproducir("victoria")
 	dar_xp("completar", Progreso.XP["nivel"] if xp_cierre < 0 else xp_cierre)
 	var restauracion: int = _porcentaje_restauracion()
-	var medallas: Array = [true, restauracion >= 75, _secundarios_cumplidos()]
+	var medallas: Array = [true, restauracion >= 75, restauracion >= 100 and _secundarios_cumplidos()]
 	Progreso.registrar_resultado(id_nivel(), medallas, restauracion, materiales)
 	_florecer()
 	jugador.call("celebrar")
@@ -922,7 +918,7 @@ func terminar_nivel(xp_cierre: int = -1) -> void:
 
 
 func _id_de_escena(ruta: String) -> String:
-	if ruta == "res://Scenes/Mundo2/seleccion_bosque_desarrollo.tscn":
+	if ruta in ["res://Scenes/Mundo2/seleccion_bosque_desarrollo.tscn", "res://Scenes/Mundo2/nivel_1_raices.tscn"]:
 		return "2-1"
 	if ruta.contains("nivel_2"):
 		return "1-2"

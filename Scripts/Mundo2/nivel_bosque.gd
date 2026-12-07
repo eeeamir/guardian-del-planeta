@@ -41,7 +41,7 @@ func subtitulo_nivel() -> String:
 func frase_final() -> String:
 	return "Proteger los bosques requiere prevenir daños y recuperar la vegetación."
 func siguiente_nivel() -> String:
-	return RUTAS[numero] if numero < 3 else ""
+	return RUTAS[numero] if numero < 3 else "res://Scenes/Mundo3/nivel_3_1_ciudad_humo.tscn"
 
 func _usa_base_incendios() -> bool:
 	return mapa_remodelado and (numero == 2 or (numero == 3 and base_temporal_tronchador))
@@ -155,7 +155,7 @@ func _crear_selector_modos() -> void:
 			continue
 		if i >= REGLAS.MODOS.size():
 			# Mantener las tarjetas originales y sus iconos de mundos futuros.
-			b.show()
+			b.hide()
 			b.disabled = true
 			b.set_pressed_no_signal(false)
 			continue
@@ -170,6 +170,7 @@ func _crear_selector_modos() -> void:
 		b.add_theme_stylebox_override("hover_pressed", b.get_theme_stylebox("pressed"))
 		b.pressed.connect(_seleccionar_modo.bind(i))
 		botones_modo.append(b)
+	hud.call("configurar_herramientas",["Limpieza","Sembrador"] as Array[String])
 	jugador.connect("modo_forestal_cambiado", _mostrar_modo)
 	_mostrar_modo(REGLAS.MODOS[int(jugador.get("modo_forestal"))])
 	hud.pausa_cambiada.connect(_al_pausar_selector)
@@ -462,7 +463,7 @@ func _estado_extra() -> Dictionary:
 	for ed in ecodatos:
 		if bool(ed.get("tomado")):
 			datos_recogidos.append(String(ed.get("id_objeto")))
-	return {"ecodatos_partida": datos_recogidos, "revision_mapa": _revision_mapa(), "incendios_dinamicos": incendios_dinamicos.duplicate(true), "impactos_fuego": impactos_fuego.duplicate(true), "version_bosque": 2, "fase_bosque": fase, "objetivos_bosque": estados, "danos_bosque": danos, "modo_forestal": int(jugador.get("modo_forestal")), "semillas": int(jugador.get("semillas")), "limpiador": float(jugador.get("carga"))}
+	return {"ecodatos_partida": datos_recogidos, "revision_mapa": _revision_mapa(), "incendios_dinamicos": incendios_dinamicos.duplicate(true), "impactos_fuego": impactos_fuego.duplicate(true), "version_bosque": 2, "fase_bosque": fase, "objetivos_bosque": estados, "danos_bosque": danos, "herramienta_forestal": "sembrador" if int(jugador.get("modo_forestal")) == 1 else "limpiador", "modo_forestal": int(jugador.get("modo_forestal")), "semillas": int(jugador.get("semillas")), "limpiador": float(jugador.get("carga"))}
 
 func _restaurar_extra(estado: Dictionary) -> void:
 	for ed in ecodatos:
@@ -491,7 +492,7 @@ func _restaurar_extra(estado: Dictionary) -> void:
 		if bool(obj.call("completo")) and _da_material(obj):
 			_generar_material(obj)
 	_aplicar_fase()
-	jugador.set("modo_forestal", REGLAS.restaurar_modo(int(estado.get("modo_forestal", 0))))
+	jugador.set("modo_forestal", (1 if String(estado["herramienta_forestal"]) == "sembrador" else 0) if estado.has("herramienta_forestal") else REGLAS.restaurar_modo(int(estado.get("modo_forestal", 0))))
 	jugador.set("carga", clampf(float(estado.get("limpiador", jugador.get("carga_maxima"))), 0.0, float(jugador.get("carga_maxima"))))
 	jugador.set("semillas", clampi(int(estado.get("semillas", jugador.get("semillas_maximas"))), 0, int(jugador.get("semillas_maximas"))))
 	_actualizar_sectores()
@@ -576,7 +577,7 @@ func terminar_nivel(_xp_cierre: int = -1) -> void:
 	Sonidos.reproducir("victoria")
 	dar_xp("completar", Progreso.XP["nivel_jefe"] if numero == 3 else Progreso.XP["nivel"])
 	var restauracion: int = _porcentaje_restauracion()
-	var medallas: Array = [true, restauracion >= 75, _secundarios_cumplidos()]
+	var medallas: Array = [true, restauracion >= 75, restauracion >= 100 and _secundarios_cumplidos()]
 	Progreso.registrar_resultado(id_nivel(), medallas, restauracion, materiales)
 	_florecer()
 	jugador.call("celebrar")

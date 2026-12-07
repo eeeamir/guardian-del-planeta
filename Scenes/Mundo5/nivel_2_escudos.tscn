@@ -27,7 +27,7 @@
 [ext_resource type="Script" path="res://Scripts/Mundo5/objetivo.gd" id="obj"]
 [ext_resource type="Script" path="res://Scripts/Mundo5/guardian_avanzado.gd" id="player"]
 [ext_resource type="Script" path="res://Scripts/Sistemas/Avanzados/solo_editor.gd" id="preview"]
-[ext_resource type="PackedScene" path="res://Assets/Mundo 4/Funcionales/N39_Estacion_reciclaje_ampliada.fbx" id="r_M4_A017"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 1/Funcionales/Bote de Reciclaje.fbx" id="r_M4_A017"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 5/Decoracion/N14_Nube_tormenta_energetica.fbx" id="r_M5_A004"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 5/Funcionales/N19_Generador_escudo_atmosferico.fbx" id="r_M5_A026"]
 [ext_resource type="PackedScene" path="res://Assets/RemodelacionDefinitiva/aerogenerador.glb" id="r_RD_aerogenerador"]
@@ -50,6 +50,10 @@
 [ext_resource type="Script" path="res://Scripts/Mundo5/dispensador.gd" id="supply"]
 [ext_resource type="Script" path="res://Scripts/Sistemas/Avanzados/decoracion_tematica.gd" id="tema"]
 [ext_resource type="Script" path="res://Scripts/Sistemas/Avanzados/aerogenerador.gd" id="wind_anim"]
+
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Funcionales/N37_Caja_suministros_herramientas.fbx" id="cons_supply"]
+
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Funcionales/N29_Filtro_averiado.fbx" id="cons_filter"]
 
 [sub_resource type="Environment" id="env"]
 background_mode = 1
@@ -3367,10 +3371,18 @@ pixel_size = 0.006
 billboard = 1
 outline_size = 7
 
-[node name="BalizaEntrada" parent="07_Juego" instance=ExtResource("s_baliza")]
+[node name="SuministroBalizaEntrada" type="Node3D" parent="07_Juego"]
 position = Vector3(-3.4, 0, 2.5)
-script = ExtResource("cp")
-id_baliza = "CP01"
+script = ExtResource("supply")
+recursos = PackedStringArray("agua","energia","estabilizacion","semillas","filtro")
+
+[node name="Equipo" type="Node3D" parent="07_Juego/SuministroBalizaEntrada"]
+script = ExtResource("tema")
+dimensiones = Vector3(1.2, 1.5, 1.2)
+
+[node name="ModeloAsset" type="Node3D" parent="07_Juego/SuministroBalizaEntrada/Equipo"]
+
+[node name="Asset" parent="07_Juego/SuministroBalizaEntrada/Equipo/ModeloAsset" instance=ExtResource("cons_supply")]
 
 [node name="BalizaArena" parent="07_Juego" instance=ExtResource("s_baliza")]
 position = Vector3(2.5, 0, -12.5)
@@ -3422,7 +3434,7 @@ position = Vector3(9, 0, 1.8)
 script = ExtResource("supply")
 
 
-recursos = PackedStringArray("estabilizacion","energia","red","filtro","semillas")
+recursos = PackedStringArray("agua","energia","estabilizacion","semillas","filtro")
 
 [node name="Equipo" type="Node3D" parent="07_Juego/SuministrosEntrada"]
 position = Vector3(0, 0, 0)
@@ -3442,7 +3454,7 @@ position = Vector3(-9.4, 0, -16.4)
 script = ExtResource("supply")
 
 
-recursos = PackedStringArray("estabilizacion","energia","red","filtro","semillas")
+recursos = PackedStringArray("agua","energia","estabilizacion","semillas","filtro")
 
 [node name="Equipo" type="Node3D" parent="07_Juego/SuministrosCentro"]
 position = Vector3(0, 0, 0)
@@ -3641,10 +3653,18 @@ modelo_restaurado = ExtResource("a_node2")
 [node name="Salida" parent="07_Juego" instance=ExtResource("s_salida_nivel")]
 position = Vector3(0, 0, -34.1)
 
-[node name="BalizaFinal" parent="07_Juego" instance=ExtResource("s_baliza")]
+[node name="SuministroBalizaFinal" type="Node3D" parent="07_Juego"]
 position = Vector3(-3.4, 0, -25.1)
-script = ExtResource("cp")
-id_baliza = "CP03"
+script = ExtResource("supply")
+recursos = PackedStringArray("agua","energia","estabilizacion","semillas","filtro")
+
+[node name="Equipo" type="Node3D" parent="07_Juego/SuministroBalizaFinal"]
+script = ExtResource("tema")
+dimensiones = Vector3(1.2, 1.5, 1.2)
+
+[node name="ModeloAsset" type="Node3D" parent="07_Juego/SuministroBalizaFinal/Equipo"]
+
+[node name="Asset" parent="07_Juego/SuministroBalizaFinal/Equipo/ModeloAsset" instance=ExtResource("cons_supply")]
 
 [node name="ReciclajeCentral" type="Node3D" parent="07_Juego"]
 position = Vector3(9.4, 0, -16.4)
@@ -3695,7 +3715,7 @@ position = Vector3(9, 0, -30.5)
 script = ExtResource("supply")
 
 
-recursos = PackedStringArray("estabilizacion","energia","red","filtro","semillas")
+recursos = PackedStringArray("agua","energia","estabilizacion","semillas","filtro")
 
 [node name="Equipo" type="Node3D" parent="07_Juego/ReservaFinal"]
 position = Vector3(0, 0, 0)
@@ -3765,7 +3785,7 @@ modelo = ExtResource("modelo_AX01")
 residuo_tipo = "lata"
 tamano = Vector3(1.45, 1.35, 1.3)
 familia = "aereo"
-herramientas = PackedStringArray("Estabilizador","Desarmador")
+herramientas = PackedStringArray("Estabilizador","Limpieza")
 amplitud = 1.25
 intervalo = 6.0
 
@@ -3780,7 +3800,7 @@ modelo = ExtResource("modelo_AX02")
 residuo_tipo = "lata"
 tamano = Vector3(1.45, 1.35, 1.3)
 familia = "tormenta"
-herramientas = PackedStringArray("Estabilizador","Desarmador")
+herramientas = PackedStringArray("Estabilizador","Limpieza")
 amplitud = 1.25
 intervalo = 5.2
 
@@ -3795,7 +3815,7 @@ modelo = ExtResource("modelo_AX03")
 residuo_tipo = "lata"
 tamano = Vector3(1.45, 1.35, 1.3)
 familia = "tormenta"
-herramientas = PackedStringArray("Estabilizador","Desarmador")
+herramientas = PackedStringArray("Estabilizador","Limpieza")
 amplitud = 1.25
 intervalo = 5.2
 

@@ -43,6 +43,7 @@ var _datos_mision: Dictionary = {}
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
+	configurar_herramientas(["Limpieza"])
 	%MenuPausa.visible = false
 	%Clasificacion.visible = false
 	%PantallaVictoria.visible = false
@@ -82,6 +83,24 @@ func _ready() -> void:
 	Configuracion.pantalla_cambiada.connect(%PantallaCompletaPausa.set_pressed_no_signal)
 	_mostrar_subpanel("Objetivos")
 
+
+func configurar_herramientas(disponibles: Array[String]) -> void:
+	var nombres: Array[String] = ["Limpieza","Sembrador","Purificador","Red","Estabilizador"]
+	var botones: Array = get_node("%Herramientas").get_children()
+	for i in range(botones.size()):
+		var boton := botones[i] as Button
+		if boton == null: continue
+		boton.visible = i < nombres.size() and nombres[i] in disponibles
+		if not boton.visible: boton.disabled = true
+		boton.custom_minimum_size = Vector2(112,112)
+		var icono := boton.get_node_or_null("Ilustracion") as TextureRect
+		if icono != null:
+			icono.offset_left = -54
+			icono.offset_right = 54
+			icono.offset_top = -54
+			icono.offset_bottom = 54
+	var panel := get_node("Raiz/PanelHerramientas") as Control
+	panel.offset_bottom = panel.offset_top + 44 + disponibles.size()*117
 
 func _process(delta: float) -> void:
 	if _tiempo_mensaje > 0.0:

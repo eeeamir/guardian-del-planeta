@@ -286,7 +286,7 @@ func terminar_nivel(xp_cierre: int = -1) -> void:
 	Sonidos.reproducir("victoria")
 	dar_xp("completar", int(D.XP["nivel"]) if xp_cierre < 0 else xp_cierre)
 	var restauracion: int = _porcentaje_restauracion()
-	var medallas: Array = [true, restauracion >= 75, _secundarios_cumplidos()]
+	var medallas: Array = [true, restauracion >= 75, restauracion >= 100 and _secundarios_cumplidos()]
 	Progreso.registrar_resultado(id_nivel(), medallas, restauracion, materiales)
 	_florecer()
 	jugador.call("celebrar")
@@ -300,7 +300,7 @@ func terminar_nivel(xp_cierre: int = -1) -> void:
 		"restauracion": restauracion,
 		"materiales": materiales,
 		"frase": frase_final(),
-		"siguiente_disponible": siguiente != "" and D.nivel_desbloqueado(id_sig),
+		"siguiente_disponible": siguiente != "" and Progreso.nivel_desbloqueado(id_sig),
 		"xp_faltante": 0,
 		"hay_siguiente": siguiente != "",
 	})
@@ -315,7 +315,7 @@ func terminar_nivel(xp_cierre: int = -1) -> void:
 func _ir_siguiente() -> void:
 	get_tree().paused = false
 	var siguiente: String = siguiente_nivel()
-	if siguiente != "" and D.nivel_desbloqueado(_id_de_escena(siguiente)):
+	if siguiente != "" and Progreso.nivel_desbloqueado(_id_de_escena(siguiente)):
 		Progreso.reanudar_desde_baliza = false
 		get_tree().change_scene_to_file(siguiente)
 	else:

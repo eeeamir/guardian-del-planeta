@@ -88,7 +88,8 @@ func _ready() -> void:
 		estado.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		contenido.add_child(estado)
 		var jugar := Button.new()
-		jugar.text = "Continuar" if tiene_cp else "Jugar"
+		jugar.disabled = not Progreso.nivel_desbloqueado(id)
+		jugar.text = "Bloqueado: completa el nivel anterior" if jugar.disabled else ("Continuar" if tiene_cp else "Jugar")
 		jugar.custom_minimum_size = Vector2(0, 50)
 		jugar.add_theme_font_override("font", MEDIUM)
 		jugar.pressed.connect(_entrar.bind(i, true))
@@ -109,6 +110,7 @@ func _ready() -> void:
 
 func _entrar(i: int, continuar: bool) -> void:
 	var id: String = "4-%d" % (i+1)
+	if not Progreso.nivel_desbloqueado(id): return
 	if not continuar:
 		Progreso.borrar_checkpoint(id)
 		Progreso.guardar()

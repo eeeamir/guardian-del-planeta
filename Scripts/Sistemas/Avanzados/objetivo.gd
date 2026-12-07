@@ -1,13 +1,18 @@
 extends Node3D
 const VISUAL = preload("res://Scripts/Sistemas/visual_ajustable.gd")
 var MUNDO: int = 4
+var recogida_marina: bool = false
+var apoyo_material: Vector3
+var visual_residuo: Node3D
+var recoleccion_preparada: bool = false
+var pasos_actuales: Array = []
 const SECUENCIAS: Dictionary = {
 	"residuo": ["Red"], "residuo_limpio": ["Limpieza", "Red"], "brazo": ["Red", "Red"],
-	"fauna": ["Red"], "barco": ["Red", "Desarmador"], "submarino": ["Red", "Desarmador"],
-	"nucleo_agua": ["Red", "Clasificar"], "hielo": ["Hielo"],
+	"fauna": ["Red"], "barco": ["Red", "Limpieza"], "submarino": ["Red", "Limpieza"],
+	"nucleo_agua": ["Red", "Clasificar"], "hielo": ["Botas"],
 	"nodo": ["Estabilizador"], "escudo": ["Estabilizador", "Estabilizador"],
-	"vegetacion": ["Sembrador", "Riego"], "smog": ["Purificador"],
-	"agua": ["Red"], "emisor": ["Purificador", "Desarmador"], "volador": ["Estabilizador", "Desarmador"],
+	"vegetacion": ["Sembrador", "Limpieza"], "smog": ["Purificador"],
+	"agua": ["Red"], "emisor": ["Purificador", "Limpieza"], "volador": ["Estabilizador", "Limpieza"],
 	"residuo_escudo": ["Limpieza", "Red", "Clasificar"], "solar": ["Estabilizador", "Estabilizador"],
 	"vuelo": ["Vuelo"]
 }
@@ -83,9 +88,9 @@ func _ready() -> void:
 	rotulo.position.y = maxf(1.6, tamano.y + 0.45)
 	add_child(rotulo)
 	if tipo == "hielo":
-		_crear_hielo()
-	if tipo in ["vuelo", "hielo"]:
-		add_to_group("interactuable")
+		amenaza = false
+	add_to_group("interactuable")
+	call_deferred("_iniciar_recoleccion")
 	if amenaza:
 		_crear_aviso()
 	if tipo in ["brazo", "nucleo_agua", "solar", "nodo", "escudo"]:
@@ -93,8 +98,98 @@ func _ready() -> void:
 	habilitado = transito
 	refrescar()
 
-func secuencia() -> Array:
+func _iniciar_recoleccion() -> void:
+	_preparar_recoleccion()
+	refrescar()
+
+func secuencia_original() -> Array:
 	return SECUENCIAS.get(tipo, [])
+
+func secuencia() -> Array:
+	if not pasos_actuales.is_empty(): return pasos_actuales
+	var pasos: Array = []
+	for accion in secuencia_original():
+		var modo: String = String(accion)
+		if tipo == "hielo": modo = "Botas"
+		if MUNDO == 5 and tipo == "agua": modo = "Purificador"
+		if modo == "Red" and tipo in ["residuo", "residuo_limpio", "residuo_escudo", "nucleo_agua", "agua"]:
+			modo = "Red" if recogida_marina else "Recoger"
+		pasos.append(modo)
+	if not residuo_tipo.is_empty() and not pasos.is_empty():
+		var ultimo: String = String(pasos[-1])
+		if ultimo not in ["Recoger", "Red", "Clasificar"]:
+			pasos.append("Red" if recogida_marina else "Recoger")
+	pasos_actuales = pasos
+	return pasos_actuales
+
+func migrar_estado(anterior: int) -> int:
+	# Completed legacy rewards remain completed; no second material is generated.
+	var original: Array = secuencia_original()
+	if anterior >= original.size(): return secuencia().size()
+	return mini(anterior, secuencia().size())
+
+func preparando_material() -> bool:
+	if completo() or residuo_tipo.is_empty(): return false
+	var modo: String = modo_requerido()
+	if modo in ["Recoger", "Clasificar"]: return true
+	return modo == "Red" and (estado == secuencia().size()-1 or String(secuencia()[-1]) == "Clasificar" and estado == secuencia().size()-2)
+
+func _preparar_recoleccion() -> void:
+	if recoleccion_preparada or residuo_tipo.is_empty(): return
+	recoleccion_preparada = true
+	apoyo_material = global_position
+	var nivel: Node3D = get_parent().get_parent().get_parent()
+	var suelo: Dictionary = _suelo_material(global_position)
+	recogida_marina = MUNDO == 4 and suelo.is_empty()
+	pasos_actuales.clear()
+	if not suelo.is_empty():
+		apoyo_material = suelo["position"] + Vector3.UP * 0.12
+	elif MUNDO == 5:
+		# Search this installation before falling back to a known safe station.
+		var encontrado: bool = false
+		for radio in [1.0, 2.0, 3.0, 4.0, 6.0]:
+			for i in range(16):
+				var angulo: float = TAU * i / 16.0
+				suelo = _suelo_material(global_position + Vector3(cos(angulo),0,sin(angulo)) * radio)
+				if not suelo.is_empty():
+					apoyo_material = suelo["position"] + Vector3.UP * 0.12
+					encontrado = true
+					break
+			if encontrado: break
+		if not encontrado:
+			var estacion: Node3D = nivel.get_node_or_null("07_Juego/ReciclajeCentral")
+			if estacion == null: estacion = nivel.get_node_or_null("07_Juego/ReciclajeEntrada")
+			if estacion != null: apoyo_material = estacion.global_position + Vector3(2,0.15,0)
+
+func _suelo_material(punto: Vector3) -> Dictionary:
+	var q := PhysicsRayQueryParameters3D.create(punto + Vector3.UP * 4, Vector3(punto.x,-1,punto.z),1)
+	var excluir: Array[RID] = []
+	if jugador is CollisionObject3D: excluir.append(jugador.get_rid())
+	var nivel: Node = get_parent().get_parent().get_parent()
+	for objetivo in nivel.get("objetivos"):
+		var col: CollisionShape3D = objetivo.get("forma")
+		if col != null: excluir.append((col.get_parent() as CollisionObject3D).get_rid())
+	q.exclude = excluir
+	var resultado: Dictionary = get_world_3d().direct_space_state.intersect_ray(q)
+	if not resultado.is_empty() and (resultado["collider"] as Node).is_in_group("hielo_botas"): return {}
+	return resultado
+
+func _mostrar_material() -> void:
+	if not preparando_material() or modo_requerido() == "Clasificar":
+		if is_instance_valid(visual_residuo): visual_residuo.hide()
+		return
+	if visual_residuo == null:
+		# Reuse the first world's residue visuals and inventory catalog.
+		visual_residuo = preload("res://Scripts/Nivel/residuo.gd").new()
+		visual_residuo.set("tipo",residuo_tipo)
+		add_child(visual_residuo)
+		visual_residuo.remove_from_group("interactuable")
+		visual_residuo.remove_from_group("residuo")
+	visual_residuo.show()
+	global_position = apoyo_material
+	visual_residuo.global_position = apoyo_material
+	visual.hide()
+	if punto_debil != null: punto_debil.hide()
 
 func completo() -> bool:
 	return estado >= secuencia().size() and not secuencia().is_empty()
@@ -113,7 +208,7 @@ func nombre_jugable() -> String:
 		"escudo": return "Escudo atmosférico"
 		"vegetacion": return "Parcela de reforestación"
 		"smog": return "Nube de smog"
-		"agua": return "Agua contaminada"
+		"agua": return "Instalación de filtración" if MUNDO == 5 else "Agua contaminada"
 		"emisor": return "Emisor contaminante"
 		"volador": return "Enemigo volador"
 		"solar": return "Núcleo de Solaris"
@@ -121,7 +216,7 @@ func nombre_jugable() -> String:
 
 func modo_requerido() -> String:
 	if tipo == "hielo":
-		return "Hielo"
+		return "Botas"
 	if tipo == "vuelo":
 		return "Vuelo"
 	if completo():
@@ -129,6 +224,7 @@ func modo_requerido() -> String:
 	return String(secuencia()[estado])
 
 func apuntable() -> bool:
+	if modo_requerido() in ["Recoger", "Clasificar", "Botas"]: return false
 	return (habilitado or completo() and tipo == "hielo") and (not permiso.is_valid() or bool(permiso.call(self))) and tipo != "vuelo" and (not completo() or tipo == "hielo") and (tipo != "submarino" or superficie)
 
 func punto_de_mira() -> Vector3:
@@ -150,20 +246,9 @@ func recibir_modo(modo: String, actor: Node) -> Dictionary:
 		return {"ok":false, "texto":"Completa primero los objetivos de esta fase."}
 	if modo != modo_requerido():
 		return {"ok":false, "texto":"Usa " + modo_requerido() + "."}
-	if tipo == "hielo":
-		hielo_t = duracion_hielo
-		hielo_col.set_deferred("disabled", false)
-		hielo_visual.show()
-		estado = 1
-		refrescar()
-		cambiado.emit(self)
-		return {"ok":true, "texto":"Ruta de hielo activa durante %d s. Puedes renovarla." % int(duracion_hielo)}
 	var es_recogida: bool = modo == "Red" and not residuo_tipo.is_empty() and (estado == secuencia().size() - 1 or String(secuencia()[-1]) == "Clasificar" and estado == secuencia().size() - 2)
 	if es_recogida and not _entregar_material(actor):
 		return {"ok":false, "texto":"Inventario lleno. Clasifica antes de recoger."}
-	if modo != "Red" and not residuo_tipo.is_empty() and estado == secuencia().size() - 1:
-		if not _entregar_material(actor):
-			return {"ok":false, "texto":"Libera un espacio del inventario antes de desactivar."}
 	estado += 1
 	pulso_visual = 0.22
 	advertencia = false
@@ -180,27 +265,26 @@ func clasificar_material(id: String) -> void:
 		cambiado.emit(self)
 
 func puede_interactuar(_actor: Node) -> bool:
-	return tipo in ["vuelo", "hielo"] and (habilitado or completo()) and (not permiso.is_valid() or bool(permiso.call(self)))
+	return (tipo == "vuelo" or modo_requerido() == "Recoger") and (habilitado or completo()) and (not permiso.is_valid() or bool(permiso.call(self))) and (tipo == "vuelo" or not completo())
 
-func texto_interaccion(_actor: Node) -> String:
-	return "Crear o renovar hielo (15 suministros)" if tipo == "hielo" else "Volar a la plataforma (30 de energía)"
+func texto_interaccion(actor: Node) -> String:
+	if tipo == "vuelo": return "Volar a la plataforma (30 de energía)"
+	return "Inventario lleno: clasifica y regresa" if bool(actor.call("inventario_lleno")) else "Recoger " + CatalogoResiduos.nombre_de(residuo_tipo)
 
-func resaltar(_activo: bool) -> void:
-	pass
+func resaltar(activo: bool) -> void:
+	if is_instance_valid(visual_residuo): visual_residuo.call("resaltar", activo)
 
 func interactuar(actor: Node) -> void:
-	if not puede_interactuar(actor):
-		return
-	if tipo == "hielo":
-		if float(actor.get("criogenia")) < 15.0:
-			actor.emit_signal("mensaje","Necesitas suministros criogénicos.")
-			return
-		var resultado: Dictionary = recibir_modo("Hielo", actor)
-		if bool(resultado.get("ok",false)):
-			actor.set("criogenia", maxf(0.0,float(actor.get("criogenia"))-15.0))
-		actor.emit_signal("mensaje",String(resultado.get("texto","")))
-	else:
+	if not puede_interactuar(actor): return
+	if tipo == "vuelo":
 		actor.call("iniciar_vuelo", destino, _al_aterrizar)
+	elif _entregar_material(actor):
+		estado += 1
+		refrescar()
+		cambiado.emit(self)
+		Sonidos.reproducir("recoger")
+	else:
+		actor.emit_signal("mensaje", "Inventario lleno. El residuo permanece aquí.")
 
 func _al_aterrizar() -> void:
 	estado = 1
@@ -216,8 +300,6 @@ func restaurar(nuevo: int) -> void:
 	position = punto_base
 	if tipo == "hielo":
 		hielo_t = 0.0
-		hielo_visual.hide()
-		hielo_col.set_deferred("disabled", true)
 	refrescar()
 
 func establecer_fase(activo: bool) -> void:
@@ -227,6 +309,8 @@ func establecer_fase(activo: bool) -> void:
 func refrescar() -> void:
 	if visual == null:
 		return
+	if recoleccion_preparada: _mostrar_material()
+	visual.visible = not preparando_material()
 	visible = true # Los sectores futuros se ven, pero no aceptan herramientas ni atacan antes de su fase.
 	if punto_debil != null:
 		punto_debil.visible = habilitado and not completo() and modo_requerido() != "Clasificar"
@@ -235,7 +319,11 @@ func refrescar() -> void:
 	if anillo != null:
 		anillo.hide()
 	if tipo != "hielo":
-		forma.set_deferred("disabled", not habilitado or completo() or modo_requerido() == "Clasificar")
+		forma.set_deferred("disabled", not habilitado or completo() or modo_requerido() in ["Recoger", "Clasificar"])
+		var caja: BoxShape3D = forma.shape as BoxShape3D
+		if caja != null:
+			caja.size = Vector3(0.65,0.65,0.65) if preparando_material() else Vector3(maxf(0.7,tamano.x),maxf(0.65,tamano.y),maxf(0.7,tamano.z))
+			forma.position.y = caja.size.y * 0.5
 		var cuerpo := forma.get_parent() as CollisionObject3D
 		cuerpo.set_deferred("collision_layer", 3 if tipo in ["barco", "submarino", "emisor", "escudo", "solar", "nodo", "brazo"] else 2)
 	for h in visual.get_children():
@@ -243,7 +331,9 @@ func refrescar() -> void:
 		h.queue_free()
 	visual.rotation = Vector3.ZERO
 	var escena: PackedScene = modelo_restaurado if completo() and modelo_restaurado != null else modelo
-	if visual_integrado:
+	if preparando_material():
+		pass
+	elif visual_integrado:
 		pass # La geometría pertenece al jefe original; este nodo conserva interacción.
 	elif escena != null and (not completo() or modelo_restaurado != null or tipo in ["hielo", "vuelo"]):
 		VISUAL.instalar(visual, escena, tamano)
@@ -256,8 +346,8 @@ func refrescar() -> void:
 	rotulo.modulate = Color.GREEN_YELLOW if completo() else Color.WHITE
 	rotulo.text = nombre_jugable() + " · " + ("Restaurado" if completo() else modo_requerido())
 	if tipo == "hielo":
-		forma.set_deferred("disabled", not visible)
-		rotulo.text = "Ruta de hielo · Hielo"
+		forma.set_deferred("disabled", true)
+		rotulo.text = "Ruta de botas criogénicas"
 	elif tipo == "vuelo":
 		rotulo.text = "Plataforma de vuelo · E"
 	elif modo_requerido() == "Clasificar":
@@ -277,26 +367,6 @@ func _caja(padre: Node3D, medidas: Vector3, color: Color, punto: Vector3) -> voi
 	mi.mesh = mesh
 	mi.position = punto
 	padre.add_child(mi)
-
-func _crear_hielo() -> void:
-	placa = StaticBody3D.new()
-	add_child(placa)
-	placa.position = centro_hielo
-	hielo_col = CollisionShape3D.new()
-	var shape := BoxShape3D.new()
-	shape.size = Vector3(4.5, 0.28, longitud_hielo)
-	hielo_col.shape = shape
-	hielo_col.disabled = true
-	placa.add_child(hielo_col)
-	placa.add_to_group("no_transparentar")
-	hielo_visual = Node3D.new()
-	placa.add_child(hielo_visual)
-	_caja(hielo_visual, shape.size, Color(0.48, 0.85, 0.97, 1.0), Vector3.ZERO)
-	var f := load("res://Assets/Mundo 4/Pisos modulares/N16_Hielo_temporal.fbx") as PackedScene
-	if f != null:
-		var piv: Node3D = VISUAL.instalar(hielo_visual, f, Vector3(4.5, 0.15, longitud_hielo))
-		VISUAL.ajustar(piv, Vector3(4.5, 0.15, longitud_hielo), false, true)
-	hielo_visual.hide()
 
 func _crear_punto_debil() -> void:
 	punto_debil = MeshInstance3D.new()
@@ -332,6 +402,10 @@ func _crear_aviso() -> void:
 	anillo.hide()
 
 func _physics_process(delta: float) -> void:
+	if tipo == "hielo" and jugador != null and not completo() and jugador.global_position.distance_to(global_position + centro_hielo) < 3.0:
+		estado = 1
+		refrescar()
+		cambiado.emit(self)
 	if jugador != null:
 		rotulo.visible = habilitado and not completo() and not bool(jugador.get("bloqueado")) and (advertencia or jugador.global_position.distance_to(global_position) < 7.0)
 	_actualizar_proyectiles(delta)
@@ -340,14 +414,7 @@ func _physics_process(delta: float) -> void:
 		punto_debil.scale = Vector3.ONE * (1.0 + 0.14 * sin(Time.get_ticks_msec() * 0.008) + pulso_visual)
 		if permiso.is_valid():
 			punto_debil.visible = habilitado and not completo() and modo_requerido() != "Clasificar" and bool(permiso.call(self))
-	if tipo == "hielo" and hielo_t > 0.0 and (jugador == null or not bool(jugador.get("bloqueado"))):
-		hielo_t = maxf(0.0, hielo_t - delta)
-		rotulo.text = ("¡Hielo por derretirse! %d s" if hielo_t <= 5.0 else "Hielo: %d s · renovar") % ceili(hielo_t)
-		if hielo_t <= 0.0:
-			hielo_col.set_deferred("disabled", true)
-			hielo_visual.hide()
-			rotulo.text = "Hielo derretido · vuelve a congelar"
-	if not habilitado or completo() or not amenaza or jugador == null or bool(jugador.get("muerto")) or bool(jugador.get("bloqueado")) or (permiso.is_valid() and not bool(permiso.call(self))):
+	if not habilitado or completo() or preparando_material() or not amenaza or jugador == null or bool(jugador.get("muerto")) or bool(jugador.get("bloqueado")) or (permiso.is_valid() and not bool(permiso.call(self))):
 		if anillo != null:
 			anillo.hide()
 		advertencia = false

@@ -1,6 +1,6 @@
 extends "res://Scripts/guardian_guia_nivel1.gd"
 var MUNDO: int = 4
-var MODOS_LOCAL: Array[String] = ["Limpieza","Sembrador","Riego","Desarmador","Purificador","Red","Hielo"]
+var MODOS_LOCAL: Array[String] = ["Limpieza", "Red"]
 signal modo_local_cambiado(nombre: String)
 var modo_local: int = 0
 var volando: bool = false
@@ -45,9 +45,9 @@ func tiene_municion_para(modo: String) -> bool:
 		"Sembrador": return semillas > 0
 		"Purificador": return filtro >= 10.0
 		"Red": return red >= 5.0
-		"Hielo": return criogenia >= 15.0
 		"Estabilizador": return estabilizacion >= 5.0
-		_: return carga >= costo_disparo
+		"Limpieza": return carga >= costo_disparo
+		_: return false
 
 func tiene_municion() -> bool:
 	return tiene_municion_para(MODOS_LOCAL[modo_local])
@@ -65,7 +65,6 @@ func consumir_municion() -> bool:
 			semillas_cambiadas.emit(semillas, semillas_maximas)
 		"Purificador": filtro -= 10.0
 		"Red": red -= 5.0
-		"Hielo": criogenia -= 15.0
 		"Estabilizador": estabilizacion -= 5.0
 		_:
 			carga = maxf(0.0, carga - costo_disparo)
@@ -151,7 +150,7 @@ func _lanzar_proyectil() -> void:
 	if not bool(r.get("ok", false)):
 		return
 	consumir_municion()
-	Sonidos.reproducir("disparo", -4.0, 0.85 if modo == "Hielo" else 1.15)
+	Sonidos.reproducir("disparo", -4.0, 1.15)
 	_animar_retroceso(rumbo.normalized())
 	accion_tutorial.emit("disparar")
 	var trazo := MeshInstance3D.new()
@@ -160,7 +159,7 @@ func _lanzar_proyectil() -> void:
 	m.size = Vector3(0.12, 0.12, maxf(0.1, origen.distance_to(fin)))
 	var mat := StandardMaterial3D.new()
 	mat.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
-	mat.albedo_color = Color.SKY_BLUE if modo in ["Hielo", "Red", "Riego"] else Color.GREEN_YELLOW
+	mat.albedo_color = Color.SKY_BLUE if modo in ["Limpieza", "Red"] else Color.GREEN_YELLOW
 	m.material = mat
 	trazo.mesh = m
 	get_tree().current_scene.add_child(trazo)

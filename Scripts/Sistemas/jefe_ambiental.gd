@@ -41,6 +41,7 @@ func _ready() -> void:
 		add_child(visual)
 	pose = visual.get_node("Pose") as Node3D
 	_registrar_original()
+	preload("res://Scripts/Sistemas/Avanzados/superficies_cubicas.gd").aplicar(pose)
 	_rotulo = get_node_or_null("Estado") as Label3D
 	camara_jefe = Camera3D.new()
 	camara_jefe.name = "CamaraJefe"
@@ -74,7 +75,7 @@ func _alinear_objetivos() -> void:
 			if obj != null and brazos_objetivo[i] != null:
 				obj.global_position = brazos_objetivo[i].global_position - Vector3.UP * 0.45
 		var nucleo: Node3D = estados_actuales.get("N01") as Node3D
-		if nucleo != null and nucleo_original != null:
+		if nucleo != null and nucleo_original != null and not bool(nucleo.call("preparando_material")) and not bool(nucleo.call("completo")):
 			nucleo.global_position = nucleo_original.global_position - Vector3.UP * 0.45
 	else:
 		var nucleo: Node3D = estados_actuales.get("S01") as Node3D

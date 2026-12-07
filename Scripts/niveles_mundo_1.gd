@@ -44,7 +44,7 @@ func _actualizar_tarjetas() -> void:
         var estado: Label = get_node(ruta + "Estado")
         var boton: Button = get_node(ruta + "Seleccionar")
         if not Progreso.nivel_desbloqueado(id):
-            estado.text = "Bloqueado: completa el nivel\nanterior (faltan %d XP)" % Progreso.xp_faltante(id)
+            estado.text = "Bloqueado: completa el nivel\nanterior"
             estado.add_theme_color_override("font_color", Color(1, 0.75, 0.6))
             boton.disabled = true
             continue

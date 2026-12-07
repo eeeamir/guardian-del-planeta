@@ -106,18 +106,17 @@ func mundo_2_desbloqueado() -> bool:
 
 
 func nivel_desbloqueado(nivel: String) -> bool:
-	if nivel == "2-1":
-		return mundo_2_desbloqueado()
-	if nivel == "2-2":
-		return mundo_2_desbloqueado() and bool(info_nivel("2-1").get("completado", false))
-	if nivel == "2-3":
-		return mundo_2_desbloqueado() and bool(info_nivel("2-2").get("completado", false))
-	return xp_total() >= int(XP_REQUERIDA.get(nivel, 999999))
+	if nivel == "1-1": return true
+	var partes: PackedStringArray = nivel.split("-")
+	if partes.size() != 2 or not partes[0].is_valid_int() or not partes[1].is_valid_int(): return false
+	var mundo: int = int(partes[0])
+	var numero: int = int(partes[1])
+	if mundo < 1 or mundo > 5 or numero < 1 or numero > 3: return false
+	var previo: String = "%d-%d" % [mundo if numero > 1 else mundo - 1, numero - 1 if numero > 1 else 3]
+	return bool(info_nivel(nivel).get("completado", false)) or bool(info_nivel(previo).get("completado", false))
 
-
-func xp_faltante(nivel: String) -> int:
-	return maxi(0, int(XP_REQUERIDA.get(nivel, 0)) - xp_total())
-
+func xp_faltante(_nivel: String) -> int:
+	return 0
 
 # ---------------------------------------------------------------- Monedas
 

@@ -120,6 +120,7 @@ func _conectar_botones() -> void:
 
 
 func _actualizar_botones() -> void:
+	hud.call("configurar_herramientas",["Limpieza","Purificador"] as Array[String])
 	for i in range(D.ORDEN_HERRAMIENTAS.size()):
 		var b: Button = _boton(i)
 		if b != null:

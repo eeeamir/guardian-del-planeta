@@ -63,7 +63,7 @@ func frase_final() -> String:
 	return "Rey Basurón se desarmó en materiales reciclables. Lo que tiramos puede volver a ser útil si lo separamos bien. ¡La herramienta forestal está lista para el Mundo 2!"
 
 func siguiente_nivel() -> String:
-	return "res://Scenes/Mundo2/seleccion_bosque_desarrollo.tscn"
+	return "res://Scenes/Mundo2/nivel_1_raices.tscn"
 
 
 func datos_mision() -> Dictionary:

@@ -1,6 +1,6 @@
 extends Node
 ## GDD 3.1.4, 5.3 y 5.4: las botas crean apoyo temporal sobre el agua.
-## Complementan las placas renovables de los cruces; permiten usar la Red al caminar.
+## Único sistema de navegación marina; permite usar la Red al caminar.
 const VISUAL = preload("res://Scripts/Sistemas/visual_ajustable.gd")
 const HIELO = preload("res://Assets/Mundo 4/Pisos modulares/N16_Hielo_temporal.fbx")
 const PASO: float = 1.6

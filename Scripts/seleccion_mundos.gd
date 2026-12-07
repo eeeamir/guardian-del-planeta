@@ -17,12 +17,16 @@ func _ready() -> void:
                 boton.tooltip_text = "Derrota al Rey Basurón para desbloquear el Mundo 2."
             boton.pressed.connect(_abrir_mundo_2)
         elif numero == 3:
+            boton.disabled = not Progreso.nivel_desbloqueado("3-1")
             boton.pressed.connect(_abrir_mundo_3)
         else:
-            boton.disabled = false
-            boton.text = "JUGAR"
+            boton.disabled = not Progreso.nivel_desbloqueado("%d-1" % numero)
+            boton.text = "BLOQUEADO" if boton.disabled else "JUGAR"
             boton.tooltip_text = "Explorar los tres niveles del mundo."
             boton.pressed.connect(_abrir_mundo_avanzado.bind(numero))
+        if numero > 2 and boton.disabled:
+            boton.text = "BLOQUEADO"
+            boton.tooltip_text = "Completa el mundo anterior para continuar."
     if $MusicaMenu.stream is AudioStreamWAV:
         $MusicaMenu.stream.loop_mode = AudioStreamWAV.LOOP_FORWARD
 
@@ -34,10 +38,12 @@ func _abrir_mundo_2() -> void:
         get_tree().change_scene_to_file("res://Scenes/Mundo2/seleccion_bosque_desarrollo.tscn")
 
 func _abrir_mundo_3() -> void:
-    get_tree().change_scene_to_file("res://Scenes/Mundo3/niveles_mundo_3.tscn")
+    if Progreso.nivel_desbloqueado("3-1"):
+        get_tree().change_scene_to_file("res://Scenes/Mundo3/niveles_mundo_3.tscn")
 
 func _abrir_mundo_avanzado(numero: int) -> void:
-    get_tree().change_scene_to_file("res://Scenes/Mundo%d/seleccion_desarrollo.tscn" % numero)
+    if Progreso.nivel_desbloqueado("%d-1" % numero):
+        get_tree().change_scene_to_file("res://Scenes/Mundo%d/seleccion_desarrollo.tscn" % numero)
 
 func _proximamente(numero: int) -> void:
     $SonidoBotones.play()

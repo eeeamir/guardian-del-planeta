@@ -7,6 +7,13 @@ var espera: float = 0.0
 func _entrega(recurso: String) -> bool:
 	return recursos.is_empty() or recurso in recursos
 
+func _util(j: Node, recurso: String) -> bool:
+	if not _entrega(recurso): return false
+	if recurso == "criogenia": return int(j.get("MUNDO")) == 4
+	if recurso == "energia" or recurso == "agua": return true
+	var modo: String = {"semillas":"Sembrador", "filtro":"Purificador", "red":"Red", "estabilizacion":"Estabilizador"}.get(recurso, "")
+	return int((j.get("MODOS_LOCAL") as Array).find(modo)) in j.get("modos_disponibles")
+
 func _ready() -> void:
 	add_to_group("interactuable")
 	add_to_group("recarga_avanzada")
@@ -17,10 +24,11 @@ func _process(delta: float) -> void:
 func puede_interactuar(_j: Node) -> bool:
 	return true
 
-func texto_interaccion(_j: Node) -> String:
+func texto_interaccion(j: Node) -> String:
 	var nombres: PackedStringArray = []
 	for r in recursos:
-		nombres.append({"criogenia":"hielo", "estabilizacion":"estabilizador", "energia":"energía"}.get(r, r))
+		if not _util(j,r): continue
+		nombres.append({"agua":"agua", "criogenia":"criogenia", "estabilizacion":"estabilizador", "energia":"energía"}.get(r, r))
 	return "Suministros · " + (", ".join(nombres) if not nombres.is_empty() else "herramientas") + " · reserva esencial gratuita"
 
 func resaltar(_a: bool) -> void:
@@ -31,31 +39,34 @@ func interactuar(j: Node) -> void:
 		j.emit_signal("mensaje", "Preparando suministros. Espera unos segundos.")
 		return
 	var entrega: Array[String] = []
+	if _util(j, "agua") and float(j.get("carga")) < float(j.get("carga_maxima")):
+		j.call("recargar",1000.0)
+		entrega.append("agua")
 	if bool(j.get("volando")): return
-	if _entrega("criogenia") and float(j.get("criogenia")) < 100.0:
+	if _util(j, "criogenia") and float(j.get("criogenia")) < 100.0:
 		if Progreso.gastar_monedas("calor", 2):
 			j.set("criogenia", 100.0)
 			entrega.append("hielo")
-		elif float(j.get("criogenia")) < 15.0:
-			j.set("criogenia", 45.0)
+		else:
+			j.set("criogenia", 100.0)
 			entrega.append("reserva de hielo")
-	if _entrega("filtro") and float(j.get("filtro")) < 100.0:
+	if _util(j, "filtro") and float(j.get("filtro")) < 100.0:
 		if Progreso.gastar_monedas("oxigeno", 2):
 			j.set("filtro", 100.0)
 			entrega.append("filtro")
-		elif float(j.get("filtro")) < 10.0:
-			j.set("filtro", 30.0)
+		else:
+			j.set("filtro", 100.0)
 			entrega.append("reserva de filtro")
-	if _entrega("red") and float(j.get("red")) < 100.0:
+	if _util(j, "red") and float(j.get("red")) < 100.0:
 		j.set("red", 100.0)
 		entrega.append("red")
-	if _entrega("estabilizacion") and float(j.get("estabilizacion")) < 100.0:
+	if _util(j, "estabilizacion") and float(j.get("estabilizacion")) < 100.0:
 		j.set("estabilizacion", 100.0)
 		entrega.append("estabilizador")
-	if _entrega("semillas") and int(j.get("semillas")) < int(j.get("semillas_maximas")):
+	if _util(j, "semillas") and int(j.get("semillas")) < int(j.get("semillas_maximas")):
 		j.call("recargar_semillas", int(j.get("semillas_maximas")))
 		entrega.append("semillas")
-	if _entrega("energia") and float(j.get("energia")) < 30.0:
+	if _util(j, "energia") and float(j.get("energia")) < 30.0:
 		j.set("energia", float(j.get("energia_maxima")))
 		j.emit_signal("energia_cambiada", float(j.get("energia")), float(j.get("energia_maxima")))
 		entrega.append("energía")

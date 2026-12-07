@@ -3,4 +3,4 @@ extends "res://Scripts/Sistemas/Avanzados/guardian_avanzado.gd"
 
 func _init() -> void:
 	MUNDO = 5
-	MODOS_LOCAL = ["Limpieza","Sembrador","Riego","Desarmador","Purificador","Red","Hielo","Estabilizador"]
+	MODOS_LOCAL = ["Limpieza", "Estabilizador", "Sembrador", "Purificador"]
