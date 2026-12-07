@@ -110,6 +110,7 @@ func _conectar_botones() -> void:
 			continue
 		var id: String = D.ORDEN_HERRAMIENTAS[i]
 		b.disabled = not id in obtenidas
+		b.visible = id in obtenidas
 		var ilus: CanvasItem = b.get_node_or_null("Ilustracion") as CanvasItem
 		if ilus != null:
 			ilus.self_modulate = Color.WHITE if id in obtenidas else Color(0.66, 0.7, 0.75, 0.85)
@@ -143,7 +144,6 @@ func consumir_municion() -> bool:
 		return false
 	if modo == D.SEMBRADOR:
 		semillas -= 1
-		hud.call("set_semillas", semillas, SEMILLAS_MAXIMAS)
 	else:
 		gastar_filtro(D.FILTRO_POR_DISPARO)
 	return true
@@ -151,7 +151,6 @@ func consumir_municion() -> bool:
 
 func recargar_municiones() -> void:
 	semillas = SEMILLAS_MAXIMAS
-	hud.call("set_semillas", semillas, SEMILLAS_MAXIMAS)
 	recargar_filtro(D.FILTRO_MAXIMO)
 
 
@@ -240,8 +239,8 @@ func estado() -> Dictionary:
 
 func restaurar(e: Dictionary) -> void:
 	semillas = clampi(int(e.get("semillas", SEMILLAS_MAXIMAS)), 0, SEMILLAS_MAXIMAS)
-	hud.call("set_semillas", semillas, SEMILLAS_MAXIMAS)
 	filtro = clampf(float(e.get("filtro", D.FILTRO_MAXIMO)), 0.0, D.FILTRO_MAXIMO)
 	filtro_cambiado.emit(filtro, D.FILTRO_MAXIMO)
 	set_cartucho(bool(e.get("cartucho", false)))
-	cambiar_modo(String(e.get("modo", D.LIMPIEZA)), false)
+	var guardado: String = String(e.get("modo", D.LIMPIEZA))
+	cambiar_modo(guardado if guardado in obtenidas else D.LIMPIEZA, false)
