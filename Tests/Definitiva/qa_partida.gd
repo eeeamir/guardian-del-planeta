@@ -71,7 +71,7 @@ func _partida(id: String) -> void:
 		if peligro!=Vector3.ZERO:
 			_mover(peligro)
 			continue
-		var objetivo_herramienta: bool=destino.has_method("modo_requerido") and String(destino.call("modo_requerido")) not in ["Hielo","Vuelo","Clasificar",""]
+		var objetivo_herramienta: bool=destino.has_method("modo_requerido") and String(destino.call("modo_requerido")) not in ["Hielo","Botas","Recoger","Vuelo","Clasificar",""]
 		var cam: Camera3D=actor.get("camara")
 		var en_pantalla: bool=not cam.is_position_behind(destino.global_position) and _cursor_libre(cam.unproject_position(destino.call("punto_de_mira") if objetivo_herramienta else destino.global_position))
 		if objetivo_herramienta and en_pantalla and _linea(destino) and bool(destino.call("apuntable")) and actor.global_position.distance_to(destino.global_position)<7.5:
@@ -150,7 +150,7 @@ func _ruta(n: Node3D) -> PackedVector2Array:
 	mapa.set_point_solid(desde,false)
 	var centro:=Vector2i(roundi(n.position.x),roundi(n.position.z))
 	var mejores:=PackedVector2Array();var costo: float=INF
-	var herramienta: bool=n.has_method("modo_requerido") and String(n.call("modo_requerido")) not in ["Hielo","Vuelo","Clasificar",""]
+	var herramienta: bool=n.has_method("modo_requerido") and String(n.call("modo_requerido")) not in ["Hielo","Botas","Recoger","Vuelo","Clasificar",""]
 	var recogible: bool=n.is_in_group("ecodato") or n==nivel.get("salida")
 	var radio: int=5 if herramienta else (1 if recogible else 3)
 	for x in range(centro.x-radio,centro.x+radio+1):

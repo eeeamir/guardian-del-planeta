@@ -1,0 +1,44 @@
+[
+  {
+    "caso": "consolidacion",
+    "salida": 0,
+    "aprobado": true,
+    "renderizado": false,
+    "log": "Docs/Consolidacion/Evidencias/consolidacion.log"
+  },
+  {
+    "caso": "m2",
+    "salida": 0,
+    "aprobado": true,
+    "renderizado": false,
+    "log": "Docs/Consolidacion/Evidencias/m2.log"
+  },
+  {
+    "caso": "m4",
+    "salida": 0,
+    "aprobado": true,
+    "renderizado": false,
+    "log": "Docs/Consolidacion/Evidencias/m4.log"
+  },
+  {
+    "caso": "m5",
+    "salida": 0,
+    "aprobado": true,
+    "renderizado": false,
+    "log": "Docs/Consolidacion/Evidencias/m5.log"
+  },
+  {
+    "caso": "agua",
+    "salida": 0,
+    "aprobado": true,
+    "renderizado": false,
+    "log": "Docs/Consolidacion/Evidencias/agua.log"
+  },
+  {
+    "caso": "cielo",
+    "salida": 0,
+    "aprobado": true,
+    "renderizado": false,
+    "log": "Docs/Consolidacion/Evidencias/cielo.log"
+  }
+]

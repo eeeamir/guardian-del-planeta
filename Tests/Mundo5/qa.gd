@@ -35,7 +35,7 @@ func _ejecutar() -> void:
 		var baliza: Node = nivel.get("balizas")[0]
 		actor.set("carga",0.0)
 		baliza.call("interactuar",actor)
-		verificar(float(actor.get("carga")) == float(actor.get("carga_maxima")),id+" recarga")
+		verificar(float(actor.get("carga")) == 0.0,id+" baliza guarda sin recargar")
 		verificar(not Progreso.checkpoint_de(id).is_empty(),id+" checkpoint")
 		actor.set("carga", 0.0)
 		baliza.call("interactuar", actor)
@@ -64,6 +64,11 @@ func _ejecutar() -> void:
 				if modo == "Vuelo":
 					# Prueba de transición lógica; vuelo físico y controles se prueban manualmente.
 					obj.call("_al_aterrizar")
+					cambio = true
+					continue
+				if modo == "Recoger":
+					if bool(actor.call("inventario_lleno")): clasificar(nivel,actor)
+					obj.call("interactuar",actor)
 					cambio = true
 					continue
 				if modo == "Clasificar":
@@ -117,6 +122,8 @@ func _ejecutar() -> void:
 				intentos += 1
 				if bool(actor.call("inventario_lleno")) or String(obj.call("modo_requerido")) == "Clasificar":
 					clasificar(nivel, actor)
+				elif String(obj.call("modo_requerido")) == "Recoger":
+					obj.call("interactuar",actor)
 				else:
 					var respuesta: Dictionary = obj.call("recibir_modo", obj.call("modo_requerido"), actor)
 					verificar(bool(respuesta.get("ok", false)), id+" opcional "+String(obj.get("codigo")))

@@ -1,0 +1,23 @@
+[
+  {
+    "caso": "agua",
+    "salida": 0,
+    "aprobado": true,
+    "renderizado": false,
+    "log": "Docs/Consolidacion/Evidencias/agua.log"
+  },
+  {
+    "caso": "presentacion",
+    "salida": 0,
+    "aprobado": true,
+    "renderizado": true,
+    "log": "Docs/Consolidacion/Evidencias/presentacion.log"
+  },
+  {
+    "caso": "smog",
+    "salida": 0,
+    "aprobado": true,
+    "renderizado": true,
+    "log": "Docs/Consolidacion/Evidencias/smog.log"
+  }
+]

@@ -1,0 +1,41 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+QA CARGA inicio res://Scenes/Mundo4/nivel_1_costa.tscn
+QA CARGA recursos ms=1541
+QA CARGA instancia ms=1566
+QA CARGA ready ms=1769
+PASS | 4-1 agua sin suelo invisible
+PASS | 4-1 caer al agua consume un corazón
+PASS | 4-1 agua no produce derrota por vacío
+PASS | 4-1 rescate devuelve a costa segura
+PASS | 4-1 botas crean apoyo real y consumen criogenia
+QA CARGA inicio res://Scenes/Mundo4/nivel_2_amenazas.tscn
+QA CARGA recursos ms=312
+QA CARGA instancia ms=332
+QA CARGA ready ms=527
+PASS | 4-2 agua sin suelo invisible
+PASS | 4-2 caer al agua consume un corazón
+PASS | 4-2 agua no produce derrota por vacío
+PASS | 4-2 rescate devuelve a costa segura
+PASS | 4-2 botas crean apoyo real y consumen criogenia
+PASS | 4-2 H01/H01R tramo alcanzado con entradas y botas
+PASS | 4-2 H01/H01R tramo alcanzado con entradas y botas
+PASS | 4-2 H01/H01R ida y vuelta sin caída ni agotar reserva
+PASS | 4-2 H02/H02R tramo alcanzado con entradas y botas
+PASS | 4-2 H02/H02R tramo alcanzado con entradas y botas
+PASS | 4-2 H02/H02R ida y vuelta sin caída ni agotar reserva
+QA CARGA inicio res://Scenes/Mundo4/nivel_3_kraken.tscn
+QA CARGA recursos ms=400
+QA CARGA instancia ms=431
+QA CARGA ready ms=1326
+PASS | 4-3 agua sin suelo invisible
+PASS | 4-3 caer al agua consume un corazón
+PASS | 4-3 agua no produce derrota por vacío
+PASS | 4-3 rescate devuelve a costa segura
+PASS | 4-3 botas crean apoyo real y consumen criogenia
+PASS | 4-3 H01/H01R tramo alcanzado con entradas y botas
+PASS | 4-3 H01/H01R tramo alcanzado con entradas y botas
+PASS | 4-3 H01/H01R ida y vuelta sin caída ni agotar reserva
+PASS | 4-3 H02/H02R tramo alcanzado con entradas y botas
+PASS | 4-3 H02/H02R tramo alcanzado con entradas y botas
+PASS | 4-3 H02/H02R ida y vuelta sin caída ni agotar reserva

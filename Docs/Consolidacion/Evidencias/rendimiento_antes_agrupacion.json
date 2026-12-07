@@ -1,0 +1,65 @@
+{
+	"alcance": "Muestras de 10 segundos por entrada; HUD e IA activos; invulnerabilidad solo para benchmark. No hay comparación antes/después ni certificación sostenida.",
+	"muestras": [
+		{
+			"draw_calls": 352.0,
+			"fps_promedio": 34.6803466475548,
+			"gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)",
+			"muestras": 347,
+			"nivel": "4-1",
+			"p95_ms": 39.782,
+			"segundos": 10.005667,
+			"triangulos": 119306.0
+		},
+		{
+			"draw_calls": 684.0,
+			"fps_promedio": 29.6976568548742,
+			"gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)",
+			"muestras": 297,
+			"nivel": "4-2",
+			"p95_ms": 38.877,
+			"segundos": 10.000789,
+			"triangulos": 130800.0
+		},
+		{
+			"draw_calls": 954.0,
+			"fps_promedio": 17.1353888866603,
+			"gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)",
+			"muestras": 173,
+			"nivel": "4-3",
+			"p95_ms": 71.293,
+			"segundos": 10.096065,
+			"triangulos": 252508.0
+		},
+		{
+			"draw_calls": 461.0,
+			"fps_promedio": 33.8519133570763,
+			"gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)",
+			"muestras": 339,
+			"nivel": "5-1",
+			"p95_ms": 30.907,
+			"segundos": 10.014205,
+			"triangulos": 64384.0
+		},
+		{
+			"draw_calls": 490.0,
+			"fps_promedio": 28.9254331259446,
+			"gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)",
+			"muestras": 290,
+			"nivel": "5-2",
+			"p95_ms": 46.152,
+			"segundos": 10.025779,
+			"triangulos": 75784.0
+		},
+		{
+			"draw_calls": 868.0,
+			"fps_promedio": 18.0533555452777,
+			"gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)",
+			"muestras": 181,
+			"nivel": "5-3",
+			"p95_ms": 76.441,
+			"segundos": 10.025837,
+			"triangulos": 106638.0
+		}
+	]
+}

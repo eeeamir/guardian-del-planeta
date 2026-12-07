@@ -1,0 +1,29 @@
+{
+  "fecha": "2026-12-07",
+  "Godot": "4.7.2 Mono",
+  "consolidacion": {
+    "pruebas": 634,
+    "fallos": 0
+  },
+  "alcance": "Contratos y escenarios instrumentales; no quince partidas humanas ni certificado de FPS sostenidos.",
+  "m2": {
+    "pruebas": 256,
+    "fallos": 0
+  },
+  "m4": {
+    "pruebas": 148,
+    "fallos": 0
+  },
+  "m5": {
+    "pruebas": 158,
+    "fallos": 0
+  },
+  "agua": {
+    "pruebas": 27,
+    "fallos": 0
+  },
+  "cielo": {
+    "pruebas": 24,
+    "fallos": 0
+  }
+}

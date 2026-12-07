@@ -106,7 +106,7 @@ func _ejecutar() -> void:
 		comprobar(botones.size() == 2 and not hud.has_node("ModosBosque"), id + " solo selector lateral forestal")
 		for indice in range(3, 6):
 			var futuro: Button = hud.get_node("%Herramientas/Modo" + str(indice)) as Button
-			comprobar(futuro.visible and futuro.disabled and not futuro.button_pressed, id + " tarjeta futura bloqueada " + str(indice))
+			comprobar(not futuro.visible and futuro.disabled and not futuro.button_pressed, id + " herramienta futura oculta " + str(indice))
 		for modo in range(4):
 			var evento := InputEventAction.new()
 			evento.action = &"cambiar_modo"

@@ -1,0 +1,35 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Your video card drivers are known to have low quality OpenGL 3.3 support, switching to ANGLE.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8229)
+OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: aaebda1c5a40) - Compatibility - Using Device: Google Inc. (Intel) - ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)
+
+QA CARGA inicio res://Scenes/Mundo4/nivel_1_costa.tscn
+QA CARGA recursos ms=1918
+QA CARGA instancia ms=1964
+QA CARGA ready ms=2275
+RENDIMIENTO { "nivel": "4-1", "fps_promedio": 34.6803466475548, "p95_ms": 39.782, "segundos": 10.005667, "muestras": 347, "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)", "triangulos": 119306.0, "draw_calls": 352.0 }
+QA CARGA inicio res://Scenes/Mundo4/nivel_2_amenazas.tscn
+QA CARGA recursos ms=1121
+QA CARGA instancia ms=1186
+QA CARGA ready ms=1685
+RENDIMIENTO { "nivel": "4-2", "fps_promedio": 29.6976568548742, "p95_ms": 38.877, "segundos": 10.000789, "muestras": 297, "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)", "triangulos": 130800.0, "draw_calls": 684.0 }
+QA CARGA inicio res://Scenes/Mundo4/nivel_3_kraken.tscn
+QA CARGA recursos ms=791
+QA CARGA instancia ms=826
+QA CARGA ready ms=1191
+RENDIMIENTO { "nivel": "4-3", "fps_promedio": 17.1353888866603, "p95_ms": 71.293, "segundos": 10.096065, "muestras": 173, "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)", "triangulos": 252508.0, "draw_calls": 954.0 }
+QA CARGA inicio res://Scenes/Mundo5/nivel_1_vuelo.tscn
+QA CARGA recursos ms=1138
+QA CARGA instancia ms=1193
+QA CARGA ready ms=1415
+RENDIMIENTO { "nivel": "5-1", "fps_promedio": 33.8519133570763, "p95_ms": 30.907, "segundos": 10.014205, "muestras": 339, "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)", "triangulos": 64384.0, "draw_calls": 461.0 }
+QA CARGA inicio res://Scenes/Mundo5/nivel_2_escudos.tscn
+QA CARGA recursos ms=588
+QA CARGA instancia ms=638
+QA CARGA ready ms=836
+RENDIMIENTO { "nivel": "5-2", "fps_promedio": 28.9254331259446, "p95_ms": 46.152, "segundos": 10.025779, "muestras": 290, "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)", "triangulos": 75784.0, "draw_calls": 490.0 }
+QA CARGA inicio res://Scenes/Mundo5/nivel_3_solaris.tscn
+QA CARGA recursos ms=756
+QA CARGA instancia ms=809
+QA CARGA ready ms=1027
+RENDIMIENTO { "nivel": "5-3", "fps_promedio": 18.0533555452777, "p95_ms": 76.441, "segundos": 10.025837, "muestras": 181, "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)", "triangulos": 106638.0, "draw_calls": 868.0 }
