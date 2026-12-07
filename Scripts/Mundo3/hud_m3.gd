@@ -23,9 +23,9 @@ func configurar(h: CanvasLayer, herramientas: HerramientasM3) -> void:
 	hud = h
 	name = "HudM3"
 	h.add_child(self)
-	# Recursos centralizados: LIMPIADOR, SEMILLAS y FILTRO, en ese orden.
+	# Recursos de la ciudad: LIMPIADOR y FILTRO.
 	var columna: VBoxContainer = h.get_node("Raiz/PanelEstado/Columna") as VBoxContainer
-	h.call("set_semillas", herramientas.semillas, HerramientasM3.SEMILLAS_MAXIMAS)
+	columna.get_node("FilaSemillas").hide()
 	# Fila de oxígeno (moneda del Mundo 3).
 	var fila_o: HBoxContainer = _fila(columna, "FilaOxigeno")
 	columna.move_child(fila_o, columna.get_node("FilaCarga").get_index())
@@ -39,7 +39,7 @@ func configurar(h: CanvasLayer, herramientas: HerramientasM3) -> void:
 	texto_cartucho = _label(fila_o, "", 16, Color(1.0, 0.9, 0.5))
 	# Fila del filtro de la máscara.
 	var fila_f: HBoxContainer = _fila(columna, "FilaFiltro")
-	columna.move_child(fila_f, columna.get_node("FilaSemillas").get_index() + 1)
+	columna.move_child(fila_f, columna.get_node("FilaCarga").get_index() + 1)
 	var etiqueta_filtro := _label(fila_f, "FILTRO", 16, Color(0.75, 0.9, 1.0))
 	etiqueta_filtro.custom_minimum_size = Vector2(94, 0)
 	barra_filtro = ProgressBar.new()
