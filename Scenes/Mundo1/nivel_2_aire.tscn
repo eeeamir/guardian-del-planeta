@@ -1,9 +1,11 @@
 [gd_scene format=3 uid="uid://drdx36jbcp4q5"]
 
+[ext_resource type="Script" path="res://Scripts/Sistemas/musica_nivel.gd" id="ost_control"]
+
 [ext_resource type="Script" uid="uid://bnyyxe8ek7gu3" path="res://Scripts/Mundo1/nivel_2_aire.gd" id="1_xra8o"]
 [ext_resource type="PackedScene" uid="uid://c5m6le25xo85f" path="res://Scenes/Personajes/guardian.tscn" id="2_uem2s"]
 [ext_resource type="PackedScene" uid="uid://c58kk7pe7ty28" path="res://Scenes/Interfaz/hud_nivel.tscn" id="3_vwn48"]
-[ext_resource type="AudioStream" uid="uid://brx0eo4bo2m8p" path="res://Audio/musica_menu.wav" id="4_l5hxy"]
+[ext_resource type="AudioStream" path="res://Audio/BandaSonora/m1_dia_solar.ogg" id="4_l5hxy"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/foco_contaminacion.tscn" id="5_d88bx"]
 [ext_resource type="PackedScene" uid="uid://ihe54aavo5qp" path="res://Assets/Mundo 1/Edificios/Edificio Comercial.fbx" id="5_irdw4"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/moneda_nitrogeno.tscn" id="6_irdw4"]
@@ -245,7 +247,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.59822536, 27)
 [node name="HUD" parent="." unique_id=474500078 instance=ExtResource("3_vwn48")]
 
 [node name="MusicaNivel" type="AudioStreamPlayer" parent="." unique_id=747820334]
-editor_description = "Provisional: reemplazar por la música del nivel."
+script = ExtResource("ost_control")
 stream = ExtResource("4_l5hxy")
 volume_db = -10.0
 bus = &"Musica"

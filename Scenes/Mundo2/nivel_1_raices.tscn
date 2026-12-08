@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://dw85u3f3dmbmc"]
 
+[ext_resource type="Script" path="res://Scripts/Sistemas/musica_nivel.gd" id="ost_control"]
+[ext_resource type="AudioStream" path="res://Audio/BandaSonora/m2_raices_heridas.ogg" id="ost_explora"]
+
 [ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf" id="fredoka_medium"]
 
 [ext_resource type="Texture2D" uid="uid://bc3mr5vkfqad7" path="res://Assets/Mundo 1/SkyBox.png" id="2_ei7qf"]
@@ -639,3 +642,9 @@ shape = SubResource("border_horizontal")
 transform = Transform3D(-8.742278e-08, 0, 2, 0, 2, 0, -2, 0, -8.742278e-08, -12.157453, 1.8344347, 3.5141912)
 script = ExtResource("39_glith")
 recarga_habilitada = false
+
+[node name="MusicaNivel" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("ost_explora")
+volume_db = -10.0
+bus = &"Musica"
+script = ExtResource("ost_control")

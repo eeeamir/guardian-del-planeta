@@ -1,10 +1,12 @@
 [gd_scene format=3]
 
+[ext_resource type="Script" path="res://Scripts/Sistemas/musica_nivel.gd" id="ost_control"]
+
 [ext_resource type="Script" path="res://Scripts/Mundo3/nivel_3_1_ciudad_humo.gd" id="1_b1mar"]
 [ext_resource type="Texture2D" path="res://Assets/Mundo 1/SkyBox.png" id="2_admw3"]
 [ext_resource type="PackedScene" path="res://Scenes/Personajes/guardian.tscn" id="3_1mxyr"]
 [ext_resource type="PackedScene" path="res://Scenes/Interfaz/hud_nivel.tscn" id="4_4laer"]
-[ext_resource type="AudioStream" path="res://Audio/musica_menu.wav" id="5_m82vh"]
+[ext_resource type="AudioStream" path="res://Audio/BandaSonora/m3_ciudad_sin_cielo.ogg" id="5_m82vh"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 3/Pisos modulares/N10_Hormigon_limpio.fbx" id="6_p70ui"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 3/Pisos modulares/N11_Suelo_manchas_smog.fbx" id="7_qw68x"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 3/Pisos modulares/N08_Plataforma_hormigon.fbx" id="8_f7ily"]
@@ -242,7 +244,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 1)
 [node name="HUD" parent="." unique_id=474500078 instance=ExtResource("4_4laer")]
 
 [node name="MusicaNivel" type="AudioStreamPlayer" parent="." unique_id=286011212]
-editor_description = "Provisional: reemplazar por la música del Mundo 3."
+script = ExtResource("ost_control")
 stream = ExtResource("5_m82vh")
 volume_db = -10.0
 bus = &"Musica"

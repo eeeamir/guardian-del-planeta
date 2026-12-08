@@ -461,6 +461,8 @@ func _devolver_camara() -> void:
 func _presentar_jefe() -> void:
 	if _en_cinematica or presentado:
 		return
+	if has_node("MusicaNivel"):
+		$MusicaNivel.call("activar_combate")
 	_en_cinematica = true
 	_bloquear_cinematica()
 	hud.mostrar_barra_jefe("TRONCHADOR", 22.0 - float(jefe.impactos()), 22.0, "¡El Tronchador despierta!")

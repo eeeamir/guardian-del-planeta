@@ -1,10 +1,13 @@
 [gd_scene format=3 uid="uid://oyd8n2h64erk"]
 
+[ext_resource type="Script" path="res://Scripts/Sistemas/musica_nivel.gd" id="ost_control"]
+[ext_resource type="AudioStream" path="res://Audio/BandaSonora/m1_rey_basuron.ogg" id="ost_boss"]
+
 [ext_resource type="Script" uid="uid://cm8lnqgs2pbgc" path="res://Scripts/Mundo1/nivel_3_rey_basuron.gd" id="1_wqyan"]
 [ext_resource type="Texture2D" uid="uid://hmmsg2ok8che" path="res://Assets/Mundo 1/SkyBox2.png" id="2_33uf3"]
 [ext_resource type="PackedScene" uid="uid://c5m6le25xo85f" path="res://Scenes/Personajes/guardian.tscn" id="2_dignb"]
 [ext_resource type="PackedScene" uid="uid://c58kk7pe7ty28" path="res://Scenes/Interfaz/hud_nivel.tscn" id="3_i3hyu"]
-[ext_resource type="AudioStream" uid="uid://brx0eo4bo2m8p" path="res://Audio/musica_menu.wav" id="4_xc8i5"]
+[ext_resource type="AudioStream" path="res://Audio/BandaSonora/m1_dia_solar.ogg" id="4_xc8i5"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/foco_contaminacion.tscn" id="5_pxve6"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/mugrin.tscn" id="6_5uiqi"]
 [ext_resource type="PackedScene" uid="uid://2j4cx4n0bx5o" path="res://Assets/Mundo 1/Decoracion/Muro.fbx" id="6_8lw7w"]
@@ -109,7 +112,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 47.29423)
 [node name="HUD" parent="." unique_id=474500078 instance=ExtResource("3_i3hyu")]
 
 [node name="MusicaNivel" type="AudioStreamPlayer" parent="." unique_id=925704765]
-editor_description = "Provisional: reemplazar por la música del nivel."
+script = ExtResource("ost_control")
+tema_combate = ExtResource("ost_boss")
 stream = ExtResource("4_xc8i5")
 volume_db = -10.0
 bus = &"Musica"

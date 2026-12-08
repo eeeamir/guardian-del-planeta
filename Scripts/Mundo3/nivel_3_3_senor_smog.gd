@@ -202,6 +202,8 @@ func _cerrar_cinematica() -> void:
 	en_cinematica = false
 
 func _presentar_jefe() -> void:
+	if has_node("MusicaNivel"):
+		$MusicaNivel.call("activar_combate")
 	presentado = true
 	_iniciar_cinematica()
 	hud.mostrar_mensaje("SEÑOR SMOG · Un desequilibrio alimentado por las emisiones", 4.0)

@@ -1,5 +1,9 @@
 [gd_scene format=3 uid="uid://dh68d5dknglrs"]
 
+[ext_resource type="Script" path="res://Scripts/Sistemas/musica_nivel.gd" id="ost_control"]
+[ext_resource type="AudioStream" path="res://Audio/BandaSonora/m2_raices_heridas.ogg" id="ost_explora"]
+[ext_resource type="AudioStream" path="res://Audio/BandaSonora/m2_tronchador.ogg" id="ost_boss"]
+
 [ext_resource type="Texture2D" uid="uid://bc3mr5vkfqad7" path="res://Assets/Mundo 1/SkyBox.png" id="2_ei7qf"]
 [ext_resource type="PackedScene" uid="uid://cho05gbqghck0" path="res://Assets/Mundo 2/Vegetacion/O04_Arbol_quemado.fbx" id="21_lgbln"]
 [ext_resource type="PackedScene" uid="uid://75adwae62te5" path="res://Assets/Mundo 2/Enemigos/Tronchador.fbx" id="23_3kdd3"]
@@ -649,3 +653,10 @@ transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 7.014325, 0.39524275, -
 [node name="CamaraJefe" type="Camera3D" parent="." unique_id=1105515027]
 transform = Transform3D(1, 0, 0, 0, 0.97014254, 0.24253565, 0, -0.24253565, 0.97014254, 0.19378448, 7.43707, -24.96867)
 fov = 50.0
+
+[node name="MusicaNivel" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("ost_explora")
+volume_db = -10.0
+bus = &"Musica"
+script = ExtResource("ost_control")
+tema_combate = ExtResource("ost_boss")

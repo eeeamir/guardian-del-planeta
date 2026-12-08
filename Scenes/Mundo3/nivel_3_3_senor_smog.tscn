@@ -1,10 +1,13 @@
 [gd_scene format=3]
 
+[ext_resource type="Script" path="res://Scripts/Sistemas/musica_nivel.gd" id="ost_control"]
+[ext_resource type="AudioStream" path="res://Audio/BandaSonora/m3_senor_smog.ogg" id="ost_boss"]
+
 [ext_resource type="Script" path="res://Scripts/Mundo3/nivel_3_3_senor_smog.gd" id="1_j2qyk"]
 [ext_resource type="Texture2D" path="res://Assets/Mundo 1/SkyBox.png" id="2_8ccwo"]
 [ext_resource type="PackedScene" path="res://Scenes/Personajes/guardian.tscn" id="3_knyjm"]
 [ext_resource type="PackedScene" path="res://Scenes/Interfaz/hud_nivel.tscn" id="4_jy2sc"]
-[ext_resource type="AudioStream" path="res://Audio/musica_menu.wav" id="5_agmhv"]
+[ext_resource type="AudioStream" path="res://Audio/BandaSonora/m3_ciudad_sin_cielo.ogg" id="5_agmhv"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 3/Pisos modulares/N10_Hormigon_limpio.fbx" id="6_te5dv"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 3/Pisos modulares/N11_Suelo_manchas_smog.fbx" id="7_wpu00"]
 [ext_resource type="PackedScene" path="res://Assets/Mundo 3/Pisos modulares/N08_Plataforma_hormigon.fbx" id="8_5lb8x"]
@@ -189,7 +192,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 1)
 [node name="HUD" parent="." unique_id=474500078 instance=ExtResource("4_jy2sc")]
 
 [node name="MusicaNivel" type="AudioStreamPlayer" parent="." unique_id=331238583]
-editor_description = "Provisional: reemplazar por la música del Mundo 3."
+script = ExtResource("ost_control")
+tema_combate = ExtResource("ost_boss")
 stream = ExtResource("5_agmhv")
 volume_db = -10.0
 bus = &"Musica"

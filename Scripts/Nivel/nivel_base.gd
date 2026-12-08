@@ -167,6 +167,9 @@ func _empezar() -> void:
 func _iniciar_musica() -> void:
 	if has_node("MusicaNivel"):
 		var musica: AudioStreamPlayer = $MusicaNivel
+		if musica.has_method("iniciar"):
+			musica.call("iniciar")
+			return
 		if musica.stream is AudioStreamWAV:
 			(musica.stream as AudioStreamWAV).loop_mode = AudioStreamWAV.LOOP_FORWARD
 		musica.play()

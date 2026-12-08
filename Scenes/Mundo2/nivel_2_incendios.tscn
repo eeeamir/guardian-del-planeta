@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://s25pvx30p7ut"]
 
+[ext_resource type="Script" path="res://Scripts/Sistemas/musica_nivel.gd" id="ost_control"]
+[ext_resource type="AudioStream" path="res://Audio/BandaSonora/m2_raices_heridas.ogg" id="ost_explora"]
+
 [ext_resource type="Texture2D" uid="uid://bc3mr5vkfqad7" path="res://Assets/Mundo 1/SkyBox.png" id="2_ei7qf"]
 [ext_resource type="PackedScene" uid="uid://cho05gbqghck0" path="res://Assets/Mundo 2/Vegetacion/O04_Arbol_quemado.fbx" id="21_lgbln"]
 [ext_resource type="PackedScene" uid="uid://dbbe51wp132ix" path="res://Assets/Mundo 2/Obstaculos/N48_Raices_obstaculo.fbx" id="36_dup7r"]
@@ -705,3 +708,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.610221, 0.7293854, 20.0122
 
 [node name="N48_Raices_obstaculo" parent="." unique_id=1185510295 instance=ExtResource("36_dup7r")]
 transform = Transform3D(2.793661, 0, 2.862771, 0, 4, 0, -2.862771, 0, 2.793661, 11.878987, -0.1761198, 10.007906)
+
+[node name="MusicaNivel" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("ost_explora")
+volume_db = -10.0
+bus = &"Musica"
+script = ExtResource("ost_control")

@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://mt0rgu7d5cso"]
 
+[ext_resource type="Script" path="res://Scripts/Sistemas/musica_nivel.gd" id="ost_control"]
+
 [ext_resource type="PackedScene" uid="uid://dydsvaor3cm7s" path="res://Assets/Mundo 1/Pisos modulares/Stone Path.fbx" id="2_2iwhu"]
 [ext_resource type="PackedScene" uid="uid://51ovd1vjap00" path="res://Assets/Mundo 1/Pisos modulares/Terreno.fbx" id="2_ay7ru"]
 [ext_resource type="PackedScene" uid="uid://cfjm67vv4qu8t" path="res://Assets/Mundo 1/Vegetacion/Arbol.fbx" id="2_cs0fb"]
@@ -16,7 +18,7 @@
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/salida_nivel.tscn" id="16_50x2q"]
 [ext_resource type="PackedScene" uid="uid://dakrwm3ab2tlf" path="res://Assets/Mundo 1/Decoracion/Poste de Luz.fbx" id="17_gw8sg"]
 [ext_resource type="PackedScene" uid="uid://c58kk7pe7ty28" path="res://Scenes/Interfaz/hud_nivel.tscn" id="17_yjgxf"]
-[ext_resource type="AudioStream" uid="uid://brx0eo4bo2m8p" path="res://Audio/musica_menu.wav" id="18_657pi"]
+[ext_resource type="AudioStream" path="res://Audio/BandaSonora/m1_dia_solar.ogg" id="18_657pi"]
 [ext_resource type="PackedScene" uid="uid://bsa746om1u27o" path="res://Assets/Mundo 1/Decoracion/Valla de Metal.fbx" id="20_he6wt"]
 [ext_resource type="PackedScene" uid="uid://bf8e4601t8dhr" path="res://Assets/Mundo 1/Pisos modulares/Zona Verde.fbx" id="21_ipf0x"]
 [ext_resource type="PackedScene" uid="uid://ihe54aavo5qp" path="res://Assets/Mundo 1/Edificios/Edificio Comercial.fbx" id="22_gw8sg"]
@@ -1113,7 +1115,7 @@ id_objeto = "1-1/M12"
 [node name="HUD" parent="." unique_id=1837283973 instance=ExtResource("17_yjgxf")]
 
 [node name="MusicaNivel" type="AudioStreamPlayer" parent="." unique_id=1200562935]
-editor_description = "Provisional: reemplazar por la música de exploración del Mundo 1."
+script = ExtResource("ost_control")
 stream = ExtResource("18_657pi")
 volume_db = -10.0
 bus = &"Musica"

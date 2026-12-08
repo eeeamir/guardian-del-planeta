@@ -167,6 +167,8 @@ func _process(delta: float) -> void:
 
 
 func _presentar_jefe() -> void:
+	if has_node("MusicaNivel"):
+		$MusicaNivel.call("activar_combate")
 	_en_cinematica = true
 	jugador.set("bloqueado", true)
 	var cam: Camera3D = $CamaraJefe
