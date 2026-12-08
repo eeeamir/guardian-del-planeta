@@ -82,10 +82,10 @@ func _accion_dialogo(accion: StringName) -> void:
 
 func _entrar_nivel(numero: int, desde_baliza: bool) -> void:
     Progreso.reanudar_desde_baliza = desde_baliza
-    get_tree().change_scene_to_file(ESCENAS[numero - 1])
+    NavegacionGuardian.ir(ESCENAS[numero - 1])
 
 func _volver() -> void:
-    get_tree().change_scene_to_file("res://Scenes/seleccion_mundos.tscn")
+    NavegacionGuardian.ir("res://Scenes/seleccion_mundos.tscn")
 
 func _unhandled_key_input(event: InputEvent) -> void:
     if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_ESCAPE:

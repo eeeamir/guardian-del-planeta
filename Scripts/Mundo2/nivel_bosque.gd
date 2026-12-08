@@ -241,6 +241,8 @@ func _fase_lista() -> bool:
 	return true
 
 func _al_cambiar_bosque(obj: Node3D, completado: bool) -> void:
+	if numero == 1 and String(obj.get("tipo")) in ["plantar","joven"]:
+		CinematicasReservadas.solicitar("TE05")
 	var jefe_visual := get_node_or_null("07_Juego/CuerpoTronchador")
 	if jefe_visual != null and jefe_visual.has_method("impacto") and String(obj.get("tipo")) in ["brazo", "lanzador", "nucleo"]:
 		jefe_visual.call("impacto")
@@ -543,7 +545,7 @@ func _al_recolectar(obj: Node3D) -> void:
 func _reaparecer() -> void:
 	Progreso.reanudar_desde_baliza = baliza_actual != null and not Progreso.checkpoint_de(id_nivel()).is_empty()
 	get_tree().paused = false
-	get_tree().reload_current_scene()
+	NavegacionGuardian.ir(get_tree().current_scene.scene_file_path,false)
 
 func _repetir() -> void:
 	Progreso.borrar_checkpoint(id_nivel())
@@ -588,17 +590,17 @@ func _ir_siguiente() -> void:
 	if numero == 3 and bool(Progreso.info_nivel("2-3").get("completado", false)):
 		get_tree().paused = false
 		Progreso.reanudar_desde_baliza = not Progreso.checkpoint_de("3-1").is_empty()
-		get_tree().change_scene_to_file("res://Scenes/Mundo3/nivel_3_1_ciudad_humo.tscn")
+		NavegacionGuardian.ir("res://Scenes/Mundo3/nivel_3_1_ciudad_humo.tscn")
 	elif numero < 3 and Progreso.nivel_desbloqueado("2-%d" % (numero + 1)):
 		get_tree().paused = false
 		Progreso.reanudar_desde_baliza = not Progreso.checkpoint_de("2-%d" % (numero+1)).is_empty()
-		get_tree().change_scene_to_file(siguiente_nivel())
+		NavegacionGuardian.ir(siguiente_nivel())
 	else:
 		_volver_niveles()
 
 func _volver_niveles() -> void:
 	get_tree().paused = false
-	get_tree().change_scene_to_file("res://Scenes/Mundo2/seleccion_bosque_desarrollo.tscn")
+	NavegacionGuardian.ir("res://Scenes/Mundo2/seleccion_bosque_desarrollo.tscn")
 
 # Instrucciones contextuales y transformación por sectores. Sin modificar el HUD común.
 func _refrescar_indicacion() -> void:

@@ -14,7 +14,7 @@ const RESPALDO: String = "user://progreso_guardian_respaldo_dev_m3.json"
 
 func _ready() -> void:
 	if not OS.is_debug_build():
-		get_tree().change_scene_to_file("res://Scenes/menu_principal.tscn")
+		NavegacionGuardian.ir("res://Scenes/menu_principal.tscn")
 		return
 	if not FileAccess.file_exists(RESPALDO) and FileAccess.file_exists(Progreso.RUTA_GUARDADO):
 		DirAccess.copy_absolute(ProjectSettings.globalize_path(Progreso.RUTA_GUARDADO), ProjectSettings.globalize_path(RESPALDO))
@@ -43,7 +43,7 @@ func _ready() -> void:
 	var mapa: Button = Button.new()
 	mapa.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf"))
 	mapa.text = "Abrir el mapa del Mundo 3"
-	mapa.pressed.connect(func(): get_tree().change_scene_to_file(D.MAPA))
+	mapa.pressed.connect(func(): NavegacionGuardian.ir(D.MAPA))
 	lista.add_child(mapa)
 	_mostrar()
 
@@ -59,7 +59,7 @@ func _mostrar() -> void:
 
 func _jugar(id: String, desde_baliza: bool) -> void:
 	Progreso.reanudar_desde_baliza = desde_baliza and not Progreso.checkpoint_de(id).is_empty()
-	get_tree().change_scene_to_file(String(D.ESCENAS[id]))
+	NavegacionGuardian.ir(String(D.ESCENAS[id]))
 
 
 func _nueva() -> void:
