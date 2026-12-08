@@ -32,6 +32,11 @@ var recuperacion: float = 0.0
 var transicion_fase: float = 0.0
 var ultima_fase_animada: int = 1
 var _rotulos_cine: Dictionary = {}
+var _jugador: Node3D
+var _carga_basura: Node3D
+var _halo: Node3D
+var _original: Node3D
+var _render_articulado: Node3D
 
 func _ready() -> void:
 	nivel = get_parent().get_parent()
@@ -40,8 +45,18 @@ func _ready() -> void:
 		visual = modelo.instantiate() as Node3D
 		add_child(visual)
 	pose = visual.get_node("Pose") as Node3D
+	_jugador=nivel.get_node("JugadorGuia") as Node3D
+	_carga_basura=pose.get_node_or_null("CargaBasura") as Node3D
+	_halo=pose.get_node_or_null("HaloEnergetico") as Node3D
+	_original=pose.get_node_or_null("Original") as Node3D
 	_registrar_original()
-	preload("res://Scripts/Sistemas/Avanzados/superficies_cubicas.gd").aplicar(pose)
+	# Mantener también la agrupación transparente ya validada de estos dos
+	# jefes; el resto de la campaña sólo agrupa superficies opacas.
+	preload("res://Scripts/Sistemas/Render/superficies_cubicas.gd").aplicar(pose,true,true)
+	if mundo == 5:
+		_render_articulado = preload("res://Scripts/Sistemas/Render/articulaciones_agrupadas.gd").new()
+		pose.add_child(_render_articulado)
+		_render_articulado.call("configurar",pose)
 	_rotulo = get_node_or_null("Estado") as Label3D
 	camara_jefe = Camera3D.new()
 	camara_jefe.name = "CamaraJefe"
@@ -80,8 +95,7 @@ func _alinear_objetivos() -> void:
 	else:
 		var nucleo: Node3D = estados_actuales.get("S01") as Node3D
 		if nucleo != null:
-			var original := pose.get_node("Original") as Node3D
-			nucleo.global_position = original.to_global(Vector3(0, 2.39, 0.54)) - Vector3.UP * 0.45
+			nucleo.global_position = _original.to_global(Vector3(0, 2.39, 0.54)) - Vector3.UP * 0.45
 
 func actualizar(fase: int, completo: bool, estados: Dictionary) -> void:
 	if not inicializado:
@@ -114,6 +128,7 @@ func _pose_restaurada() -> void:
 	if mundo == 4:
 		visual.hide()
 	else:
+		if _render_articulado != null: _render_articulado.call("desactivar")
 		pose.position = Vector3.ZERO
 		pose.rotation = Vector3.ZERO
 		for nodo in pose.find_children("*", "MeshInstance3D", true, false):
@@ -146,7 +161,7 @@ func _process(delta: float) -> void:
 	impacto = maxf(0.0, impacto - delta)
 	carga = maxf(0.0, carga - delta)
 	recuperacion = maxf(0.0, recuperacion - delta)
-	var j := nivel.get("jugador") as Node3D
+	var j: Node3D = _jugador
 	if j == null:
 		return
 	var cerca: bool = j.global_position.z < global_position.z + 6.0 and j.global_position.distance_to(global_position) < 11.0 and not bool(j.get("muerto")) and not bool(j.get("bloqueado"))
@@ -157,19 +172,17 @@ func _process(delta: float) -> void:
 		_presentacion()
 	var golpe: float = sin(impacto * 55.0) * impacto * 0.35
 	pose.position.x=sin(tiempo*.6)*(0.10 if mundo==4 else .28)
-	var carga_basura:=pose.get_node_or_null("CargaBasura") as Node3D
-	if carga_basura!=null: carga_basura.scale=Vector3.ONE*(1.0 if fase_actual==1 else .82 if fase_actual==2 else .58)
-	var halo:=pose.get_node_or_null("HaloEnergetico") as Node3D
-	if halo!=null: halo.rotation.z=sin(tiempo*(.6+fase_actual*.15))*.06
+	if _carga_basura!=null: _carga_basura.scale=Vector3.ONE*(1.0 if fase_actual==1 else .82 if fase_actual==2 else .58)
+	if _halo!=null: _halo.rotation.z=sin(tiempo*(.6+fase_actual*.15))*.06
 	pose.position.y = sin(tiempo * 1.7) * (0.08 if mundo == 4 else 0.16) + carga * 0.12
 	pose.rotation.z = golpe+sin(transicion_fase*4)*transicion_fase*.05
 	pose.rotation.x = -sin(minf(carga,1.2)/1.2 * PI * 0.5) * (0.08 if mundo == 4 else 0.12) + sin(recuperacion*PI/0.8)*0.06
+	var esfuerzo: float = sin(minf(carga,1.2)/1.2 * PI * 0.5)
+	var retorno: float = sin(recuperacion*PI/0.8)
 	for i in range(articulaciones.size()):
 		var registro: Dictionary = articulaciones[i]
 		var parte: Node3D = registro["nodo"]
 		var base: Vector3 = registro["base"]
-		var esfuerzo: float = sin(minf(carga,1.2)/1.2 * PI * 0.5)
-		var retorno: float = sin(recuperacion*PI/0.8)
 		if mundo == 4:
 			# Ocho ramas conservan su articulación original; onda escalonada y golpe/retorno.
 			parte.rotation = base + Vector3(sin(tiempo*1.7+i*0.65)*0.07 - esfuerzo*0.16 + retorno*0.11, sin(tiempo*0.7+i)*0.025, sin(tiempo*1.4+i)*0.035)

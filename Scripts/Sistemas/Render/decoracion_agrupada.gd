@@ -2,7 +2,8 @@ extends RefCounted
 ## Agrupa superficies estáticas por material dentro de cada objeto decorativo.
 ## Conserva sus padres (ocultación), modelos originales, colisiones y geometría.
 static func aplicar(carpeta: Node3D) -> int:
-	var reducidas: int = 0
+	var reducidas: int = preload("res://Scripts/Sistemas/Render/lotes_repetidos.gd").aplicar(carpeta)
+	var firmas: Dictionary={}
 	for raiz in carpeta.get_children():
 		if not raiz is Node3D or raiz.name in ["Restaurado","Vegetacion","Detalles","Animados"] or String(raiz.name).begins_with("Coral"):
 			continue
@@ -10,7 +11,7 @@ static func aplicar(carpeta: Node3D) -> int:
 		var originales: Array[MeshInstance3D] = []
 		for nodo in raiz.find_children("*", "MeshInstance3D", true, false):
 			var malla := nodo as MeshInstance3D
-			if not malla.is_visible_in_tree() or not malla.mesh is ArrayMesh or malla.global_basis.determinant() <= 0.0:
+			if malla.has_meta("lote_repetido") or not malla.is_visible_in_tree() or not malla.mesh is ArrayMesh or malla.global_basis.determinant() <= 0.0:
 				continue
 			# No ocultar una superficie sin material al agrupar las restantes.
 			var completa: bool = true
@@ -27,8 +28,8 @@ static func aplicar(carpeta: Node3D) -> int:
 				# Los FBX oficiales repiten los mismos colores como recursos embebidos.
 				# Agrupar solo materiales físicamente equivalentes, sin tocar los originales.
 				if material is StandardMaterial3D:
-					var mat := material as StandardMaterial3D
-					clave = str([mat.albedo_color, mat.albedo_texture, mat.roughness, mat.metallic, mat.transparency, mat.shading_mode, mat.emission_enabled, mat.emission, mat.emission_energy_multiplier, mat.cull_mode, mat.vertex_color_use_as_albedo, mat.vertex_color_is_srgb])
+					if not firmas.has(material):firmas[material]=preload("res://Scripts/Sistemas/Render/materiales_compatibles.gd").firma(material)
+					clave = firmas[material]
 				clave += "/" + str(malla.cast_shadow)
 				if not grupos.has(clave):
 					grupos[clave] = {"material": material, "sombras": malla.cast_shadow, "superficies": []}

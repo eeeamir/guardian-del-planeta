@@ -122,6 +122,7 @@ func _tareas_extra() -> Array:
 # ================================================================== Inicio
 
 func _ready() -> void:
+	call_deferred("_optimizar_superficies")
 	camara.look_at(jugador.global_position + Vector3(0, 1.4, 0), Vector3.UP)
 	punto_inicio = jugador.global_position
 	if ambiente.environment != null:
@@ -144,6 +145,18 @@ func _ready() -> void:
 		_empezo = true
 	else:
 		_empezar()
+
+## Tras construir/restaurar los objetos: cubre también modelos declarados en
+## escena y fusiones M3. Sólo cambia superficies de color plano compatibles.
+func _optimizar_superficies() -> void:
+	var hojas=preload("res://Scripts/Sistemas/Render/hojas_estaticas.gd")
+	for nodo in find_children("*","Node3D",true,false):
+		if hojas.modelo_revisado(nodo.scene_file_path):hojas.aplicar(nodo)
+	preload("res://Scripts/Sistemas/Render/superficies_cubicas.gd").aplicar(self)
+	for ruta in ["Decoracion","LimitesVisuales"]:
+		var carpeta:=get_node_or_null(ruta) as Node3D
+		if carpeta!=null:preload("res://Scripts/Sistemas/Render/lotes_repetidos.gd").aplicar(carpeta)
+	preload("res://Scripts/Sistemas/Render/sombras_exactas.gd").aplicar(self)
 
 func _empezar() -> void:
 	CinematicasReservadas.entrada_nivel(id_nivel())
@@ -274,7 +287,8 @@ func _actualizar_todo() -> void:
 	hud.set_paso(paso + 1, pasos.size(), String(p.get("objetivo", "¡Zona restaurada!")), indicacion)
 	hud.set_progreso(_texto_progreso())
 	var lista: Array = _lista_objetivos()
-	lista.append(["Restauración actual: %d %%" % _porcentaje_restauracion(), _porcentaje_restauracion() >= 75])
+	var porcentaje: int=_porcentaje_restauracion()
+	lista.append(["Restauración actual: %d %%" % porcentaje, porcentaje >= 75])
 	hud.set_objetivos_lista(lista)
 	_actualizar_color_mundo()
 	if salida != null and _obligatorios_cumplidos():
@@ -484,8 +498,8 @@ func _ocultar_obstaculos() -> void:
 	var desde := camara.project_ray_origin(camara.unproject_position(hasta))
 	var excluir: Array[RID] = [jugador.get_rid()]
 	var encontrados: Dictionary = {}
+	var consulta: PhysicsRayQueryParameters3D = PhysicsRayQueryParameters3D.create(desde, hasta)
 	for i in range(4):
-		var consulta: PhysicsRayQueryParameters3D = PhysicsRayQueryParameters3D.create(desde, hasta)
 		consulta.exclude = excluir
 		var choque: Dictionary = get_world_3d().direct_space_state.intersect_ray(consulta)
 		if choque.is_empty():
@@ -583,6 +597,8 @@ func _transparencia(raiz: Node, valor: float) -> void:
 		var mi: MeshInstance3D = n as MeshInstance3D
 		if mi.mesh == null or mi.cast_shadow == GeometryInstance3D.SHADOW_CASTING_SETTING_SHADOWS_ONLY:
 			continue
+		if valor>0.0:preload("res://Scripts/Sistemas/Render/lotes_repetidos.gd").separar(mi,true)
+		if valor>0.0:preload("res://Scripts/Sistemas/Render/articulaciones_agrupadas.gd").separar(mi,true)
 		if valor > 0.0:
 			if mi.has_meta("mats_originales"):
 				continue
@@ -620,6 +636,8 @@ func _transparencia(raiz: Node, valor: float) -> void:
 			for i in range(mini(originales2.size(), mi.mesh.get_surface_count())):
 				mi.set_surface_override_material(i, originales2[i])
 			mi.remove_meta("mats_originales")
+		if valor<=0.0:preload("res://Scripts/Sistemas/Render/lotes_repetidos.gd").separar(mi,false)
+		if valor<=0.0:preload("res://Scripts/Sistemas/Render/articulaciones_agrupadas.gd").separar(mi,false)
 
 
 # ================================================================== Eventos

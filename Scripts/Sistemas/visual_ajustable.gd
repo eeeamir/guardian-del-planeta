@@ -25,7 +25,9 @@ static func _recorrer(nodo: Node3D, tr: Transform3D, cajas: Array[AABB]) -> void
 	if nodo is MeshInstance3D:
 		var malla: MeshInstance3D = nodo as MeshInstance3D
 		if malla.mesh != null:
-			cajas.append(tr * malla.get_aabb())
+			var caja: AABB=malla.get_aabb()
+			if malla.mesh is ArrayMesh and (malla.mesh as ArrayMesh).custom_aabb!=AABB():caja=(malla.mesh as ArrayMesh).custom_aabb
+			cajas.append(tr * caja)
 	for hijo in nodo.get_children():
 		if hijo is Node3D:
 			var n: Node3D = hijo as Node3D
@@ -50,4 +52,10 @@ static func instalar(padre: Node3D, escena: PackedScene, objetivo: Vector3, cent
 	padre.add_child(pivote)
 	pivote.add_child(escena.instantiate())
 	ajustar(pivote, objetivo, centrado)
+	if not Engine.is_editor_hint():
+		# Modelos revisados sin animación de hojas: sólo fusionar hermanas,
+		# conservando pivotes, límites e interacción del contenedor jugable.
+		var ruta: String=escena.resource_path
+		if preload("res://Scripts/Sistemas/Render/hojas_estaticas.gd").modelo_revisado(ruta):preload("res://Scripts/Sistemas/Render/hojas_estaticas.gd").aplicar(pivote)
+		preload("res://Scripts/Sistemas/Render/superficies_cubicas.gd").aplicar(pivote)
 	return pivote

@@ -76,7 +76,7 @@ func _ready() -> void:
 	_ajustar_rotulos(self)
 	var decoracion := get_node_or_null("Decoracion") as Node3D
 	if decoracion != null:
-		preload("res://Scripts/Sistemas/Avanzados/decoracion_agrupada.gd").aplicar(decoracion)
+		preload("res://Scripts/Sistemas/Render/decoracion_agrupada.gd").aplicar(decoracion)
 	_actualizar_jefe()
 	_actualizar_ambiente()
 
