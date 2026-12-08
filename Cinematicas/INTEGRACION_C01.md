@@ -1,7 +1,9 @@
-# Espacio de la introducción C01
+# Introducción C01 integrada
 
-El usuario confirmó que el tráiler sigue en producción. No se reutilizaron los antiguos videos. Nueva partida muestra una tarjeta que permite comenzar inmediatamente.
+Fuente: `Guardian_del_Planeta_Trailer_Oficial.mp4`, aportada por el usuario. Se incorporan sus 66 segundos completos, por confirmación expresa. No se recortaron los segmentos de gameplay ni el cierre con logotipo.
 
-Destino técnico previsto: `res://Cinematicas/C01.ogv` (video Theora compatible con Godot). No existe aún: incorporar solamente el montaje del origen, sin publicidad ni acontecimientos posteriores. Subtítulos nativos en `C01_subtitulos.json`: lista de objetos con `inicio`, `fin` (segundos) y `texto`.
+Recurso: `res://Cinematicas/C01.ogv`, Theora/Vorbis a 1280 × 720, conservando el audio. Conversión: FFmpeg, calidad Theora 5 y Vorbis 4; el original queda fuera del repositorio.
 
-El reproductor se crea bajo demanda, permite omitir, respeta la opción de subtítulos y suspende la música de la escena mientras se reproduce. La validación de video, audio y subtítulos reales queda pendiente de recibir el montaje final.
+Nueva partida y biblioteca Historia usan el único reproductor de NavegacionGuardian. Omitir, Continuar y Escape liberan video y recuperan la música/pausa previa. Un fallo de apertura o bloqueo de reproducción permite continuar.
+
+La opción de subtítulos y `C01_subtitulos.json` siguen disponibles. El adjunto no incluye pista ni transcripción; no se inventó una traducción de su audio. Incorporar una transcripción sincronizada permitirá activar subtítulos reales.

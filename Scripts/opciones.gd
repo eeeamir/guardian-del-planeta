@@ -32,6 +32,8 @@ func _ready() -> void:
         resolucion.disabled = true
         resolucion.tooltip_text = "En la versión web el juego se adapta a la ventana del navegador."
     if $MusicaMenu.stream is AudioStreamWAV:
+        $MusicaMenu.stream.loop_begin = 0
+        $MusicaMenu.stream.loop_end = int($MusicaMenu.stream.get_length()*$MusicaMenu.stream.mix_rate)
         $MusicaMenu.stream.loop_mode = AudioStreamWAV.LOOP_FORWARD
 
 func _cargar() -> void:

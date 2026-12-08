@@ -136,18 +136,23 @@ func aplicar_texto(raiz: Node) -> void:
 		tema.default_font = preload("res://Assets/Fonts/Fredoka/Fredoka-Regular.ttf")
 		tema.default_font_size = int(25*escala)
 		var estilo := StyleBoxFlat.new()
-		estilo.bg_color = Color("244c35")
-		estilo.border_color = Color("a7cf70")
+		estilo.bg_color = Color("12566b")
+		estilo.border_color = Color("70cdd6")
 		estilo.set_border_width_all(2)
 		estilo.set_corner_radius_all(12)
 		estilo.content_margin_left = 18
 		estilo.content_margin_right = 18
 		tema.set_stylebox("normal","Button",estilo)
 		var foco: StyleBoxFlat = estilo.duplicate()
-		foco.border_color = Color("f1e8c9")
+		foco.border_color = Color("eac66d")
 		foco.set_border_width_all(4)
 		tema.set_stylebox("focus","Button",foco)
 		tema.set_stylebox("hover","Button",foco)
+		var pulsado: StyleBoxFlat = estilo.duplicate()
+		pulsado.bg_color = Color("244c35")
+		tema.set_stylebox("pressed","Button",pulsado)
+		tema.set_color("font_color","Button",Color("f1e8c9"))
+		tema.set_color("font_disabled_color","Button",Color("79939b"))
 		raiz.theme = tema
 	_escalar_textos(raiz,escala)
 func _escalar_textos(nodo: Node, escala: float) -> void:

@@ -38,7 +38,11 @@ func _ready() -> void:
 		b.size_flags_vertical = Control.SIZE_EXPAND_FILL
 		b.add_theme_font_size_override("font_size",26)
 	$VBoxContainer/Salir.visible = not OS.has_feature("web")
-	if $MusicaMenu.stream is AudioStreamWAV: $MusicaMenu.stream.loop_mode = AudioStreamWAV.LOOP_FORWARD
+	if $MusicaMenu.stream is AudioStreamWAV:
+		var pista := $MusicaMenu.stream as AudioStreamWAV
+		pista.loop_begin = 0
+		pista.loop_end = int(pista.get_length()*pista.mix_rate)
+		pista.loop_mode = AudioStreamWAV.LOOP_FORWARD
 	Configuracion.aplicar_audio()
 	Configuracion.aplicar_texto(self)
 	$VBoxContainer/Jugar.grab_focus()

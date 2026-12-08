@@ -16,6 +16,9 @@ var al_terminar: Callable
 var desde_manual: bool = false
 var nivel_actual: String = ""
 var opciones_retorno: String = MENU
+var manual_categoria: String = "General"
+var video_ultimo_tiempo: float = 0.0
+var video_sin_avance: float = 0.0
 var audio_suspendido: Array[WeakRef] = []
 var reproductor: VideoStreamPlayer
 var subtitulo_video: Label
@@ -29,18 +32,20 @@ func id_de_ruta(ruta: String) -> String:
 	for id in catalogo.niveles:
 		if catalogo.niveles[id].ruta == ruta: return id
 	return ""
-func abrir(titulo: String, imagen: String = "") -> Control:
+func abrir(titulo: String, imagen: String = "", lamina: String = "", aclaracion: String = "") -> Control:
 	if not is_instance_valid(pantalla):
 		pausa_anterior = get_tree().paused
 		var foco: Control = get_viewport().gui_get_focus_owner()
 		foco_anterior = weakref(foco) if foco != null else null
 	else:
+		if is_instance_valid(reproductor): _restaurar_musica()
 		remove_child(pantalla)
 		pantalla.queue_free()
 	get_tree().paused = true
 	pantalla = PANTALLA.new()
 	add_child(pantalla)
-	pantalla.construir(titulo,imagen)
+	if lamina.is_empty(): pantalla.construir(titulo,imagen)
+	else: pantalla.construir_lamina(lamina,aclaracion)
 	pantalla.cerrar = cerrar
 	return pantalla
 func cerrar() -> void:
@@ -74,7 +79,7 @@ func ir(ruta: String, narrar: bool = true) -> void:
 	var p = abrir("Preparando tu aventura",info.get("imagen","L01"))
 	p.cerrar = Callable()
 	p.texto("Mundo: " + String(info.get("mundo","Guardián del Planeta")))
-	p.texto(String(info.get("titulo","Cambiando de pantalla")))
+	p.seccion(String(info.get("titulo","Cambiando de pantalla")))
 	p.texto("EcoDato · " + String(info.get("ecodato","Cada acción ayuda a cuidar el planeta.")))
 	p.progreso = ProgressBar.new()
 	p.columna.add_child(p.progreso)
@@ -88,12 +93,18 @@ func ir(ruta: String, narrar: bool = true) -> void:
 		return
 	cargando = true
 	set_process(true)
-func _process(_delta: float) -> void:
+func _process(delta: float) -> void:
 	if is_instance_valid(reproductor) and is_instance_valid(subtitulo_video):
 		subtitulo_video.visible = Configuracion.subtitulos
 		subtitulo_video.text = ""
 		for cue in subtitulos_video:
 			if reproductor.stream_position >= float(cue.get("inicio",0)) and reproductor.stream_position < float(cue.get("fin",0)): subtitulo_video.text = String(cue.get("texto",""))
+	if is_instance_valid(reproductor):
+		if reproductor.stream_position > video_ultimo_tiempo:
+			video_ultimo_tiempo = reproductor.stream_position
+			video_sin_avance = 0.0
+		else: video_sin_avance += delta
+		if video_sin_avance > 8.0: _error_video()
 	if not cargando: return
 	var avance: Array = []
 	var estado: int = ResourceLoader.load_threaded_get_status(destino,avance)
@@ -132,15 +143,19 @@ func registrar(id: String, estado: String) -> void:
 	vistos[id] = estado
 	Progreso.datos["contenidos"] = vistos
 	Progreso.guardar()
-func mostrar_contenido(id: String, fin: Callable = Callable(), manual: bool = false) -> void:
+func mostrar_contenido(id: String, fin: Callable = Callable(), manual: bool = false, texto_nativo: bool = false) -> void:
 	if not catalogo.contenidos.has(id) or not disponible(id): return
 	contenido_actual = id
 	al_terminar = fin
 	desde_manual = manual
 	var d: Dictionary = catalogo.contenidos[id]
-	var p = abrir(id+" · "+String(d.categoria),String(d.imagen))
+	if id == "C01": _suspender_musica()
+	if id.begins_with("T"):
+		_mostrar_tutorial(id,d,fin,manual,texto_nativo)
+		return
+	var p = abrir(String(d.categoria),String(d.imagen))
 	p.set_meta("contenido_id",id)
-	p.texto(String(d.titulo))
+	p.seccion(String(d.titulo))
 	if d.has("icono"):
 		var icono := TextureRect.new()
 		icono.texture = load(d.icono)
@@ -148,35 +163,9 @@ func mostrar_contenido(id: String, fin: Callable = Callable(), manual: bool = fa
 		icono.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		icono.custom_minimum_size = Vector2(96,96)
 		p.columna.add_child(icono)
-	if id.begins_with("T"):
-		for imagen in d.get("imagenes",[d.imagen]): p.foto(String(imagen))
 	p.texto(String(d.texto))
-	var controles: Array[String] = []
-	for accion in String(d.acciones).split(",",false):
-		if InputMap.has_action(accion):
-			var teclas: Array[String] = []
-			for e in InputMap.action_get_events(accion):
-				var nombre: String = e.as_text()
-				if e is InputEventKey: nombre = OS.get_keycode_string(e.physical_keycode if e.physical_keycode != 0 else e.keycode)
-				elif e is InputEventMouseButton: nombre = "Clic izquierdo" if e.button_index == MOUSE_BUTTON_LEFT else e.as_text()
-				teclas.append(nombre.replace("Space","Espacio").replace("Shift","Mayús"))
-			controles.append(accion.replace("_"," ")+": "+" / ".join(teclas))
-	if not controles.is_empty(): p.texto("Controles · "+"  ·  ".join(controles))
-	if id == "C01" and ResourceLoader.exists(C01_VIDEO):
-		_suspender_musica()
-		var video := VideoStreamPlayer.new()
-		reproductor = video
-		video.stream = load(C01_VIDEO)
-		video.bus = "Musica"
-		video.expand = true
-		video.custom_minimum_size = Vector2(0,360)
-		p.columna.add_child(video)
-		subtitulo_video = p.texto("")
-		var ruta_subtitulos: String = "res://Cinematicas/C01_subtitulos.json"
-		if FileAccess.file_exists(ruta_subtitulos): subtitulos_video = JSON.parse_string(FileAccess.get_file_as_string(ruta_subtitulos))
-		video.finished.connect(func(): _terminar_contenido("visto"))
-		video.play()
-		set_process(true)
+	if not String(d.acciones).is_empty(): p.texto(_controles(String(d.acciones)))
+	if id == "C01": _reproducir_c01(p)
 	if id == "C06":
 		p.texto(resumen())
 		var foto_final := TextureRect.new()
@@ -197,13 +186,10 @@ func mostrar_contenido(id: String, fin: Callable = Callable(), manual: bool = fa
 		p.boton("Continuar explorando",func(): _terminar_contenido("visto"); ir(MAPA,false))
 		p.boton("Mapa de mundos",func(): _terminar_contenido("visto"); ir(MAPA,false))
 	else:
-		if manual and id.begins_with("T"):
-			var ids: Array = catalogo.contenidos.keys().filter(func(k): return k.begins_with(id.left(2)) and disponible(k))
-			var indice: int = ids.find(id)
-			if indice > 0: p.boton("Anterior",func(): registrar(id,"visto"); mostrar_contenido(ids[indice-1],Callable(),true))
-			if indice < ids.size()-1: p.boton("Siguiente",func(): registrar(id,"visto"); mostrar_contenido(ids[indice+1],Callable(),true))
 		p.boton("Continuar" if id.begins_with("C") else "Entendido",func(): _terminar_contenido("visto"))
 		p.boton("Omitir",func(): _terminar_contenido("omitido"))
+		if manual: p.boton("Regresar",func(): _terminar_contenido("visto"))
+		elif id != "C01": p.boton("Volver al mapa",func(): registrar(id,"visto"); cerrar(); ir(MAPA,false))
 	p.cerrar = func(): _terminar_contenido("omitido")
 func _terminar_contenido(estado: String) -> void:
 	registrar(contenido_actual,estado)
@@ -211,38 +197,76 @@ func _terminar_contenido(estado: String) -> void:
 	var manual: bool = desde_manual
 	cerrar()
 	if fin.is_valid(): fin.call()
-	elif manual: manual_guardian()
+	elif manual: manual_guardian(manual_categoria)
 func manual_guardian(categoria: String = "General") -> void:
+	manual_categoria = categoria
 	var p = abrir("Manual del Guardián")
-	for cat in ["General","Mundos","Historia"]: p.boton(cat,manual_guardian.bind(cat))
+	p.seccion("Aprende, explora y vuelve a intentarlo")
+	p.texto("Elige una tarjeta. Puedes consultar la ayuda sin perder tu avance.")
+	var categorias := HFlowContainer.new()
+	categorias.add_theme_constant_override("h_separation",12)
+	p.columna.add_child(categorias)
+	for cat in ["General","Mundos","Historia"]:
+		var tab := Button.new()
+		tab.text = cat
+		tab.custom_minimum_size = Vector2(190,56)
+		tab.toggle_mode = true
+		tab.button_pressed = cat == categoria
+		tab.pressed.connect(manual_guardian.bind(cat))
+		categorias.add_child(tab)
+	var tarjetas := HFlowContainer.new()
+	tarjetas.add_theme_constant_override("h_separation",18)
+	tarjetas.add_theme_constant_override("v_separation",18)
+	p.columna.add_child(tarjetas)
 	for id in catalogo.contenidos:
 		var d: Dictionary = catalogo.contenidos[id]
 		if d.categoria != categoria: continue
-		var fila := HBoxContainer.new()
-		p.columna.add_child(fila)
 		var libre: bool = disponible(id)
+		var tarjeta := PanelContainer.new()
+		tarjeta.custom_minimum_size = Vector2(360,0)
+		var estilo := StyleBoxFlat.new()
+		estilo.bg_color = Color("103542")
+		estilo.border_color = Color("237f91")
+		estilo.set_border_width_all(2)
+		estilo.set_corner_radius_all(16)
+		for lado in ["left","right","top","bottom"]: estilo.set("content_margin_"+lado,16.0)
+		tarjeta.add_theme_stylebox_override("panel",estilo)
+		tarjetas.add_child(tarjeta)
+		var caja := VBoxContainer.new()
+		caja.add_theme_constant_override("separation",12)
+		tarjeta.add_child(caja)
+		if categoria == "Mundos" and libre:
+			var mundo := Label.new()
+			mundo.text = String(catalogo.niveles[d.nivel].mundo)+" · "+String(d.nivel).replace("-",".")
+			mundo.add_theme_color_override("font_color",Color("a7cf70"))
+			caja.add_child(mundo)
 		var mini := TextureRect.new()
-		var ruta: String = "res://Assets/UI/Integracion/mini/"+String(d.imagen)+".webp"
+		var ruta: String = String(d.get("miniatura","res://Assets/UI/Integracion/mini/"+String(d.imagen)+".webp"))
 		if libre and ResourceLoader.exists(ruta): mini.texture = load(ruta)
 		mini.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		mini.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-		mini.custom_minimum_size = Vector2(128,72)
-		fila.add_child(mini)
+		mini.custom_minimum_size = Vector2(320,180)
+		caja.add_child(mini)
+		var titulo := Label.new()
+		titulo.text = String(d.titulo) if libre else "Pendiente de descubrir"
+		titulo.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		titulo.custom_minimum_size.x = 300
+		caja.add_child(titulo)
 		var b := Button.new()
-		b.text = id+" · "+String(d.titulo) if libre else id+" · Pendiente de descubrir"
-		b.custom_minimum_size.y = 64
-		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		b.text = "Abrir · "+String(id) if libre else "Completa el capítulo anterior"
+		b.custom_minimum_size.y = 56
 		b.disabled = not libre
 		b.pressed.connect(mostrar_contenido.bind(id,Callable(),true))
-		fila.add_child(b)
-	p.boton("Volver",cerrar)
+		caja.add_child(b)
+	p.boton("Regresar",cerrar)
+
 func creditos() -> void:
 	var desde_final: bool = is_instance_valid(pantalla) and pantalla.get_meta("contenido_id","") == "C06"
 	var p = abrir("Créditos","FIN01")
-	p.texto("GUARDIÁN DEL PLANETA 3D")
+	p.seccion("GUARDIÁN DEL PLANETA 3D")
 	p.texto("Diseñador del juego · Daniel Dominguez\nProgramador · Ismael Ramos\nArtista · Edgar Lorenzo\nSonidista · Abdiel Badillo\nProductora · Madeleine Velásquez")
 	p.texto("Universidad Tecnológica de Panamá\nFacultad de Ingeniería de Sistemas Computacionales\nAsignatura: Animación y Producción Digital\nProfesor: Samuel Jiménez\nSegundo semestre de 2026")
-	p.texto("Tipografía Fredoka · SIL Open Font License 1.1. Licencia disponible en Assets/Fonts/Fredoka/OFL.txt.")
+	p.texto("Tipografía Fredoka · SIL Open Font License 1.1.")
 	p.boton("Volver",func():
 		if desde_final: mostrar_contenido("C06")
 		else: cerrar())
@@ -315,7 +339,7 @@ func _suspender_musica() -> void:
 	var escena: Node = get_tree().current_scene
 	if escena == null: return
 	for audio in escena.find_children("*","AudioStreamPlayer",true,false):
-		if audio.playing and audio.bus == &"Musica" and not audio.stream_paused:
+		if audio.bus == &"Musica" and audio.stream != null and not audio.stream_paused:
 			audio_suspendido.append(weakref(audio))
 			audio.stream_paused = true
 func _restaurar_musica() -> void:
@@ -328,3 +352,65 @@ func _restaurar_musica() -> void:
 	subtitulo_video = null
 	subtitulos_video.clear()
 	if not cargando: set_process(false)
+
+func _mostrar_tutorial(id: String, d: Dictionary, fin: Callable, manual: bool, texto_nativo: bool) -> void:
+	var ruta: String = String(d.get("lamina",""))
+	var ilustrado: bool = not texto_nativo and ResourceLoader.exists(ruta)
+	var p = abrir("Manual del Guardián", "", ruta if ilustrado else "",String(d.get("aclaracion","")))
+	p.set_meta("contenido_id",id)
+	if not ilustrado:
+		p.seccion(String(d.titulo))
+		p.texto(String(d.texto))
+		p.texto(_controles(String(d.acciones)))
+	var ids: Array = catalogo.contenidos.keys().filter(func(k): return k.begins_with(id.left(2)) and disponible(k))
+	var indice: int = ids.find(id)
+	p.boton("Anterior",func(): registrar(id,"visto"); mostrar_contenido(ids[indice-1],fin,manual,texto_nativo),indice>0)
+	p.boton("Siguiente",func(): registrar(id,"visto"); mostrar_contenido(ids[indice+1],fin,manual,texto_nativo),indice<ids.size()-1)
+	p.boton("Instrucciones" if ilustrado else "Ver lámina",mostrar_contenido.bind(id,fin,manual,ilustrado))
+	p.boton("Entendido",func(): _terminar_contenido("visto"))
+	p.boton("Omitir",func(): _terminar_contenido("omitido"))
+	p.boton("Volver" if manual else "Cerrar",func(): _terminar_contenido("visto"))
+	p.cerrar = func(): _terminar_contenido("omitido")
+func _controles(acciones: String) -> String:
+	var lineas: Array[String] = []
+	for accion in acciones.split(",",false):
+		if not InputMap.has_action(accion): continue
+		var teclas: Array[String] = []
+		for e in InputMap.action_get_events(accion):
+			var nombre: String = e.as_text()
+			if e is InputEventKey: nombre = OS.get_keycode_string(e.physical_keycode if e.physical_keycode != 0 else e.keycode)
+			elif e is InputEventMouseButton and e.button_index == MOUSE_BUTTON_LEFT: nombre = "Clic izquierdo"
+			teclas.append(nombre.replace("Space","Espacio").replace("Shift","Mayús").replace("Up","↑").replace("Down","↓").replace("Left","←").replace("Right","→"))
+		lineas.append(accion.replace("_"," ")+": "+" / ".join(teclas))
+	return "Controles · "+"  ·  ".join(lineas)
+func _reproducir_c01(p) -> void:
+	if not ResourceLoader.exists(C01_VIDEO):
+		p.texto("La introducción no está disponible. Puedes continuar con tu aventura.")
+		return
+	var stream := load(C01_VIDEO) as VideoStream
+	if stream == null:
+		p.texto("No se pudo abrir la introducción. Puedes continuar.")
+		return
+	_suspender_musica()
+	reproductor = VideoStreamPlayer.new()
+	reproductor.name = "VideoC01"
+	reproductor.stream = stream
+	reproductor.bus = "Musica"
+	reproductor.expand = true
+	var marco := AspectRatioContainer.new()
+	marco.ratio = 16.0/9.0
+	marco.stretch_mode = AspectRatioContainer.STRETCH_FIT
+	marco.custom_minimum_size = Vector2(0,480)
+	p.columna.add_child(marco)
+	marco.add_child(reproductor)
+	subtitulo_video = p.texto("")
+	var leido: Variant = JSON.parse_string(FileAccess.get_file_as_string("res://Cinematicas/C01_subtitulos.json"))
+	subtitulos_video = leido if leido is Array else []
+	video_sin_avance = 0.0
+	video_ultimo_tiempo = 0.0
+	reproductor.finished.connect(func(): _terminar_contenido("visto"),CONNECT_ONE_SHOT)
+	reproductor.play()
+	set_process(true)
+func _error_video() -> void:
+	_restaurar_musica()
+	if is_instance_valid(pantalla): pantalla.texto("La reproducción se detuvo. Pulsa Continuar para comenzar la misión.")

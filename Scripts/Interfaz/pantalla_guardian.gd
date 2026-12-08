@@ -6,8 +6,12 @@ var fondo: TextureRect
 var progreso: ProgressBar
 var estado: Label
 var cerrar: Callable
+var lamina: Control
+var foco_pedido: bool = false
+const ACENTOS = ["70cdd6","a7cf70","a2bd65","a3c9d7","70cdd6","eac66d"]
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	resized.connect(_ajustar_lamina)
 func construir(titulo: String, imagen: String = "") -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	fondo = TextureRect.new()
@@ -18,7 +22,7 @@ func construir(titulo: String, imagen: String = "") -> void:
 	add_child(fondo)
 	cambiar_imagen("L01" if imagen.is_empty() else imagen)
 	var velo := ColorRect.new()
-	velo.color = Color(0.015,0.055,0.07,0.76)
+	velo.color = Color(0.015,0.055,0.07,0.90)
 	velo.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	velo.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(velo)
@@ -40,7 +44,9 @@ func construir(titulo: String, imagen: String = "") -> void:
 	var marca := Label.new()
 	marca.text = "GUARDIÁN DEL PLANETA · " + titulo
 	marca.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	marca.add_theme_color_override("font_color",Color("a7cf70"))
+	var mundo: int = clampi((int(imagen.trim_prefix("L"))-1)/3+1,1,5) if imagen.begins_with("L") else 0
+	marca.add_theme_color_override("font_color",Color(ACENTOS[mundo]))
+	marca.add_theme_font_override("font",preload("res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf"))
 	marca.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	cabecera.add_child(marca)
 	var scroll := ScrollContainer.new()
@@ -65,6 +71,7 @@ func texto(contenido: String) -> Label:
 	var l := Label.new()
 	l.text = contenido
 	l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	l.add_theme_color_override("font_color",Color("f1e8c9"))
 	columna.add_child(l)
 	return l
 func foto(id: String) -> void:
@@ -79,11 +86,15 @@ func foto(id: String) -> void:
 func boton(titulo: String, callback: Callable, habilitado: bool = true) -> Button:
 	var b := Button.new()
 	b.text = titulo
-	b.custom_minimum_size = Vector2(170,52)
+	b.custom_minimum_size = Vector2(170,56)
+	if is_instance_valid(lamina):
+		b.custom_minimum_size = Vector2(190,68)
+		b.add_theme_font_size_override("font_size",int(30*[1.0,1.2,1.4][Configuracion.texto_grande]))
 	b.disabled = not habilitado
 	b.pressed.connect(callback)
 	acciones.add_child(b)
-	if acciones.get_child_count() == 1 and habilitado:
+	if habilitado and not foco_pedido:
+		foco_pedido = true
 		_foco_seguro.call_deferred(weakref(b))
 	return b
 func _input(event: InputEvent) -> void:
@@ -94,3 +105,49 @@ func _input(event: InputEvent) -> void:
 func _foco_seguro(referencia: WeakRef) -> void:
 	var b: Control = referencia.get_ref()
 	if b != null and b.is_inside_tree(): b.grab_focus()
+
+func construir_lamina(ruta: String, aclaracion: String = "") -> void:
+	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	var negro := ColorRect.new()
+	negro.color = Color("071e2b")
+	negro.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	add_child(negro)
+	lamina = Control.new()
+	lamina.size = Vector2(1920,1080)
+	add_child(lamina)
+	var imagen := TextureRect.new()
+	imagen.texture = load(ruta)
+	imagen.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	imagen.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	imagen.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	imagen.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	lamina.add_child(imagen)
+	var pie := VBoxContainer.new()
+	pie.position = Vector2(32,944)
+	pie.size = Vector2(1856,120)
+	pie.add_theme_constant_override("separation",4)
+	lamina.add_child(pie)
+	if not aclaracion.is_empty():
+		var nota := Label.new()
+		nota.text = aclaracion
+		nota.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		nota.add_theme_font_size_override("font_size",26)
+		nota.add_theme_color_override("font_color",Color("eac66d"))
+		pie.add_child(nota)
+	acciones = HFlowContainer.new()
+	acciones.alignment = FlowContainer.ALIGNMENT_CENTER
+	acciones.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	acciones.add_theme_constant_override("h_separation",14)
+	pie.add_child(acciones)
+	Configuracion.aplicar_texto(self)
+	_ajustar_lamina()
+func _ajustar_lamina() -> void:
+	if not is_instance_valid(lamina): return
+	var factor: float = minf(size.x/1920.0,size.y/1080.0)
+	lamina.scale = Vector2.ONE*factor
+	lamina.position = (size-Vector2(1920,1080)*factor)*0.5
+func seccion(titulo: String) -> Label:
+	var l: Label = texto(titulo)
+	l.add_theme_font_override("font",preload("res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf"))
+	l.add_theme_font_size_override("font_size",int(34*[1.0,1.2,1.4][Configuracion.texto_grande]))
+	return l
