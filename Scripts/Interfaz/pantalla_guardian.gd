@@ -22,7 +22,7 @@ func construir(titulo: String, imagen: String = "") -> void:
 	add_child(fondo)
 	cambiar_imagen("L01" if imagen.is_empty() else imagen)
 	var velo := ColorRect.new()
-	velo.color = Color(0.015,0.055,0.07,0.90)
+	velo.color = Color(0.035,0.09,0.15,0.82)
 	velo.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	velo.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(velo)
@@ -42,11 +42,12 @@ func construir(titulo: String, imagen: String = "") -> void:
 	logo.custom_minimum_size = Vector2(96,64)
 	cabecera.add_child(logo)
 	var marca := Label.new()
-	marca.text = "GUARDIÁN DEL PLANETA · " + titulo
+	marca.text = titulo
 	marca.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	var mundo: int = clampi((int(imagen.trim_prefix("L"))-1)/3+1,1,5) if imagen.begins_with("L") else 0
 	marca.add_theme_color_override("font_color",Color(ACENTOS[mundo]))
 	marca.add_theme_font_override("font",preload("res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf"))
+	marca.add_theme_font_size_override("font_size",30)
 	marca.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	cabecera.add_child(marca)
 	var scroll := ScrollContainer.new()
@@ -71,7 +72,7 @@ func texto(contenido: String) -> Label:
 	var l := Label.new()
 	l.text = contenido
 	l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	l.add_theme_color_override("font_color",Color("f1e8c9"))
+	l.add_theme_color_override("font_color",Color("eff6fb"))
 	columna.add_child(l)
 	return l
 func foto(id: String) -> void:
@@ -89,7 +90,12 @@ func boton(titulo: String, callback: Callable, habilitado: bool = true) -> Butto
 	b.custom_minimum_size = Vector2(170,56)
 	if is_instance_valid(lamina):
 		b.custom_minimum_size = Vector2(190,68)
-		b.add_theme_font_size_override("font_size",int(30*[1.0,1.2,1.4][Configuracion.texto_grande]))
+		b.add_theme_font_size_override("font_size",int(26*[1.0,1.2,1.4][Configuracion.texto_grande]))
+	if titulo in ["Continuar","Siguiente","Entendido","Continuar explorando","Reproducir"]:
+		b.theme_type_variation = &"AccionPrincipal"
+	elif titulo == "Reiniciar aventura":
+		b.theme_type_variation = &"AccionPeligro"
+	b.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 	b.disabled = not habilitado
 	b.pressed.connect(callback)
 	acciones.add_child(b)

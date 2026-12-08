@@ -198,7 +198,6 @@ offset_top = 271.0
 offset_right = 1350.0
 offset_bottom = 763.0
 mouse_filter = 2
-theme_override_styles/panel = SubResource("mainpanel")
 
 [node name="CabeceraSonido" type="Panel" parent="PanelOpciones" unique_id=1165923283]
 layout_mode = 1
@@ -403,39 +402,22 @@ theme_override_fonts/font = ExtResource("fredoka_semibold")
 
 [node name="Volver" type="Button" parent="." unique_id=311428728]
 layout_mode = 1
-offset_left = 627.0
+offset_left = 600.0
 offset_top = 794.0
-offset_right = 950.0
+offset_right = 830.0
 offset_bottom = 867.0
 mouse_default_cursor_shape = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("fredoka_bold")
-theme_override_font_sizes/font_size = 27
-theme_override_styles/normal = SubResource("red_normal")
-theme_override_styles/pressed = SubResource("red_pressed")
-theme_override_styles/hover = SubResource("red_hover")
-theme_override_styles/focus = SubResource("red_focus")
-text = "↶   VOLVER"
+text = "Volver"
 
 [node name="Aplicar" type="Button" parent="." unique_id=1766930491]
 layout_mode = 1
-offset_left = 977.0
+theme_type_variation = &"AccionPrincipal"
+offset_left = 1120.0
 offset_top = 794.0
-offset_right = 1322.0
+offset_right = 1350.0
 offset_bottom = 867.0
 mouse_default_cursor_shape = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("fredoka_bold")
-theme_override_font_sizes/font_size = 27
-theme_override_styles/normal = SubResource("green_normal")
-theme_override_styles/pressed = SubResource("green_pressed")
-theme_override_styles/hover = SubResource("green_hover")
-theme_override_styles/focus = SubResource("green_focus")
-text = "✓   APLICAR"
+text = "Aplicar"
 
 [node name="MusicaMenu" type="AudioStreamPlayer" parent="." unique_id=663502054]
 stream = ExtResource("music")

@@ -14,9 +14,9 @@ func _ready() -> void:
     $Aplicar.pressed.connect(_aplicar)
     _cargar()
     var acceso := Button.new()
-    acceso.text = "Accesibilidad y calidad"
-    acceso.position = Vector2(80,760)
-    acceso.custom_minimum_size = Vector2(360,60)
+    acceso.text = "Accesibilidad"
+    acceso.position = Vector2(850,794)
+    acceso.custom_minimum_size = Vector2(250,73)
     add_child(acceso)
     acceso.pressed.connect(NavegacionGuardian.opciones_accesibles)
     Configuracion.aplicar_texto(self)

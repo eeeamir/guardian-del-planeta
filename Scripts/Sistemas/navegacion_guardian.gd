@@ -212,6 +212,7 @@ func manual_guardian(categoria: String = "General") -> void:
 		tab.custom_minimum_size = Vector2(190,56)
 		tab.toggle_mode = true
 		tab.button_pressed = cat == categoria
+		if cat == categoria: tab.theme_type_variation = &"AccionPrincipal"
 		tab.pressed.connect(manual_guardian.bind(cat))
 		categorias.add_child(tab)
 	var tarjetas := HFlowContainer.new()
@@ -224,13 +225,7 @@ func manual_guardian(categoria: String = "General") -> void:
 		var libre: bool = disponible(id)
 		var tarjeta := PanelContainer.new()
 		tarjeta.custom_minimum_size = Vector2(360,0)
-		var estilo := StyleBoxFlat.new()
-		estilo.bg_color = Color("103542")
-		estilo.border_color = Color("237f91")
-		estilo.set_border_width_all(2)
-		estilo.set_corner_radius_all(16)
-		for lado in ["left","right","top","bottom"]: estilo.set("content_margin_"+lado,16.0)
-		tarjeta.add_theme_stylebox_override("panel",estilo)
+		# La tarjeta hereda el tema común de menús.
 		tarjetas.add_child(tarjeta)
 		var caja := VBoxContainer.new()
 		caja.add_theme_constant_override("separation",12)
@@ -250,10 +245,13 @@ func manual_guardian(categoria: String = "General") -> void:
 		var titulo := Label.new()
 		titulo.text = String(d.titulo) if libre else "Pendiente de descubrir"
 		titulo.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-		titulo.custom_minimum_size.x = 300
+		titulo.custom_minimum_size = Vector2(300,70)
+		titulo.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		caja.add_child(titulo)
 		var b := Button.new()
-		b.text = "Abrir · "+String(id) if libre else "Completa el capítulo anterior"
+		b.text = "Abrir" if libre else "Bloqueado"
+		b.tooltip_text = "" if libre else "Completa el capítulo anterior"
+		b.theme_type_variation = &"AccionPrincipal"
 		b.custom_minimum_size.y = 56
 		b.disabled = not libre
 		b.pressed.connect(mostrar_contenido.bind(id,Callable(),true))
@@ -264,7 +262,10 @@ func creditos() -> void:
 	var desde_final: bool = is_instance_valid(pantalla) and pantalla.get_meta("contenido_id","") == "C06"
 	var p = abrir("Créditos","FIN01")
 	p.seccion("GUARDIÁN DEL PLANETA 3D")
-	p.texto("Diseñador del juego · Daniel Dominguez\nProgramador · Ismael Ramos\nArtista · Edgar Lorenzo\nSonidista · Abdiel Badillo\nProductora · Madeleine Velásquez")
+	p.seccion("Equipo de desarrollo")
+	for integrante in ["Diseñador del juego · Daniel Dominguez","Programador · Ismael Ramos","Artista · Edgar Lorenzo","Sonidista · Abdiel Badillo","Productora · Madeleine Velásquez"]:
+		var linea = p.texto(integrante)
+		linea.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	p.texto("Universidad Tecnológica de Panamá\nFacultad de Ingeniería de Sistemas Computacionales\nAsignatura: Animación y Producción Digital\nProfesor: Samuel Jiménez\nSegundo semestre de 2026")
 	p.texto("Tipografía Fredoka · SIL Open Font License 1.1.")
 	p.boton("Volver",func():
