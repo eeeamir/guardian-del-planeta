@@ -36,6 +36,8 @@ window/stretch/mode="canvas_items"
 
 [gui]
 
+theme/custom="res://Scenes/Interfaz/tema_menus.tres"
+
 theme/custom_font="res://Assets/Fonts/Fredoka/Fredoka-Regular.ttf"
 
 [input]
