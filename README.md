@@ -10,7 +10,7 @@ El jugador asume el papel de un guardián equipado con herramientas tecnológica
 
 - Estilo visual 3D Low Poly.
 - Cámara isométrica.
-- Mundos 1 y 2 con tres niveles jugables cada uno y dificultad progresiva.
+- Cinco mundos, quince niveles jugables y cinco jefes con dificultad progresiva.
 - Sistema de combate mediante el EcoBláster.
 - Recolección y clasificación interactiva de residuos.
 - Sistema de vida, stamina y energía para las botas.
@@ -38,7 +38,17 @@ Se desbloquea al derrotar al Rey Basurón. El resultado se guarda en la partida 
 | 02 | Incendios en la arboleda | Apaga incendios y desactiva máquinas incendiarias. |
 | 03 | Tronchador | Recupera la vegetación, desactiva los módulos de combate y expón el núcleo. |
 
-El EcoBláster forestal dispone de Limpieza, Sembrador, Riego y Desarmador. Los niveles comienzan directamente; los tutoriales audiovisuales quedan para una integración posterior.
+El EcoBláster forestal dispone de Limpieza y riego, y Sembrador. El agua también enfría y desactiva las máquinas según su estado.
+
+## Mundos 3, 4 y 5
+
+| Mundo | Entorno | Jefe |
+|---|---|---|
+| 3 | Ciudad y contaminación del aire | Señor Smog |
+| 4 | Costa y ecosistema marino | Kraken |
+| 5 | Atmósfera y plataformas aéreas | Solaris |
+
+Cada mundo contiene tres niveles. La progresión incorpora purificación, captura con red, estabilización, navegación acuática y vuelo según el nivel. Cada nivel conserva su baliza y el sistema de reanudación.
 
 ## 👾 Enemigos
 
@@ -59,17 +69,15 @@ Jefe final del Mundo 1. Su combate se divide en tres fases:
 
 Herramienta tecnológica diseñada para combatir la contaminación sin destruir el medio ambiente.
 
-Cuenta con cinco modos previstos para la progresión del videojuego:
+Los modos se habilitan según el mundo y sus objetivos:
 
 | Herramienta | Función | Estado |
 |---|---|---|
-| Limpieza | Neutralizar la contaminación | Disponible |
-| Sembrador | Sembrar brotes | Mundo 2 |
-| Riego | Regar, apagar incendios y enfriar máquinas | Mundo 2 |
-| Desarmador | Desactivar maquinaria enfriada | Mundo 2 |
-| Purificar | Purificar espacios contaminados | Futuro |
-| Red | Capturar elementos contaminantes | Futuro |
-| Estabilizar | Estabilizar zonas afectadas | Futuro |
+| Limpieza / Limpieza y riego | Neutralizar contaminación, regar, enfriar y desactivar según el mundo | Disponible |
+| Sembrador | Sembrar brotes | Mundos 2 y 5 |
+| Purificador | Purificar espacios contaminados | Mundos 3 y 5 |
+| Red | Capturar elementos contaminantes | Mundo 4 |
+| Estabilizador | Estabilizar zonas afectadas | Mundo 5 |
 
 ## ♻️ Sistema de reciclaje
 
@@ -113,18 +121,24 @@ Guardian del Planeta/
 ├── Audio/           # Música y efectos sonoros
 ├── Img/             # Recursos gráficos
 ├── Scenes/          # Escenarios, personajes y menús
-├── Scripts/         # Lógica y sistemas del videojuego
+├── Scripts/         # Mundo1–5, Personajes y Sistemas compartidos
+├── Tests/           # Regresión, contratos y perfiles de rendimiento aislados
+├── Tools/           # Importación, optimización y herramientas de autoría
+├── Art/             # Fuentes de autoría; fuera de la exportación
+├── Docs/            # Documentación y evidencias; fuera de la exportación
 └── project.godot    # Configuración del proyecto
 ```
 
 ## 🚀 Instalación y ejecución
 
 1. Clonar o descargar este repositorio.
-2. Abrir Godot Engine 4.
+2. Abrir Godot Engine 4.7.2, edición estándar (sin .NET) para exportar a Web.
 3. Seleccionar la opción Importar.
 4. Buscar el archivo `project.godot`.
 5. Esperar a que Godot importe los recursos.
 6. Presionar F6 para ejecutar una escena o F5 para iniciar el videojuego.
+
+Para exportar, instalar las plantillas oficiales de la misma versión y usar el preset **Web**. `Docs`, `Tests`, `Tools` y las fuentes de `Art` quedan fuera del paquete; permanecen en el repositorio para mantenimiento y validación.
 
 ## 🎓 Propósito educativo
 
@@ -132,14 +146,14 @@ El proyecto busca demostrar que los videojuegos pueden utilizarse como herramien
 
 ## 📌 Estado del proyecto
 
-- [x] Mundo 1 con tres niveles jugables.
+- [x] Cinco mundos con tres niveles jugables cada uno.
 - [x] Sistema de combate y movimiento.
 - [x] Sistema de reciclaje.
 - [x] Enemigos y jefe final.
 - [x] Interfaz personalizada.
 - [x] Cinemáticas de presentación y derrota.
-- [ ] Desarrollo de nuevos mundos.
-- [ ] Implementación de herramientas adicionales.
+- [x] Herramientas y sistemas específicos de los cinco mundos.
+- [ ] Aceptación humana completa de los quince niveles.
 
 ## 👥 Desarrollo
 
