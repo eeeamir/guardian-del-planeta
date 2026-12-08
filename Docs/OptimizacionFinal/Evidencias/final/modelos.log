@@ -1,0 +1,105 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+PASS | HUD recibe cambios reales sin omitir texto dinámico del inventario
+SOLARIS RENDER {"antes":{"mallas":18,"superficies":54,"triangulos":17668},"despues":{"mallas":11,"superficies":26,"triangulos":17668},"fuentes":15,"grupos":8}
+PASS | Solaris agrupa piezas rígidas sin sustituir pivotes
+PASS | doce poses de alas/brazos conservan matrices (error 0.00000101152432)
+PASS | ocultar una pieza no genera una base/Quaternion inválido
+PASS | transparencia de cámara usa la pieza original sin duplicarla
+PASS | la pieza vuelve a su render agrupado al restaurar cámara
+PASS | restauración final recupera originales y materiales
+PASS | colores compatibles reducen dos superficies a una
+PASS | instancias comparten resultado de caché
+PASS | cambiar un material invalida la firma de caché
+PASS | roughness diferente impide agrupar
+PASS | firma conserva precisión de emisión sin redondeo de Color
+PASS | transparencia conserva orden y material
+PASS | descargar instancias libera la malla optimizada de la caché
+PASS | recurso prioritario Mundo 2/Contaminacion/N27_Arbol_llamas.fbx
+PASS | triángulos preservados Mundo 2/Contaminacion/N27_Arbol_llamas.fbx
+PASS | límites preservados Mundo 2/Contaminacion/N27_Arbol_llamas.fbx
+PASS | pivotes preservados Mundo 2/Contaminacion/N27_Arbol_llamas.fbx
+PASS | recurso prioritario Mundo 2/Contaminacion/N28_Tronco_incendiado.fbx
+PASS | triángulos preservados Mundo 2/Contaminacion/N28_Tronco_incendiado.fbx
+PASS | límites preservados Mundo 2/Contaminacion/N28_Tronco_incendiado.fbx
+PASS | pivotes preservados Mundo 2/Contaminacion/N28_Tronco_incendiado.fbx
+PASS | recurso prioritario Mundo 2/Contaminacion/O09_Foco_incendio.fbx
+PASS | triángulos preservados Mundo 2/Contaminacion/O09_Foco_incendio.fbx
+PASS | límites preservados Mundo 2/Contaminacion/O09_Foco_incendio.fbx
+PASS | pivotes preservados Mundo 2/Contaminacion/O09_Foco_incendio.fbx
+PASS | recurso prioritario Mundo 2/Funcionales/N32_Parcela_siembra.fbx
+PASS | triángulos preservados Mundo 2/Funcionales/N32_Parcela_siembra.fbx
+PASS | límites preservados Mundo 2/Funcionales/N32_Parcela_siembra.fbx
+PASS | pivotes preservados Mundo 2/Funcionales/N32_Parcela_siembra.fbx
+PASS | recurso prioritario Mundo 2/Funcionales/O11_Dispositivo_sembrador.fbx
+PASS | triángulos preservados Mundo 2/Funcionales/O11_Dispositivo_sembrador.fbx
+PASS | límites preservados Mundo 2/Funcionales/O11_Dispositivo_sembrador.fbx
+PASS | pivotes preservados Mundo 2/Funcionales/O11_Dispositivo_sembrador.fbx
+PASS | recurso prioritario Mundo 2/Obstaculos/N43_Roca_mediana.fbx
+PASS | triángulos preservados Mundo 2/Obstaculos/N43_Roca_mediana.fbx
+PASS | límites preservados Mundo 2/Obstaculos/N43_Roca_mediana.fbx
+PASS | pivotes preservados Mundo 2/Obstaculos/N43_Roca_mediana.fbx
+PASS | recurso prioritario Mundo 2/Obstaculos/N46_Flor_silvestre.fbx
+PASS | triángulos preservados Mundo 2/Obstaculos/N46_Flor_silvestre.fbx
+PASS | límites preservados Mundo 2/Obstaculos/N46_Flor_silvestre.fbx
+PASS | pivotes preservados Mundo 2/Obstaculos/N46_Flor_silvestre.fbx
+PASS | recurso prioritario Mundo 2/Obstaculos/N48_Raices_obstaculo.fbx
+PASS | triángulos preservados Mundo 2/Obstaculos/N48_Raices_obstaculo.fbx
+PASS | límites preservados Mundo 2/Obstaculos/N48_Raices_obstaculo.fbx
+PASS | pivotes preservados Mundo 2/Obstaculos/N48_Raices_obstaculo.fbx
+PASS | recurso prioritario Mundo 3/Contaminacion/N34_Nube_smog_densa.fbx
+PASS | triángulos preservados Mundo 3/Contaminacion/N34_Nube_smog_densa.fbx
+PASS | límites preservados Mundo 3/Contaminacion/N34_Nube_smog_densa.fbx
+PASS | pivotes preservados Mundo 3/Contaminacion/N34_Nube_smog_densa.fbx
+PASS | recurso prioritario Mundo 3/Funcionales/O14_Cubo_de_aire_limpio.fbx
+PASS | triángulos preservados Mundo 3/Funcionales/O14_Cubo_de_aire_limpio.fbx
+PASS | límites preservados Mundo 3/Funcionales/O14_Cubo_de_aire_limpio.fbx
+PASS | pivotes preservados Mundo 3/Funcionales/O14_Cubo_de_aire_limpio.fbx
+PASS | recurso prioritario Mundo 4/Contaminacion/N23_Red_enredada.fbx
+PASS | triángulos preservados Mundo 4/Contaminacion/N23_Red_enredada.fbx
+PASS | límites preservados Mundo 4/Contaminacion/N23_Red_enredada.fbx
+PASS | pivotes preservados Mundo 4/Contaminacion/N23_Red_enredada.fbx
+PASS | recurso prioritario Mundo 4/Contaminacion/O07_Residuos_marinos_flotantes.fbx
+PASS | triángulos preservados Mundo 4/Contaminacion/O07_Residuos_marinos_flotantes.fbx
+PASS | límites preservados Mundo 4/Contaminacion/O07_Residuos_marinos_flotantes.fbx
+PASS | pivotes preservados Mundo 4/Contaminacion/O07_Residuos_marinos_flotantes.fbx
+PASS | recurso prioritario Mundo 4/Enemigos/O15_Barco_contaminante.fbx
+PASS | triángulos preservados Mundo 4/Enemigos/O15_Barco_contaminante.fbx
+PASS | límites preservados Mundo 4/Enemigos/O15_Barco_contaminante.fbx
+PASS | pivotes preservados Mundo 4/Enemigos/O15_Barco_contaminante.fbx
+PASS | recurso prioritario Mundo 4/Enemigos/O16_Maquina_submarina_contaminante.fbx
+PASS | triángulos preservados Mundo 4/Enemigos/O16_Maquina_submarina_contaminante.fbx
+PASS | límites preservados Mundo 4/Enemigos/O16_Maquina_submarina_contaminante.fbx
+PASS | pivotes preservados Mundo 4/Enemigos/O16_Maquina_submarina_contaminante.fbx
+PASS | recurso prioritario Mundo 4/Fauna/N27_Tortuga_atrapada.fbx
+PASS | triángulos preservados Mundo 4/Fauna/N27_Tortuga_atrapada.fbx
+PASS | límites preservados Mundo 4/Fauna/N27_Tortuga_atrapada.fbx
+PASS | pivotes preservados Mundo 4/Fauna/N27_Tortuga_atrapada.fbx
+PASS | recurso prioritario Mundo 4/Jefes/O17_Original.glb
+PASS | triángulos preservados Mundo 4/Jefes/O17_Original.glb
+PASS | límites preservados Mundo 4/Jefes/O17_Original.glb
+PASS | pivotes preservados Mundo 4/Jefes/O17_Original.glb
+PASS | recurso prioritario Mundo 5/Enemigos/O17_Enemigo_volador_atmosferico.fbx
+PASS | triángulos preservados Mundo 5/Enemigos/O17_Enemigo_volador_atmosferico.fbx
+PASS | límites preservados Mundo 5/Enemigos/O17_Enemigo_volador_atmosferico.fbx
+PASS | pivotes preservados Mundo 5/Enemigos/O17_Enemigo_volador_atmosferico.fbx
+PASS | recurso prioritario Mundo 5/Funcionales/N16_Nodo_inestable.fbx
+PASS | triángulos preservados Mundo 5/Funcionales/N16_Nodo_inestable.fbx
+PASS | límites preservados Mundo 5/Funcionales/N16_Nodo_inestable.fbx
+PASS | pivotes preservados Mundo 5/Funcionales/N16_Nodo_inestable.fbx
+PASS | recurso prioritario Mundo 5/Funcionales/O05_Escudo_atmosferico_fracturado.fbx
+PASS | triángulos preservados Mundo 5/Funcionales/O05_Escudo_atmosferico_fracturado.fbx
+PASS | límites preservados Mundo 5/Funcionales/O05_Escudo_atmosferico_fracturado.fbx
+PASS | pivotes preservados Mundo 5/Funcionales/O05_Escudo_atmosferico_fracturado.fbx
+PASS | recurso prioritario Mundo 5/Jefes/O19_Original.glb
+PASS | triángulos preservados Mundo 5/Jefes/O19_Original.glb
+PASS | límites preservados Mundo 5/Jefes/O19_Original.glb
+PASS | pivotes preservados Mundo 5/Jefes/O19_Original.glb
+PASS | recurso prioritario Mundo 1/Enemigos/Rey Basuron.fbx
+PASS | triángulos preservados Mundo 1/Enemigos/Rey Basuron.fbx
+PASS | límites preservados Mundo 1/Enemigos/Rey Basuron.fbx
+PASS | pivotes preservados Mundo 1/Enemigos/Rey Basuron.fbx
+PASS | recurso prioritario Mundo 2/Enemigos/Tronchador.fbx
+PASS | triángulos preservados Mundo 2/Enemigos/Tronchador.fbx
+PASS | límites preservados Mundo 2/Enemigos/Tronchador.fbx
+PASS | pivotes preservados Mundo 2/Enemigos/Tronchador.fbx

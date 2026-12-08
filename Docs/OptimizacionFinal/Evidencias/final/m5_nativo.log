@@ -1,0 +1,164 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Your video card drivers are known to have low quality OpenGL 3.3 support, switching to ANGLE.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8229)
+OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: aaebda1c5a40) - Compatibility - Using Device: Google Inc. (Intel) - ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)
+
+PASS M5 | carga res://Scenes/Mundo5/nivel_1_vuelo.tscn
+PASS M5 | 5-1 identificador
+PASS M5 | 5-1 tres EcoDatos
+PASS M5 | 5-1 salida inicialmente bloqueada
+PASS M5 | 5-1 baliza guarda sin recargar
+PASS M5 | 5-1 checkpoint
+PASS M5 | 5-1 baliza de un solo uso
+PASS M5 | 5-1 aterrizaje lógico requerido V01
+PASS M5 | 5-1 rechazo modo N01
+PASS M5 | 5-1 N01 Estabilizador
+PASS M5 | 5-1 rechazo modo N02
+PASS M5 | 5-1 N02 Estabilizador
+PASS M5 | 5-1 rechazo modo AX01
+PASS M5 | 5-1 AX01 Estabilizador
+PASS M5 | 5-1 rechazo modo AX01
+PASS M5 | 5-1 AX01 Limpieza
+PASS M5 | 5-1 aterrizaje lógico requerido V02
+PASS M5 | 5-1 rechazo modo N03
+PASS M5 | 5-1 N03 Estabilizador
+PASS M5 | 5-1 rechazo modo N04
+PASS M5 | 5-1 N04 Estabilizador
+PASS M5 | 5-1 rechazo modo E01
+PASS M5 | 5-1 E01 Estabilizador
+PASS M5 | 5-1 rechazo modo AX02
+PASS M5 | 5-1 AX02 Estabilizador
+PASS M5 | 5-1 rechazo modo E01
+PASS M5 | 5-1 E01 Limpieza
+PASS M5 | 5-1 rechazo modo AX02
+PASS M5 | 5-1 AX02 Limpieza
+PASS M5 | 5-1 objetivos obligatorios terminados
+PASS M5 | 5-1 denominador estable
+PASS M5 | 5-1 salida habilitada
+PASS M5 | 5-1 opcional N05
+PASS M5 | 5-1 100 % lógico con opcionales y reciclaje
+PASS M5 | 5-1 inventario vacío no duplica clasificación
+PASS M5 | 5-1 resultado persistente
+PASS M5 | carga res://Scenes/Mundo5/nivel_2_escudos.tscn
+PASS M5 | 5-2 identificador
+PASS M5 | 5-2 tres EcoDatos
+PASS M5 | 5-2 salida inicialmente bloqueada
+PASS M5 | 5-2 baliza guarda sin recargar
+PASS M5 | 5-2 checkpoint
+PASS M5 | 5-2 baliza de un solo uso
+PASS M5 | 5-2 aterrizaje lógico requerido V01
+PASS M5 | 5-2 rechazo modo S01
+PASS M5 | 5-2 S01 Estabilizador
+PASS M5 | 5-2 rechazo modo N01
+PASS M5 | 5-2 N01 Estabilizador
+PASS M5 | 5-2 rechazo modo AX01
+PASS M5 | 5-2 AX01 Estabilizador
+PASS M5 | 5-2 rechazo modo AX02
+PASS M5 | 5-2 AX02 Estabilizador
+PASS M5 | 5-2 rechazo modo S01
+PASS M5 | 5-2 S01 Estabilizador
+PASS M5 | 5-2 rechazo modo AX01
+PASS M5 | 5-2 AX01 Limpieza
+PASS M5 | 5-2 rechazo modo AX02
+PASS M5 | 5-2 AX02 Limpieza
+PASS M5 | 5-2 aterrizaje lógico requerido V02
+PASS M5 | 5-2 rechazo modo S02
+PASS M5 | 5-2 S02 Estabilizador
+PASS M5 | 5-2 rechazo modo E01
+PASS M5 | 5-2 E01 Estabilizador
+PASS M5 | 5-2 rechazo modo S03
+PASS M5 | 5-2 S03 Estabilizador
+PASS M5 | 5-2 rechazo modo AX03
+PASS M5 | 5-2 AX03 Estabilizador
+PASS M5 | 5-2 rechazo modo S02
+PASS M5 | 5-2 S02 Estabilizador
+PASS M5 | 5-2 rechazo modo E01
+PASS M5 | 5-2 E01 Limpieza
+PASS M5 | 5-2 rechazo modo S03
+PASS M5 | 5-2 S03 Estabilizador
+PASS M5 | 5-2 rechazo modo AX03
+PASS M5 | 5-2 AX03 Limpieza
+PASS M5 | 5-2 objetivos obligatorios terminados
+PASS M5 | 5-2 denominador estable
+PASS M5 | 5-2 salida habilitada
+PASS M5 | 5-2 opcional N02
+PASS M5 | 5-2 100 % lógico con opcionales y reciclaje
+PASS M5 | 5-2 inventario vacío no duplica clasificación
+PASS M5 | 5-2 resultado persistente
+PASS M5 | carga res://Scenes/Mundo5/nivel_3_solaris.tscn
+PASS M5 | 5-3 identificador
+PASS M5 | 5-3 tres EcoDatos
+PASS M5 | 5-3 salida inicialmente bloqueada
+PASS M5 | 5-3 baliza guarda sin recargar
+PASS M5 | 5-3 checkpoint
+PASS M5 | 5-3 baliza de un solo uso
+PASS M5 | 5-3 rechazo modo R01
+PASS M5 | 5-3 R01 Limpieza
+PASS M5 | 5-3 rechazo modo AX01
+PASS M5 | 5-3 AX01 Estabilizador
+PASS M5 | 5-3 rechazo modo AX02
+PASS M5 | 5-3 AX02 Estabilizador
+PASS M5 | 5-3 rechazo modo AX01
+PASS M5 | 5-3 AX01 Limpieza
+PASS M5 | 5-3 rechazo modo AX02
+PASS M5 | 5-3 AX02 Limpieza
+PASS M5 | 5-3 aterrizaje lógico requerido V01
+PASS M5 | 5-3 rechazo modo R02
+PASS M5 | 5-3 R02 Limpieza
+PASS M5 | 5-3 rechazo modo R03
+PASS M5 | 5-3 R03 Limpieza
+PASS M5 | 5-3 fase guardada
+PASS M5 | carga res://Scenes/Mundo5/nivel_3_solaris.tscn
+PASS M5 | 5-3 fase restaurada
+PASS M5 | 5-3 XP sin duplicación
+PASS M5 | 5-3 rechazo modo P01
+PASS M5 | 5-3 P01 Sembrador
+PASS M5 | 5-3 rechazo modo P02
+PASS M5 | 5-3 P02 Sembrador
+PASS M5 | 5-3 rechazo modo P01
+PASS M5 | 5-3 P01 Limpieza
+PASS M5 | 5-3 rechazo modo P02
+PASS M5 | 5-3 P02 Limpieza
+PASS M5 | 5-3 rechazo modo N01
+PASS M5 | 5-3 N01 Estabilizador
+PASS M5 | 5-3 fase guardada
+PASS M5 | carga res://Scenes/Mundo5/nivel_3_solaris.tscn
+PASS M5 | 5-3 fase restaurada
+PASS M5 | 5-3 XP sin duplicación
+PASS M5 | 5-3 rechazo modo A01
+PASS M5 | 5-3 A01 Purificador
+PASS M5 | 5-3 rechazo modo A02
+PASS M5 | 5-3 A02 Purificador
+PASS M5 | 5-3 rechazo modo W01
+PASS M5 | 5-3 W01 Purificador
+PASS M5 | 5-3 rechazo modo W02
+PASS M5 | 5-3 W02 Purificador
+PASS M5 | 5-3 rechazo modo A02
+PASS M5 | 5-3 A02 Limpieza
+PASS M5 | 5-3 fase guardada
+PASS M5 | carga res://Scenes/Mundo5/nivel_3_solaris.tscn
+PASS M5 | 5-3 fase restaurada
+PASS M5 | 5-3 XP sin duplicación
+PASS M5 | 5-3 aterrizaje lógico requerido V02
+PASS M5 | 5-3 rechazo modo N02
+PASS M5 | 5-3 N02 Estabilizador
+PASS M5 | 5-3 rechazo modo N03
+PASS M5 | 5-3 N03 Estabilizador
+PASS M5 | 5-3 rechazo modo S01
+PASS M5 | 5-3 S01 Estabilizador
+PASS M5 | 5-3 rechazo modo S01
+PASS M5 | 5-3 S01 Estabilizador
+PASS M5 | 5-3 objetivos obligatorios terminados
+PASS M5 | 5-3 denominador estable
+PASS M5 | 5-3 salida habilitada
+PASS M5 | 5-3 minicinemática de derrota finalizada
+PASS M5 | 5-3 cámara y controles devueltos
+PASS M5 | 5-3 opcional N04
+PASS M5 | 5-3 opcional AX03
+PASS M5 | 5-3 opcional AX03
+PASS M5 | 5-3 opcional AX04
+PASS M5 | 5-3 opcional AX04
+PASS M5 | 5-3 100 % lógico con opcionales y reciclaje
+PASS M5 | 5-3 inventario vacío no duplica clasificación
+PASS M5 | 5-3 resultado persistente
+RESULTADO M5: 158/158 PASS; fallos=0

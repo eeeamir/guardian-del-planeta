@@ -1,0 +1,332 @@
+[
+  {
+    "archivo": "Mundo 2/Contaminacion/N27_Arbol_llamas.fbx",
+    "antes_importado": {
+      "triangulos": 1824,
+      "superficies": 48,
+      "mallas": 48
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 1,
+      "superficies": 3,
+      "triangulos": 1824
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 2/Contaminacion/N28_Tronco_incendiado.fbx",
+    "antes_importado": {
+      "triangulos": 2018,
+      "superficies": 88,
+      "mallas": 88
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 1,
+      "superficies": 3,
+      "triangulos": 2018
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 2/Contaminacion/O09_Foco_incendio.fbx",
+    "antes_importado": {
+      "triangulos": 2194,
+      "superficies": 64,
+      "mallas": 48
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 1,
+      "superficies": 3,
+      "triangulos": 2194
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 2/Funcionales/N32_Parcela_siembra.fbx",
+    "antes_importado": {
+      "triangulos": 2082,
+      "superficies": 27,
+      "mallas": 24
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 1,
+      "superficies": 1,
+      "triangulos": 2082
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 2/Funcionales/O11_Dispositivo_sembrador.fbx",
+    "antes_importado": {
+      "triangulos": 2870,
+      "superficies": 37,
+      "mallas": 37
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 1,
+      "superficies": 2,
+      "triangulos": 2870
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 2/Obstaculos/N43_Roca_mediana.fbx",
+    "antes_importado": {
+      "triangulos": 896,
+      "superficies": 21,
+      "mallas": 15
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 1,
+      "superficies": 1,
+      "triangulos": 896
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 2/Obstaculos/N46_Flor_silvestre.fbx",
+    "antes_importado": {
+      "triangulos": 1318,
+      "superficies": 27,
+      "mallas": 27
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 1,
+      "superficies": 1,
+      "triangulos": 1318
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 2/Obstaculos/N48_Raices_obstaculo.fbx",
+    "antes_importado": {
+      "triangulos": 1912,
+      "superficies": 46,
+      "mallas": 46
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 1,
+      "superficies": 1,
+      "triangulos": 1912
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 3/Contaminacion/N34_Nube_smog_densa.fbx",
+    "antes_importado": {
+      "triangulos": 1760,
+      "superficies": 40,
+      "mallas": 40
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 1,
+      "superficies": 1,
+      "triangulos": 1760
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 3/Funcionales/O14_Cubo_de_aire_limpio.fbx",
+    "antes_importado": {
+      "triangulos": 2450,
+      "superficies": 49,
+      "mallas": 49
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 1,
+      "superficies": 3,
+      "triangulos": 2450
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 4/Contaminacion/N23_Red_enredada.fbx",
+    "antes_importado": {
+      "triangulos": 1584,
+      "superficies": 68,
+      "mallas": 68
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 1,
+      "superficies": 1,
+      "triangulos": 1584
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 4/Contaminacion/O07_Residuos_marinos_flotantes.fbx",
+    "antes_importado": {
+      "triangulos": 2520,
+      "superficies": 90,
+      "mallas": 90
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 1,
+      "superficies": 3,
+      "triangulos": 2520
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 4/Enemigos/O15_Barco_contaminante.fbx",
+    "antes_importado": {
+      "triangulos": 1388,
+      "superficies": 47,
+      "mallas": 47
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 1,
+      "superficies": 3,
+      "triangulos": 1388
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 4/Enemigos/O16_Maquina_submarina_contaminante.fbx",
+    "antes_importado": {
+      "triangulos": 1812,
+      "superficies": 36,
+      "mallas": 36
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 3,
+      "superficies": 7,
+      "triangulos": 1812
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 4/Fauna/N27_Tortuga_atrapada.fbx",
+    "antes_importado": {
+      "triangulos": 2496,
+      "superficies": 70,
+      "mallas": 70
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 7,
+      "superficies": 7,
+      "triangulos": 2496
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 4/Jefes/O17_Original.glb",
+    "antes_importado": {
+      "triangulos": 72156,
+      "superficies": 296,
+      "mallas": 68
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 68,
+      "superficies": 124,
+      "triangulos": 72156
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 5/Enemigos/O17_Enemigo_volador_atmosferico.fbx",
+    "antes_importado": {
+      "triangulos": 1372,
+      "superficies": 35,
+      "mallas": 35
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 5,
+      "superficies": 12,
+      "triangulos": 1372
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 5/Funcionales/N16_Nodo_inestable.fbx",
+    "antes_importado": {
+      "triangulos": 1978,
+      "superficies": 44,
+      "mallas": 44
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 1,
+      "superficies": 4,
+      "triangulos": 1978
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 5/Funcionales/O05_Escudo_atmosferico_fracturado.fbx",
+    "antes_importado": {
+      "triangulos": 450,
+      "superficies": 21,
+      "mallas": 21
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 1,
+      "superficies": 6,
+      "triangulos": 450
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 5/Jefes/O19_Original.glb",
+    "antes_importado": {
+      "triangulos": 16348,
+      "superficies": 79,
+      "mallas": 17
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 17,
+      "superficies": 57,
+      "triangulos": 16348
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 1/Enemigos/Rey Basuron.fbx",
+    "antes_importado": {
+      "triangulos": 4202,
+      "superficies": 18,
+      "mallas": 1
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 1,
+      "superficies": 2,
+      "triangulos": 4202
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  },
+  {
+    "archivo": "Mundo 2/Enemigos/Tronchador.fbx",
+    "antes_importado": {
+      "triangulos": 6232,
+      "superficies": 15,
+      "mallas": 1
+    },
+    "despues_importado_y_agrupado": {
+      "mallas": 1,
+      "superficies": 15,
+      "triangulos": 6232
+    },
+    "limites_preservados": true,
+    "pivotes_preservados": true
+  }
+]

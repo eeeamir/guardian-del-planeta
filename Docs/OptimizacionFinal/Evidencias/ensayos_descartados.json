@@ -1,0 +1,14 @@
+{
+  "ensayos": [
+    "Primer prototipo de huesos: base nula al ocultar; corregido con escala cero tras pose válida y cubierto por QA.",
+    "Prototipo conjunto Kraken/Solaris no incorporado; implementación final específica de Solaris validada por separado.",
+    "Primer conjunto de limpieza restaurado; cuatro modelos conservados por contratos JSON de autoría."
+  ],
+  "modelos_conservados_por_contratos": [
+    "Assets/Mundo 4/Funcionales/N53_Barrera_contencion_modular.fbx",
+    "Assets/Mundo 4/Obstaculos/N47_Senal_marina.fbx",
+    "Assets/Mundo 5/Decoracion/N49_Pantalla_informativa_holografica.fbx",
+    "Assets/Mundo 5/Funcionales/N57_Limite_arena_barrera_energetica.fbx"
+  ],
+  "registros_experimentales_fuera_del_producto": "C:\\Users\\allan\\.codex\\tmp\\optimizacion_final_20261207\\ensayos_descartados"
+}

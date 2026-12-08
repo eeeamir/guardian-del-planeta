@@ -1,0 +1,1340 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Inicialización del proyecto (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Escaneando la estructura del archivo...[39m[0m
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Cargando nombres de clases globales...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verificando GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creando scripts de carga automática...[39m[0m
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Inicializando plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Iniciando escaneo de archivos...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1msavepack[22m | Started Empaquetando (102 steps)[39m[0m
+[   1% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Desenfunde y Disparo.fbx-6fc053e6bebf252620b3c7aa918229d8.scn[39m[0m
+[   1% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Animations/Desenfunde y Disparo.fbx.import[39m[0m
+[   1% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Disparo.fbx-93e159442de0ff0b369012563b347d3c.scn[39m[0m
+[   1% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Animations/Disparo.fbx.import[39m[0m
+[   1% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Jumping.fbx-a21971d91f70c1d496ac175af9280804.scn[39m[0m
+[   1% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Animations/Jumping.fbx.import[39m[0m
+[   1% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Running.fbx-c80ebb9f7815fb34d794c7e6795a1f7b.scn[39m[0m
+[   1% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Animations/Running.fbx.import[39m[0m
+[   1% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Fredoka-Bold.ttf-c44782a3deab31551634689f13b1db5f.fontdata[39m[0m
+[   1% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf.import[39m[0m
+[   1% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Fredoka-Light.ttf-8d95af03d85269580bac5e862eabdf7c.fontdata[39m[0m
+[   1% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Fonts/Fredoka/Fredoka-Light.ttf.import[39m[0m
+[   1% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Fredoka-Medium.ttf-cd3f88424d15435c60c2db1a611bb6c9.fontdata[39m[0m
+[   1% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf.import[39m[0m
+[   2% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Fredoka-Regular.ttf-407e5ec409fb55383ed658d4a991f939.fontdata[39m[0m
+[   2% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Fonts/Fredoka/Fredoka-Regular.ttf.import[39m[0m
+[   2% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Fredoka-SemiBold.ttf-9f11529260068c641c7123103a37cbbc.fontdata[39m[0m
+[   2% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf.import[39m[0m
+[   2% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Blaster.fbx-58b0df2b3f257f778bf030c534dcf531.scn[39m[0m
+[   2% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Guardian/Blaster.fbx.import[39m[0m
+[   2% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Blaster_0.png-de056aec7001b2578e2b81dfb956c9e9.s3tc.ctex[39m[0m
+[   2% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Guardian/Blaster_0.png.import[39m[0m
+[   2% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Guardian with Idle.fbx-9d2fb159ace4b996f2cb36e958ceda59.scn[39m[0m
+[   2% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Guardian/Guardian with Idle.fbx.import[39m[0m
+[   2% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Guardian with Idle_0.png-ce1e16177213ce543e7483b6c4587a05.s3tc.ctex[39m[0m
+[   2% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Guardian/Guardian with Idle_0.png.import[39m[0m
+[   2% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Acido.fbx-56a79cc96644d6c0ffeb522fcfb42750.scn[39m[0m
+[   2% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Basura/Acido.fbx.import[39m[0m
+[   3% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Botella de Vidrio.fbx-efd6033f55c55537ef687effbf75d10a.scn[39m[0m
+[   3% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Basura/Botella de Vidrio.fbx.import[39m[0m
+[   3% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Cartuchos de Basura.fbx-b22eafc5d1e60652b7265331ae736ce2.scn[39m[0m
+[   3% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Basura/Cartuchos de Basura.fbx.import[39m[0m
+[   3% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Lata de Frijoles.fbx-faba5e602738033c12ae93e3e83ceee2.scn[39m[0m
+[   3% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Basura/Lata de Frijoles.fbx.import[39m[0m
+[   3% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Materia Organica.fbx-5f560a60eb31cbf634a50bc8f9ba1b71.scn[39m[0m
+[   3% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Basura/Materia Organica.fbx.import[39m[0m
+[   3% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Monton de Basura2.fbx-a9318ae0e9beb1ccde5cd0cede99a53b.scn[39m[0m
+[   3% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Basura/Monton de Basura2.fbx.import[39m[0m
+[   3% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Monton de Basura.fbx-00ea9d49c738b8a5bb9cbacccc2c5a4d.scn[39m[0m
+[   3% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Basura/Monton de Basura.fbx.import[39m[0m
+[   4% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Banco de parque.fbx-2a7bba54e490e2a49e919fbe86027ece.scn[39m[0m
+[   4% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Decoracion/Banco de parque.fbx.import[39m[0m
+[   4% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Box.fbx-113634246511b5feaaf7ce44766c0aba.scn[39m[0m
+[   4% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Decoracion/Box.fbx.import[39m[0m
+[   4% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Muro.fbx-648fc246136ed2b215f9e25463cf10b2.scn[39m[0m
+[   4% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Decoracion/Muro.fbx.import[39m[0m
+[   4% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Muro_0.png-fba957f4d7afb0051c4a9cd2f6731192.s3tc.ctex[39m[0m
+[   4% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Decoracion/Muro_0.png.import[39m[0m
+[   4% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Poste de Luz.fbx-31d0b1b24d5b2fe6ae2286ea93b45895.scn[39m[0m
+[   4% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Decoracion/Poste de Luz.fbx.import[39m[0m
+[   4% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Valla de Metal.fbx-29e0fd76f38c15e0a05c32926411666f.scn[39m[0m
+[   4% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Decoracion/Valla de Metal.fbx.import[39m[0m
+[   4% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Apartamento.fbx-f4cfba6ad27918ce5f6cb5caf8f629dd.scn[39m[0m
+[   4% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Edificios/Apartamento.fbx.import[39m[0m
+[   5% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Azotea.fbx-a3c673de3772b5b9916c1f31030a28f8.scn[39m[0m
+[   5% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Edificios/Azotea.fbx.import[39m[0m
+[   5% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Edificio Comercial.fbx-a6970f69b77f0562099b7e6caf2c31c0.scn[39m[0m
+[   5% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Edificios/Edificio Comercial.fbx.import[39m[0m
+[   5% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Edificio.fbx-2f55079a58c45c5d73ab8eba8877df7e.scn[39m[0m
+[   5% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Edificios/Edificio.fbx.import[39m[0m
+[   5% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Universidad.fbx-9b32a516e8bec620c72a38c8ad7c5a75.scn[39m[0m
+[   5% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Edificios/Universidad.fbx.import[39m[0m
+[   5% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Universidad_0.png-76849808fd3599a9a5b1e6872291c713.s3tc.ctex[39m[0m
+[   5% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Edificios/Universidad_0.png.import[39m[0m
+[   5% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Bicho Volador.fbx-de0a3840c532788d8416b4c8e3adb623.scn[39m[0m
+[   5% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Enemigos/Bicho Volador.fbx.import[39m[0m
+[   5% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Mugrin.fbx-5e27b141264789b11d6362e0f009ebd5.scn[39m[0m
+[   5% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Enemigos/Mugrin.fbx.import[39m[0m
+[   6% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Rey Basuron.fbx-4a651d600ed6f0bec7c8702ae48a15fe.scn[39m[0m
+[   6% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Enemigos/Rey Basuron.fbx.import[39m[0m
+[   6% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Bote de Reciclaje.fbx-7763cae5b7baa73c6293f06f56ffa475.scn[39m[0m
+[   6% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Funcionales/Bote de Reciclaje.fbx.import[39m[0m
+[   6% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Compactadora.fbx-0664937edcfa29ba314a75254ed68c52.scn[39m[0m
+[   6% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Funcionales/Compactadora.fbx.import[39m[0m
+[   6% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Estacion de Reciclaje.fbx-2f7b338993f841035341f9f051d328f3.scn[39m[0m
+[   6% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Funcionales/Estacion de Reciclaje.fbx.import[39m[0m
+[   6% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Maquina de compuertas.fbx-87656f3edcbda1feb1125f44fa9200c7.scn[39m[0m
+[   6% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Funcionales/Maquina de compuertas.fbx.import[39m[0m
+[   6% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Puerta Muro Movible.fbx-676a45559bd06d7983c983d1caa3712b.scn[39m[0m
+[   6% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Funcionales/Puerta Muro Movible.fbx.import[39m[0m
+[   7% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Plataforma de Jefe.fbx-9daa326d20e371678ba3a42b4c5a0ee2.scn[39m[0m
+[   7% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Pisos modulares/Plataforma de Jefe.fbx.import[39m[0m
+[   7% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Plataforma Superior.fbx-b28604c58d2dad6647005452d2be524c.scn[39m[0m
+[   7% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Pisos modulares/Plataforma Superior.fbx.import[39m[0m
+[   7% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Stone Path.fbx-3049bdbab12c900311c69cebf8664dcb.scn[39m[0m
+[   7% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Pisos modulares/Stone Path.fbx.import[39m[0m
+[   7% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Stone Path_0.png-23f2d173ea62e006c71ef0eb80af6d51.s3tc.ctex[39m[0m
+[   7% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Pisos modulares/Stone Path_0.png.import[39m[0m
+[   7% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Terreno.fbx-8454b671923ad46a146b527925ecaffd.scn[39m[0m
+[   7% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Pisos modulares/Terreno.fbx.import[39m[0m
+[   7% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Zona Verde.fbx-4415aa0bd6ffc365f3aa1d65e976d604.scn[39m[0m
+[   7% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Pisos modulares/Zona Verde.fbx.import[39m[0m
+[   7% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Arbol.fbx-4c9992b871d1f1a316ac775641eb56c2.scn[39m[0m
+[   7% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/Vegetacion/Arbol.fbx.import[39m[0m
+[   8% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/SkyBox2.png-ae097a0421aa474abab671ed29ca783f.s3tc.ctex[39m[0m
+[   8% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/SkyBox2.png.import[39m[0m
+[   8% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/SkyBox.png-4717de54481740ae4763390de3af8138.s3tc.ctex[39m[0m
+[   8% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 1/SkyBox.png.import[39m[0m
+[   8% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N27_Arbol_llamas.fbx-2b6e57e8179ad925ef78fa3162e67455.scn[39m[0m
+[   8% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Contaminacion/N27_Arbol_llamas.fbx.import[39m[0m
+[   8% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N28_Tronco_incendiado.fbx-989e98c09e8954be99559bcfeb35b0a7.scn[39m[0m
+[   8% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Contaminacion/N28_Tronco_incendiado.fbx.import[39m[0m
+[   8% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O09_Foco_incendio.fbx-377be2eb8587f6611e3fbfc949eb2319.scn[39m[0m
+[   8% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Contaminacion/O09_Foco_incendio.fbx.import[39m[0m
+[   8% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N18_Tronco_caido_completo.fbx-597e15b5ef6494086f2654acf91120ed.scn[39m[0m
+[   8% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Decoracion/N18_Tronco_caido_completo.fbx.import[39m[0m
+[   8% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N19_Ramas_cortadas.fbx-6037099a1e6d01d4517d56dcae3b6a63.scn[39m[0m
+[   8% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Decoracion/N19_Ramas_cortadas.fbx.import[39m[0m
+[   9% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O05_Tocon_arbol.fbx-5929341f5a2ccff6373a00b7727a4870.scn[39m[0m
+[   9% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Decoracion/O05_Tocon_arbol.fbx.import[39m[0m
+[   9% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O06_Troncos_apilados.fbx-3c8ca08b59351eb29c9eaec377118833.scn[39m[0m
+[   9% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Decoracion/O06_Troncos_apilados.fbx.import[39m[0m
+[   9% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Maquina Incendiaria.fbx-1700c22aa118538646d5ae11469e7b39.scn[39m[0m
+[   9% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Enemigos/Maquina Incendiaria.fbx.import[39m[0m
+[   9% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Talador.fbx-8c40638a87d88666d15bf042f809d8f5.scn[39m[0m
+[   9% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Enemigos/Talador.fbx.import[39m[0m
+[   9% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Tronchador.fbx-f27557b74c3d0fa1bf7b28256de41382.scn[39m[0m
+[   9% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Enemigos/Tronchador.fbx.import[39m[0m
+[   9% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N32_Parcela_siembra.fbx-7d7b14771160905dc4265f92f8d45660.scn[39m[0m
+[   9% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Funcionales/N32_Parcela_siembra.fbx.import[39m[0m
+[  10% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N37_Deposito_agua.fbx-28663e9a2e72279f52c227d27e934938.scn[39m[0m
+[  10% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Funcionales/N37_Deposito_agua.fbx.import[39m[0m
+[  10% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N38_Panel_desactivacion.fbx-12d70742c6b02b94feb3adb796aec1da.scn[39m[0m
+[  10% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Funcionales/N38_Panel_desactivacion.fbx.import[39m[0m
+[  10% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N39_Generador_energia.fbx-1eb9bdd1f248b7b45e7967023b4bb17b.scn[39m[0m
+[  10% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Funcionales/N39_Generador_energia.fbx.import[39m[0m
+[  10% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N40_Barrera_forestal1.fbx-1b5e6913dcf8172459d8b731b3878b79.scn[39m[0m
+[  10% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Funcionales/N40_Barrera_forestal1.fbx.import[39m[0m
+[  10% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N49_Limite_rocoso_arena.fbx-872da2540834baf444e0251eac29e861.scn[39m[0m
+[  10% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Funcionales/N49_Limite_rocoso_arena.fbx.import[39m[0m
+[  10% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N50_Plataforma_central_combate.fbx-f4529169e421e7665dce487b14de31ca.scn[39m[0m
+[  10% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Funcionales/N50_Plataforma_central_combate.fbx.import[39m[0m
+[  10% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O11_Dispositivo_sembrador.fbx-9f3953668a591e3478093b7cfc935981.scn[39m[0m
+[  10% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Funcionales/O11_Dispositivo_sembrador.fbx.import[39m[0m
+[  11% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-d2eb3cca41dc44ce2424a9d9ce501d48-agua.res[39m[0m
+[  11% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-704daf07d94721ecc46ec36ef6a0e693-amarillo.res[39m[0m
+[  11% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-7f190507e44b98d96b4aa42709c9c261-amarillo_luz.res[39m[0m
+[  11% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-53be816ce183bc1727073158a70f1214-anillo_madera.res[39m[0m
+[  11% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-163b44923d55fcd8cb0b531fbbb5b301-azul.res[39m[0m
+[  11% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-b39f86a206e734af15fcf02f30fc66c8-blanco.res[39m[0m
+[  11% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-c2e53e3100c219ab815b560e7db49fdd-brasa.res[39m[0m
+[  12% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-e8aab0c95ac703d0e7aec6caff9dd643-carbon.res[39m[0m
+[  12% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-00602323c1d5fbe477dda088ab99cf31-carbon_luz.res[39m[0m
+[  12% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-d98b40640aee0a7aac0e0171cc32448a-centro_flor.res[39m[0m
+[  12% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-057899275dd6c7ad9c8258e67f957058-cesped.res[39m[0m
+[  12% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-7e5bbe8b7c6175c03bb901037c577d1f-cian.res[39m[0m
+[  12% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-4bbb15a9dd253a722142baf8b7dd3583-corteza.res[39m[0m
+[  13% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-13bf97194f42d7427a591bc948913611-corteza_luz.res[39m[0m
+[  13% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-36a0505fd9a5789b60e8c70edcac674c-corte_madera.res[39m[0m
+[  13% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-cf071631a1594127d149f481da125d0f-energia_verde.res[39m[0m
+[  13% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-889470f2334b25d9dfa827530c791a51-fuego_amarillo.res[39m[0m
+[  13% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-d152d17f9bab925483fd92095c9e6409-fuego_naranja.res[39m[0m
+[  13% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-cc608c66482472718668775c33d96523-hoja.res[39m[0m
+[  13% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-236a0101a3fd9c7ea774a3814f0d489e-hoja_media.res[39m[0m
+[  14% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-b60206f608a5bbf5e4ad3f0ea8b02c2e-hoja_seca.res[39m[0m
+[  14% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-7784c11525fae17627861f0c73a414d8-metal.res[39m[0m
+[  14% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-fddec468ff564230110150cdb277823d-metal_luz.res[39m[0m
+[  14% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-af5da8bf9b7789ae5654609674f33082-metal_oscuro.res[39m[0m
+[  14% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-65013c238b0266421d3bd16e577470fe-musgo.res[39m[0m
+[  14% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-2c412007201de0b618602e14d9d2af2a-naranja.res[39m[0m
+[  14% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-06199c0905479a9af284bd29abef6e34-roca.res[39m[0m
+[  15% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-9f598058eac1df4b1603fefc8526a242-roca_luz.res[39m[0m
+[  15% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-d5b8457c247c21085f45949c228558e6-roca_sombra.res[39m[0m
+[  15% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-15bbf98feed2281c34302ccb0bd4f656-rosa.res[39m[0m
+[  15% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-fed9b095cd574809006a046525b2b334-semilla.res[39m[0m
+[  15% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-3e59acb5b237331b0fdaf2adca66764b-sendero.res[39m[0m
+[  15% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-9e0809c399fa24ebcee2e62236a327f9-sendero_claro.res[39m[0m
+[  16% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-bd0c7ac344803a2c3ce47b7beb977d0e-tanque.res[39m[0m
+[  16% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-10b219e71848e6d25201d6b1018e325e-tanque_luz.res[39m[0m
+[  16% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-3bc7400da083afb71b9f5eb2576a1f39-tierra.res[39m[0m
+[  16% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-82d1a7286de7697672d5c682b864176e-tierra_luz.res[39m[0m
+[  16% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-43cca8d1e9bc292333d64e10b7baac44-tierra_sombra.res[39m[0m
+[  16% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-a93dc868e158a313f81c6b25ea9977fa-verde_lima.res[39m[0m
+[  16% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-f7675cbd2101fb8f9c9e10b7eff9a50c-verde_maquina.res[39m[0m
+[  17% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-e2c3430a4221462053dd5a519c3020a0-verde_maquina_luz.res[39m[0m
+[  17% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-500f513af7181aca88ef4b1de445c1ca-violeta.res[39m[0m
+[  17% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-168eb7f131385d9621a23448a8fe2f7b-visor_rojo.res[39m[0m
+[  17% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N43_Roca_mediana.fbx-fe349753f66283bc0a00f2d679ae6f17.scn[39m[0m
+[  17% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Obstaculos/N43_Roca_mediana.fbx.import[39m[0m
+[  17% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N46_Flor_silvestre.fbx-2bdd900e17632e7aba9e38e3e1dc185d.scn[39m[0m
+[  17% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Obstaculos/N46_Flor_silvestre.fbx.import[39m[0m
+[  17% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N48_Raices_obstaculo.fbx-d5cdb16539b0b6d838ea22e3614bb478.scn[39m[0m
+[  17% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Obstaculos/N48_Raices_obstaculo.fbx.import[39m[0m
+[  17% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N01_Sendero_recto.fbx-e710a6b18481bdb12dae8781f9955f16.scn[39m[0m
+[  17% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Pisos modulares/N01_Sendero_recto.fbx.import[39m[0m
+[  18% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N12_Suelo_hojas.fbx-9b63943f47e08bacc3e0352a77c31dfe.scn[39m[0m
+[  18% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Terreno/N12_Suelo_hojas.fbx.import[39m[0m
+[  18% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O01_Suelo_cesped.fbx-58b520ec3f102ddb66ddb4cb28fdf4df.scn[39m[0m
+[  18% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Terreno/O01_Suelo_cesped.fbx.import[39m[0m
+[  18% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O02_Suelo_tierra_expuesta.fbx-ab6c026ee20e9560951196a0f2eac3e9.scn[39m[0m
+[  18% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Terreno/O02_Suelo_tierra_expuesta.fbx.import[39m[0m
+[  18% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O03_Suelo_quemado.fbx-ab62fdbfa185c776c7577dbf6efc5027.scn[39m[0m
+[  18% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Terreno/O03_Suelo_quemado.fbx.import[39m[0m
+[  18% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O03_Suelo_quemado_extenso.fbx-57f46f9e2bc5be395beeffa01d00626a.scn[39m[0m
+[  18% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Terreno/O03_Suelo_quemado_extenso.fbx.import[39m[0m
+[  18% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N05_Brote_plantado.fbx-3f73ff1714bde104b39cac1b3453691a.scn[39m[0m
+[  18% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Vegetacion/N05_Brote_plantado.fbx.import[39m[0m
+[  19% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N06_Arbol_joven_etapa1.fbx-2b9e08fb0057304944d18236dcc4f695.scn[39m[0m
+[  19% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Vegetacion/N06_Arbol_joven_etapa1.fbx.import[39m[0m
+[  19% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N07_Arbol_crecimiento_etapa2.fbx-3353728c56c6986ab65239427fdfc5b0.scn[39m[0m
+[  19% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Vegetacion/N07_Arbol_crecimiento_etapa2.fbx.import[39m[0m
+[  19% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N08_Arbol_sano_restaurado.fbx-3720de3e794fe94afe64d2b63bb65e4e.scn[39m[0m
+[  19% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Vegetacion/N08_Arbol_sano_restaurado.fbx.import[39m[0m
+[  19% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N09_Arbusto_alternativo.fbx-e8dc1581bfb6c46924f6560d00097a63.scn[39m[0m
+[  19% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Vegetacion/N09_Arbusto_alternativo.fbx.import[39m[0m
+[  19% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N10_Helecho.fbx-fca8499f4b338147aaa8bb454556ae42.scn[39m[0m
+[  19% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Vegetacion/N10_Helecho.fbx.import[39m[0m
+[  19% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N11_Hierba_alta.fbx-a665e13750f0fbc21e7851a136e9c9c4.scn[39m[0m
+[  19% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Vegetacion/N11_Hierba_alta.fbx.import[39m[0m
+[  19% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O04_Arbol_quemado.fbx-607a89ed12df5a2772bc50b960f572f7.scn[39m[0m
+[  19% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Vegetacion/O04_Arbol_quemado.fbx.import[39m[0m
+[  20% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N32_Emisor_de_smog_pequeno.fbx-8056e5eaa08c7eb10549daaa7a7c0951.scn[39m[0m
+[  20% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Contaminacion/N32_Emisor_de_smog_pequeno.fbx.import[39m[0m
+[  20% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N33_Emisor_de_smog_grande.fbx-03c1a11cb219715fe078cdebee947f8a.scn[39m[0m
+[  20% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Contaminacion/N33_Emisor_de_smog_grande.fbx.import[39m[0m
+[  20% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N34_Nube_smog_densa.fbx-4b40a8f4240eda37bbd8e933a8348bde.scn[39m[0m
+[  20% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Contaminacion/N34_Nube_smog_densa.fbx.import[39m[0m
+[  20% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N35_Nube_smog_ligera.fbx-fb48af1dd05b734f49d5d81850befd3c.scn[39m[0m
+[  20% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Contaminacion/N35_Nube_smog_ligera.fbx.import[39m[0m
+[  20% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O04_Chimenea_contaminante.fbx-d405f465448494db0392afd3e47287b4.scn[39m[0m
+[  20% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Contaminacion/O04_Chimenea_contaminante.fbx.import[39m[0m
+[  20% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O05_Nube_de_smog.fbx-3a76f810ce27963d2fbb73f5abde3184.scn[39m[0m
+[  20% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Contaminacion/O05_Nube_de_smog.fbx.import[39m[0m
+[  20% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N21_Fabrica_alternativa1.fbx-ae833567a06e30311a348a81ea2fe6c9.scn[39m[0m
+[  20% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Edificios/N21_Fabrica_alternativa1.fbx.import[39m[0m
+[  21% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N22_Fabrica_alternativa2.fbx-135da7cbe10e12cbbdd4121cb6d21e33.scn[39m[0m
+[  21% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Edificios/N22_Fabrica_alternativa2.fbx.import[39m[0m
+[  21% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N23_Edificio_urbano_contaminado.fbx-c21a486afedabd0c0673d4626c4d6c55.scn[39m[0m
+[  21% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Edificios/N23_Edificio_urbano_contaminado.fbx.import[39m[0m
+[  21% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N24_Almacen_industrial.fbx-b1f1fabc1ff157f56c4a3902b0fae84c.scn[39m[0m
+[  21% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Edificios/N24_Almacen_industrial.fbx.import[39m[0m
+[  21% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N25_Tanque_silo.fbx-62cfbca1da962a37ab76df510adcfe2e.scn[39m[0m
+[  21% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Edificios/N25_Tanque_silo.fbx.import[39m[0m
+[  21% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O02_Fabrica_chimeneas_tuberias.fbx-b02b67b94f8e11214b192cc7db34c985.scn[39m[0m
+[  21% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Edificios/O02_Fabrica_chimeneas_tuberias.fbx.import[39m[0m
+[  21% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O03_Edificio_urbano_pisos.fbx-1b1c602f42b64cd82fda1179e9ceb042.scn[39m[0m
+[  21% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Edificios/O03_Edificio_urbano_pisos.fbx.import[39m[0m
+[  22% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O16_Robot_emisor_terrestre.fbx-34fb7154324ee2f6f68c8b4c429c6f40.scn[39m[0m
+[  22% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Enemigos/O16_Robot_emisor_terrestre.fbx.import[39m[0m
+[  22% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O17_Robot_saboteador_volador.fbx-6f278f670a356efc2e3a274ee1173ad3.scn[39m[0m
+[  22% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Enemigos/O17_Robot_saboteador_volador.fbx.import[39m[0m
+[  22% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N20_Tuberia_elevada.fbx-0d01283330a4f34ff88a998c25ad077a.scn[39m[0m
+[  22% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Funcionales/N20_Tuberia_elevada.fbx.import[39m[0m
+[  22% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N27_Estacion_de_filtrado.fbx-f8e0b29b96c2db0bc15f5ddb594e020c.scn[39m[0m
+[  22% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Funcionales/N27_Estacion_de_filtrado.fbx.import[39m[0m
+[  22% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N28_Rack_de_cartuchos.fbx-30aac50a4f7485c829850f951fa9f710.scn[39m[0m
+[  22% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Funcionales/N28_Rack_de_cartuchos.fbx.import[39m[0m
+[  22% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N29_Filtro_averiado.fbx-cf614daa038d18eb19a4ab662d4a078e.scn[39m[0m
+[  22% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Funcionales/N29_Filtro_averiado.fbx.import[39m[0m
+[  22% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N30_Filtro_nuevo.fbx-1b4d4bab3255812fa6db9a61e7e78967.scn[39m[0m
+[  22% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Funcionales/N30_Filtro_nuevo.fbx.import[39m[0m
+[  23% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N38_Consola_de_reparacion.fbx-a6e0f792d0602c4c83ff7d9514e275a5.scn[39m[0m
+[  23% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Funcionales/N38_Consola_de_reparacion.fbx.import[39m[0m
+[  23% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N39_Terminal_de_energia.fbx-e00947755bffd00e533b952d40f986a7.scn[39m[0m
+[  23% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Funcionales/N39_Terminal_de_energia.fbx.import[39m[0m
+[  23% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N43_Senal_de_aire_limpio.fbx-899684dd4c12862083300eb6e3e4a1d5.scn[39m[0m
+[  23% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Funcionales/N43_Senal_de_aire_limpio.fbx.import[39m[0m
+[  23% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N50_Purificador_de_arena.fbx-b46d47e52391fad2c00266861bd35b48.scn[39m[0m
+[  23% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Funcionales/N50_Purificador_de_arena.fbx.import[39m[0m
+[  23% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N52_Generador_de_smog_del_jefe.fbx-dc95d816bc0c1c18648858819f438143.scn[39m[0m
+[  23% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Funcionales/N52_Generador_de_smog_del_jefe.fbx.import[39m[0m
+[  23% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O07_Tuberia_en_arco_con_valvula.fbx-6cb1fe01d8a960080344af1de95d1b47.scn[39m[0m
+[  23% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Funcionales/O07_Tuberia_en_arco_con_valvula.fbx.import[39m[0m
+[  23% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O08_Medidor_de_emisiones.fbx-df42bab8f229c64250bd75f93004592d.scn[39m[0m
+[  23% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Funcionales/O08_Medidor_de_emisiones.fbx.import[39m[0m
+[  24% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O09_Farola_industrial_contaminada.fbx-575ea039150bd9ea9574b32de75fcd1a.scn[39m[0m
+[  24% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Funcionales/O09_Farola_industrial_contaminada.fbx.import[39m[0m
+[  24% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O10_Aire_acondicionado_industrial.fbx-f4baaf5cf27bd10f6eafe7e2e119542b.scn[39m[0m
+[  24% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Funcionales/O10_Aire_acondicionado_industrial.fbx.import[39m[0m
+[  24% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O12_Purificador_de_aire.fbx-2e0f2c22bbb1030fc2d19c1f3c4d3450.scn[39m[0m
+[  24% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Funcionales/O12_Purificador_de_aire.fbx.import[39m[0m
+[  24% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O13_Dispensador_de_filtros.fbx-25331f947b4d7f16a24e2100904f88ff.scn[39m[0m
+[  24% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Funcionales/O13_Dispensador_de_filtros.fbx.import[39m[0m
+[  24% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O14_Cubo_de_aire_limpio.fbx-13f111fd3eb7c7ed193ae4ef16ad2470.scn[39m[0m
+[  24% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Funcionales/O14_Cubo_de_aire_limpio.fbx.import[39m[0m
+[  24% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-116cacec0224ec880a733a1ccbdc64e8-acero.res[39m[0m
+[  25% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-c4bc51c52eb5bf692f44fd2125c3742c-amarillo.res[39m[0m
+[  25% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-4aff3587e10ff8b47b4ac97fcef1c5c2-amarillo_luz.res[39m[0m
+[  25% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-088cf16a39957238b0fb176cec4fd6f2-asfalto.res[39m[0m
+[  25% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-ae92518c7e67e13c643dd077398e77e4-azul.res[39m[0m
+[  25% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-9d7b6c64e311dc6f6b2fe5014d744266-azul_claro.res[39m[0m
+[  25% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-efe8af104fa693b3a773d6ffbe74e2ad-beige.res[39m[0m
+[  25% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-d1a76504f96df8954a1c181425ee830f-beige_claro.res[39m[0m
+[  26% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-e96074963638f2d31ced349170f0af55-blanco.res[39m[0m
+[  26% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-87f4c7aa5aa662f2a7c6bfe9dca728e0-cian.res[39m[0m
+[  26% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-dda5055e12cd1aaa368f36aaecf572aa-cian_interior.res[39m[0m
+[  26% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-f8dcfe7533638e395ca161f7c1f467bd-cobre.res[39m[0m
+[  26% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-6eaa1b028587b79863421e56e23574bf-cobre_claro.res[39m[0m
+[  26% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-de5c3f09c0751692c8c794c5ea31a300-goma.res[39m[0m
+[  26% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-e855465b74c5d937d3338a5e1a4e2b7f-holograma.res[39m[0m
+[  27% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-b4b64c9399bd8523bae2312e0c31b342-hormigon.res[39m[0m
+[  27% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-b26adbb68f1774bfc0a0f350edc324c9-hormigon_claro.res[39m[0m
+[  27% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-b47f4a9fa8310cc00ef7470de39ef03b-hormigon_oscuro.res[39m[0m
+[  27% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-7f9e5cc182ff4c409e21fc3590531597-humo_tenue.res[39m[0m
+[  27% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-2b9813adb16deabbacc838a48b90169a-junta.res[39m[0m
+[  27% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-8b614d026d43612be77f5d8139a0579e-mancha.res[39m[0m
+[  28% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-d71b3ff10eefb35055810bdbc727d958-metal.res[39m[0m
+[  28% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-7156f3025422c0f8d8c610ae610b18db-metal_oscuro.res[39m[0m
+[  28% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-743a354fb454dc4005a7dd034834c826-musgo_sucio.res[39m[0m
+[  28% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-2f3b872860bb65f1e35d90ea28e3934e-naranja_luz.res[39m[0m
+[  28% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-42a10f403e4bf283a76f24c3a97fe937-oxido.res[39m[0m
+[  28% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-293ad01421c2f00d038f7081e16fee16-rojo_ladrillo.res[39m[0m
+[  28% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-5d103953629062eeb0a3b676fe3bf677-rojo_luz.res[39m[0m
+[  29% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-4649ab772503737dfd79c1782c425d2a-smog_claro.res[39m[0m
+[  29% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-d3280f46d99069869845c0c6bb8d5789-smog_gris.res[39m[0m
+[  29% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-da9fae8ea75ba30e30070e8da09300c2-smog_lila.res[39m[0m
+[  29% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-f8f4c29353ac1ac2badb2850588f3326-smog_morado.res[39m[0m
+[  29% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-6cb8f4595e20f974b5adf8f93f9e4829-smog_profundo.res[39m[0m
+[  29% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-aad911af548dac4095bae6807ec6c0b8-smog_violeta.res[39m[0m
+[  29% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-ef4a5873a3b13691d159101171a72de2-toxico.res[39m[0m
+[  30% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-63c31204459256951ed3704902ab42c9-ventana_azul.res[39m[0m
+[  30% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-c425ca9e0b49348263a16c5c48b54aa9-ventana_violeta.res[39m[0m
+[  30% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-8e02f93a0675c1b0e710d3237ce404a2-verde_luz.res[39m[0m
+[  30% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N44_Caja_industrial.fbx-de1b0717970169525e9ec93b93e1cef2.scn[39m[0m
+[  30% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Obstaculos/N44_Caja_industrial.fbx.import[39m[0m
+[  30% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N45_Barril_industrial.fbx-9961830a390dfa578d2b670a8fa6c074.scn[39m[0m
+[  30% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Obstaculos/N45_Barril_industrial.fbx.import[39m[0m
+[  30% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N46_Deposito_quimico.fbx-61e95cb35d0312f65cdb0585b4c7dfa6.scn[39m[0m
+[  30% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Obstaculos/N46_Deposito_quimico.fbx.import[39m[0m
+[  31% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N47_Cerca_industrial.fbx-4f1cda5e03fbc1354d2b223c73ca40e5.scn[39m[0m
+[  31% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Obstaculos/N47_Cerca_industrial.fbx.import[39m[0m
+[  31% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N48_Barrera_de_hormigon.fbx-ab5f48f8e5fc8b4afbfa41d6b41fd452.scn[39m[0m
+[  31% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Obstaculos/N48_Barrera_de_hormigon.fbx.import[39m[0m
+[  31% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N49_Escombros_industriales.fbx-12d264fb188d958fdbf7726988cbef7a.scn[39m[0m
+[  31% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Obstaculos/N49_Escombros_industriales.fbx.import[39m[0m
+[  31% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N08_Plataforma_hormigon.fbx-9ef0c6cf42abdc7b73b7913f1bf00273.scn[39m[0m
+[  31% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Pisos modulares/N08_Plataforma_hormigon.fbx.import[39m[0m
+[  31% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N10_Hormigon_limpio.fbx-a73c9817d4145d48f1cdc86aa552c589.scn[39m[0m
+[  31% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Pisos modulares/N10_Hormigon_limpio.fbx.import[39m[0m
+[  31% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N11_Suelo_manchas_smog.fbx-14a726b85b60dd9ec2a16564e98f1997.scn[39m[0m
+[  31% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Pisos modulares/N11_Suelo_manchas_smog.fbx.import[39m[0m
+[  31% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N12_Suelo_contaminado_danado.fbx-b39091cfd63e081f743d3a603200fe96.scn[39m[0m
+[  31% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Pisos modulares/N12_Suelo_contaminado_danado.fbx.import[39m[0m
+[  32% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N20_Botella_plastica.fbx-4526d346e248a4e6ccc3b5fa50957d69.scn[39m[0m
+[  32% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Contaminacion/N20_Botella_plastica.fbx.import[39m[0m
+[  32% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N21_Lata.fbx-82dece5022814fac2b85ecb769455e9b.scn[39m[0m
+[  32% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Contaminacion/N21_Lata.fbx.import[39m[0m
+[  32% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N22_Bolsa_plastica.fbx-771a3f91d057986a8b20576ea325e5cf.scn[39m[0m
+[  32% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Contaminacion/N22_Bolsa_plastica.fbx.import[39m[0m
+[  32% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N23_Red_enredada.fbx-673ad1a1934509288c2fe73bb4be7ad6.scn[39m[0m
+[  32% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Contaminacion/N23_Red_enredada.fbx.import[39m[0m
+[  32% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N24_Cabo_enrollado.fbx-04a1a03c8819764dfcc48bf694482f9c.scn[39m[0m
+[  32% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Contaminacion/N24_Cabo_enrollado.fbx.import[39m[0m
+[  32% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N25_Cajon_plastico.fbx-c646f4e1063dbeecb0deeb16b04cd49e.scn[39m[0m
+[  32% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Contaminacion/N25_Cajon_plastico.fbx.import[39m[0m
+[  32% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O07_Residuos_marinos_flotantes.fbx-29f22a660cbbeb0f984975c00fb8aa6f.scn[39m[0m
+[  32% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Contaminacion/O07_Residuos_marinos_flotantes.fbx.import[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O15_Barco_contaminante.fbx-6669777454925cf740cabc3a16c4962a.scn[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Enemigos/O15_Barco_contaminante.fbx.import[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O16_Maquina_submarina_contaminante.fbx-0f34d23d038967ed4de6ced0db20077b.scn[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Enemigos/O16_Maquina_submarina_contaminante.fbx.import[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N27_Tortuga_atrapada.fbx-2cd6409ee3a6e8b290946956d03ec854.scn[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Fauna/N27_Tortuga_atrapada.fbx.import[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N28_Tortuga_liberada.fbx-06ecb3a9303756c8655990182a021d1b.scn[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Fauna/N28_Tortuga_liberada.fbx.import[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N39_Estacion_reciclaje_ampliada.fbx-fae3e371994e6ad301dc0dffd193f16e.scn[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Funcionales/N39_Estacion_reciclaje_ampliada.fbx.import[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N41_Panel_control_activacion.fbx-df31f756b57b04f1107e25570c90089a.scn[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Funcionales/N41_Panel_control_activacion.fbx.import[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N43_Grua_recolectora.fbx-3e4e3a4fcd3ccba57842a6b75669f3a4.scn[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Funcionales/N43_Grua_recolectora.fbx.import[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N44_Recuperacion_marina.fbx-f40bb8aa6d40ee7256687b092f862fc2.scn[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Funcionales/N44_Recuperacion_marina.fbx.import[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N53_Barrera_contencion_modular.fbx-06230f606b778870a8366c1b8254d5e2.scn[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Funcionales/N53_Barrera_contencion_modular.fbx.import[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O13_Estacion_flotante_reciclaje.fbx-2a5b3d4b25b6356a5a181353b7e6ff84.scn[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Funcionales/O13_Estacion_flotante_reciclaje.fbx.import[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O17_Original.glb-6ef8b190a33daaadb2e396a545aeb545.scn[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Jefes/O17_Original.glb.import[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-2cf107b30ce7285310679daff1a73af8-acero.res[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-a661164b7dfb565ced70847efca833e8-agua.res[39m[0m
+[  34% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-6f9e02813236ea566351bc8d71643c3b-agua_luz.res[39m[0m
+[  34% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-e83108f63749c0133bcbd99c453f05a2-alga.res[39m[0m
+[  34% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-6f7be1c2a665282baabb4503f5f183e9-alga_clara.res[39m[0m
+[  34% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-914129e9560b6e2ca750c958105dca4f-amarillo.res[39m[0m
+[  34% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-1808d81c45b4b6680e940862e7a78e11-amarillo_luz.res[39m[0m
+[  34% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-5787f2861cb126cefe3d385a70909dd5-arena.res[39m[0m
+[  34% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-880fa5f509ef8b15460292626b2292d1-arena_clara.res[39m[0m
+[  35% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-ab1949604f76e02bb4d1475b9d83b23e-azul.res[39m[0m
+[  35% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-d814fe820c4113fbcad0de59b641dc20-azul_claro.res[39m[0m
+[  35% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-28c5d989c2f4ff20c800f116dd593b0c-blanco.res[39m[0m
+[  35% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-55ea0ba397249a070f810ee75c4ae1ad-bolsa.res[39m[0m
+[  35% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-e71b4ed437b5801664f81153763de8fb-caparazon.res[39m[0m
+[  35% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-b504bf81e86fc9adfaaa6784b54814b1-caparazon_luz.res[39m[0m
+[  36% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-17715cc77c75e90769397c3c247b28c4-cian.res[39m[0m
+[  36% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-d793b31264b226d9156509c121102255-cian_interior.res[39m[0m
+[  36% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-1d68bc3bd3dbe6bfe81abef59ccd45c4-coral_amarillo.res[39m[0m
+[  36% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-0d8f248ae8b4a5d83ed8f627f22cde53-coral_danado.res[39m[0m
+[  36% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-19ca71e62ae14b97f3e347c2d1af24a4-coral_lila.res[39m[0m
+[  36% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-3569a8020420a24faad240d226cafcff-coral_rosa.res[39m[0m
+[  36% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-413ad686b08f2697b479bd6de50b80de-cuerda.res[39m[0m
+[  37% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-24c94350982eb8eccb3f983e77d4040c-espuma.res[39m[0m
+[  37% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-1edb5d2a674cfe5e9628ec444502f20f-hielo.res[39m[0m
+[  37% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-a587d1d0dde0fc75fbbb73802ffbf3d4-hielo_claro.res[39m[0m
+[  37% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-f622b2421e240760f59816bdf9901349-madera.res[39m[0m
+[  37% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-c01d7bc2558f196df274ea9cf71025ff-madera_clara.res[39m[0m
+[  37% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-7e206acd6887288aacfb8acec934b34a-madera_vieja.res[39m[0m
+[  37% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-3d7a952b3423bfcdc7d83c122ab32114-metal.res[39m[0m
+[  38% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-585dffc3b9e8aab4705ccdc6e43aa48d-metal_oscuro.res[39m[0m
+[  38% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-b56524ee7b2ec7f0a1f8f116b6f6ce08-musgo.res[39m[0m
+[  38% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-c56d92d8638b6f629f49e77d5c5bd0dc-naranja.res[39m[0m
+[  38% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-76309c3bb0ec29f247e3f3b1d2f4f5bb-petroleo.res[39m[0m
+[  38% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-33c46dd663a14e5a53a13418421cf9a7-red.res[39m[0m
+[  38% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-12b26c54ae8a676f1b2864a5a11f5a99-roca.res[39m[0m
+[  39% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-10e3986648795e13f1955b260fb68cb3-roca_clara.res[39m[0m
+[  39% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-9a36e6149d38cbbdfe1f54f469908e44-rojo.res[39m[0m
+[  39% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-0447ed6bad1034ed1e6cc1f4b0728db9-rojo_luz.res[39m[0m
+[  39% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-71595f22489c4bcc49381bcf7dcac6a1-tortuga.res[39m[0m
+[  39% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-47ddc1b6a9290dd800784dbf8c3b1b4b-tortuga_luz.res[39m[0m
+[  39% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-a0dfee9194857ab6918c9262292387cc-turquesa.res[39m[0m
+[  39% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-deb0fd5670725e66f4d574f45ee20e11-verde.res[39m[0m
+[  40% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-b48dd9cbb91a76d4c35fe5143b0b8142-verde_luz.res[39m[0m
+[  40% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N46_Faro_pequeno.fbx-79cf290978399f8e9d8bd831dc060593.scn[39m[0m
+[  40% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Obstaculos/N46_Faro_pequeno.fbx.import[39m[0m
+[  40% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N47_Senal_marina.fbx-b2d2285b3b750b8283764787d1616ab0.scn[39m[0m
+[  40% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Obstaculos/N47_Senal_marina.fbx.import[39m[0m
+[  40% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O06_Boya_marina.fbx-3124f3621439c22df876ee176736a87d.scn[39m[0m
+[  40% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Obstaculos/O06_Boya_marina.fbx.import[39m[0m
+[  40% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N14_Plataforma_amplia_muelle.fbx-2355beb47db6f1647081bf8c6bec8ccb.scn[39m[0m
+[  40% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Pisos modulares/N14_Plataforma_amplia_muelle.fbx.import[39m[0m
+[  40% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N16_Hielo_temporal.fbx-e2bb4709bde957e8677e92a2b47f72ac.scn[39m[0m
+[  40% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Pisos modulares/N16_Hielo_temporal.fbx.import[39m[0m
+[  40% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N19_Activacion_hielo.fbx-9e1ddfc803f88b4774c1e445585fb0f8.scn[39m[0m
+[  40% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Pisos modulares/N19_Activacion_hielo.fbx.import[39m[0m
+[  41% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N05_Acantilado_bajo.fbx-1db5c69a20ec3fa13d72413dc2a8273a.scn[39m[0m
+[  41% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Terreno/N05_Acantilado_bajo.fbx.import[39m[0m
+[  41% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N06_Agua_limpia.fbx-cddadfb70056b0e01223b7289424c1d8.scn[39m[0m
+[  41% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Terreno/N06_Agua_limpia.fbx.import[39m[0m
+[  41% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N36_Arrecife_decorativo.fbx-f70092cb40783d7b7646812b29e577b8.scn[39m[0m
+[  41% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Terreno/N36_Arrecife_decorativo.fbx.import[39m[0m
+[  41% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O03_Rocas_marinas_con_coral.fbx-c749cdd6680f5736ecf803372179ff3b.scn[39m[0m
+[  41% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Terreno/O03_Rocas_marinas_con_coral.fbx.import[39m[0m
+[  41% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Terreno/oceano.gdshader[39m[0m
+[  41% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N31_Coral_contaminado.fbx-2f6dd3ee58bc5c28832734ff4d450c14.scn[39m[0m
+[  41% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Vegetacion/N31_Coral_contaminado.fbx.import[39m[0m
+[  42% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N32_Coral_recuperado.fbx-0405d1081355d195d08b9df0cb2f0d40.scn[39m[0m
+[  42% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Vegetacion/N32_Coral_recuperado.fbx.import[39m[0m
+[  42% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N11_Nube_pequena.fbx-b694d9439f43c308ab4248ec72973169.scn[39m[0m
+[  42% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Decoracion/N11_Nube_pequena.fbx.import[39m[0m
+[  42% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N13_Nube_grande.fbx-56a0234e0e7947f1e7d9ea9696ad840c.scn[39m[0m
+[  42% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Decoracion/N13_Nube_grande.fbx.import[39m[0m
+[  42% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N14_Nube_tormenta_energetica.fbx-2a37206df1db3481d1fa92773f9e8f0a.scn[39m[0m
+[  42% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Decoracion/N14_Nube_tormenta_energetica.fbx.import[39m[0m
+[  42% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N45_Barandilla_tecnologica.fbx-f2787d6ad6bac88628d1882aa57a7841.scn[39m[0m
+[  42% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Decoracion/N45_Barandilla_tecnologica.fbx.import[39m[0m
+[  42% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N48_Jardinera_tecnologica.fbx-2a62f5f7a5b121c02d0d35729d7fa9e5.scn[39m[0m
+[  42% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Decoracion/N48_Jardinera_tecnologica.fbx.import[39m[0m
+[  42% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N49_Pantalla_informativa_holografica.fbx-65bb4a4e75d82af42be49fb372e90584.scn[39m[0m
+[  42% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Decoracion/N49_Pantalla_informativa_holografica.fbx.import[39m[0m
+[  43% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N24_Centro_control.fbx-7e247706038b8943fd05984515fffb7f.scn[39m[0m
+[  43% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Edificios/N24_Centro_control.fbx.import[39m[0m
+[  43% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N25_Laboratorio_atmosferico.fbx-675a1294c7a039cd23f05037e372ef6e.scn[39m[0m
+[  43% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Edificios/N25_Laboratorio_atmosferico.fbx.import[39m[0m
+[  43% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O08_Torre_comunicaciones.fbx-be11a07d11eceddeb618eb49b2a562b7.scn[39m[0m
+[  43% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Edificios/O08_Torre_comunicaciones.fbx.import[39m[0m
+[  43% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O17_Enemigo_volador_atmosferico.fbx-8a823b3ac86f75097b64dbff6fc5cc59.scn[39m[0m
+[  43% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Enemigos/O17_Enemigo_volador_atmosferico.fbx.import[39m[0m
+[  43% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N16_Nodo_inestable.fbx-621a96b36759c4348692552d6bf667d5.scn[39m[0m
+[  43% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Funcionales/N16_Nodo_inestable.fbx.import[39m[0m
+[  43% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N18_Nodo_estabilizado.fbx-d5f5fe2120da14084b98abcd3e09e364.scn[39m[0m
+[  43% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Funcionales/N18_Nodo_estabilizado.fbx.import[39m[0m
+[  43% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N19_Generador_escudo_atmosferico.fbx-0575b35cac708a4d6310768d16d20b90.scn[39m[0m
+[  43% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Funcionales/N19_Generador_escudo_atmosferico.fbx.import[39m[0m
+[  44% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N20_Emisor_proteccion_UV.fbx-44ce6f412bd2a7b998beba00c98fc860.scn[39m[0m
+[  44% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Funcionales/N20_Emisor_proteccion_UV.fbx.import[39m[0m
+[  44% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N37_Caja_suministros_herramientas.fbx-16503a597dd3bcf322d0e63f32950359.scn[39m[0m
+[  44% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Funcionales/N37_Caja_suministros_herramientas.fbx.import[39m[0m
+[  44% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N38_Dispensador_energia.fbx-3a85c203cb26f9ae7bdd6b5ee32180f7.scn[39m[0m
+[  44% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Funcionales/N38_Dispensador_energia.fbx.import[39m[0m
+[  44% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N54_Generador_escudo_jefe.fbx-9d7a4e453b63def69e39e56bdc695d5a.scn[39m[0m
+[  44% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Funcionales/N54_Generador_escudo_jefe.fbx.import[39m[0m
+[  44% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N55_Nucleo_energia_expuesto.fbx-2ab67c22cb58511103d5d2cca54ee4a9.scn[39m[0m
+[  44% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Funcionales/N55_Nucleo_energia_expuesto.fbx.import[39m[0m
+[  44% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N57_Limite_arena_barrera_energetica.fbx-7928fe5d7fc505f90512ecbace6ff562.scn[39m[0m
+[  44% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Funcionales/N57_Limite_arena_barrera_energetica.fbx.import[39m[0m
+[  45% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O05_Escudo_atmosferico_fracturado.fbx-0914a9722a67983f440080affd1becc1.scn[39m[0m
+[  45% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Funcionales/O05_Escudo_atmosferico_fracturado.fbx.import[39m[0m
+[  45% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O06_Cupula_protectora_atmosferica.fbx-0ba6aebd084f0bc33b03d718cdd3dd06.scn[39m[0m
+[  45% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Funcionales/O06_Cupula_protectora_atmosferica.fbx.import[39m[0m
+[  45% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/O19_Original.glb-79be1b7f30ec265ac4c8ecbdf79578d0.scn[39m[0m
+[  45% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Jefes/O19_Original.glb.import[39m[0m
+[  45% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-f9bcf0a66b9a1c2ad53f27b88f3d2923-acero.res[39m[0m
+[  45% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-8fe9ff9da88813b0a5071aa430b92d33-amarillo.res[39m[0m
+[  45% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-89821263eb9930e735644b771e43eb28-azul.res[39m[0m
+[  45% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-3997bf4f67bd7a0ba623916108b384c6-blanco.res[39m[0m
+[  46% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-619e120339f5e2a8ec355adfd9fd2e92-cian.res[39m[0m
+[  46% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-61218551ebcfb93df452f94f8e8ec4bf-cian_base.res[39m[0m
+[  46% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-1da1d878c80713738f387bb7240c33c1-claro.res[39m[0m
+[  46% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-ea9d0f3d90a7b00d6d04408fdf431ecc-dorado.res[39m[0m
+[  46% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-6e06c3aaef8290d6bf86448e4ba62806-energia_naranja.res[39m[0m
+[  46% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-85f5cd3e4fd0594915cbae6bf4b887f4-energia_oro.res[39m[0m
+[  46% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-5821e22bd5a01cbb82ed4365842cd164-energia_violeta.res[39m[0m
+[  47% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-e2315305f9be73f3395cb95f9d103a93-escudo.res[39m[0m
+[  47% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-a8a86523f06d078a52326d28b6b500b1-escudo_violeta.res[39m[0m
+[  47% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-0cc0ed7bbdbb3fe7ab98f80fe3bf49b9-goma.res[39m[0m
+[  47% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-6f0b3b3e011666eb6dddba2fd329f436-hoja.res[39m[0m
+[  47% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-ed860b5beb66aede13883dfa718ab698-magenta.res[39m[0m
+[  47% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-21d065966f82d98c80620e58aeb4edc8-metal.res[39m[0m
+[  48% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-e319ec42dc60184a3904ff955051ab63-metal_oscuro.res[39m[0m
+[  48% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-f76ed612fca48477a06d8d644b9e36da-nube.res[39m[0m
+[  48% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-b333ab537821b4112304dd77506111c5-nube_clara.res[39m[0m
+[  48% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-42eed29636aeeb39e26aa406280dfe5b-nube_tormenta.res[39m[0m
+[  48% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-e3b29bb2ff67d3bf3560b8dc03a684a4-piso_claro.res[39m[0m
+[  48% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-9652bf61b5a437928f6eda811c985039-rojo.res[39m[0m
+[  48% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-e8dd24e330d1fa62e4fbea66c0047d2d-rojo_luz.res[39m[0m
+[  49% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-e1600ad7aa7d1aecc1795bc95e4ae48a-verde.res[39m[0m
+[  49% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-1c1ff1fd3a1088cb570a6da319913c7e-verde_luz.res[39m[0m
+[  49% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-358a23f860ce534aa70537ee9a300a73-violeta.res[39m[0m
+[  49% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-25c13edd9d13ba86b556e00bb57a7f68-violeta_claro.res[39m[0m
+[  49% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N05_Plataforma_amplia_operativa.fbx-f545746ca113825f2114aeb6fcdb3195.scn[39m[0m
+[  49% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Pisos modulares/N05_Plataforma_amplia_operativa.fbx.import[39m[0m
+[  49% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N28_Plataforma_despegue.fbx-b26948ce5c225e2b6a08c5e03f843c4f.scn[39m[0m
+[  49% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Pisos modulares/N28_Plataforma_despegue.fbx.import[39m[0m
+[  50% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/N29_Plataforma_aterrizaje.fbx-d4237e260bb8ac467b0969587ac4ada2.scn[39m[0m
+[  50% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Pisos modulares/N29_Plataforma_aterrizaje.fbx.import[39m[0m
+[  50% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/botas.png-3ff0e9777a3ec9a384a3383e977bb206.ctex[39m[0m
+[  50% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/Guias/botas.png.import[39m[0m
+[  50% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/estabilizar.png-b2987a610b8be05cc83e9893481fae1b.ctex[39m[0m
+[  50% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/Guias/estabilizar.png.import[39m[0m
+[  50% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/red.png-b5ad0379b4b58fb94776872d7574ff40.ctex[39m[0m
+[  50% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/Guias/red.png.import[39m[0m
+[  50% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/aerogenerador.glb-bd004eeac7d4d796203330cf8e431b89.scn[39m[0m
+[  50% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/aerogenerador.glb.import[39m[0m
+[  50% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/barrera_hoja.glb-2ba9f0b16d06eb969384700fe697741c.scn[39m[0m
+[  50% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/barrera_hoja.glb.import[39m[0m
+[  50% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/borde_costero.glb-e2a7d0531fc95ffed2dc21c40b487253.scn[39m[0m
+[  50% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/borde_costero.glb.import[39m[0m
+[  51% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/cangrejo_contaminante.glb-dd681704d88e4974eb118743665f6b81.scn[39m[0m
+[  51% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/cangrejo_contaminante.glb.import[39m[0m
+[  51% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/cartel_tutorial.glb-1564cea447384803aa5e90e366b18226.scn[39m[0m
+[  51% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/cartel_tutorial.glb.import[39m[0m
+[  51% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/dron_atmosferico.glb-0a6c34f1f88709bba6a73f9f45f7d465.scn[39m[0m
+[  51% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/dron_atmosferico.glb.import[39m[0m
+[  51% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/dron_marino.glb-38b7d8589814bcbc11f5d236527709d7.scn[39m[0m
+[  51% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/dron_marino.glb.import[39m[0m
+[  51% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/dron_tormenta.glb-b1791cfcd00a59642afe19a68f67a7da.scn[39m[0m
+[  51% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/dron_tormenta.glb.import[39m[0m
+[  51% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/estacion_aerea.glb-5d66c237fe36622ce83383d9f58f1631.scn[39m[0m
+[  51% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/estacion_aerea.glb.import[39m[0m
+[  51% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/halo_solaris.glb-d5df7f359bf76263f8ec7ea6a35cdd40.scn[39m[0m
+[  51% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/halo_solaris.glb.import[39m[0m
+[  52% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/inventario_optimizacion.json[39m[0m
+[  52% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/jardin_restauracion.glb-5b42106c855cf3114a743bb847c9c38d.scn[39m[0m
+[  52% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/jardin_restauracion.glb.import[39m[0m
+[  52% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/kraken_residuos.glb-1ddc8a32990176a89f73a8c21ba13b2e.scn[39m[0m
+[  52% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/kraken_residuos.glb.import[39m[0m
+[  52% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/levitador.glb-5c22923da2898e3cffde822011d5c2a6.scn[39m[0m
+[  52% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/levitador.glb.import[39m[0m
+[  52% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/muelle_modular.glb-36cc5c35dac17c985c502933c392df95.scn[39m[0m
+[  52% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/muelle_modular.glb.import[39m[0m
+[  52% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/nube_cubica.glb-8dfe86c312eebbad6dd2c7736f782308.scn[39m[0m
+[  52% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/nube_cubica.glb.import[39m[0m
+[  53% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/palmera_costera.glb-51023d645238e09cc2234c899413c6a1.scn[39m[0m
+[  53% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/palmera_costera.glb.import[39m[0m
+[  53% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/plataforma_celeste.glb-c64a793b5064b995006a1093c9a6b9a6.scn[39m[0m
+[  53% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/plataforma_celeste.glb.import[39m[0m
+[  53% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/portal_marino.glb-ff829eef1433d3002fc4f853b5c989e4.scn[39m[0m
+[  53% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/portal_marino.glb.import[39m[0m
+[  53% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/poste_muelle.glb-8a9f04e2415a4fbb8ce1e65773f4c5a2.scn[39m[0m
+[  53% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/poste_muelle.glb.import[39m[0m
+[  53% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/rocas_costera.glb-50dad91c42c7d22a2ce0121d5886110e.scn[39m[0m
+[  53% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/rocas_costera.glb.import[39m[0m
+[  53% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/valla_celeste.glb-441f8fbd327f99eaa0a78beb902b070c.scn[39m[0m
+[  53% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/valla_celeste.glb.import[39m[0m
+[  53% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/valla_marina.glb-e1b1227fa921077f53817284b212164b.scn[39m[0m
+[  53% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/valla_marina.glb.import[39m[0m
+[  54% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/vegetacion_floral.glb-14646275c2a11d28fdd793bd41e8de31.scn[39m[0m
+[  54% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/RemodelacionDefinitiva/vegetacion_floral.glb.import[39m[0m
+[  54% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/estabilizar.png-e58d6eeb695139e1c2299c341f1bbd23.ctex[39m[0m
+[  54% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Herramientas/estabilizar.png.import[39m[0m
+[  54% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/hielo.svg-5ba2520d33230f1a16aa8aeda6558c4d.ctex[39m[0m
+[  54% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Herramientas/hielo.svg.import[39m[0m
+[  54% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/limpieza.png-f600d099d40607b965c516c67e064451.ctex[39m[0m
+[  54% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Herramientas/limpieza.png.import[39m[0m
+[  54% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/purificar.png-3e612e0928c0b1265b07505ccd102091.ctex[39m[0m
+[  54% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Herramientas/purificar.png.import[39m[0m
+[  54% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/red.png-1f0c8da5ece90e150c6832dd06788acb.ctex[39m[0m
+[  54% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Herramientas/red.png.import[39m[0m
+[  54% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/sembrar.png-7e36429c71b4ef2d83e6aa411dadf6f2.ctex[39m[0m
+[  54% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Herramientas/sembrar.png.import[39m[0m
+[  55% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/botas.png-f2fc13297749d031126a967d75717d9b.ctex[39m[0m
+[  55% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/HUD/botas.png.import[39m[0m
+[  55% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/stamina.png-6dd4e630ea0c2be7b0bbae88cd4e44a4.ctex[39m[0m
+[  55% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/HUD/stamina.png.import[39m[0m
+[  55% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/desarmador.svg-11c3e1b67dba44b60ccc2fe88c771d85.ctex[39m[0m
+[  55% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Mundo2/desarmador.svg.import[39m[0m
+[  55% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/limpieza.svg-34bea185be2fc58ac490a4a3bb73dd67.ctex[39m[0m
+[  55% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Mundo2/limpieza.svg.import[39m[0m
+[  55% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/riego.svg-33d3a6d0c9bb4b12688f04c391504865.ctex[39m[0m
+[  55% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Mundo2/riego.svg.import[39m[0m
+[  55% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/sembrador.svg-f725dbb7406962bff8cf70aaf7356b96.ctex[39m[0m
+[  55% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Mundo2/sembrador.svg.import[39m[0m
+[  56% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/bolsa_plastico.png-4ba5db8a695d58fd042397c98521366c.ctex[39m[0m
+[  56% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Emojis/bolsa_plastico.png.import[39m[0m
+[  56% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/botella_plastico.png-7dc6ff448f537f5e389d0fdb52cdd034.ctex[39m[0m
+[  56% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Emojis/botella_plastico.png.import[39m[0m
+[  56% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/botella_vidrio.png-6c0d1e5ee0f1382896c554fd31742771.ctex[39m[0m
+[  56% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Emojis/botella_vidrio.png.import[39m[0m
+[  56% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/caja_carton.png-62b5610295d44e7e3ddb7df2255da8d7.ctex[39m[0m
+[  56% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Emojis/caja_carton.png.import[39m[0m
+[  56% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/cascara_banana.png-380e38102c3ee46971807b46fc960443.ctex[39m[0m
+[  56% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Emojis/cascara_banana.png.import[39m[0m
+[  56% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/frasco_vidrio.png-0d4f096798fc7250579030f5b0f68bb1.ctex[39m[0m
+[  56% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Emojis/frasco_vidrio.png.import[39m[0m
+[  56% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/lata.png-1ab353a878b13b52e96c5303e8009591.ctex[39m[0m
+[  56% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Emojis/lata.png.import[39m[0m
+[  57% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/periodico.png-9245b416449bc4ef92d48dfcc4888478.ctex[39m[0m
+[  57% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Emojis/periodico.png.import[39m[0m
+[  57% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/resto_manzana.png-44fe79c2072b27f25a3f7dfab212a091.ctex[39m[0m
+[  57% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Emojis/resto_manzana.png.import[39m[0m
+[  57% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/tapa_metal.png-87345d070e2d41658c0f0d42824e43b7.ctex[39m[0m
+[  57% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Emojis/tapa_metal.png.import[39m[0m
+[  57% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/bolsa_plastico.png-dd2eece9fa1ee5a83f2fb9fcb703afc2.ctex[39m[0m
+[  57% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Mini/bolsa_plastico.png.import[39m[0m
+[  57% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/botella_plastico.png-9678cfda5165ae218991e6862c22da0b.ctex[39m[0m
+[  57% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Mini/botella_plastico.png.import[39m[0m
+[  57% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/botella_vidrio.png-51f2fc809adf45226afc01424f7534aa.ctex[39m[0m
+[  57% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Mini/botella_vidrio.png.import[39m[0m
+[  57% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/caja_carton.png-ddb1a4ee5491fecd04ff22d807ad848a.ctex[39m[0m
+[  57% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Mini/caja_carton.png.import[39m[0m
+[  58% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/cascara_banana.png-88bffffa30b844db8b9bee2a6b005c30.ctex[39m[0m
+[  58% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Mini/cascara_banana.png.import[39m[0m
+[  58% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/frasco_vidrio.png-1562c115da95ced19e89ce9e62abb4f6.ctex[39m[0m
+[  58% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Mini/frasco_vidrio.png.import[39m[0m
+[  58% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/lata.png-54d364e716e6615d5f778e6cca6d4ab5.ctex[39m[0m
+[  58% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Mini/lata.png.import[39m[0m
+[  58% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/periodico.png-3549213893708991aef6ed7d27190dc7.ctex[39m[0m
+[  58% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Mini/periodico.png.import[39m[0m
+[  58% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/resto_manzana.png-c634be481316a10f06d6b9801afc3421.ctex[39m[0m
+[  58% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Mini/resto_manzana.png.import[39m[0m
+[  58% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/tapa_metal.png-8f7fcfe3a934fc93ca53ad0bc0fafa1f.ctex[39m[0m
+[  58% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Mini/tapa_metal.png.import[39m[0m
+[  59% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/bolsa_plastico.png-a28a6381918b64af1afa8f318221b103.ctex[39m[0m
+[  59% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Rotulos/bolsa_plastico.png.import[39m[0m
+[  59% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/botella_plastico.png-951652814f8d9bdef85114b444a30482.ctex[39m[0m
+[  59% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Rotulos/botella_plastico.png.import[39m[0m
+[  59% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/botella_vidrio.png-8d7cd0435553212e07ab097642b93408.ctex[39m[0m
+[  59% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Rotulos/botella_vidrio.png.import[39m[0m
+[  59% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/caja_carton.png-76902661bd05d18032caaa73f737542d.ctex[39m[0m
+[  59% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Rotulos/caja_carton.png.import[39m[0m
+[  59% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/cascara_banana.png-cbdbabadbe293223e0e2e58976ece86e.ctex[39m[0m
+[  59% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Rotulos/cascara_banana.png.import[39m[0m
+[  59% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/frasco_vidrio.png-44b975d75c7f60fd41b821f78fd08978.ctex[39m[0m
+[  59% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Rotulos/frasco_vidrio.png.import[39m[0m
+[  59% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/lata.png-fd36b69ec78472f505eedda605acbd6b.ctex[39m[0m
+[  59% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Rotulos/lata.png.import[39m[0m
+[  60% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/periodico.png-0209ea753279f4800ca4e4e40acd7745.ctex[39m[0m
+[  60% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Rotulos/periodico.png.import[39m[0m
+[  60% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/resto_manzana.png-5f4eb7c2dce751e52d546eb1f7b8057e.ctex[39m[0m
+[  60% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Rotulos/resto_manzana.png.import[39m[0m
+[  60% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/tapa_metal.png-ac4775eac7653d9852bafac652a3f0c7.ctex[39m[0m
+[  60% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/Rotulos/tapa_metal.png.import[39m[0m
+[  60% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/metal.png-ba4ff4b1d8cbaf2fd7f12037be2f327d.ctex[39m[0m
+[  60% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/metal.png.import[39m[0m
+[  60% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/organico.png-c54e17794eebb12101ed268e0e4f2381.ctex[39m[0m
+[  60% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/organico.png.import[39m[0m
+[  60% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/papel.png-af54c6137ca7117fed4ec63d95544f23.ctex[39m[0m
+[  60% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/papel.png.import[39m[0m
+[  60% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/plastico.png-7255460c1fe0e079230a2dcb1f126991.ctex[39m[0m
+[  60% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/plastico.png.import[39m[0m
+[  61% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/registro_assets.csv.import[39m[0m
+[  61% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/registro_assets.licencia.translation[39m[0m
+[  61% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/registro_assets.modificacion.translation[39m[0m
+[  61% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/registro_assets.origen.translation[39m[0m
+[  61% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/vidrio.png-2f8186e7478ca81b8bd5c21f42bd955e.ctex[39m[0m
+[  61% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Reciclaje/vidrio.png.import[39m[0m
+[  61% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/corazon_lleno.png-f7d34492b493a8850363a3fa7ecc28f9.ctex[39m[0m
+[  61% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Vida/corazon_lleno.png.import[39m[0m
+[  62% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/corazon_vacio.png-7dd6373763fbcf811e29efdbec7deaa8.ctex[39m[0m
+[  62% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Vida/corazon_vacio.png.import[39m[0m
+[  62% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/energia_brillo.svg-2115cddfddab2f8fcd96823c2cd678e8.ctex[39m[0m
+[  62% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/UI/Vida/energia_brillo.svg.import[39m[0m
+[  62% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/aviso_mugrin.wav-a0cf9d394cffd20743b7468e551fbe11.sample[39m[0m
+[  62% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/aviso_mugrin.wav.import[39m[0m
+[  62% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/baliza.wav-d3df21d58319ece6093450a46f737f07.sample[39m[0m
+[  62% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/baliza.wav.import[39m[0m
+[  62% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/clasificar_bien.wav-f189418110cb31f0d40436c10df35a2e.sample[39m[0m
+[  62% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/clasificar_bien.wav.import[39m[0m
+[  62% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/clasificar_neutral.wav-ef431ff92392ca9c80f91c8c352d910e.sample[39m[0m
+[  62% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/clasificar_neutral.wav.import[39m[0m
+[  62% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/danio.wav-fef6d5a789fde228aa479b64b98e26d5.sample[39m[0m
+[  62% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/danio.wav.import[39m[0m
+[  63% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/derrota.wav-10047215a76beeb41598a8e54abff5dd.sample[39m[0m
+[  63% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/derrota.wav.import[39m[0m
+[  63% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/disparo.wav-17f398dce1d31de3bd5b314a01579d7b.sample[39m[0m
+[  63% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/disparo.wav.import[39m[0m
+[  63% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/doble_salto.wav-e99b9de8da167528edd596f7cd1e02a4.sample[39m[0m
+[  63% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/doble_salto.wav.import[39m[0m
+[  63% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/ecodato.wav-79dfc98b0dcc3ac41ca9c0b4871d657e.sample[39m[0m
+[  63% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/ecodato.wav.import[39m[0m
+[  63% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/foco_limpio.wav-6bd6921906e4f1b31dc725549a66a155.sample[39m[0m
+[  63% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/foco_limpio.wav.import[39m[0m
+[  63% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/impacto.wav-e5956fe46c163491a3bba98d1bfc2a86.sample[39m[0m
+[  63% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/impacto.wav.import[39m[0m
+[  63% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/lanzamiento.wav-3afedc0a52b94b4c5d048234da7feff9.sample[39m[0m
+[  63% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/lanzamiento.wav.import[39m[0m
+[  64% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/moneda.wav-0f7a0b3150e31e0434040ea7fbb72cd6.sample[39m[0m
+[  64% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/moneda.wav.import[39m[0m
+[  64% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/mugrin_desarmado.wav-31707c03cfe6d9e8ec283f8707a1ab88.sample[39m[0m
+[  64% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/mugrin_desarmado.wav.import[39m[0m
+[  64% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/recoger.wav-b6eb5ae237811d36f074ebd3d053c29f.sample[39m[0m
+[  64% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/recoger.wav.import[39m[0m
+[  64% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/reparacion.wav-7582e3771bf39c6352a0ee7794728b93.sample[39m[0m
+[  64% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/reparacion.wav.import[39m[0m
+[  64% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/rugido_basuron.wav-2f4801fd5f63911cb8d8dfdd5f92dc68.sample[39m[0m
+[  64% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/rugido_basuron.wav.import[39m[0m
+[  64% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/sin_carga.wav-d1f5e6f102c284d8322d31a1f69227d8.sample[39m[0m
+[  64% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/sin_carga.wav.import[39m[0m
+[  65% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/victoria.wav-03a2c1fff9a22793fb14d4c614c1e53d.sample[39m[0m
+[  65% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/Efectos/victoria.wav.import[39m[0m
+[  65% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/clic_menu.wav-c1766d912d251c7838088375133a7741.sample[39m[0m
+[  65% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/clic_menu.wav.import[39m[0m
+[  65% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-95e364f0e42a1b0483cfb831d036a524-default_bus_layout.res[39m[0m
+[  65% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/musica_menu.wav-acf434cb7e38bcbefb7328eaee191679.sample[39m[0m
+[  65% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/musica_menu.wav.import[39m[0m
+[  65% ] [90m[1msavepack[22m | Almacenando Archivo: res://Cinematicas/espacios_reservados.json[39m[0m
+[  65% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/menu background.png-bd7dd1589bb2475e12c0ce695152c700.ctex[39m[0m
+[  65% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Backgrounds/menu background.png.import[39m[0m
+[  65% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/mundo1.png-2b470437fca43437048b45ff36c7d5c8.ctex[39m[0m
+[  65% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Banners/mundo1.png.import[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/mundo2.png-1fd41f78459a4fb75b887ae659f52ee1.ctex[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Banners/mundo2.png.import[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/mundo3.png-f70a0a97e719937b7108b28799ebcd07.ctex[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Banners/mundo3.png.import[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Opciones.png-08fabf243512911466685f9f635b8ce4.ctex[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Banners/Opciones.png.import[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Seleccion de mundos.png-377f9f218a5207a585fa49304b788454.ctex[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Banners/Seleccion de mundos.png.import[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Guardian del Planeta Logo.png-4d7c44b77f8157f7855be89c370baa15.ctex[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Logo/Guardian del Planeta Logo.png.import[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Nivel 1.png-52d454ae897d7b33cb0f09556a1322cb.ctex[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Niveles/Mundo 1/Nivel 1.png.import[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Nivel 2.png-5a8cc2f51261d1504761fe1f274dbfdb.ctex[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Niveles/Mundo 1/Nivel 2.png.import[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Nivel 3.png-75d7b100b7d8244e4dd41e60e061bb08.ctex[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Niveles/Mundo 1/Nivel 3.png.import[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Nivel 1.png-b077d649254f84292484fa07c230a9fa.ctex[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Niveles/Mundo 2/Nivel 1.png.import[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Nivel 2.png-11f93ba2695bdcfe22aee80607a98278.ctex[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Niveles/Mundo 2/Nivel 2.png.import[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Nivel 3.png-957d609530bc479920782da3a8967e96.ctex[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Niveles/Mundo 2/Nivel 3.png.import[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Nivel 1.png-183e5f1b5da8086eed011ce6402308f4.ctex[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Niveles/Mundo 3/Nivel 1.png.import[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Nivel 2.png-4eebf3cf85fcc33ef0af8f046ca540ea.ctex[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Niveles/Mundo 3/Nivel 2.png.import[39m[0m
+[  67% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Nivel 3.png-b5f798c995829d34312c24c90c823a6c.ctex[39m[0m
+[  67% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Niveles/Mundo 3/Nivel 3.png.import[39m[0m
+[  67% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Nivel 1.png-87c7169b91bbf1340420d265c0dfdf18.ctex[39m[0m
+[  67% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Niveles/Mundo 4/Nivel 1.png.import[39m[0m
+[  67% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Nivel 2.png-32ae7f35f57904e17707e01df3ec3efb.ctex[39m[0m
+[  67% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Niveles/Mundo 4/Nivel 2.png.import[39m[0m
+[  67% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Nivel 3.png-3f37e3b64fc0d910c245c1b5d50946f2.ctex[39m[0m
+[  67% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Niveles/Mundo 4/Nivel 3.png.import[39m[0m
+[  67% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Nivel 1.png-4cb1279b7c5d16b5df1ddeed098e57bf.ctex[39m[0m
+[  67% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Niveles/Mundo 5/Nivel 1.png.import[39m[0m
+[  67% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Nivel 2.png-816bf2366c4d39b8589e34c504b6996a.ctex[39m[0m
+[  67% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Niveles/Mundo 5/Nivel 2.png.import[39m[0m
+[  67% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Nivel 3.png-5a72f8f142658a88966d454df0b640f4.ctex[39m[0m
+[  67% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/Niveles/Mundo 5/Nivel 3.png.import[39m[0m
+[  68% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Mundo 1.png-326eb3b042bcd701139e7a5dc8f3a2ae.ctex[39m[0m
+[  68% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/World Selection/Mundo 1.png.import[39m[0m
+[  68% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Mundo 2.png-485308b09729048b52f1e05724dbdc20.ctex[39m[0m
+[  68% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/World Selection/Mundo 2.png.import[39m[0m
+[  68% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Mundo 3.png-a6d66b7699331be0f7dea65770e7dbf2.ctex[39m[0m
+[  68% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/World Selection/Mundo 3.png.import[39m[0m
+[  68% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Mundo 4.png-931e09626e670e3f007ec44484dacd04.ctex[39m[0m
+[  68% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/World Selection/Mundo 4.png.import[39m[0m
+[  68% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/imported/Mundo 5.png-35f4a8f12a67f5c839cbe6ba83d573ee.ctex[39m[0m
+[  68% ] [90m[1msavepack[22m | Almacenando Archivo: res://Img/World Selection/Mundo 5.png.import[39m[0m
+[  68% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Interfaz/acabado_mundo.gdshader[39m[0m
+[  68% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-843e77509ac875e9530b5eccbb14d160-hud_nivel.scn[39m[0m
+[  69% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-d4cf20ba9c8eee4299beec6d6043fb28-tema_juego.res[39m[0m
+[  69% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-dbf4bd4d9316570afccb5d78c260b05b-nivel_1_comunidad.scn[39m[0m
+[  69% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-54a3b0197f5404e987cc06ec133b1681-nivel_2_aire.scn[39m[0m
+[  69% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-a82619c304c8deac210e6a688593b17f-nivel_3_rey_basuron.scn[39m[0m
+[  69% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-ec9af38fb111b41427e510acad662f93-ArbolIncendio.scn[39m[0m
+[  69% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-68b3c34a0267e53f9c9e83d7b57d2138-ArbolJoven.scn[39m[0m
+[  70% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-494558f38996c5720e71ca93b91f272c-BrazoCortador.scn[39m[0m
+[  70% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-b4396ec8855a0e348da193846c04318d-Cortadora.scn[39m[0m
+[  70% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-fe8a36df0972fb107f10eebe249b2d27-FocoIncendio.scn[39m[0m
+[  70% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-7e1a6edc6186edd238de377527895b40-Incendiaria.scn[39m[0m
+[  70% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-89bed96dfc14ccfd5795e0fb2988e0b8-Lanzador.scn[39m[0m
+[  70% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-ac6f1dc1931da81623836f14f9808f4e-Nucleo.scn[39m[0m
+[  70% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-d01402a05531db3539b7382e3a0ed1ef-PuntoPlantacion.scn[39m[0m
+[  71% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-632ef291578836604f29b9a4d95a4d72-TroncoIncendiado.scn[39m[0m
+[  71% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-9016b50e1dcebfd9d506b3a3c523bea0-nivel_1_raices.scn[39m[0m
+[  71% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-8d351416306a001590074bbbe51245fe-nivel_2_incendios.scn[39m[0m
+[  71% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-144a1669e42853422e26823e4c5659e6-nivel_3_tronchador.scn[39m[0m
+[  71% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-49778a5dce649a8c8151a7aeeb3ba85e-seleccion_bosque_desarrollo.scn[39m[0m
+[  71% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-9c5419b2396bf70eb847bacf5de18883-prueba_mundo3.scn[39m[0m
+[  71% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-a27c890442871fe5fb7012fe95be70e2-cubo_oxigeno.scn[39m[0m
+[  72% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-a93d65a843ace175d231355554959fae-dispensador_filtros.scn[39m[0m
+[  72% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-ed20b23a950c2d4b13d016ea0504e442-emisor_chimenea.scn[39m[0m
+[  72% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-3df4f50db4524976cfe3781d806822c0-emisor_grande.scn[39m[0m
+[  72% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-5382d80c3bdc59f3be6f3982d2da735c-emisor_pequeno.scn[39m[0m
+[  72% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-76eb7db783d5368ca0ef168da4d23cb6-estacion_filtrado.scn[39m[0m
+[  72% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-b2f554a539e54f46f5651b69844ce813-filtro_suelto.scn[39m[0m
+[  73% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-699b3c4457af2f7fc278b254bb8fd07e-generador_jefe.scn[39m[0m
+[  73% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-9f7121b418b5ac598e40316c94cc00d0-niebla_zona.scn[39m[0m
+[  73% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-818958816a6c9ea02a090f33ed241fc4-nube_smog_densa.scn[39m[0m
+[  73% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-81183867e77e73ef2481d22153699302-nube_smog_ligera.scn[39m[0m
+[  73% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-431289dd7120108f756c8191371ce4d2-nube_smog_media.scn[39m[0m
+[  73% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-02353b3ace91017c59f164e2a685bbbd-purificador_calle.scn[39m[0m
+[  73% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-0f70b2c22503e118adb6d11cfeb2fc1a-rack_cartuchos.scn[39m[0m
+[  74% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-ba1c33ddf5cccee167e57f6f0073eae8-robot_emisor.scn[39m[0m
+[  74% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-978ddc107de6c5b58d2d5ff34798ae14-robot_saboteador.scn[39m[0m
+[  74% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-d9eea4723c8e3eb72aac7948222ac595-senor_smog.scn[39m[0m
+[  74% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-b0bad80b8af785672457b8013728b9af-torre_aire.scn[39m[0m
+[  74% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-e153f0f2000cc55791bbe9d1ce2f57a1-niveles_mundo_3.scn[39m[0m
+[  74% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-5592df1eee2241569381357883826c71-nivel_3_1_ciudad_humo.scn[39m[0m
+[  74% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-2aefcb007516f499b63566cfca6b5329-nivel_3_2_filtros.scn[39m[0m
+[  75% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-a702bab15f62e859cd77e68f62cc1cac-nivel_3_3_senor_smog.scn[39m[0m
+[  75% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-f9317790f1d37ebeb941eb976d1327ba-jefe_visual.scn[39m[0m
+[  75% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-8023057673077c14f3630d12f5fbea9b-nivel_1_costa.scn[39m[0m
+[  75% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-700f44ffb51a18892a565571bd06025b-nivel_2_amenazas.scn[39m[0m
+[  75% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-1b4d63a9bb10d2ddda0279e963d43d6f-nivel_3_kraken.scn[39m[0m
+[  75% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-e767d2df1a55060beda87be7b9a60252-seleccion_desarrollo.scn[39m[0m
+[  76% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-41903d193ca5f5bde6f98495c24ae0af-jefe_visual.scn[39m[0m
+[  76% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-4f655d4cb4fb23448aadd94c067daf02-nivel_1_vuelo.scn[39m[0m
+[  76% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-b91a3bc45cb8c97a28b1c4d49dfe5b68-nivel_2_escudos.scn[39m[0m
+[  76% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-77712a28a28a874cd82974fb443c7b52-nivel_3_solaris.scn[39m[0m
+[  76% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-6659fd0bd494d85dfb68497e302f3125-seleccion_desarrollo.scn[39m[0m
+[  76% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-5bf891cb4dcc8f12ecfdea46dd38b06b-ala_sucia.scn[39m[0m
+[  76% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-6550b81c53ff9b77bf3198e50203cf46-ala_sucia_nivel2.scn[39m[0m
+[  77% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-7ea7b3dcb8a0134af6ce6f0a2d3f7ae9-baliza.scn[39m[0m
+[  77% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-deeccc80373a197b0b52f75fc85592c1-bola_mugrin.scn[39m[0m
+[  77% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-88e45ad82578c61e7f7220deaa3ece01-bolsa_fragil.scn[39m[0m
+[  77% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-7053339b08d22a2a32890faac88987cd-capsula_reparacion.scn[39m[0m
+[  77% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-3df3d35a93acbd38cc289a5953435c18-charco.scn[39m[0m
+[  77% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-a916c83635e15b3ffd915ace093a8e51-compactador.scn[39m[0m
+[  77% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-d96b1757994da3d3ce0ed22f0d081ce8-dispensador.scn[39m[0m
+[  78% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-cdef681b280b27862087c627cff47ef4-ecodato.scn[39m[0m
+[  78% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-f2fe66c97319a358de093961ff1c4c8c-estacion_reciclaje.scn[39m[0m
+[  78% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-324de196a8532bb181537beed195f4d3-foco_acceso_bloqueado.scn[39m[0m
+[  78% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-0a132f49350460d65a98518897f55a65-foco_contaminacion.scn[39m[0m
+[  78% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-9eb332791c2f042e35fc52673ff8ce8a-foco_pequeno.scn[39m[0m
+[  78% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-fb502d6fdf4e3e892cbd786073428833-mancha.scn[39m[0m
+[  79% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-aac986905fe003a51a9a57fe98868fa8-moneda_nitrogeno.scn[39m[0m
+[  79% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-c96cbd0ec06795f4563e3c1ba594d884-mugrin.scn[39m[0m
+[  79% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-3a47456b775dff24a40f997de4dddbc3-residuo.scn[39m[0m
+[  79% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-4c2843b8d92f7d3017f706b9a2b209d0-rey_basuron.scn[39m[0m
+[  79% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-68022d682856f3adfde2df49bad45e40-salida_nivel.scn[39m[0m
+[  79% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-c5b2130258514ccc0a9fc10089c21379-vidrio_roto.scn[39m[0m
+[  79% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-098cb2a07975bbe5f20b43879c9e0a94-guardian.scn[39m[0m
+[  80% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-582b63c1e76b6dbd50e95e6d8a5e5ff4-menu_principal.scn[39m[0m
+[  80% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-018d679cd00f54dd5750fa8671316e47-niveles_mundo_1.scn[39m[0m
+[  80% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-5132b62e4cb537a1765ff95843eaf4d0-opciones.scn[39m[0m
+[  80% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-29d86c34e286ae29e026c97e9f6cd84f-proyectil_ecoblaster.scn[39m[0m
+[  80% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-956f0f935eda2565ec11c6f6c7581901-seleccion_mundos.scn[39m[0m
+[  80% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Interfaz/flecha_borde.gdc[39m[0m
+[  80% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Interfaz/hud_nivel.gdc[39m[0m
+[  81% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo1/nivel_1_comunidad.gdc[39m[0m
+[  81% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo1/nivel_2_aire.gdc[39m[0m
+[  81% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo1/nivel_3_rey_basuron.gdc[39m[0m
+[  81% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/baliza_bosque.gdc[39m[0m
+[  81% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/decoracion_bosque.gdc[39m[0m
+[  81% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/fuego_incendiaria.gdc[39m[0m
+[  82% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/guardian_bosque.gdc[39m[0m
+[  82% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/nivel_bosque.gdc[39m[0m
+[  82% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/nivel_tronchador.gdc[39m[0m
+[  82% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/objetivo_bosque.gdc[39m[0m
+[  82% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/pasarela_bosque.gdc[39m[0m
+[  82% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/reglas_bosque.gdc[39m[0m
+[  82% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/sector_bosque.gdc[39m[0m
+[  83% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/seleccion_bosque_desarrollo.gdc[39m[0m
+[  83% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/sierra_talador.gdc[39m[0m
+[  83% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/tronchador.gdc[39m[0m
+[  83% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/Desarrollo/prueba_mundo3.gdc[39m[0m
+[  83% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/bola_smog.gdc[39m[0m
+[  83% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/datos_mundo3.gdc[39m[0m
+[  83% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/dispensador_filtros.gdc[39m[0m
+[  84% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/emisor_smog.gdc[39m[0m
+[  84% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/estacion_filtrado.gdc[39m[0m
+[  84% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/filtro_suelto.gdc[39m[0m
+[  84% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/generador_jefe.gdc[39m[0m
+[  84% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/herramientas_m3.gdc[39m[0m
+[  84% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/hud_m3.gdc[39m[0m
+[  85% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/lentitud_sin_filtro.gdc[39m[0m
+[  85% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/maquina_aire.gdc[39m[0m
+[  85% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/niebla_zona.gdc[39m[0m
+[  85% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/niveles_mundo_3.gdc[39m[0m
+[  85% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/nivel_3_1_ciudad_humo.gdc[39m[0m
+[  85% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/nivel_3_2_filtros.gdc[39m[0m
+[  85% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/nivel_3_3_senor_smog.gdc[39m[0m
+[  86% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/nivel_mundo3.gdc[39m[0m
+[  86% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/nube_smog.gdc[39m[0m
+[  86% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/purificador_calle.gdc[39m[0m
+[  86% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/rack_cartuchos.gdc[39m[0m
+[  86% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/robot_emisor.gdc[39m[0m
+[  86% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/robot_saboteador.gdc[39m[0m
+[  86% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/senor_smog.gdc[39m[0m
+[  87% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/terminal_m3.gdc[39m[0m
+[  87% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/torre_aire.gdc[39m[0m
+[  87% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/util_m3.gdc[39m[0m
+[  87% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo4/baliza.gdc[39m[0m
+[  87% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo4/decoracion.gdc[39m[0m
+[  87% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo4/dispensador.gdc[39m[0m
+[  88% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo4/guardian_avanzado.gdc[39m[0m
+[  88% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo4/nivel.gdc[39m[0m
+[  88% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo4/objetivo.gdc[39m[0m
+[  88% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo4/riesgo_ambiental.gdc[39m[0m
+[  88% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo4/selector.gdc[39m[0m
+[  88% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo5/baliza.gdc[39m[0m
+[  88% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo5/decoracion.gdc[39m[0m
+[  89% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo5/dispensador.gdc[39m[0m
+[  89% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo5/guardian_avanzado.gdc[39m[0m
+[  89% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo5/nivel.gdc[39m[0m
+[  89% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo5/objetivo.gdc[39m[0m
+[  89% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo5/riesgo_ambiental.gdc[39m[0m
+[  89% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo5/selector.gdc[39m[0m
+[  89% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/ala_sucia.gdc[39m[0m
+[  90% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/baliza.gdc[39m[0m
+[  90% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/bola_mugrin.gdc[39m[0m
+[  90% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/bolsa_fragil.gdc[39m[0m
+[  90% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/compactador.gdc[39m[0m
+[  90% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/dispensador.gdc[39m[0m
+[  90% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/estacion_reciclaje.gdc[39m[0m
+[  91% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/foco_contaminacion.gdc[39m[0m
+[  91% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/mancha.gdc[39m[0m
+[  91% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/mugrin.gdc[39m[0m
+[  91% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/nivel_base.gdc[39m[0m
+[  91% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/parte_jefe.gdc[39m[0m
+[  91% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/recolectable.gdc[39m[0m
+[  91% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/reenviar_limpieza.gdc[39m[0m
+[  92% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/residuo.gdc[39m[0m
+[  92% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/rey_basuron.gdc[39m[0m
+[  92% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/salida_nivel.gdc[39m[0m
+[  92% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/terminal_nivel3.gdc[39m[0m
+[  92% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/vidrio_roto.gdc[39m[0m
+[  92% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Personajes/guardian.gdc[39m[0m
+[  92% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/acabado_original.gdc[39m[0m
+[  93% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/aerogenerador.gdc[39m[0m
+[  93% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/baliza.gdc[39m[0m
+[  93% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/botas_criogenicas.gdc[39m[0m
+[  93% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/compuerta.gdc[39m[0m
+[  93% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/decoracion.gdc[39m[0m
+[  93% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/decoracion_tematica.gdc[39m[0m
+[  94% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/dispensador.gdc[39m[0m
+[  94% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/enemigo_auxiliar.gdc[39m[0m
+[  94% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/guardian_avanzado.gdc[39m[0m
+[  94% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/nivel.gdc[39m[0m
+[  94% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/objetivo.gdc[39m[0m
+[  94% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/pose_aerea.gdc[39m[0m
+[  94% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/riesgo_ambiental.gdc[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/solo_editor.gdc[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Efectos/cierre_jefes.gdc[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Render/articulaciones_agrupadas.gdc[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Render/decoracion_agrupada.gdc[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Render/hojas_estaticas.gdc[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Render/lotes_repetidos.gdc[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Render/materiales_compatibles.gdc[39m[0m
+[  96% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Render/sombras_exactas.gdc[39m[0m
+[  96% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Render/superficies_cubicas.gdc[39m[0m
+[  96% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/animacion_jefe.gdc[39m[0m
+[  96% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/catalogo_residuos.gdc[39m[0m
+[  96% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/cinematicas_reservadas.gdc[39m[0m
+[  96% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/configuracion.gdc[39m[0m
+[  97% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/decoracion_editable.gdc[39m[0m
+[  97% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/icono_material.gdc[39m[0m
+[  97% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/jefe_ambiental.gdc[39m[0m
+[  97% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/progreso.gdc[39m[0m
+[  97% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/resaltado.gdc[39m[0m
+[  97% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/sonidos.gdc[39m[0m
+[  97% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/visual_ajustable.gdc[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/menu_principal.gdc[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/niveles_mundo_1.gdc[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/opciones.gdc[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/proyectil_ecoblaster.gdc[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/seleccion_mundos.gdc[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Fonts/Fredoka/OFL.txt[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/agua.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/amarillo.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/amarillo_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/anillo_madera.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/azul.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/blanco.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/brasa.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/carbon.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/carbon_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/centro_flor.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/cesped.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/cian.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/corteza.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/corteza_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/corte_madera.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/energia_verde.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/fuego_amarillo.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/fuego_naranja.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/hoja.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/hoja_media.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/hoja_seca.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/metal.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/metal_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/metal_oscuro.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/musgo.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/naranja.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/roca.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/roca_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/roca_sombra.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/rosa.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/semilla.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/sendero.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/sendero_claro.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/tanque.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/tanque_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/tierra.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/tierra_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/tierra_sombra.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/verde_lima.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/verde_maquina.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/verde_maquina_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/violeta.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 2/Materiales/visor_rojo.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/acero.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/amarillo.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/amarillo_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/asfalto.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/azul.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/azul_claro.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/beige.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/beige_claro.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/blanco.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/cian.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/cian_interior.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/cobre.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/cobre_claro.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/goma.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/holograma.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/hormigon.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/hormigon_claro.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/hormigon_oscuro.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/humo_tenue.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/junta.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/mancha.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/metal.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/metal_oscuro.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/musgo_sucio.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/naranja_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/oxido.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/rojo_ladrillo.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/rojo_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/smog_claro.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/smog_gris.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/smog_lila.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/smog_morado.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/smog_profundo.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/smog_violeta.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/toxico.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/ventana_azul.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/ventana_violeta.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 3/Materiales/verde_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/acero.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/agua.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/agua_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/alga.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/alga_clara.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/amarillo.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/amarillo_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/arena.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/arena_clara.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/azul.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/azul_claro.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/blanco.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/bolsa.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/caparazon.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/caparazon_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/cian.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/cian_interior.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/coral_amarillo.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/coral_danado.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/coral_lila.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/coral_rosa.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/cuerda.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/espuma.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/hielo.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/hielo_claro.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/madera.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/madera_clara.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/madera_vieja.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/metal.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/metal_oscuro.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/musgo.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/naranja.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/petroleo.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/red.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/roca.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/roca_clara.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/rojo.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/rojo_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/tortuga.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/tortuga_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/turquesa.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/verde.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 4/Materiales/verde_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/acero.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/amarillo.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/azul.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/blanco.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/cian.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/cian_base.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/claro.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/dorado.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/energia_naranja.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/energia_oro.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/energia_violeta.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/escudo.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/escudo_violeta.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/goma.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/hoja.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/magenta.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/metal.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/metal_oscuro.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/nube.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/nube_clara.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/nube_tormenta.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/piso_claro.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/rojo.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/rojo_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/verde.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/verde_luz.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/violeta.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Assets/Mundo 5/Materiales/violeta_claro.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Audio/default_bus_layout.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Interfaz/hud_nivel.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Interfaz/tema_juego.tres.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo1/nivel_1_comunidad.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo1/nivel_2_aire.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo1/nivel_3_rey_basuron.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo2/Objetos/ArbolIncendio.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo2/Objetos/ArbolJoven.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo2/Objetos/BrazoCortador.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo2/Objetos/Cortadora.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo2/Objetos/FocoIncendio.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo2/Objetos/Incendiaria.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo2/Objetos/Lanzador.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo2/Objetos/Nucleo.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo2/Objetos/PuntoPlantacion.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo2/Objetos/TroncoIncendiado.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo2/nivel_1_raices.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo2/nivel_2_incendios.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo2/nivel_3_tronchador.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo2/seleccion_bosque_desarrollo.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Desarrollo/prueba_mundo3.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Objetos/cubo_oxigeno.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Objetos/dispensador_filtros.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Objetos/emisor_chimenea.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Objetos/emisor_grande.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Objetos/emisor_pequeno.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Objetos/estacion_filtrado.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Objetos/filtro_suelto.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Objetos/generador_jefe.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Objetos/niebla_zona.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Objetos/nube_smog_densa.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Objetos/nube_smog_ligera.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Objetos/nube_smog_media.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Objetos/purificador_calle.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Objetos/rack_cartuchos.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Objetos/robot_emisor.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Objetos/robot_saboteador.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Objetos/senor_smog.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/Objetos/torre_aire.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/niveles_mundo_3.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/nivel_3_1_ciudad_humo.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/nivel_3_2_filtros.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo3/nivel_3_3_senor_smog.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo4/jefe_visual.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo4/nivel_1_costa.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo4/nivel_2_amenazas.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo4/nivel_3_kraken.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo4/seleccion_desarrollo.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo5/jefe_visual.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo5/nivel_1_vuelo.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo5/nivel_2_escudos.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo5/nivel_3_solaris.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Mundo5/seleccion_desarrollo.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/ala_sucia.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/ala_sucia_nivel2.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/baliza.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/bola_mugrin.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/bolsa_fragil.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/capsula_reparacion.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/charco.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/compactador.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/dispensador.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/ecodato.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/estacion_reciclaje.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/foco_acceso_bloqueado.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/foco_contaminacion.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/foco_pequeno.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/mancha.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/moneda_nitrogeno.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/mugrin.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/residuo.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/rey_basuron.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/salida_nivel.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Objetos/vidrio_roto.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/Personajes/guardian.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/menu_principal.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/niveles_mundo_1.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/opciones.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/proyectil_ecoblaster.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scenes/seleccion_mundos.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Interfaz/flecha_borde.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Interfaz/hud_nivel.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo1/nivel_1_comunidad.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo1/nivel_2_aire.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo1/nivel_3_rey_basuron.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/baliza_bosque.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/decoracion_bosque.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/fuego_incendiaria.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/guardian_bosque.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/nivel_bosque.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/nivel_tronchador.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/objetivo_bosque.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/pasarela_bosque.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/reglas_bosque.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/sector_bosque.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/seleccion_bosque_desarrollo.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/sierra_talador.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo2/tronchador.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/Desarrollo/prueba_mundo3.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/bola_smog.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/datos_mundo3.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/dispensador_filtros.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/emisor_smog.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/estacion_filtrado.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/filtro_suelto.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/generador_jefe.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/herramientas_m3.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/hud_m3.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/lentitud_sin_filtro.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/maquina_aire.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/niebla_zona.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/niveles_mundo_3.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/nivel_3_1_ciudad_humo.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/nivel_3_2_filtros.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/nivel_3_3_senor_smog.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/nivel_mundo3.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/nube_smog.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/purificador_calle.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/rack_cartuchos.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/robot_emisor.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/robot_saboteador.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/senor_smog.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/terminal_m3.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/torre_aire.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo3/util_m3.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo4/baliza.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo4/decoracion.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo4/dispensador.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo4/guardian_avanzado.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo4/nivel.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo4/objetivo.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo4/riesgo_ambiental.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo4/selector.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo5/baliza.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo5/decoracion.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo5/dispensador.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo5/guardian_avanzado.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo5/nivel.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo5/objetivo.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo5/riesgo_ambiental.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Mundo5/selector.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/ala_sucia.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/baliza.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/bola_mugrin.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/bolsa_fragil.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/compactador.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/dispensador.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/estacion_reciclaje.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/foco_contaminacion.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/mancha.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/mugrin.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/nivel_base.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/parte_jefe.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/recolectable.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/reenviar_limpieza.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/residuo.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/rey_basuron.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/salida_nivel.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/terminal_nivel3.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Nivel/vidrio_roto.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Personajes/guardian.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/acabado_original.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/aerogenerador.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/baliza.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/botas_criogenicas.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/compuerta.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/decoracion.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/decoracion_tematica.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/dispensador.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/enemigo_auxiliar.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/guardian_avanzado.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/nivel.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/objetivo.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/pose_aerea.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/riesgo_ambiental.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Avanzados/solo_editor.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Efectos/cierre_jefes.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Render/articulaciones_agrupadas.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Render/decoracion_agrupada.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Render/hojas_estaticas.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Render/lotes_repetidos.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Render/materiales_compatibles.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Render/sombras_exactas.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/Render/superficies_cubicas.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/animacion_jefe.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/catalogo_residuos.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/cinematicas_reservadas.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/configuracion.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/decoracion_editable.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/icono_material.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/jefe_ambiental.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/progreso.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/resaltado.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/sonidos.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/Sistemas/visual_ajustable.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/menu_principal.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/niveles_mundo_1.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/opciones.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/proyectil_ecoblaster.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://Scripts/seleccion_mundos.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/global_script_class_cache.cfg[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/uid_cache.bin[39m[0m
+[  98% ] [90m[1msavepack[22m | Almacenando Archivo: res://project.binary[39m[0m
+[92m[ DONE ][39m [1msavepack[22m
+[0m

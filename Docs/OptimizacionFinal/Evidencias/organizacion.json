@@ -1,0 +1,39 @@
+{
+  "movimientos": {
+    "Scripts/Sistemas/Avanzados/superficies_cubicas.gd": "Scripts/Sistemas/Render/superficies_cubicas.gd",
+    "Scripts/Sistemas/Avanzados/decoracion_agrupada.gd": "Scripts/Sistemas/Render/decoracion_agrupada.gd",
+    "Scripts/Sistemas/Avanzados/hojas_estaticas.gd": "Scripts/Sistemas/Render/hojas_estaticas.gd",
+    "Scripts/Sistemas/Avanzados/materiales_compatibles.gd": "Scripts/Sistemas/Render/materiales_compatibles.gd",
+    "Scripts/Sistemas/Avanzados/lotes_repetidos.gd": "Scripts/Sistemas/Render/lotes_repetidos.gd",
+    "Scripts/nivel_1_comunidad.gd": "Scripts/Mundo1/nivel_1_comunidad.gd",
+    "Scripts/nivel_2_aire.gd": "Scripts/Mundo1/nivel_2_aire.gd",
+    "Scripts/nivel_3_rey_basuron.gd": "Scripts/Mundo1/nivel_3_rey_basuron.gd",
+    "Scripts/guardian_guia_nivel1.gd": "Scripts/Personajes/guardian.gd"
+  },
+  "referencias_actualizadas": [
+    "Scripts/Mundo2/guardian_bosque.gd",
+    "Scripts/Nivel/nivel_base.gd",
+    "Scripts/Sistemas/jefe_ambiental.gd",
+    "Scripts/Sistemas/visual_ajustable.gd",
+    "Scripts/Sistemas/Avanzados/guardian_avanzado.gd",
+    "Scripts/Sistemas/Avanzados/nivel.gd",
+    "Scripts/Sistemas/Render/decoracion_agrupada.gd",
+    "Scripts/Sistemas/Render/hojas_estaticas.gd",
+    "Scripts/Sistemas/Render/lotes_repetidos.gd",
+    "Scripts/Sistemas/Render/superficies_cubicas.gd",
+    "Scenes/Mundo1/nivel_1_comunidad.tscn",
+    "Scenes/Mundo1/nivel_2_aire.tscn",
+    "Scenes/Mundo1/nivel_3_rey_basuron.tscn",
+    "Scenes/Personajes/guardian.tscn",
+    "Tests/Definitiva/qa_consolidacion.gd",
+    "Tests/Definitiva/qa_optimizacion.gd",
+    "Tools/Optimizacion/importar_modelo.gd"
+  ],
+  "exportacion_excluye": [
+    "Docs",
+    "Tests",
+    "Tools",
+    "Art"
+  ],
+  "contratos_conservados": "IDs de niveles, nodos, animaciones, progresión y guardados no se renombran."
+}

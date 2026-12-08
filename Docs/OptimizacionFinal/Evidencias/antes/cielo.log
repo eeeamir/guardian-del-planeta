@@ -1,0 +1,38 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+QA CARGA inicio res://Scenes/Mundo5/nivel_1_vuelo.tscn
+QA CARGA recursos ms=1479
+QA CARGA instancia ms=1506
+QA CARGA ready ms=1679
+PASS | 5-1 vacío real sin puente invisible
+PASS | 5-1 E inicia vuelo físico
+PASS | 5-1 vuelo consume 30 energía
+PASS | 5-1 pose aérea articulada sobre esqueleto original
+PASS | 5-1 vuelo inclina el cuerpo
+PASS | 5-1 aterrizaje seguro sin caída
+PASS | 5-1 caer al vacío termina el intento
+PASS | 5-1 vacío obliga a reiniciar el nivel
+QA CARGA inicio res://Scenes/Mundo5/nivel_2_escudos.tscn
+QA CARGA recursos ms=312
+QA CARGA instancia ms=333
+QA CARGA ready ms=482
+PASS | 5-2 vacío real sin puente invisible
+PASS | 5-2 E inicia vuelo físico
+PASS | 5-2 vuelo consume 30 energía
+PASS | 5-2 pose aérea articulada sobre esqueleto original
+PASS | 5-2 vuelo inclina el cuerpo
+PASS | 5-2 aterrizaje seguro sin caída
+PASS | 5-2 caer al vacío termina el intento
+PASS | 5-2 vacío obliga a reiniciar el nivel
+QA CARGA inicio res://Scenes/Mundo5/nivel_3_solaris.tscn
+QA CARGA recursos ms=419
+QA CARGA instancia ms=443
+QA CARGA ready ms=747
+PASS | 5-3 vacío real sin puente invisible
+PASS | 5-3 E inicia vuelo físico
+PASS | 5-3 vuelo consume 30 energía
+PASS | 5-3 pose aérea articulada sobre esqueleto original
+PASS | 5-3 vuelo inclina el cuerpo
+PASS | 5-3 aterrizaje seguro sin caída
+PASS | 5-3 caer al vacío termina el intento
+PASS | 5-3 vacío obliga a reiniciar el nivel

@@ -1,0 +1,371 @@
+{
+	"articulaciones": {
+		"antes": {
+			"mallas": 18,
+			"superficies": 54,
+			"triangulos": 17668
+		},
+		"despues": {
+			"mallas": 11,
+			"superficies": 26,
+			"triangulos": 17668
+		},
+		"fuentes": 15,
+		"grupos": 8
+	},
+	"fallos": 0,
+	"modelos": [
+		{
+			"antes": {
+				"mallas": 1,
+				"superficies": 3,
+				"triangulos": 1824
+			},
+			"archivo": "Mundo 2/Contaminacion/N27_Arbol_llamas.fbx",
+			"despues": {
+				"mallas": 1,
+				"superficies": 3,
+				"triangulos": 1824
+			},
+			"limites_antes": "[P: (-0.625555, -0.038814, -0.397831), S: (1.25111, 2.082093, 0.795661)]",
+			"limites_despues": "[P: (-0.625555, -0.038814, -0.397831), S: (1.25111, 2.082093, 0.795661)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 1,
+				"superficies": 3,
+				"triangulos": 2018
+			},
+			"archivo": "Mundo 2/Contaminacion/N28_Tronco_incendiado.fbx",
+			"despues": {
+				"mallas": 1,
+				"superficies": 3,
+				"triangulos": 2018
+			},
+			"limites_antes": "[P: (-0.767, -0.02378, -0.206807), S: (1.534, 0.969763, 0.405263)]",
+			"limites_despues": "[P: (-0.767, -0.02378, -0.206807), S: (1.534, 0.969763, 0.405263)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 1,
+				"superficies": 3,
+				"triangulos": 2194
+			},
+			"archivo": "Mundo 2/Contaminacion/O09_Foco_incendio.fbx",
+			"despues": {
+				"mallas": 1,
+				"superficies": 3,
+				"triangulos": 2194
+			},
+			"limites_antes": "[P: (-0.455184, -0.023259, -0.377683), S: (0.911532, 1.081241, 0.762917)]",
+			"limites_despues": "[P: (-0.455184, -0.023259, -0.377683), S: (0.911532, 1.081241, 0.762917)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 1,
+				"superficies": 1,
+				"triangulos": 2082
+			},
+			"archivo": "Mundo 2/Funcionales/N32_Parcela_siembra.fbx",
+			"despues": {
+				"mallas": 1,
+				"superficies": 1,
+				"triangulos": 2082
+			},
+			"limites_antes": "[P: (-1.0, -0.3, -1.0), S: (2.0, 0.400384, 2.0)]",
+			"limites_despues": "[P: (-1.0, -0.3, -1.0), S: (2.0, 0.400384, 2.0)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 1,
+				"superficies": 2,
+				"triangulos": 2870
+			},
+			"archivo": "Mundo 2/Funcionales/O11_Dispositivo_sembrador.fbx",
+			"despues": {
+				"mallas": 1,
+				"superficies": 2,
+				"triangulos": 2870
+			},
+			"limites_antes": "[P: (-0.875105, -0.0, -0.275), S: (1.228087, 0.845415, 0.598)]",
+			"limites_despues": "[P: (-0.875105, -0.0, -0.275), S: (1.228087, 0.845415, 0.598)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 1,
+				"superficies": 1,
+				"triangulos": 896
+			},
+			"archivo": "Mundo 2/Obstaculos/N43_Roca_mediana.fbx",
+			"despues": {
+				"mallas": 1,
+				"superficies": 1,
+				"triangulos": 896
+			},
+			"limites_antes": "[P: (-0.495602, -0.0, -0.293429), S: (0.999651, 0.604723, 0.690426)]",
+			"limites_despues": "[P: (-0.495602, -0.0, -0.293429), S: (0.999651, 0.604723, 0.690426)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 1,
+				"superficies": 1,
+				"triangulos": 1318
+			},
+			"archivo": "Mundo 2/Obstaculos/N46_Flor_silvestre.fbx",
+			"despues": {
+				"mallas": 1,
+				"superficies": 1,
+				"triangulos": 1318
+			},
+			"limites_antes": "[P: (-0.34105, -0.00057, -0.188341), S: (0.71631, 0.47157, 0.450707)]",
+			"limites_despues": "[P: (-0.34105, -0.00057, -0.188341), S: (0.71631, 0.47157, 0.450707)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 1,
+				"superficies": 1,
+				"triangulos": 1912
+			},
+			"archivo": "Mundo 2/Obstaculos/N48_Raices_obstaculo.fbx",
+			"despues": {
+				"mallas": 1,
+				"superficies": 1,
+				"triangulos": 1912
+			},
+			"limites_antes": "[P: (-0.815475, -0.022971, -0.455159), S: (1.587494, 0.585071, 1.15795)]",
+			"limites_despues": "[P: (-0.815475, -0.022971, -0.455159), S: (1.587494, 0.585071, 1.15795)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 1,
+				"superficies": 1,
+				"triangulos": 1760
+			},
+			"archivo": "Mundo 3/Contaminacion/N34_Nube_smog_densa.fbx",
+			"despues": {
+				"mallas": 1,
+				"superficies": 1,
+				"triangulos": 1760
+			},
+			"limites_antes": "[P: (-1.210822, 0.178036, -0.936749), S: (2.43844, 1.289933, 1.797537)]",
+			"limites_despues": "[P: (-1.210822, 0.178036, -0.936749), S: (2.43844, 1.289933, 1.797537)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 1,
+				"superficies": 3,
+				"triangulos": 2450
+			},
+			"archivo": "Mundo 3/Funcionales/O14_Cubo_de_aire_limpio.fbx",
+			"despues": {
+				"mallas": 1,
+				"superficies": 3,
+				"triangulos": 2450
+			},
+			"limites_antes": "[P: (-0.4475, 0.145185, -0.284815), S: (0.875, 0.792315, 0.580669)]",
+			"limites_despues": "[P: (-0.4475, 0.145185, -0.284815), S: (0.875, 0.792315, 0.580669)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 1,
+				"superficies": 1,
+				"triangulos": 1584
+			},
+			"archivo": "Mundo 4/Contaminacion/N23_Red_enredada.fbx",
+			"despues": {
+				"mallas": 1,
+				"superficies": 1,
+				"triangulos": 1584
+			},
+			"limites_antes": "[P: (-0.62, -0.040814, -0.62), S: (1.24, 0.161497, 1.24)]",
+			"limites_despues": "[P: (-0.62, -0.040814, -0.62), S: (1.24, 0.161497, 1.24)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 1,
+				"superficies": 3,
+				"triangulos": 2520
+			},
+			"archivo": "Mundo 4/Contaminacion/O07_Residuos_marinos_flotantes.fbx",
+			"despues": {
+				"mallas": 1,
+				"superficies": 3,
+				"triangulos": 2520
+			},
+			"limites_antes": "[P: (-0.62, -0.005, -0.62), S: (1.24, 0.517043, 1.24)]",
+			"limites_despues": "[P: (-0.62, -0.005, -0.62), S: (1.24, 0.517043, 1.24)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 1,
+				"superficies": 3,
+				"triangulos": 1388
+			},
+			"archivo": "Mundo 4/Enemigos/O15_Barco_contaminante.fbx",
+			"despues": {
+				"mallas": 1,
+				"superficies": 3,
+				"triangulos": 1388
+			},
+			"limites_antes": "[P: (-0.75, -0.095117, -0.9), S: (1.5, 1.450117, 2.29702)]",
+			"limites_despues": "[P: (-0.75, -0.095117, -0.9), S: (1.5, 1.450117, 2.29702)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 3,
+				"superficies": 7,
+				"triangulos": 1812
+			},
+			"archivo": "Mundo 4/Enemigos/O16_Maquina_submarina_contaminante.fbx",
+			"despues": {
+				"mallas": 3,
+				"superficies": 7,
+				"triangulos": 1812
+			},
+			"limites_antes": "[P: (-1.007262, 0.007138, -0.3995), S: (1.679762, 1.092862, 0.8375)]",
+			"limites_despues": "[P: (-1.007262, 0.007138, -0.3995), S: (1.679762, 1.092862, 0.8375)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 7,
+				"superficies": 7,
+				"triangulos": 2496
+			},
+			"archivo": "Mundo 4/Fauna/N27_Tortuga_atrapada.fbx",
+			"despues": {
+				"mallas": 7,
+				"superficies": 7,
+				"triangulos": 2496
+			},
+			"limites_antes": "[P: (-0.600417, 0.045, -0.5724), S: (1.200834, 0.699416, 1.4654)]",
+			"limites_despues": "[P: (-0.600417, 0.045, -0.5724), S: (1.200834, 0.699416, 1.4654)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 68,
+				"superficies": 296,
+				"triangulos": 72156
+			},
+			"archivo": "Mundo 4/Jefes/O17_Original.glb",
+			"despues": {
+				"mallas": 68,
+				"superficies": 124,
+				"triangulos": 72156
+			},
+			"limites_antes": "[P: (-2.580042, -0.0005, -2.580042), S: (5.160083, 2.336276, 5.00933)]",
+			"limites_despues": "[P: (-2.580042, -0.0005, -2.580042), S: (5.160083, 2.336276, 5.00933)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 5,
+				"superficies": 12,
+				"triangulos": 1372
+			},
+			"archivo": "Mundo 5/Enemigos/O17_Enemigo_volador_atmosferico.fbx",
+			"despues": {
+				"mallas": 5,
+				"superficies": 12,
+				"triangulos": 1372
+			},
+			"limites_antes": "[P: (-0.911234, 0.027, -0.63536), S: (1.840747, 0.923, 1.270719)]",
+			"limites_despues": "[P: (-0.911234, 0.027, -0.63536), S: (1.840747, 0.923, 1.270719)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 1,
+				"superficies": 4,
+				"triangulos": 1978
+			},
+			"archivo": "Mundo 5/Funcionales/N16_Nodo_inestable.fbx",
+			"despues": {
+				"mallas": 1,
+				"superficies": 4,
+				"triangulos": 1978
+			},
+			"limites_antes": "[P: (-0.651877, -0.0, -0.651425), S: (1.303302, 1.37064, 1.303036)]",
+			"limites_despues": "[P: (-0.651877, -0.0, -0.651425), S: (1.303302, 1.37064, 1.303036)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 1,
+				"superficies": 6,
+				"triangulos": 450
+			},
+			"archivo": "Mundo 5/Funcionales/O05_Escudo_atmosferico_fracturado.fbx",
+			"despues": {
+				"mallas": 1,
+				"superficies": 6,
+				"triangulos": 450
+			},
+			"limites_antes": "[P: (-0.77, 0.045, -0.135), S: (1.63949, 1.63, 0.27)]",
+			"limites_despues": "[P: (-0.77, 0.045, -0.135), S: (1.63949, 1.63, 0.27)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 17,
+				"superficies": 79,
+				"triangulos": 16348
+			},
+			"archivo": "Mundo 5/Jefes/O19_Original.glb",
+			"despues": {
+				"mallas": 17,
+				"superficies": 57,
+				"triangulos": 16348
+			},
+			"limites_antes": "[P: (-2.188664, 0.118, -0.922), S: (4.377329, 3.276746, 1.844)]",
+			"limites_despues": "[P: (-2.188664, 0.118, -0.922), S: (4.377329, 3.276746, 1.844)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 1,
+				"superficies": 18,
+				"triangulos": 4202
+			},
+			"archivo": "Mundo 1/Enemigos/Rey Basuron.fbx",
+			"despues": {
+				"mallas": 1,
+				"superficies": 2,
+				"triangulos": 4202
+			},
+			"limites_antes": "[P: (-2.555902, -1.615478, -0.953971), S: (5.138065, 2.675916, 1.850765)]",
+			"limites_despues": "[P: (-2.555902, -1.615478, -0.953971), S: (5.138065, 2.675916, 1.850765)]",
+			"pivotes_preservados": true
+		},
+		{
+			"antes": {
+				"mallas": 1,
+				"superficies": 15,
+				"triangulos": 6232
+			},
+			"archivo": "Mundo 2/Enemigos/Tronchador.fbx",
+			"despues": {
+				"mallas": 1,
+				"superficies": 15,
+				"triangulos": 6232
+			},
+			"limites_antes": "[P: (-0.682117, -0.606462, -0.523602), S: (5.09016, 2.671876, 1.362472)]",
+			"limites_despues": "[P: (-0.682117, -0.606462, -0.523602), S: (5.09016, 2.671876, 1.362472)]",
+			"pivotes_preservados": true
+		}
+	]
+}

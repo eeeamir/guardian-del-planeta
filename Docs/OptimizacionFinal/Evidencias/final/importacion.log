@@ -1,0 +1,200 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Inicialización del proyecto (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Escaneando la estructura del archivo...[39m[0m
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Cargando nombres de clases globales...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verificando GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creando scripts de carga automática...[39m[0m
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Inicializando plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Iniciando escaneo de archivos...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | Started Registrando clases globales... (2 steps)[39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  33% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[92m[ DONE ][39m [1mupdate_scripts_classes[22m
+[0m
+[   0% ] [90m[1m_update_scan_actions[22m | Started Escaneando acciones... (18 steps)[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | N27_Arbol_llamas.fbx[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | N28_Tronco_incendiado.fbx[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | O09_Foco_incendio.fbx[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | N32_Parcela_siembra.fbx[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | O11_Dispositivo_sembrador.fbx[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | N43_Roca_mediana.fbx[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | N46_Flor_silvestre.fbx[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | N48_Raices_obstaculo.fbx[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | N34_Nube_smog_densa.fbx[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | O14_Cubo_de_aire_limpio.fbx[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | N23_Red_enredada.fbx[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | O07_Residuos_marinos_flotantes.fbx[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | O15_Barco_contaminante.fbx[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | O16_Maquina_submarina_contaminante.fbx[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | N27_Tortuga_atrapada.fbx[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | O17_Enemigo_volador_atmosferico.fbx[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | N16_Nodo_inestable.fbx[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | O05_Escudo_atmosferico_fracturado.fbx[39m[0m
+[92m[ DONE ][39m [1m_update_scan_actions[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importación de Assets (18 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[   5% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  10% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  15% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  21% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  26% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  31% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  36% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  42% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  47% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  52% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  57% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  63% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  68% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  73% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  78% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  84% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[  89% ] [90m[1mreimport[22m | Preparando archivos para reimportarlos...[39m[0m
+[   0% ] [90m[1mreimport[22m | Ejecutando operaciones de pre-reimportación...[39m[0m
+[   0% ] [90m[1mpreload_reimporting_scene[22m | Started Preparando escenas para recargar (1 steps)[39m[0m
+[   0% ] [90m[1mpreload_reimporting_scene[22m | Analizando escena [vacío][39m[0m
+[  50% ] [90m[1mpreload_reimporting_scene[22m | Preparación terminada.[39m[0m
+[92m[ DONE ][39m [1mpreload_reimporting_scene[22m
+[0m
+[   0% ] [90m[1mreimport[22m | O05_Escudo_atmosferico_fracturado.fbx[39m[0m
+[   0% ] [90m[1mimport[22m | Started Importar Escena (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importando Escena...[39m[0m
+[   1% ] [90m[1mimport[22m | Ejecutando Script Personalizado...[39m[0m
+[  99% ] [90m[1mimport[22m | Guardando...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[   5% ] [90m[1mreimport[22m | N16_Nodo_inestable.fbx[39m[0m
+[   0% ] [90m[1mimport[22m | Started Importar Escena (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importando Escena...[39m[0m
+[   1% ] [90m[1mimport[22m | Ejecutando Script Personalizado...[39m[0m
+[  99% ] [90m[1mimport[22m | Guardando...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  10% ] [90m[1mreimport[22m | O17_Enemigo_volador_atmosferico.fbx[39m[0m
+[   0% ] [90m[1mimport[22m | Started Importar Escena (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importando Escena...[39m[0m
+[   1% ] [90m[1mimport[22m | Ejecutando Script Personalizado...[39m[0m
+[  99% ] [90m[1mimport[22m | Guardando...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  15% ] [90m[1mreimport[22m | N27_Tortuga_atrapada.fbx[39m[0m
+[   0% ] [90m[1mimport[22m | Started Importar Escena (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importando Escena...[39m[0m
+[   1% ] [90m[1mimport[22m | Ejecutando Script Personalizado...[39m[0m
+[  99% ] [90m[1mimport[22m | Guardando...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  21% ] [90m[1mreimport[22m | O16_Maquina_submarina_contaminante.fbx[39m[0m
+[   0% ] [90m[1mimport[22m | Started Importar Escena (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importando Escena...[39m[0m
+[   1% ] [90m[1mimport[22m | Ejecutando Script Personalizado...[39m[0m
+[  99% ] [90m[1mimport[22m | Guardando...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  26% ] [90m[1mreimport[22m | O15_Barco_contaminante.fbx[39m[0m
+[   0% ] [90m[1mimport[22m | Started Importar Escena (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importando Escena...[39m[0m
+[   1% ] [90m[1mimport[22m | Ejecutando Script Personalizado...[39m[0m
+[  99% ] [90m[1mimport[22m | Guardando...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  31% ] [90m[1mreimport[22m | O07_Residuos_marinos_flotantes.fbx[39m[0m
+[   0% ] [90m[1mimport[22m | Started Importar Escena (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importando Escena...[39m[0m
+[   1% ] [90m[1mimport[22m | Ejecutando Script Personalizado...[39m[0m
+[  99% ] [90m[1mimport[22m | Guardando...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  36% ] [90m[1mreimport[22m | N23_Red_enredada.fbx[39m[0m
+[   0% ] [90m[1mimport[22m | Started Importar Escena (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importando Escena...[39m[0m
+[   1% ] [90m[1mimport[22m | Ejecutando Script Personalizado...[39m[0m
+[  99% ] [90m[1mimport[22m | Guardando...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  42% ] [90m[1mreimport[22m | O14_Cubo_de_aire_limpio.fbx[39m[0m
+[   0% ] [90m[1mimport[22m | Started Importar Escena (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importando Escena...[39m[0m
+[   1% ] [90m[1mimport[22m | Ejecutando Script Personalizado...[39m[0m
+[  99% ] [90m[1mimport[22m | Guardando...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  47% ] [90m[1mreimport[22m | N34_Nube_smog_densa.fbx[39m[0m
+[   0% ] [90m[1mimport[22m | Started Importar Escena (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importando Escena...[39m[0m
+[   1% ] [90m[1mimport[22m | Ejecutando Script Personalizado...[39m[0m
+[  99% ] [90m[1mimport[22m | Guardando...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  52% ] [90m[1mreimport[22m | N48_Raices_obstaculo.fbx[39m[0m
+[   0% ] [90m[1mimport[22m | Started Importar Escena (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importando Escena...[39m[0m
+[   1% ] [90m[1mimport[22m | Ejecutando Script Personalizado...[39m[0m
+[  99% ] [90m[1mimport[22m | Guardando...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  57% ] [90m[1mreimport[22m | N46_Flor_silvestre.fbx[39m[0m
+[   0% ] [90m[1mimport[22m | Started Importar Escena (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importando Escena...[39m[0m
+[   1% ] [90m[1mimport[22m | Ejecutando Script Personalizado...[39m[0m
+[  99% ] [90m[1mimport[22m | Guardando...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  63% ] [90m[1mreimport[22m | N43_Roca_mediana.fbx[39m[0m
+[   0% ] [90m[1mimport[22m | Started Importar Escena (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importando Escena...[39m[0m
+[   1% ] [90m[1mimport[22m | Ejecutando Script Personalizado...[39m[0m
+[  99% ] [90m[1mimport[22m | Guardando...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  68% ] [90m[1mreimport[22m | O11_Dispositivo_sembrador.fbx[39m[0m
+[   0% ] [90m[1mimport[22m | Started Importar Escena (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importando Escena...[39m[0m
+[   1% ] [90m[1mimport[22m | Ejecutando Script Personalizado...[39m[0m
+[  99% ] [90m[1mimport[22m | Guardando...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  73% ] [90m[1mreimport[22m | N32_Parcela_siembra.fbx[39m[0m
+[   0% ] [90m[1mimport[22m | Started Importar Escena (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importando Escena...[39m[0m
+[   1% ] [90m[1mimport[22m | Ejecutando Script Personalizado...[39m[0m
+[  99% ] [90m[1mimport[22m | Guardando...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  78% ] [90m[1mreimport[22m | O09_Foco_incendio.fbx[39m[0m
+[   0% ] [90m[1mimport[22m | Started Importar Escena (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importando Escena...[39m[0m
+[   1% ] [90m[1mimport[22m | Ejecutando Script Personalizado...[39m[0m
+[  99% ] [90m[1mimport[22m | Guardando...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  84% ] [90m[1mreimport[22m | N28_Tronco_incendiado.fbx[39m[0m
+[   0% ] [90m[1mimport[22m | Started Importar Escena (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importando Escena...[39m[0m
+[   1% ] [90m[1mimport[22m | Ejecutando Script Personalizado...[39m[0m
+[  99% ] [90m[1mimport[22m | Guardando...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  89% ] [90m[1mreimport[22m | N27_Arbol_llamas.fbx[39m[0m
+[   0% ] [90m[1mimport[22m | Started Importar Escena (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importando Escena...[39m[0m
+[   1% ] [90m[1mimport[22m | Ejecutando Script Personalizado...[39m[0m
+[  99% ] [90m[1mimport[22m | Guardando...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  94% ] [90m[1mreimport[22m | Finalizando la importación de recursos...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importación de Assets (18 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Ejecutando operaciones post-reimportación...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Started Cargando editor (5 steps)[39m[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Cargando diseño del editor...[39m[0m
+[  16% ] [90m[1mloading_editor_layout[22m | Cargando docks...[39m[0m
+[92m[ DONE ][39m [1mloading_editor_layout[22m
+[0m

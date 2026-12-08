@@ -1,0 +1,80 @@
+[
+  {
+    "caso": "importacion",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  },
+  {
+    "caso": "modelos",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  },
+  {
+    "caso": "color_nativo",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  },
+  {
+    "caso": "sombras",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  },
+  {
+    "caso": "consolidacion",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  },
+  {
+    "caso": "m2",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  },
+  {
+    "caso": "m4",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  },
+  {
+    "caso": "m5",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  },
+  {
+    "caso": "agua",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  },
+  {
+    "caso": "cielo",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  },
+  {
+    "caso": "regresion",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  },
+  {
+    "caso": "basuron_cierre",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  },
+  {
+    "caso": "smog_visual",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  }
+]

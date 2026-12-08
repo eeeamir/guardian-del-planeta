@@ -1,0 +1,21 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+QA_USER_DATA=C:/Users/allan/.codex/tmp/optimizacion_final_20261207/perfil_exportado/Godot/app_userdata/Guardian del Planeta
+PASS PAQUETE res://Scenes/Mundo1/nivel_1_comunidad.tscn
+PASS PAQUETE res://Scenes/Mundo1/nivel_2_aire.tscn
+PASS PAQUETE res://Scenes/Mundo1/nivel_3_rey_basuron.tscn
+PASS PAQUETE res://Scenes/Mundo2/nivel_1_raices.tscn
+PASS PAQUETE res://Scenes/Mundo2/nivel_2_incendios.tscn
+PASS PAQUETE res://Scenes/Mundo2/nivel_3_tronchador.tscn
+PASS PAQUETE res://Scenes/Mundo3/nivel_3_1_ciudad_humo.tscn
+PASS PAQUETE res://Scenes/Mundo3/nivel_3_2_filtros.tscn
+PASS PAQUETE res://Scenes/Mundo3/nivel_3_3_senor_smog.tscn
+PASS PAQUETE res://Scenes/Mundo4/nivel_1_costa.tscn
+PASS PAQUETE res://Scenes/Mundo4/nivel_2_amenazas.tscn
+JEFE PAQUETE res://Scenes/Mundo4/nivel_3_kraken.tscn superficies=127 triangulos=73560
+PASS PAQUETE res://Scenes/Mundo4/nivel_3_kraken.tscn
+PASS PAQUETE res://Scenes/Mundo5/nivel_1_vuelo.tscn
+PASS PAQUETE res://Scenes/Mundo5/nivel_2_escudos.tscn
+JEFE PAQUETE res://Scenes/Mundo5/nivel_3_solaris.tscn superficies=26 triangulos=17668
+PASS PAQUETE res://Scenes/Mundo5/nivel_3_solaris.tscn
+RESULTADO PAQUETE fallos=0

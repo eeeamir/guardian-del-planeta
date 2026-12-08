@@ -1,0 +1,22 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Your video card drivers are known to have low quality OpenGL 3.3 support, switching to ANGLE.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8229)
+OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: aaebda1c5a40) - Compatibility - Using Device: Google Inc. (Intel) - ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)
+
+PERFIL 1-1 entrada fps=22.6396274050026 dibujos=410.632352941176
+PERFIL 1-2 entrada fps=20.4174793542765 dibujos=283.764227642276
+PERFIL 1-3 entrada fps=18.4220287632595 dibujos=590.342342342342
+PERFIL 2-1 entrada fps=22.613449681749 dibujos=187.036764705882
+PERFIL 2-2 entrada fps=22.9330088589549 dibujos=200.478260869565
+PERFIL 2-3 entrada fps=20.4127694319608 dibujos=531.715447154472
+PERFIL 3-1 entrada fps=19.7892461910274 dibujos=324.991596638655
+PERFIL 3-2 entrada fps=18.34484541245 dibujos=364.738738738739
+PERFIL 3-3 entrada fps=19.6557053349915 dibujos=347.067796610169
+PERFIL 4-1 entrada fps=20.4578363991813 dibujos=306.934959349594
+PERFIL 4-2 entrada fps=22.3826440667175 dibujos=363.511111111111
+PERFIL 4-3 entrada fps=20.7137219459564 dibujos=534.136
+PERFIL 5-1 entrada fps=32.0176936742825 dibujos=375.212435233161
+PERFIL 5-2 entrada fps=27.7320834964877 dibujos=403.862275449102
+PERFIL 5-3 entrada fps=24.9346297124372 dibujos=566.773333333333
+PERFIL 4-3 arena fps=23.1601084959442 dibujos=836.719424460432
+PERFIL 5-3 arena fps=27.7983074659263 dibujos=395.431137724551

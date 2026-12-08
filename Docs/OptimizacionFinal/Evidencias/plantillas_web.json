@@ -1,0 +1,20 @@
+[
+  {
+    "plantilla": "web_nothreads_release.zip",
+    "fuente": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_export_templates.tpz",
+    "miembro": "templates/web_nothreads_release.zip",
+    "sha256": "d3ee2f08cef0cf3cf6678a6355a92a8db48ccdd35cbd2e8bfd5f0e8a0b4032a0",
+    "bytes": 10245903,
+    "respaldo_previo": "C:\\Users\\allan\\.codex\\tmp\\optimizacion_final_20261207\\plantilla_incorrecta_web_nothreads_release.zip",
+    "sha256_previo": "2dd46d9ff13780fabf64193ee4c6135a97b5a6c92d1e2c628a04aa0f53bf28fa"
+  },
+  {
+    "plantilla": "web_nothreads_debug.zip",
+    "fuente": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_export_templates.tpz",
+    "miembro": "templates/web_nothreads_debug.zip",
+    "sha256": "08962aefef811b603541d7951ac67ef00413aad2d978855183c28adee98f626a",
+    "bytes": 10232720,
+    "respaldo_previo": "C:\\Users\\allan\\.codex\\tmp\\optimizacion_final_20261207\\plantilla_incorrecta_web_nothreads_debug.zip",
+    "sha256_previo": "d52a3743d912857b26092e8b051d91ada4707eacaa748f521437d4e506a5190e"
+  }
+]

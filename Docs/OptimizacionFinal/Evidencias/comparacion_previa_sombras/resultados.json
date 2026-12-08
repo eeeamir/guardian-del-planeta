@@ -1,0 +1,17 @@
+[
+  {
+    "ejecucion": "01_despues",
+    "codigo": 0,
+    "errores": []
+  },
+  {
+    "ejecucion": "02_despues",
+    "codigo": 0,
+    "errores": []
+  },
+  {
+    "ejecucion": "03_antes",
+    "codigo": 0,
+    "errores": []
+  }
+]

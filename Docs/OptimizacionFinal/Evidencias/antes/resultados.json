@@ -1,0 +1,44 @@
+[
+  {
+    "caso": "importacion",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  },
+  {
+    "caso": "consolidacion",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  },
+  {
+    "caso": "m2",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  },
+  {
+    "caso": "m4",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  },
+  {
+    "caso": "m5",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  },
+  {
+    "caso": "agua",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  },
+  {
+    "caso": "cielo",
+    "codigo": 0,
+    "aprobado": true,
+    "errores": []
+  }
+]

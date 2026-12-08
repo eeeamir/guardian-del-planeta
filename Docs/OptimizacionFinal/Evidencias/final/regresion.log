@@ -1,0 +1,18 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+PASS carga res://Scenes/menu_principal.tscn
+PASS carga res://Scenes/opciones.tscn
+PASS carga res://Scenes/seleccion_mundos.tscn
+PASS carga res://Scenes/niveles_mundo_1.tscn
+PASS carga res://Scenes/Mundo1/nivel_1_comunidad.tscn
+PASS carga res://Scenes/Mundo1/nivel_2_aire.tscn
+PASS carga res://Scenes/Mundo1/nivel_3_rey_basuron.tscn
+PASS carga res://Scenes/Mundo2/nivel_1_raices.tscn
+PASS carga res://Scenes/Mundo2/nivel_2_incendios.tscn
+PASS carga res://Scenes/Mundo2/nivel_3_tronchador.tscn
+PASS carga res://Scenes/Mundo3/nivel_3_1_ciudad_humo.tscn
+PASS carga res://Scenes/Mundo3/nivel_3_2_filtros.tscn
+PASS carga res://Scenes/Mundo3/nivel_3_3_senor_smog.tscn
+PASS carga res://Scenes/Mundo4/seleccion_desarrollo.tscn
+PASS carga res://Scenes/Mundo5/seleccion_desarrollo.tscn
+RESULTADO REGRESION: scripts=120 escenas=15 fallos=0

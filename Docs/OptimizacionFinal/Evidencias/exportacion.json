@@ -1,0 +1,64 @@
+{
+  "resultados": [
+    {
+      "caso": "exportacion_antes",
+      "codigo": 0,
+      "errores": []
+    },
+    {
+      "caso": "exportacion_despues",
+      "codigo": 0,
+      "errores": []
+    },
+    {
+      "caso": "paquete_15_niveles_antes",
+      "codigo": 0,
+      "errores": [],
+      "niveles_cargados": 15
+    },
+    {
+      "caso": "paquete_15_niveles_despues",
+      "codigo": 0,
+      "errores": [],
+      "niveles_cargados": 15
+    }
+  ],
+  "archivos": [
+    {
+      "archivo": "antes.pck",
+      "bytes": 41876916,
+      "sha256": "edcfd581576a94a1f578134daec409a86b2fea1e692e2cbcc5665dced0db746c"
+    },
+    {
+      "archivo": "index.audio.position.worklet.js",
+      "bytes": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    {
+      "archivo": "index.audio.worklet.js",
+      "bytes": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "archivo": "index.html",
+      "bytes": 5452,
+      "sha256": "6ab9aceddf4854dd9f24a148b29178e3b5a814340ca52317687aa9113d9c9343"
+    },
+    {
+      "archivo": "index.js",
+      "bytes": 279815,
+      "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
+    },
+    {
+      "archivo": "index.pck",
+      "bytes": 27181944,
+      "sha256": "98b9da75007d692160cdb299d4c101f20afbe3a9f63525bbf52b6dccb796e929"
+    },
+    {
+      "archivo": "index.wasm",
+      "bytes": 39514754,
+      "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+    }
+  ],
+  "perfil_aislado": "C:\\Users\\allan\\.codex\\tmp\\optimizacion_final_20261207\\perfil_exportado"
+}

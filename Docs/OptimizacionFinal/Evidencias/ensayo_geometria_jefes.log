@@ -1,0 +1,13 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Reloading external rigs...
+Reloading external metarigs...
+Data are loaded, start creating Blender stuff
+glTF import finished in 0.67s
+RESULTADO 4 72156 72156 0
+Data are loaded, start creating Blender stuff
+glTF import finished in 0.11s
+RESULTADO 5 16348 16348 0
+Blender 3.6.23 (hash e467db79ca8c built 2025-06-17 03:22:43)
+Read prefs: "C:\Users\allan\AppData\Roaming\Blender Foundation\Blender\3.6\config\userpref.blend"
+
+Blender quit

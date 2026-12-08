@@ -1,0 +1,8 @@
+{
+	"error_pixel": 0.0,
+	"fallos": 0,
+	"posiciones_exactas": true,
+	"triangulos": 12,
+	"vertices_principal": 24,
+	"vertices_sombra": 8
+}

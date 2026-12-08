@@ -1,0 +1,24 @@
+[
+  {
+    "mundo": 4,
+    "archivo": "C:\\Users\\allan\\.codex\\worktrees\\mundos45\\guardian-del-planeta\\Assets\\Mundo 4\\Jefes\\O17_Original.glb",
+    "triangulos_antes": 72156,
+    "triangulos_candidato": 72156,
+    "vertices_identicos_soldados": 0,
+    "triangulos_area_cero": 0,
+    "cambios": [],
+    "incorporado": false,
+    "alcance": "Ensayo en memoria y candidato temporal; no valida por sí mismo todas las poses, normales ni round trip."
+  },
+  {
+    "mundo": 5,
+    "archivo": "C:\\Users\\allan\\.codex\\worktrees\\mundos45\\guardian-del-planeta\\Assets\\Mundo 5\\Jefes\\O19_Original.glb",
+    "triangulos_antes": 16348,
+    "triangulos_candidato": 16348,
+    "vertices_identicos_soldados": 0,
+    "triangulos_area_cero": 0,
+    "cambios": [],
+    "incorporado": false,
+    "alcance": "Ensayo en memoria y candidato temporal; no valida por sí mismo todas las poses, normales ni round trip."
+  }
+]

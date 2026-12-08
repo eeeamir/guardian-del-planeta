@@ -1,0 +1,2543 @@
+{
+	"alcance": "Carga y contratos instrumentales; no aceptación manual ni rendimiento gráfico.",
+	"casos": [
+		{
+			"aprobado": true,
+			"caso": "M4 optimización conserva todos los triángulos"
+		},
+		{
+			"aprobado": true,
+			"caso": "M4 superficies reducidas: 170"
+		},
+		{
+			"aprobado": true,
+			"caso": "M5 optimización conserva todos los triángulos"
+		},
+		{
+			"aprobado": true,
+			"caso": "M5 superficies reducidas: 27"
+		},
+		{
+			"aprobado": true,
+			"caso": "partida nueva abre 1.1"
+		},
+		{
+			"aprobado": true,
+			"caso": "partida nueva bloquea 1-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "partida nueva bloquea 1-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "partida nueva bloquea 2-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "partida nueva bloquea 2-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "partida nueva bloquea 2-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "partida nueva bloquea 3-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "partida nueva bloquea 3-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "partida nueva bloquea 3-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "partida nueva bloquea 4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "partida nueva bloquea 4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "partida nueva bloquea 4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "partida nueva bloquea 5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "partida nueva bloquea 5-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "partida nueva bloquea 5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "XP no salta objetivos"
+		},
+		{
+			"aprobado": true,
+			"caso": "avance secuencial 1-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "avance secuencial 1-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "avance secuencial 1-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "avance secuencial 2-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "avance secuencial 2-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "avance secuencial 2-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "avance secuencial 3-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "avance secuencial 3-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "avance secuencial 3-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "avance secuencial 4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "avance secuencial 4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "avance secuencial 4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "avance secuencial 5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "avance secuencial 5-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "avance secuencial 5-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "progresión persiste tras recarga"
+		},
+		{
+			"aprobado": true,
+			"caso": "recurso res://Scenes/Mundo1/nivel_1_comunidad.tscn"
+		},
+		{
+			"aprobado": true,
+			"caso": "1-1 jugador y cinco corazones"
+		},
+		{
+			"aprobado": true,
+			"caso": "1-1 una baliza física"
+		},
+		{
+			"aprobado": true,
+			"caso": "1-1 HUD solo muestra herramientas disponibles"
+		},
+		{
+			"aprobado": true,
+			"caso": "1-1 botones de tamaño común de M1"
+		},
+		{
+			"aprobado": true,
+			"caso": "recurso res://Scenes/Mundo1/nivel_2_aire.tscn"
+		},
+		{
+			"aprobado": true,
+			"caso": "1-2 jugador y cinco corazones"
+		},
+		{
+			"aprobado": true,
+			"caso": "1-2 una baliza física"
+		},
+		{
+			"aprobado": true,
+			"caso": "1-2 HUD solo muestra herramientas disponibles"
+		},
+		{
+			"aprobado": true,
+			"caso": "1-2 botones de tamaño común de M1"
+		},
+		{
+			"aprobado": true,
+			"caso": "recurso res://Scenes/Mundo1/nivel_3_rey_basuron.tscn"
+		},
+		{
+			"aprobado": true,
+			"caso": "1-3 jugador y cinco corazones"
+		},
+		{
+			"aprobado": true,
+			"caso": "1-3 una baliza física"
+		},
+		{
+			"aprobado": true,
+			"caso": "1-3 HUD solo muestra herramientas disponibles"
+		},
+		{
+			"aprobado": true,
+			"caso": "1-3 botones de tamaño común de M1"
+		},
+		{
+			"aprobado": true,
+			"caso": "recurso res://Scenes/Mundo2/nivel_1_raices.tscn"
+		},
+		{
+			"aprobado": true,
+			"caso": "2-1 jugador y cinco corazones"
+		},
+		{
+			"aprobado": true,
+			"caso": "2-1 una baliza física"
+		},
+		{
+			"aprobado": true,
+			"caso": "2-1 HUD solo muestra herramientas disponibles"
+		},
+		{
+			"aprobado": true,
+			"caso": "2-1 botones de tamaño común de M1"
+		},
+		{
+			"aprobado": true,
+			"caso": "recurso res://Scenes/Mundo2/nivel_2_incendios.tscn"
+		},
+		{
+			"aprobado": true,
+			"caso": "2-2 jugador y cinco corazones"
+		},
+		{
+			"aprobado": true,
+			"caso": "2-2 una baliza física"
+		},
+		{
+			"aprobado": true,
+			"caso": "2-2 HUD solo muestra herramientas disponibles"
+		},
+		{
+			"aprobado": true,
+			"caso": "2-2 botones de tamaño común de M1"
+		},
+		{
+			"aprobado": true,
+			"caso": "recurso res://Scenes/Mundo2/nivel_3_tronchador.tscn"
+		},
+		{
+			"aprobado": true,
+			"caso": "2-3 jugador y cinco corazones"
+		},
+		{
+			"aprobado": true,
+			"caso": "2-3 una baliza física"
+		},
+		{
+			"aprobado": true,
+			"caso": "2-3 HUD solo muestra herramientas disponibles"
+		},
+		{
+			"aprobado": true,
+			"caso": "2-3 botones de tamaño común de M1"
+		},
+		{
+			"aprobado": true,
+			"caso": "2-3 transición definida"
+		},
+		{
+			"aprobado": true,
+			"caso": "recurso res://Scenes/Mundo3/nivel_3_1_ciudad_humo.tscn"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-1 jugador y cinco corazones"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-1 una baliza física"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-1 HUD solo muestra herramientas disponibles"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-1 botones de tamaño común de M1"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-1 sin sembrador"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-1 herramienta antigua recuperada"
+		},
+		{
+			"aprobado": true,
+			"caso": "recurso res://Scenes/Mundo3/nivel_3_2_filtros.tscn"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-2 jugador y cinco corazones"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-2 una baliza física"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-2 HUD solo muestra herramientas disponibles"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-2 botones de tamaño común de M1"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-2 sin sembrador"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-2 herramienta antigua recuperada"
+		},
+		{
+			"aprobado": true,
+			"caso": "recurso res://Scenes/Mundo3/nivel_3_3_senor_smog.tscn"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-3 jugador y cinco corazones"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-3 una baliza física"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-3 HUD solo muestra herramientas disponibles"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-3 botones de tamaño común de M1"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-3 transición definida"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-3 sin sembrador"
+		},
+		{
+			"aprobado": true,
+			"caso": "3-3 herramienta antigua recuperada"
+		},
+		{
+			"aprobado": true,
+			"caso": "Smog bloquea control y física"
+		},
+		{
+			"aprobado": true,
+			"caso": "Smog restaura controles"
+		},
+		{
+			"aprobado": true,
+			"caso": "Smog restaura cámara"
+		},
+		{
+			"aprobado": true,
+			"caso": "Smog conserva recursos durante presentación"
+		},
+		{
+			"aprobado": true,
+			"caso": "Smog evita daño de presentación"
+		},
+		{
+			"aprobado": true,
+			"caso": "Smog fase 1 termina al absorber ocho nubes"
+		},
+		{
+			"aprobado": true,
+			"caso": "Smog guarda fase 2"
+		},
+		{
+			"aprobado": true,
+			"caso": "Smog generadores abren fase 3"
+		},
+		{
+			"aprobado": true,
+			"caso": "Smog tres torres exponen núcleo"
+		},
+		{
+			"aprobado": true,
+			"caso": "Smog derrota espera desintegración"
+		},
+		{
+			"aprobado": true,
+			"caso": "Smog derrota restaura cámara y controles"
+		},
+		{
+			"aprobado": true,
+			"caso": "recurso res://Scenes/Mundo4/nivel_1_costa.tscn"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 jugador y cinco corazones"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 una baliza física"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 HUD solo muestra herramientas disponibles"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 botones de tamaño común de M1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 distribución de herramientas"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 botas exclusivas"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida R01 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida R02 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida R03 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida B01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida B01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida B01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida R04 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida F01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida R05 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida BX00 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida BX01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida BX02 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida BX03 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida BX04 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida BX05 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida AX01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida AX01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida AX01 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida AX02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida AX02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 dependencia válida AX02 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 modo legado válido 2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 modo legado válido 3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 modo legado válido 5"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 modo legado válido 6"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 inventario lleno conserva residuo"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 acción R02 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 acción R03 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 acción BX00 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 acción BX01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 acción BX02 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 acción BX03 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 acción BX04 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 acción AX01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 acción AX01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 acción B01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 acción R04 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 acción F01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 acción AX02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 acción B01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 acción AX02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 acción B01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 obligatorios alcanzables por secuencias"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 restaurar sin duplicar recompensas"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 guía hacia recarga renovable Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 guía hacia recarga renovable Hielo"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 suministro de agua renovable SuministroBalizaEntrada"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 reserva criogénica de ida y vuelta"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 suministro de agua renovable Dispensador"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 reserva criogénica de ida y vuelta"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 suministro de agua renovable ReservaMuelle"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-1 reserva criogénica de ida y vuelta"
+		},
+		{
+			"aprobado": true,
+			"caso": "recurso res://Scenes/Mundo4/nivel_2_amenazas.tscn"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 jugador y cinco corazones"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 una baliza física"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 HUD solo muestra herramientas disponibles"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 botones de tamaño común de M1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 distribución de herramientas"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 botas exclusivas"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida H01 Botas"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida H02 Botas"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida H01R Botas"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida H02R Botas"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida F01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida R01 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida F02 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida S01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida S01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida S01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida R02 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida R03 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida F03 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida BN01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida BN01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida BN01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida BX00 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida BX01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida BX02 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida BX03 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida BX04 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida BX05 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida AX01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida AX01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida AX01 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida AX02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida AX02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida AX02 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida AX03 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida AX03 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida AX03 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida AX04 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida AX04 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 dependencia válida AX04 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 modo legado válido 2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 modo legado válido 3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 modo legado válido 5"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 modo legado válido 6"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción F01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 inventario lleno conserva residuo"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción BX00 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción BX01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción BX02 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción BX03 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción BX04 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción AX01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción AX02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción AX01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción AX02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción AX02 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción F02 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción S01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción F03 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción BN01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción AX03 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción AX04 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción S01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción BN01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción AX03 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción AX04 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción S01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción BN01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 acción AX03 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 obligatorios alcanzables por secuencias"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 restaurar sin duplicar recompensas"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 guía hacia recarga renovable Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 guía hacia recarga renovable Hielo"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 suministro de agua renovable SuministroBalizaEntrada"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 reserva criogénica de ida y vuelta"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 suministro de agua renovable Dispensador"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 reserva criogénica de ida y vuelta"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 suministro de agua renovable DispensadorMar"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 reserva criogénica de ida y vuelta"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 suministro de agua renovable SuministroBalizaFinal"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 reserva criogénica de ida y vuelta"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 suministro de agua renovable ReservaFlotante"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-2 reserva criogénica de ida y vuelta"
+		},
+		{
+			"aprobado": true,
+			"caso": "recurso res://Scenes/Mundo4/nivel_3_kraken.tscn"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 jugador y cinco corazones"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 una baliza física"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 HUD solo muestra herramientas disponibles"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 botones de tamaño común de M1"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 transición definida"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 distribución de herramientas"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 botas exclusivas"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida H01 Botas"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida H02 Botas"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida H01R Botas"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida H02R Botas"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida B01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida B01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida B02 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida B02 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida B03 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida B03 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida F01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida F02 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida F03 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida N01 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida N01 Clasificar"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida R01 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida ACCESO Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida BX00 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida BX01 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida BX02 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida BX03 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida BX04 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida BX05 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida AX01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida AX01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida AX01 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida AX02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida AX02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 dependencia válida AX02 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 modo legado válido 2"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 modo legado válido 3"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 modo legado válido 5"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 modo legado válido 6"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 inventario lleno conserva residuo"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 acción BX02 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 acción BX03 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 acción BX04 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 acción BX05 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 acción AX01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 acción AX02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 acción AX01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 acción AX02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 acción B01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 acción B02 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 acción B03 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 acción B01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 acción B02 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 acción B03 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 acción F01 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 acción F02 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 acción F03 Red"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 obligatorios alcanzables por secuencias"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 restaurar sin duplicar recompensas"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 guía hacia recarga renovable Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 guía hacia recarga renovable Hielo"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 suministro de agua renovable SuministroBalizaEntrada"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 reserva criogénica de ida y vuelta"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 suministro de agua renovable Dispensador"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 reserva criogénica de ida y vuelta"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 suministro de agua renovable DispensadorMar"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 reserva criogénica de ida y vuelta"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 suministro de agua renovable SuministroBalizaFinal"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 reserva criogénica de ida y vuelta"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 suministro de agua renovable ReservaFlotante"
+		},
+		{
+			"aprobado": true,
+			"caso": "4-3 reserva criogénica de ida y vuelta"
+		},
+		{
+			"aprobado": true,
+			"caso": "recurso res://Scenes/Mundo5/nivel_1_vuelo.tscn"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 jugador y cinco corazones"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 una baliza física"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 HUD solo muestra herramientas disponibles"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 botones de tamaño común de M1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 distribución de herramientas"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 botas exclusivas"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida V01 Vuelo"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida V01R Vuelo"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida V02 Vuelo"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida V02R Vuelo"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida N01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida N02 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida N03 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida N04 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida E01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida E01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida E01 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 residuo con apoyo E01"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida N05 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida BX00 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 residuo con apoyo BX00"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida BX01 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 residuo con apoyo BX01"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida BX02 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 residuo con apoyo BX02"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida BX03 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 residuo con apoyo BX03"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida AX01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida AX01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida AX01 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 residuo con apoyo AX01"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida AX02 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida AX02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 dependencia válida AX02 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 residuo con apoyo AX02"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 modo legado válido 2"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 modo legado válido 3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 modo legado válido 5"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 modo legado válido 6"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 acción N01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 acción N02 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 inventario lleno conserva residuo"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 acción AX01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 acción AX01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 acción N03 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 acción N04 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 acción E01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 acción N05 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 acción AX02 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 acción E01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 acción AX02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 obligatorios alcanzables por secuencias"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 restaurar sin duplicar recompensas"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 guía hacia recarga renovable Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 guía hacia recarga renovable Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 suministro de agua renovable SuministroBalizaEntrada"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 suministro de agua renovable SuministrosEntrada"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 suministro de agua renovable SuministrosCentro"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 suministro de agua renovable SuministroBalizaFinal"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-1 suministro de agua renovable ReservaFinal"
+		},
+		{
+			"aprobado": true,
+			"caso": "recurso res://Scenes/Mundo5/nivel_2_escudos.tscn"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 jugador y cinco corazones"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 una baliza física"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 HUD solo muestra herramientas disponibles"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 botones de tamaño común de M1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 distribución de herramientas"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 botas exclusivas"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida V01 Vuelo"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida V01R Vuelo"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida V02 Vuelo"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida V02R Vuelo"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida S01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida S01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida N01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida S02 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida S02 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida E01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida E01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida E01 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 residuo con apoyo E01"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida S03 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida S03 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida N02 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida BX00 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 residuo con apoyo BX00"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida BX01 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 residuo con apoyo BX01"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida BX02 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 residuo con apoyo BX02"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida BX03 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 residuo con apoyo BX03"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida AX01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida AX01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida AX01 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 residuo con apoyo AX01"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida AX02 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida AX02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida AX02 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 residuo con apoyo AX02"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida AX03 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida AX03 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 dependencia válida AX03 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 residuo con apoyo AX03"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 modo legado válido 2"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 modo legado válido 3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 modo legado válido 5"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 modo legado válido 6"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 acción S01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 acción N01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 inventario lleno conserva residuo"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 acción AX01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 acción AX02 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 acción S01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 acción AX01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 acción AX02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 acción S02 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 acción E01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 acción S03 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 acción N02 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 acción AX03 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 acción S02 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 acción E01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 acción S03 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 acción AX03 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 obligatorios alcanzables por secuencias"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 restaurar sin duplicar recompensas"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 guía hacia recarga renovable Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 guía hacia recarga renovable Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 suministro de agua renovable SuministroBalizaEntrada"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 suministro de agua renovable SuministrosEntrada"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 suministro de agua renovable SuministrosCentro"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 suministro de agua renovable SuministroBalizaFinal"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-2 suministro de agua renovable ReservaFinal"
+		},
+		{
+			"aprobado": true,
+			"caso": "recurso res://Scenes/Mundo5/nivel_3_solaris.tscn"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 jugador y cinco corazones"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 una baliza física"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 HUD solo muestra herramientas disponibles"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 botones de tamaño común de M1"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 distribución de herramientas"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 botas exclusivas"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida V01 Vuelo"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida V01R Vuelo"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida V02 Vuelo"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida V02R Vuelo"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida R01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida R01 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida R01 Clasificar"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 residuo con apoyo R01"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida R02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida R02 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida R02 Clasificar"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 residuo con apoyo R02"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida R03 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida R03 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida R03 Clasificar"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 residuo con apoyo R03"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida P01 Sembrador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida P01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida P02 Sembrador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida P02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida N01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida A01 Purificador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida A02 Purificador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida A02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida A02 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 residuo con apoyo A02"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida W01 Purificador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida W01 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 residuo con apoyo W01"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida W02 Purificador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida W02 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 residuo con apoyo W02"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida N02 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida N03 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida S01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida S01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida N04 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida BX00 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 residuo con apoyo BX00"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida BX01 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 residuo con apoyo BX01"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida BX02 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 residuo con apoyo BX02"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida BX03 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 residuo con apoyo BX03"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida AX01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida AX01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida AX01 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 residuo con apoyo AX01"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida AX02 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida AX02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida AX02 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 residuo con apoyo AX02"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida AX03 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida AX03 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida AX03 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 residuo con apoyo AX03"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida AX04 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida AX04 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 dependencia válida AX04 Recoger"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 residuo con apoyo AX04"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 modo legado válido 2"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 modo legado válido 3"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 modo legado válido 5"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 modo legado válido 6"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción R01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 inventario lleno conserva residuo"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción AX01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción AX02 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción AX01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción AX02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción R02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción R03 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción P01 Sembrador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción P02 Sembrador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción P01 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción P02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción N01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción A01 Purificador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción A02 Purificador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción W01 Purificador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción W02 Purificador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción A02 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción N02 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción N03 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción S01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción N04 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción AX03 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción AX04 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción S01 Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción AX03 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 acción AX04 Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 combate no entrega inventario"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 obligatorios alcanzables por secuencias"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 restaurar sin duplicar recompensas"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 guía hacia recarga renovable Limpieza"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 guía hacia recarga renovable Estabilizador"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 suministro de agua renovable SuministroBalizaEntrada"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 suministro de agua renovable SuministrosEntrada"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 suministro de agua renovable SuministrosCentro"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 suministro de agua renovable SuministroBalizaFinal"
+		},
+		{
+			"aprobado": true,
+			"caso": "5-3 suministro de agua renovable ReservaFinal"
+		},
+		{
+			"aprobado": true,
+			"caso": "botón de avance 1 al mundo siguiente"
+		},
+		{
+			"aprobado": true,
+			"caso": "botón de avance 2 al mundo siguiente"
+		},
+		{
+			"aprobado": true,
+			"caso": "botón de avance 3 al mundo siguiente"
+		},
+		{
+			"aprobado": true,
+			"caso": "botón de avance 4 al mundo siguiente"
+		}
+	],
+	"fallos": 0,
+	"pruebas": 634
+}
