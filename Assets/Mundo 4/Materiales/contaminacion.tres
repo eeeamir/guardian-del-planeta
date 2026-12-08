@@ -1,6 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3]
-
-[resource]
-resource_name = "contaminacion"
-albedo_color = Color(0.5168811, 0.6180314, 0.2716998, 1)
-roughness = 0.7

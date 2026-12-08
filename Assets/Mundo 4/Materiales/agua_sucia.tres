@@ -1,6 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3]
-
-[resource]
-resource_name = "agua_sucia"
-albedo_color = Color(0.12835404, 0.54685426, 0.5657284, 1)
-roughness = 0.3

@@ -1,6 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3]
-
-[resource]
-resource_name = "agua_oscura"
-albedo_color = Color(0.061008543, 0.48452926, 0.5563933, 1)
-roughness = 0.3
