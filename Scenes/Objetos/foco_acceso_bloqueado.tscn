@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://owhv7tmcd18g"]
 
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf" id="fredoka_medium"]
+
 [ext_resource type="Script" uid="uid://b0q4sf81vtjfd" path="res://Scripts/Nivel/foco_contaminacion.gd" id="1_soheh"]
 [ext_resource type="Script" uid="uid://be6hw0p3owle5" path="res://Scripts/Sistemas/visual_ajustable.gd" id="fit_visual"]
 [ext_resource type="PackedScene" uid="uid://b6lvjbar3wkf8" path="res://Assets/Mundo 1/Basura/Monton de Basura.fbx" id="modelo_asset"]
@@ -308,6 +310,7 @@ shape = SubResource("BoxShape3D_od0qa")
 [node name="Senal" type="Node3D" parent="." unique_id=1120344003]
 
 [node name="Rotulo" type="Label3D" parent="Senal" unique_id=257406959]
+font = ExtResource("fredoka_medium")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.78, 0)
 pixel_size = 0.008
 billboard = 1

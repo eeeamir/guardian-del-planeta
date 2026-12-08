@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo3/senor_smog.gd" id="1_6nsgy"]
+
+[node name="SenorSmog" type="Node3D" unique_id=1498446864]
+script = ExtResource("1_6nsgy")

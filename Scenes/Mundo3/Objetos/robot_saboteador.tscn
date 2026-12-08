@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo3/robot_saboteador.gd" id="1_eab3j"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Enemigos/O17_Robot_saboteador_volador.fbx" id="2_i5l8e"]
+
+[node name="RobotSaboteador" type="Node3D" unique_id=899775419]
+script = ExtResource("1_eab3j")
+
+[node name="Cuerpo" type="Node3D" parent="." unique_id=1558615186]
+
+[node name="Modelo" type="Node3D" parent="Cuerpo" unique_id=415702058]
+transform = Transform3D(1.1059908, 0, 0, 0, 1.1059908, 0, 0, 0, 1.1059908, 0, -0.81190777, -0.025824785)
+
+[node name="O17_Robot_saboteador_volador" parent="Cuerpo/Modelo" unique_id=930298282 instance=ExtResource("2_i5l8e")]

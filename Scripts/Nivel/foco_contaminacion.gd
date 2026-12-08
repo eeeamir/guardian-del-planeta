@@ -43,11 +43,16 @@ func _ready() -> void:
 		for nodo in contenedor_volcado.find_children("*", "MeshInstance3D", true, false):
 			var malla := nodo as MeshInstance3D
 			if malla.mesh is BoxMesh:
-				var forma := BoxShape3D.new()
-				forma.size = (malla.mesh as BoxMesh).size
+				var forma := ConvexPolygonShape3D.new()
+				var mitad: Vector3 = (malla.mesh as BoxMesh).size * 0.5
+				var relativa: Transform3D = cuerpo.global_transform.affine_inverse() * malla.global_transform
+				var puntos := PackedVector3Array()
+				for x in [-1.0,1.0]:
+					for y in [-1.0,1.0]:
+						for z in [-1.0,1.0]: puntos.append(relativa * (mitad * Vector3(x,y,z)))
+				forma.points = puntos
 				var colision := CollisionShape3D.new()
 				colision.shape = forma
-				colision.transform = cuerpo.global_transform.affine_inverse() * malla.global_transform
 				cuerpo.add_child(colision)
 
 

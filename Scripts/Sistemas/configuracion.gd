@@ -10,6 +10,12 @@ const RESOLUCIONES: Array[Vector2i] = [
 ]
 
 signal pantalla_cambiada(completa: bool)
+signal accesibilidad_cambiada
+var subtitulos: bool = true
+var texto_grande: int = 0
+var calidad: int = 2
+var pistas: bool = true
+var indicadores: bool = true
 
 var pantalla_completa: bool = false
 var resolucion: int = 0
@@ -35,6 +41,11 @@ func cargar() -> void:
 	volumenes["efectos"] = clampf(float(cfg.get_value("sonido", "efectos", 90.0)), 0.0, 100.0)
 	resolucion = clampi(int(cfg.get_value("video", "resolucion", 0)), 0, RESOLUCIONES.size() - 1)
 	pantalla_completa = bool(cfg.get_value("video", "pantalla_completa", false))
+	subtitulos = bool(cfg.get_value("accesibilidad","subtitulos",true))
+	texto_grande = clampi(int(cfg.get_value("accesibilidad","texto",0)),0,2)
+	calidad = clampi(int(cfg.get_value("video","calidad",2)),0,2)
+	pistas = bool(cfg.get_value("accesibilidad","pistas",true))
+	indicadores = bool(cfg.get_value("accesibilidad","indicadores",true))
 
 
 func guardar() -> void:
@@ -45,6 +56,11 @@ func guardar() -> void:
 	cfg.set_value("sonido", "efectos", volumenes["efectos"])
 	cfg.set_value("video", "resolucion", resolucion)
 	cfg.set_value("video", "pantalla_completa", pantalla_completa)
+	cfg.set_value("accesibilidad","subtitulos",subtitulos)
+	cfg.set_value("accesibilidad","texto",texto_grande)
+	cfg.set_value("accesibilidad","pistas",pistas)
+	cfg.set_value("accesibilidad","indicadores",indicadores)
+	cfg.set_value("video","calidad",calidad)
 	var resultado: int = cfg.save(ARCHIVO)
 	if resultado != OK:
 		push_warning("No se pudieron guardar las opciones (error %d)." % resultado)
@@ -112,3 +128,34 @@ func _unhandled_input(event: InputEvent) -> void:
 	if tecla.keycode == KEY_F11 or (tecla.keycode == KEY_ENTER and tecla.alt_pressed):
 		cambiar_pantalla_completa(not esta_en_pantalla_completa())
 		get_viewport().set_input_as_handled()
+
+## Tema único de menús. Las preferencias cambian tamaños, no la identidad gráfica.
+func aplicar_texto(raiz: Node) -> void:
+	var escala: float = [1.0,1.2,1.4][texto_grande]
+	if raiz is Control:
+		var tema: Theme = preload("res://Scenes/Interfaz/tema_menus.tres").duplicate()
+		tema.default_font_size = int(25*escala)
+		tema.set_font_size("font_size","Button",int(26*escala))
+		raiz.theme = tema
+	_escalar_textos(raiz,escala)
+func _escalar_textos(nodo: Node, escala: float) -> void:
+	if nodo is Control and nodo.has_theme_font_size_override("font_size"):
+		if not nodo.has_meta("font_base_guardian"): nodo.set_meta("font_base_guardian",nodo.get_theme_font_size("font_size"))
+		nodo.add_theme_font_size_override("font_size",int(float(nodo.get_meta("font_base_guardian"))*escala))
+	for hijo in nodo.get_children(): _escalar_textos(hijo,escala)
+func aplicar_calidad(raiz: Node) -> void:
+	# Alto conserva la apariencia y las optimizaciones del escenario.
+	for luz in raiz.find_children("*","DirectionalLight3D",true,false):
+		if not luz.has_meta("distancia_base_guardian"): luz.set_meta("distancia_base_guardian",luz.directional_shadow_max_distance)
+		luz.directional_shadow_max_distance = float(luz.get_meta("distancia_base_guardian"))*[0.6,0.8,1.0][calidad]
+	var atlas: int = int(raiz.get("tamano_sombras")) if "tamano_sombras" in raiz else int(ProjectSettings.get_setting("rendering/lights_and_shadows/directional_shadow/size",4096))
+	RenderingServer.directional_shadow_atlas_set_size(mini(atlas,[512,1024,atlas][calidad]),true)
+func cambiar_accesibilidad() -> void:
+	guardar()
+	var escena: Node = get_tree().current_scene
+	if escena != null:
+		if escena is Control: aplicar_texto(escena)
+		else:
+			for control in escena.find_children("Raiz","Control",true,false): aplicar_texto(control)
+		aplicar_calidad(escena)
+	accesibilidad_cambiada.emit()

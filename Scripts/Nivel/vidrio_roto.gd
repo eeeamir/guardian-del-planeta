@@ -30,6 +30,7 @@ func _ready() -> void:
 	borde.position.y = 0.03
 	add_child(borde)
 	var aviso: Label3D = Label3D.new()
+	aviso.font = preload("res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf")
 	aviso.text = "¡VIDRIO!"
 	aviso.billboard = BaseMaterial3D.BILLBOARD_ENABLED
 	aviso.font_size = 40

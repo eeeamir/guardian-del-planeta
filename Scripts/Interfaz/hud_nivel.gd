@@ -39,10 +39,12 @@ var _tiempo_mensaje: float = 0.0
 var _tiempo_ecodato: float = 0.0
 var _mision_desde_pausa: bool = false
 var _datos_mision: Dictionary = {}
+var _pausa_clasificacion_previa: bool = false
 
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
+	configurar_herramientas(["Limpieza"])
 	%MenuPausa.visible = false
 	%Clasificacion.visible = false
 	%PantallaVictoria.visible = false
@@ -55,17 +57,19 @@ func _ready() -> void:
 	%IndicadorBorde.visible = false
 	%PanelJefe.visible = false
 	%EmpezarMision.pressed.connect(cerrar_mision)
-	%VerMision.pressed.connect(_ver_mision_desde_pausa)
+	%VerMision.hide()
 	%BotonPausa.pressed.connect(alternar_pausa)
 	%Continuar.pressed.connect(alternar_pausa)
 	%VerObjetivos.pressed.connect(_mostrar_subpanel.bind("Objetivos"))
-	%VerAyuda.pressed.connect(_mostrar_subpanel.bind("Ayuda"))
+	%VerAyuda.pressed.connect(NavegacionGuardian.manual_guardian)
 	%VerOpciones.pressed.connect(_mostrar_subpanel.bind("Opciones"))
 	%ReiniciarBaliza.pressed.connect(_al_reiniciar_baliza)
 	%VolverMapaPausa.pressed.connect(_al_volver_mapa)
 	%Repetir.pressed.connect(repetir_nivel.emit)
 	%MapaVictoria.pressed.connect(volver_mapa.emit)
-	%Siguiente.pressed.connect(siguiente_nivel.emit)
+	%Siguiente.pressed.connect(func():
+		if NavegacionGuardian.nivel_actual == "5-3": CinematicasReservadas.victoria_nivel("5-3")
+		else: siguiente_nivel.emit())
 	%Reaparecer.pressed.connect(_al_reaparecer)
 	%MapaDerrota.pressed.connect(volver_mapa.emit)
 	%CerrarClasificacion.pressed.connect(cerrar_clasificacion)
@@ -81,7 +85,30 @@ func _ready() -> void:
 	%PantallaCompletaPausa.toggled.connect(Configuracion.cambiar_pantalla_completa)
 	Configuracion.pantalla_cambiada.connect(%PantallaCompletaPausa.set_pressed_no_signal)
 	_mostrar_subpanel("Objetivos")
+	Configuracion.aplicar_texto.call_deferred($Raiz)
+	var accesibilidad := Button.new()
+	accesibilidad.text = "Accesibilidad y calidad"
+	%SubOpciones.add_child(accesibilidad)
+	accesibilidad.pressed.connect(NavegacionGuardian.opciones_accesibles)
 
+
+func configurar_herramientas(disponibles: Array[String]) -> void:
+	var nombres: Array[String] = ["Limpieza","Sembrador","Purificador","Red","Estabilizador"]
+	var botones: Array = get_node("%Herramientas").get_children()
+	for i in range(botones.size()):
+		var boton := botones[i] as Button
+		if boton == null: continue
+		boton.visible = i < nombres.size() and nombres[i] in disponibles
+		if not boton.visible: boton.disabled = true
+		boton.custom_minimum_size = Vector2(112,112)
+		var icono := boton.get_node_or_null("Ilustracion") as TextureRect
+		if icono != null:
+			icono.offset_left = -54
+			icono.offset_right = 54
+			icono.offset_top = -54
+			icono.offset_bottom = 54
+	var panel := get_node("Raiz/PanelHerramientas") as Control
+	panel.offset_bottom = panel.offset_top + 44 + disponibles.size()*117
 
 func _process(delta: float) -> void:
 	if _tiempo_mensaje > 0.0:
@@ -109,7 +136,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	elif event.is_action_pressed("ayuda") and not menu_final_abierto and not %Clasificacion.visible:
 		if not en_pausa:
 			alternar_pausa()
-		_mostrar_subpanel("Ayuda")
+		NavegacionGuardian.manual_guardian()
 		get_viewport().set_input_as_handled()
 	elif %Clasificacion.visible and event is InputEventKey and event.pressed and not event.echo:
 		# Atajos 1 a 5 para los compartimientos.
@@ -147,6 +174,13 @@ func set_carga(valor: float, maxima: float) -> void:
 	%TextoCarga.text = "%d %%" % int(round(valor / maxima * 100.0))
 
 
+func set_semillas(valor: int, maxima: int) -> void:
+	%FilaSemillas.show()
+	%BarraSemillas.max_value = maxima
+	%BarraSemillas.value = valor
+	%TextoSemillas.text = "%d/%d" % [valor, maxima]
+
+
 func set_xp(total: int, ganada: int) -> void:
 	%TextoXP.text = "XP %d" % total
 	%TextoXPNivel.text = "+%d en este nivel" % ganada
@@ -159,18 +193,22 @@ func set_monedas(cantidad: int) -> void:
 ## Una sola tarjeta lateral mantiene el paso actual visible hasta completarlo.
 func set_paso(numero: int, total: int, objetivo: String, indicacion: String) -> void:
 	var etiqueta: String = "PASO %d/%d" % [numero, total] if numero <= total else "MISIÓN COMPLETADA"
+	if %NumeroPaso.text==etiqueta and %TextoObjetivo.text==objetivo and %TextoIndicaciones.text==indicacion:return
 	if %NumeroPaso.text != etiqueta:
 		%NumeroPaso.text = etiqueta
 	%TextoObjetivo.text = objetivo
 	%TextoIndicaciones.text = indicacion
-	%TextoIndicaciones.visible = not indicacion.is_empty()
+	%TextoIndicaciones.visible = not indicacion.is_empty() and Configuracion.pistas
 	_ajustar_panel_paso()
 
 
 func set_progreso(texto: String) -> void:
-	%TextoProgreso.text = texto.replace("   ", "  ·  ")
-	%TextoProgreso.visible = not texto.is_empty() and not %PanelJefe.visible
-	_ajustar_panel_paso()
+	var nuevo: String=texto.replace("   ", "  ·  ")
+	var mostrar: bool=not texto.is_empty() and not %PanelJefe.visible
+	var cambio: bool=%TextoProgreso.text!=nuevo or %TextoProgreso.visible!=mostrar
+	%TextoProgreso.text = nuevo
+	%TextoProgreso.visible = mostrar
+	if cambio:_ajustar_panel_paso()
 
 
 func _ajustar_panel_paso() -> void:
@@ -187,6 +225,7 @@ func set_objetivos_lista(lineas: Array) -> void:
 
 
 func set_interaccion(texto: String) -> void:
+	if not texto.is_empty() and NavegacionGuardian.nivel_actual == "1-1": CinematicasReservadas.solicitar("TG05")
 	%PanelIndicaciones.visible = texto != ""
 	%TextoInteraccion.visible = texto != ""
 	%TextoInteraccion.text = "E   " + texto
@@ -248,7 +287,7 @@ func mostrar_mision(datos: Dictionary) -> void:
 	%PanelMision.visible = true
 	%MenuPausa.visible = false
 	get_tree().paused = true
-	%EmpezarMision.text = "Volver a la pausa" if _mision_desde_pausa else "¡A restaurar!  (Enter)"
+	%EmpezarMision.text = "Volver a la pausa" if _mision_desde_pausa else "Cerrar"
 	%EmpezarMision.grab_focus()
 
 
@@ -273,7 +312,7 @@ func _ver_mision_desde_pausa() -> void:
 
 func set_indicador_borde(visible_flecha: bool, posicion: Vector2 = Vector2.ZERO, angulo: float = 0.0, distancia: float = 0.0) -> void:
 	var f: Control = %IndicadorBorde
-	f.visible = visible_flecha
+	f.visible = visible_flecha and Configuracion.indicadores
 	if not visible_flecha:
 		return
 	f.position = posicion - f.size * 0.5
@@ -335,7 +374,10 @@ func _al_reaparecer() -> void:
 
 func _cerrar_pausa() -> void:
 	if en_pausa:
-		alternar_pausa()
+		en_pausa = false
+		%MenuPausa.hide()
+		get_tree().paused = false
+		pausa_cambiada.emit(false)
 
 
 func _mostrar_subpanel(nombre: String) -> void:
@@ -360,6 +402,9 @@ func _cambiar_volumen(valor: float, nombre: String) -> void:
 # ------------------------------------------------------------------ Clasificación
 
 func abrir_clasificacion(jugador: Node, estacion: Node) -> void:
+	if %Clasificacion.visible: return
+	_pausa_clasificacion_previa = get_tree().paused
+	get_tree().paused = true
 	_jugador = jugador
 	_estacion = estacion
 	_seleccion = 0
@@ -375,6 +420,7 @@ func cerrar_clasificacion() -> void:
 	if not %Clasificacion.visible:
 		return
 	%Clasificacion.visible = false
+	get_tree().paused = _pausa_clasificacion_previa
 	if _jugador != null and is_instance_valid(_jugador):
 		_jugador.set("bloqueado", false)
 	clasificacion_cerrada.emit()
@@ -414,6 +460,7 @@ func _item_actual() -> Dictionary:
 
 func _crear_chip_residuo(tipo: String, seleccionado: bool, indice: int) -> Button:
 	var b: Button = Button.new()
+	b.add_theme_font_override("font", preload("res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf"))
 	b.text = CatalogoResiduos.nombre_de(tipo)
 	b.icon = EMOJIS_RESIDUOS.get(tipo, null) as Texture2D
 	b.icon_alignment = HORIZONTAL_ALIGNMENT_RIGHT
@@ -516,17 +563,25 @@ func mostrar_victoria(datos: Dictionary) -> void:
 			linea += "%s %d" % [String(CatalogoResiduos.CATEGORIAS[cat]["nombre"]), int(materiales[cat])]
 	%MaterialesVictoria.text = "Materiales recuperados: " + (linea if linea != "" else "ninguno")
 	%FraseVictoria.text = String(datos["frase"])
+	%Siguiente.show()
 	%Siguiente.disabled = not bool(datos["siguiente_disponible"])
 	if not bool(datos.get("hay_siguiente", true)):
-		%Siguiente.text = "Mundo 2 en preparación"
+		%Siguiente.hide()
 	elif %Siguiente.disabled:
 		%Siguiente.text = "Siguiente nivel (faltan %d XP)" % int(datos["xp_faltante"])
 	else:
-		%Siguiente.text = "Siguiente nivel"
+		%Siguiente.text = String(datos.get("texto_siguiente", "Siguiente nivel"))
+	if NavegacionGuardian.nivel_actual == "5-3":
+		%Siguiente.show()
+		%Siguiente.disabled = false
+		%Siguiente.text = "Ver final de la historia"
 	var panel: Control = %PantallaVictoria
 	panel.modulate.a = 0.0
 	create_tween().tween_property(panel, "modulate:a", 1.0, 0.6)
-	%MapaVictoria.grab_focus()
+	if %Siguiente.visible and not %Siguiente.disabled:
+		%Siguiente.grab_focus()
+	else:
+		%MapaVictoria.grab_focus()
 
 
 func mostrar_derrota(hay_baliza: bool) -> void:

@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://Assets/Mundo 5/Jefes/O19_Original.glb" id="original"]
+
+[ext_resource type="PackedScene" path="res://Assets/RemodelacionDefinitiva/halo_solaris.glb" id="extra"]
+
+[node name="ModeloRecuperado" type="Node3D"]
+
+[node name="Pose" type="Node3D" parent="."]
+scale = Vector3(1.65, 1.65, 1.65)
+
+[node name="Original" parent="Pose" instance=ExtResource("original")]
+scale = Vector3(1.65, 1.65, 1.65)
+
+[node name="HaloEnergetico" parent="Pose" instance=ExtResource("extra")]

@@ -1,5 +1,7 @@
 [gd_scene format=3]
 
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf" id="fredoka_bold"]
+
 [ext_resource type="Script" uid="uid://dx6847uit8ijb" path="res://Scripts/Nivel/ala_sucia.gd" id="1_xvj1y"]
 [ext_resource type="PackedScene" uid="uid://do28otp32xbxn" path="res://Assets/Mundo 1/Enemigos/Bicho Volador.fbx" id="2_modelo"]
 [ext_resource type="Script" uid="uid://be6hw0p3owle5" path="res://Scripts/Sistemas/visual_ajustable.gd" id="3_ajuste"]
@@ -47,6 +49,7 @@ centrar_vertical = true
 [node name="Modelo" parent="Cuerpo/VisualAsset/Ajuste" instance=ExtResource("2_modelo")]
 
 [node name="Aviso" type="Label3D" parent="." unique_id=907700287]
+font = ExtResource("fredoka_bold")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3, 0)
 pixel_size = 0.008
 billboard = 1

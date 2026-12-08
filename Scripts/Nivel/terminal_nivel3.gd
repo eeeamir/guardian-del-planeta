@@ -19,6 +19,7 @@ func configurar(n: Node3D, modelo: Node3D, tipo: String, caja: AABB) -> void:
 	if modo == "compactadora":
 		add_to_group("estacion")
 	rotulo = Label3D.new()
+	rotulo.font = preload("res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf")
 	rotulo.billboard = BaseMaterial3D.BILLBOARD_ENABLED
 	rotulo.font_size = 40
 	rotulo.pixel_size = 0.008
@@ -35,6 +36,8 @@ func actualizar() -> void:
 	rotulo.modulate = Color(1.0, 0.92, 0.5) if _resaltado else Color(0.64, 1.0, 0.76)
 
 func puede_interactuar(_j: Node) -> bool:
+	if nivel.has_method("consola_disponible") and not bool(nivel.call("consola_disponible", modo)):
+		return false
 	return not bool(nivel.get("terminado")) and (modo == "compactadora" or not bool((nivel.get("_abiertas") as Dictionary).get(modo, false)))
 
 func texto_interaccion(_j: Node) -> String:

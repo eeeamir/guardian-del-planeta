@@ -21,11 +21,11 @@ func _ready() -> void:
 
 
 func puede_interactuar(_jugador: Node) -> bool:
-	return true
+	return not activa
 
 
 func texto_interaccion(_jugador: Node) -> String:
-	return "Recargar en la baliza" if activa else "Activar baliza (guarda tu progreso)"
+	return "Baliza activada" if activa else "Activar baliza (recarga y guarda)"
 
 
 func resaltar(activo: bool) -> void:
@@ -33,17 +33,22 @@ func resaltar(activo: bool) -> void:
 
 
 func interactuar(jugador: Node) -> void:
-	jugador.call("recargar", 1000.0)
 	if activa:
-		Sonidos.reproducir("reparacion", -4.0)
-		jugador.emit_signal("mensaje", "EcoBláster recargado en la baliza.")
 		return
 	encender(true)
+	if jugador.has_method("recargar_todo"):
+		jugador.call("recargar_todo")
+	else:
+		jugador.call("recargar", 1000.0)
 	activada.emit(self)
 
 
 func encender(con_efectos: bool) -> void:
+	if activa:
+		return
 	activa = true
+	remove_from_group("interactuable")
+	resaltar(false)
 	if luz != null:
 		luz.visible = true
 	if anillo != null and anillo.mesh != null:

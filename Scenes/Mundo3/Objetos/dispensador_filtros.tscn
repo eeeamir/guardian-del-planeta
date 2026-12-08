@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Mundo3/dispensador_filtros.gd" id="1_olr1i"]
+[ext_resource type="PackedScene" path="res://Assets/Mundo 3/Funcionales/O13_Dispensador_de_filtros.fbx" id="2_bkuu8"]
+
+[node name="DispensadorFiltros" type="Node3D" unique_id=1138933833]
+script = ExtResource("1_olr1i")
+saboteable = true
+tamano = 2.8
+
+[node name="Modelo" type="Node3D" parent="." unique_id=855218101]
+transform = Transform3D(1.4685645, 0, 0, 0, 1.4685645, 0, 0, 0, 1.4685645, -0.0040385225, 6.564995e-08, -0.19040695)
+
+[node name="O13_Dispensador_de_filtros" parent="Modelo" unique_id=1823367886 instance=ExtResource("2_bkuu8")]

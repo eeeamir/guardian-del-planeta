@@ -35,6 +35,7 @@ func _ready() -> void:
 		cuerpo.add_child(forma)
 		add_child(cuerpo)
 	var l: Label3D = Label3D.new()
+	l.font = preload("res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf")
 	l.name = "Rotulo"
 	l.text = "BOLSA ROTA"
 	l.billboard = BaseMaterial3D.BILLBOARD_ENABLED

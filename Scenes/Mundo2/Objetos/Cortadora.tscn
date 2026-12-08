@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://hn36adu66522"]
+
+[ext_resource type="Script" uid="uid://e7orq3duqxyo" path="res://Scripts/Mundo2/objetivo_bosque.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://d3gni4dpu1n8v" path="res://Assets/Mundo 2/Enemigos/Talador.fbx" id="asset"]
+[ext_resource type="FontFile" uid="uid://bteo3px08r53l" path="res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf" id="fredoka_medium"]
+[ext_resource type="Script" uid="uid://sy1fyndkmco8" path="res://Scripts/Mundo2/decoracion_bosque.gd" id="visual"]
+
+[node name="Cortadora" type="Node3D" unique_id=814009420]
+script = ExtResource("1")
+tipo = "cortadora"
+radio_ataque = 2.2
+intervalo_sierra = 2.2
+aviso_sierra = 1.2
+
+[node name="EditorVista" type="Node3D" parent="." unique_id=751541884]
+
+[node name="Modelo" type="Node3D" parent="EditorVista" unique_id=356406629]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -0.11408293, 0, 0)
+script = ExtResource("visual")
+recurso = ExtResource("asset")
+dimensiones = Vector3(1.8, 1.7, 1.8)
+colision = false
+solo_editor = true
+
+[node name="Etiqueta" type="Label3D" parent="EditorVista" unique_id=1840816892]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+pixel_size = 0.006
+billboard = 1
+text = "Talador"
+font = ExtResource("fredoka_medium")
+font_size = 36

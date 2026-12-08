@@ -1,0 +1,650 @@
+[gd_scene format=3 uid="uid://dw85u3f3dmbmc"]
+
+[ext_resource type="Script" path="res://Scripts/Sistemas/musica_nivel.gd" id="ost_control"]
+[ext_resource type="AudioStream" path="res://Audio/BandaSonora/m2_raices_heridas.ogg" id="ost_explora"]
+
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf" id="fredoka_medium"]
+
+[ext_resource type="Texture2D" uid="uid://bc3mr5vkfqad7" path="res://Assets/Mundo 1/SkyBox.png" id="2_ei7qf"]
+[ext_resource type="PackedScene" uid="uid://bsa746om1u27o" path="res://Assets/Mundo 1/Decoracion/Valla de Metal.fbx" id="37_ei7qf"]
+[ext_resource type="PackedScene" uid="uid://odbu365goyd8" path="res://Assets/Mundo 1/Funcionales/Estacion de Reciclaje.fbx" id="38_442ua"]
+[ext_resource type="Script" uid="uid://chocko8gtroel" path="res://Scripts/Nivel/estacion_reciclaje.gd" id="39_glith"]
+[ext_resource type="Script" uid="uid://b0t1jyx55gqgi" path="res://Scripts/Mundo2/baliza_bosque.gd" id="bcp"]
+[ext_resource type="PackedScene" uid="uid://cboxet3utmcl7" path="res://Assets/Mundo 2/Decoracion/N19_Ramas_cortadas.fbx" id="branches"]
+[ext_resource type="PackedScene" uid="uid://cfxb8y6cpn3xq" path="res://Assets/Mundo 2/Vegetacion/N09_Arbusto_alternativo.fbx" id="bush"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/moneda_nitrogeno.tscn" id="coin"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/baliza.tscn" id="cp"]
+[ext_resource type="Script" uid="uid://sy1fyndkmco8" path="res://Scripts/Mundo2/decoracion_bosque.gd" id="decor"]
+[ext_resource type="PackedScene" uid="uid://duoay20rfpyvu" path="res://Assets/Mundo 2/Terreno/O02_Suelo_tierra_expuesta.fbx" id="dry"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/ecodato.tscn" id="ed"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/salida_nivel.tscn" id="exit"]
+[ext_resource type="PackedScene" uid="uid://cxoe4cwgyvr81" path="res://Assets/Mundo 2/Vegetacion/N10_Helecho.fbx" id="fern"]
+[ext_resource type="PackedScene" uid="uid://5wwarttj1nv6" path="res://Assets/Mundo 2/Obstaculos/N46_Flor_silvestre.fbx" id="flower"]
+[ext_resource type="PackedScene" uid="uid://bbavul03tb3sg" path="res://Assets/Mundo 2/Terreno/O01_Suelo_cesped.fbx" id="grass"]
+[ext_resource type="PackedScene" uid="uid://cc8g2wkdksjem" path="res://Assets/Mundo 2/Vegetacion/N11_Hierba_alta.fbx" id="grass2"]
+[ext_resource type="PackedScene" uid="uid://c5m6le25xo85f" path="res://Scenes/Personajes/guardian.tscn" id="guardian"]
+[ext_resource type="PackedScene" path="res://Scenes/Objetos/capsula_reparacion.tscn" id="heal"]
+[ext_resource type="PackedScene" uid="uid://c58kk7pe7ty28" path="res://Scenes/Interfaz/hud_nivel.tscn" id="hud"]
+[ext_resource type="PackedScene" uid="uid://h3ea2prw5b5q" path="res://Assets/Mundo 2/Terreno/N12_Suelo_hojas.fbx" id="leaves"]
+[ext_resource type="Script" uid="uid://dp7espada6b6l" path="res://Scripts/Mundo2/nivel_bosque.gd" id="level"]
+[ext_resource type="PackedScene" uid="uid://baiqwypyuio30" path="res://Assets/Mundo 2/Decoracion/N18_Tronco_caido_completo.fbx" id="log"]
+[ext_resource type="PackedScene" uid="uid://beknwoms3fcr0" path="res://Assets/Mundo 2/Decoracion/O06_Troncos_apilados.fbx" id="logs"]
+[ext_resource type="PackedScene" uid="uid://hn36adu66522" path="res://Scenes/Mundo2/Objetos/Cortadora.tscn" id="obj_cortadora"]
+[ext_resource type="PackedScene" path="res://Scenes/Mundo2/Objetos/PuntoPlantacion.tscn" id="obj_plantar"]
+[ext_resource type="PackedScene" uid="uid://ki6k4f2s0tvh" path="res://Assets/Mundo 2/Pisos modulares/N01_Sendero_recto.fbx" id="path"]
+[ext_resource type="Script" uid="uid://bwugajkc6k08w" path="res://Scripts/Mundo2/guardian_bosque.gd" id="player"]
+[ext_resource type="Script" uid="uid://bgf6q4aigjl8s" path="res://Scripts/Nivel/dispensador.gd" id="recarga"]
+[ext_resource type="PackedScene" uid="uid://bvw5fgnine1n4" path="res://Assets/Mundo 2/Obstaculos/N43_Roca_mediana.fbx" id="rock2"]
+[ext_resource type="PackedScene" uid="uid://ik37l3csuc0e" path="res://Assets/Mundo 2/Funcionales/O11_Dispositivo_sembrador.fbx" id="sower"]
+[ext_resource type="PackedScene" uid="uid://yi46mmykoqhi" path="res://Assets/Mundo 2/Decoracion/O05_Tocon_arbol.fbx" id="stump"]
+[ext_resource type="PackedScene" uid="uid://bi7r4kajxb2ls" path="res://Assets/Mundo 2/Vegetacion/N08_Arbol_sano_restaurado.fbx" id="tree"]
+[ext_resource type="PackedScene" uid="uid://cwyi7lga8bscq" path="res://Assets/Mundo 2/Funcionales/N37_Deposito_agua.fbx" id="water"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_bxuji"]
+panorama = ExtResource("2_ei7qf")
+
+[sub_resource type="Sky" id="Sky_33fs7"]
+sky_material = SubResource("PanoramaSkyMaterial_bxuji")
+
+[sub_resource type="Environment" id="env"]
+background_mode = 2
+background_color = Color(0.52, 0.68, 0.64, 1)
+sky = SubResource("Sky_33fs7")
+ambient_light_source = 3
+ambient_light_color = Color(0.88, 0.92, 0.83, 1)
+ambient_light_sky_contribution = 0.86
+ambient_light_energy = 0.96
+
+[sub_resource type="BoxShape3D" id="ground_col"]
+size = Vector3(33.4, 1, 48.5)
+
+[sub_resource type="BoxShape3D" id="border_col"]
+size = Vector3(0.7, 8, 49)
+
+[sub_resource type="BoxShape3D" id="border_horizontal"]
+size = Vector3(33.7, 8, 0.7)
+
+[node name="NivelBosque" type="Node3D" unique_id=1952837542]
+script = ExtResource("level")
+
+[node name="Ambiente" type="WorldEnvironment" parent="." unique_id=791833095]
+environment = SubResource("env")
+
+[node name="Sol" type="DirectionalLight3D" parent="." unique_id=1157680578]
+transform = Transform3D(0.8480481, 0.43408445, -0.3039492, 0, 0.57357645, 0.81915206, 0.52991927, -0.69468033, 0.48642042, 0, 0, 0)
+light_energy = 1.15
+shadow_enabled = true
+
+[node name="Suelo" type="StaticBody3D" parent="." unique_id=924641291 groups=["no_transparentar"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, -0.5, -14)
+
+[node name="Colision" type="CollisionShape3D" parent="Suelo" unique_id=931086964]
+shape = SubResource("ground_col")
+
+[node name="BordeOeste" type="StaticBody3D" parent="." unique_id=1887659336 groups=["no_transparentar"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.35, 3, -14)
+
+[node name="Colision" type="CollisionShape3D" parent="BordeOeste" unique_id=1855757185]
+shape = SubResource("border_col")
+
+[node name="BordeEste" type="StaticBody3D" parent="." unique_id=784713723 groups=["no_transparentar"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.72, 3, -14)
+
+[node name="Colision" type="CollisionShape3D" parent="BordeEste" unique_id=618968431]
+shape = SubResource("border_col")
+
+[node name="JugadorGuia" parent="." unique_id=839240759 instance=ExtResource("guardian")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.93799126, 7.072826)
+script = ExtResource("player")
+semillas_maximas = 4
+
+[node name="HUD" parent="." unique_id=1312674865 instance=ExtResource("hud")]
+
+[node name="03_ParqueYVegetacion" type="Node3D" parent="." unique_id=722476815]
+
+[node name="Decoracion" type="Node3D" parent="." unique_id=1211113992]
+
+[node name="Arbol_0_O2" type="Node3D" parent="Decoracion" unique_id=1841314907]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -18.28141, -0.15549994, 10.259341)
+script = ExtResource("decor")
+recurso = ExtResource("tree")
+dimensiones = Vector3(2.8, 4.5, 2.8)
+
+[node name="Arbol_0_O3" type="Node3D" parent="Decoracion" unique_id=2000069931]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.12995, 0.03678131, 11.409574)
+script = ExtResource("decor")
+recurso = ExtResource("tree")
+dimensiones = Vector3(2.8, 4.5, 2.8)
+
+[node name="Arbol_0_O4" type="Node3D" parent="Decoracion" unique_id=1097846115]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.13793, 0.03678131, 0.104224205)
+script = ExtResource("decor")
+recurso = ExtResource("tree")
+dimensiones = Vector3(2.8, 4.5, 2.8)
+
+[node name="Matorral_0_O" type="Node3D" parent="Decoracion" unique_id=1674328347]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.9, 0, -2.1)
+script = ExtResource("decor")
+recurso = ExtResource("bush")
+dimensiones = Vector3(1.3, 0.9, 1.3)
+colision = false
+
+[node name="Arbol_2_O2" type="Node3D" parent="Decoracion" unique_id=291302842]
+transform = Transform3D(-1.9883019, 0, -0.21599884, 0, 2, 0, 0.21599884, 0, -1.9883019, -18.317335, -0.22314072, -17.931507)
+script = ExtResource("decor")
+recurso = ExtResource("tree")
+dimensiones = Vector3(2.8, 4.5, 2.8)
+
+[node name="Arbol_2_O" type="Node3D" parent="Decoracion" unique_id=617256543]
+transform = Transform3D(1.2935796, 0, -1.5253367, 0, 2, 0, 1.5253367, 0, 1.2935796, -18.317335, -0.22314072, -1.036129)
+script = ExtResource("decor")
+recurso = ExtResource("tree")
+dimensiones = Vector3(2.8, 4.5, 2.8)
+
+[node name="Arbol_2_O3" type="Node3D" parent="Decoracion" unique_id=288133468]
+transform = Transform3D(1.2935796, 0, -1.5253367, 0, 2, 0, 1.5253367, 0, 1.2935796, 19.284185, -0.22314072, -13.066926)
+script = ExtResource("decor")
+recurso = ExtResource("tree")
+dimensiones = Vector3(2.8, 4.5, 2.8)
+
+[node name="Matorral_2_O" type="Node3D" parent="Decoracion" unique_id=1314962830]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -12.600974, 0.15640903, -12.1)
+script = ExtResource("decor")
+recurso = ExtResource("bush")
+dimensiones = Vector3(1.3, 0.9, 1.3)
+colision = false
+
+[node name="Arbol_2_E" type="Node3D" parent="Decoracion" unique_id=786935687]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 13.872534, -0.14569402, 0.33017302)
+script = ExtResource("decor")
+recurso = ExtResource("tree")
+dimensiones = Vector3(2.8, 4.5, 2.8)
+
+[node name="Arbol_3_O" type="Node3D" parent="Decoracion" unique_id=1976278467]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.95, 0, -16)
+script = ExtResource("decor")
+recurso = ExtResource("tree")
+dimensiones = Vector3(2.8, 4.5, 2.8)
+
+[node name="Arbol_3_E" type="Node3D" parent="Decoracion" unique_id=487547046]
+transform = Transform3D(1.4650085, 0, -0.322103, 0, 1.5, 0, 0.322103, 0, 1.4650085, 12.911362, -0.053815365, -18.35707)
+script = ExtResource("decor")
+recurso = ExtResource("tree")
+dimensiones = Vector3(2.8, 4.5, 2.8)
+
+[node name="Arbol_4_O" type="Node3D" parent="Decoracion" unique_id=1561605750]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.161138, 0.45344925, -34.817894)
+script = ExtResource("decor")
+recurso = ExtResource("tree")
+dimensiones = Vector3(2.8, 4.5, 2.8)
+
+[node name="Matorral_4_O" type="Node3D" parent="Decoracion" unique_id=1556845082]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -12.91769, 0.18729234, -18.654287)
+script = ExtResource("decor")
+recurso = ExtResource("bush")
+dimensiones = Vector3(1.3, 0.9, 1.3)
+colision = false
+
+[node name="Arbol_4_E" type="Node3D" parent="Decoracion" unique_id=215975820]
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, 8.763494, 0.25064802, -34.75749)
+script = ExtResource("decor")
+recurso = ExtResource("tree")
+dimensiones = Vector3(2.8, 4.5, 2.8)
+
+[node name="Matorral_4_E" type="Node3D" parent="Decoracion" unique_id=1189211474]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 18.49395, 0.8025503, -26.023396)
+script = ExtResource("decor")
+recurso = ExtResource("bush")
+dimensiones = Vector3(1.3, 0.9, 1.3)
+colision = false
+
+[node name="Arbol_5_O" type="Node3D" parent="Decoracion" unique_id=231691625]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0.106295586, 0.26231337, -35.86383)
+script = ExtResource("decor")
+recurso = ExtResource("tree")
+dimensiones = Vector3(2.8, 4.5, 2.8)
+
+[node name="Arbol_5_O2" type="Node3D" parent="Decoracion" unique_id=1579621523]
+transform = Transform3D(0.9055057, 0, -1.0677357, 0, 1.4, 0, 1.0677357, 0, 0.9055057, 15.305075, 0.51252985, -35.93329)
+script = ExtResource("decor")
+recurso = ExtResource("tree")
+dimensiones = Vector3(2.8, 4.5, 2.8)
+
+[node name="Arbol_5_O3" type="Node3D" parent="Decoracion" unique_id=1265771606]
+transform = Transform3D(0.9055057, 0, -1.0677357, 0, 1.4, 0, 1.0677357, 0, 0.9055057, -3.9956923, 0.39271307, -33.99894)
+script = ExtResource("decor")
+recurso = ExtResource("tree")
+dimensiones = Vector3(2.8, 4.5, 2.8)
+
+[node name="Arbol_5_O5" type="Node3D" parent="Decoracion" unique_id=1890862502]
+transform = Transform3D(0.9055057, 0, -1.0677357, 0, 1.4, 0, 1.0677357, 0, 0.9055057, -10.35055, 0.39271307, -33.99894)
+script = ExtResource("decor")
+recurso = ExtResource("tree")
+dimensiones = Vector3(2.8, 4.5, 2.8)
+
+[node name="Arbol_5_O4" type="Node3D" parent="Decoracion" unique_id=423099960]
+transform = Transform3D(1.1151419, 0, 0.84643877, 0, 1.4, 0, -0.84643877, 0, 1.1151419, 4.301918, 0.4313283, -34.32007)
+script = ExtResource("decor")
+recurso = ExtResource("tree")
+dimensiones = Vector3(2.8, 4.5, 2.8)
+
+[node name="Arbol_5_E" type="Node3D" parent="Decoracion" unique_id=301629771]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.166894, 0.554544, -35.921814)
+script = ExtResource("decor")
+recurso = ExtResource("tree")
+dimensiones = Vector3(2.8, 4.5, 2.8)
+
+[node name="TroncoCaido" type="Node3D" parent="Decoracion" unique_id=200948013]
+transform = Transform3D(0.9077775, 0, -0.4194521, 0, 1, 0, 0.4194521, 0, 0.9077775, -9.872826, 0.15648937, -10.32199)
+script = ExtResource("decor")
+recurso = ExtResource("log")
+dimensiones = Vector3(2.8, 0.9, 1.2)
+ancho_colision = 1.1
+
+[node name="Tocon" type="Node3D" parent="Decoracion" unique_id=1913967003]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -14.220031, 0.53002214, -28.267447)
+script = ExtResource("decor")
+recurso = ExtResource("stump")
+dimensiones = Vector3(1.4, 0.8, 1.4)
+
+[node name="Tocon2" type="Node3D" parent="Decoracion" unique_id=207077944]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -13.289959, 0.53002214, -30.393717)
+script = ExtResource("decor")
+recurso = ExtResource("stump")
+dimensiones = Vector3(1.4, 0.8, 1.4)
+
+[node name="Tocon3" type="Node3D" parent="Decoracion" unique_id=1022519785]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -12.574217, 0.53002214, -34.542725)
+script = ExtResource("decor")
+recurso = ExtResource("stump")
+dimensiones = Vector3(1.4, 0.8, 1.4)
+
+[node name="Helecho0" type="Node3D" parent="Decoracion" unique_id=1698844905]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.7, 0, -7.6)
+script = ExtResource("decor")
+recurso = ExtResource("fern")
+dimensiones = Vector3(0.9, 0.7, 0.9)
+colision = false
+
+[node name="Flor0" type="Node3D" parent="Decoracion" unique_id=1596348231]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.7, 0, -5.2)
+script = ExtResource("decor")
+recurso = ExtResource("flower")
+dimensiones = Vector3(0.6, 0.45, 0.6)
+colision = false
+
+[node name="Hierba0" type="Node3D" parent="Decoracion" unique_id=1598830402]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.4, 0, -4.5)
+script = ExtResource("decor")
+recurso = ExtResource("grass2")
+dimensiones = Vector3(0.7, 0.65, 0.7)
+colision = false
+
+[node name="SueloHojas1" type="Node3D" parent="Decoracion" unique_id=1065554399]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0.008, -13)
+script = ExtResource("decor")
+recurso = ExtResource("leaves")
+dimensiones = Vector3(3.3, 0.08, 3.3)
+colision = false
+ajuste_exacto = true
+
+[node name="Helecho1" type="Node3D" parent="Decoracion" unique_id=427962652]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.7, 0, -14.6)
+script = ExtResource("decor")
+recurso = ExtResource("fern")
+dimensiones = Vector3(0.9, 0.7, 0.9)
+colision = false
+
+[node name="Flor1" type="Node3D" parent="Decoracion" unique_id=1591446873]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.7, 0, -12.2)
+script = ExtResource("decor")
+recurso = ExtResource("flower")
+dimensiones = Vector3(0.6, 0.45, 0.6)
+colision = false
+
+[node name="Hierba1" type="Node3D" parent="Decoracion" unique_id=1042883881]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.4, 0, -11.5)
+script = ExtResource("decor")
+recurso = ExtResource("grass2")
+dimensiones = Vector3(0.7, 0.65, 0.7)
+colision = false
+
+[node name="Flor2" type="Node3D" parent="Decoracion" unique_id=2056033788]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.7, 0, -19.2)
+script = ExtResource("decor")
+recurso = ExtResource("flower")
+dimensiones = Vector3(0.6, 0.45, 0.6)
+colision = false
+
+[node name="Hierba2" type="Node3D" parent="Decoracion" unique_id=1360405381]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.4, 0, -18.5)
+script = ExtResource("decor")
+recurso = ExtResource("grass2")
+dimensiones = Vector3(0.7, 0.65, 0.7)
+colision = false
+
+[node name="Helecho3" type="Node3D" parent="Decoracion" unique_id=1208458585]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.7, 0.8025503, -28.6)
+script = ExtResource("decor")
+recurso = ExtResource("fern")
+dimensiones = Vector3(0.9, 0.7, 0.9)
+colision = false
+
+[node name="Flor3" type="Node3D" parent="Decoracion" unique_id=2037012780]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.7, 0.8025503, -26.2)
+script = ExtResource("decor")
+recurso = ExtResource("flower")
+dimensiones = Vector3(0.6, 0.45, 0.6)
+colision = false
+
+[node name="Hierba3" type="Node3D" parent="Decoracion" unique_id=1619261914]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.4, 0.8025503, -25.5)
+script = ExtResource("decor")
+recurso = ExtResource("grass2")
+dimensiones = Vector3(0.7, 0.65, 0.7)
+colision = false
+
+[node name="Ramas" type="Node3D" parent="Decoracion" unique_id=1847471293]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.9, 0, -9)
+script = ExtResource("decor")
+recurso = ExtResource("branches")
+dimensiones = Vector3(1.7, 0.5, 1.4)
+colision = false
+
+[node name="TroncosApilados" type="Node3D" parent="Decoracion" unique_id=798039359]
+transform = Transform3D(1.3616662, 0, -0.62917817, 0, 1.5, 0, 0.62917817, 0, 1.3616662, -7.758992, 0.8025503, -32.183365)
+script = ExtResource("decor")
+recurso = ExtResource("logs")
+dimensiones = Vector3(1.7, 1, 1.4)
+
+[node name="RocaMediana" type="Node3D" parent="Decoracion" unique_id=297396408]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -11.1, 0, -19.404514)
+script = ExtResource("decor")
+recurso = ExtResource("rock2")
+dimensiones = Vector3(1.1, 0.8, 1.1)
+
+[node name="EntradaGuia" type="Label3D" parent="Decoracion" unique_id=1337412441]
+font = ExtResource("fredoka_medium")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.4, 2)
+pixel_size = 0.006
+billboard = 1
+modulate = Color(0.86, 1, 0.79, 1)
+text = "SECTOR 1 · Aprende las herramientas"
+font_size = 45
+outline_size = 11
+
+[node name="SectorPrincipal" type="Label3D" parent="Decoracion" unique_id=63051246]
+font = ExtResource("fredoka_medium")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.4, -12)
+pixel_size = 0.006
+billboard = 1
+modulate = Color(0.86, 1, 0.79, 1)
+text = "SECTOR 2 · Recupera el bosque"
+font_size = 45
+outline_size = 11
+
+[node name="07_Juego" type="Node3D" parent="." unique_id=1862639930]
+
+[node name="Objetivos" type="Node3D" parent="07_Juego" unique_id=913104112]
+
+[node name="P01" parent="07_Juego/Objetivos" unique_id=283400718 instance=ExtResource("obj_plantar")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0.42903137, 0.007089138, -3.633884)
+codigo = "P01"
+
+[node name="P02" parent="07_Juego/Objetivos" unique_id=1595268257 instance=ExtResource("obj_plantar")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 12.792033, 0.35015583, 5.1591635)
+codigo = "P02"
+
+[node name="P03" parent="07_Juego/Objetivos" unique_id=1423845609 instance=ExtResource("obj_plantar")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -7.124137, 0.16594195, -16.982254)
+codigo = "P03"
+fase = 2
+
+[node name="P04" parent="07_Juego/Objetivos" unique_id=1586647630 instance=ExtResource("obj_plantar")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 12.173921, 0.5284853, -29.197018)
+codigo = "P04"
+fase = 2
+
+[node name="C02" parent="07_Juego/Objetivos" unique_id=197795748 instance=ExtResource("obj_cortadora")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -9.63492, 0.8025503, -29.393116)
+codigo = "C02"
+fase = 2
+amplitud_patrulla = 1.8
+eje_patrulla = Vector3(0, 0, 1)
+radio_ataque = 2.2
+intervalo_sierra = 2.2
+aviso_sierra = 1.2
+
+[node name="C05" parent="07_Juego/Objetivos" unique_id=902644692 instance=ExtResource("obj_cortadora")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 6.270359, 0.8025503, -29.393116)
+codigo = "C05"
+fase = 2
+amplitud_patrulla = 1.8
+eje_patrulla = Vector3(0, 0, 1)
+radio_ataque = 2.2
+intervalo_sierra = 2.2
+aviso_sierra = 1.2
+
+[node name="C03" parent="07_Juego/Objetivos" unique_id=58743134 instance=ExtResource("obj_cortadora")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0.097387314, 0.26206774, -17.666023)
+codigo = "C03"
+fase = 2
+amplitud_patrulla = 1.8
+eje_patrulla = Vector3(0, 0, 1)
+radio_ataque = 2.2
+intervalo_sierra = 2.2
+aviso_sierra = 1.2
+
+[node name="C04" parent="07_Juego/Objetivos" unique_id=921412183 instance=ExtResource("obj_cortadora")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 5.3397837, 0.25527763, -2.9800467)
+codigo = "C04"
+fase = 2
+amplitud_patrulla = 1.8
+eje_patrulla = Vector3(0, 0, 1)
+radio_ataque = 2.2
+intervalo_sierra = 2.2
+aviso_sierra = 1.2
+
+[node name="O02_Suelo_tierra_expuesta" parent="07_Juego/Objetivos" unique_id=606507254 instance=ExtResource("dry")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -12.002925, 0.40020314, -5.4081364)
+
+[node name="P06" parent="07_Juego/Objetivos" unique_id=1692961586 instance=ExtResource("obj_plantar")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -11.928377, 0.046523094, -5.394844)
+codigo = "P06"
+fase = 2
+
+[node name="P05" parent="07_Juego/Objetivos" unique_id=1102656636 instance=ExtResource("obj_plantar")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 13.080329, 0.21648532, -13.331419)
+codigo = "P05"
+fase = 2
+opcional = true
+
+[node name="BalizaCentral" parent="07_Juego" unique_id=1708385621 instance=ExtResource("cp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.57698727, 0.29256964, -10.009531)
+script = ExtResource("bcp")
+id_baliza = "CP02"
+
+[node name="Capsula1" parent="07_Juego" unique_id=1495231169 instance=ExtResource("heal")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -10)
+id_objeto = "2-1/vida/1"
+
+[node name="Capsula2" parent="07_Juego" unique_id=207063340 instance=ExtResource("heal")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0.8025503, -25)
+id_objeto = "2-1/vida/2"
+
+[node name="Moneda1" parent="07_Juego" unique_id=464944101 instance=ExtResource("coin")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.3531094, 0, -0.07703757)
+id_objeto = "2-1/moneda/1"
+
+[node name="Moneda2" parent="07_Juego" unique_id=442649081 instance=ExtResource("coin")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -8)
+id_objeto = "2-1/moneda/2"
+
+[node name="Moneda3" parent="07_Juego" unique_id=2010621361 instance=ExtResource("coin")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.351925, 0.31942797, -14)
+id_objeto = "2-1/moneda/3"
+
+[node name="Moneda4" parent="07_Juego" unique_id=1073459541 instance=ExtResource("coin")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -20)
+id_objeto = "2-1/moneda/4"
+
+[node name="EcoDato1" parent="07_Juego" unique_id=290180843 instance=ExtResource("ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.591062, 0, 2.272451)
+id_objeto = "2-1/ed/1"
+titulo = "Bosque vivo"
+texto = "Los árboles ofrecen refugio a muchas especies."
+
+[node name="EcoDato2" parent="07_Juego" unique_id=584988944 instance=ExtResource("ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.150942, 0, -5.6063504)
+id_objeto = "2-1/ed/2"
+titulo = "Prevención"
+texto = "Evitar incendios protege el suelo y la fauna."
+
+[node name="EcoDato3" parent="07_Juego" unique_id=396613270 instance=ExtResource("ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.032572, -0.3773842, -16.233248)
+id_objeto = "2-1/ed/3"
+titulo = "Restauración"
+texto = "Plantar y cuidar árboles ayuda a recuperar el bosque."
+
+[node name="Salida" parent="07_Juego" unique_id=1573706818 instance=ExtResource("exit")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8025503, -31.990849)
+
+[node name="Limite Norte" type="Node3D" parent="." unique_id=1671050589]
+
+[node name="Valla de Metal" parent="Limite Norte" unique_id=1563801765 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -2.8112104, 2.5303612, -37.99245)
+
+[node name="Valla de Metal2" parent="Limite Norte" unique_id=986975059 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 2.9364483, 2.5303612, -37.99245)
+
+[node name="Valla de Metal11" parent="Limite Norte" unique_id=183572450 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -8.311691, 2.5303612, -37.99245)
+
+[node name="Valla de Metal10" parent="Limite Norte" unique_id=2055114448 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -13.32249, 2.5303612, -37.99245)
+
+[node name="Valla de Metal4" parent="Limite Norte" unique_id=2134778861 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 13.694905, 2.5303612, -37.99245)
+
+[node name="Valla de Metal3" parent="Limite Norte" unique_id=1452456766 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 7.9472466, 2.5303612, -37.99245)
+
+[node name="Limite Oeste" type="Node3D" parent="." unique_id=296048025]
+
+[node name="Valla de Metal15" parent="Limite Oeste" unique_id=959868684 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(-1.3113416e-07, 0, 3, 0, 3, 0, -3, 0, -1.3113416e-07, 16.679403, 1.7278109, -9.849112)
+
+[node name="Valla de Metal14" parent="Limite Oeste" unique_id=1668322680 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(-1.3113416e-07, 0, 3, 0, 3, 0, -3, 0, -1.3113416e-07, 16.750778, 1.7278109, -4.0582314)
+
+[node name="Valla de Metal13" parent="Limite Oeste" unique_id=1612672301 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(-1.3113416e-07, 0, 3, 0, 3, 0, -3, 0, -1.3113416e-07, 16.76374, 1.7278109, 7.230259)
+
+[node name="Valla de Metal12" parent="Limite Oeste" unique_id=1055374222 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(-1.3113416e-07, 0, 3, 0, 3, 0, -3, 0, -1.3113416e-07, 16.703981, 1.7278109, 1.5813503)
+
+[node name="Valla de Metal7" parent="Limite Oeste" unique_id=242978337 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(-1.3113416e-07, 0, 3, 0, 3, 0, -3, 0, -1.3113416e-07, 16.76374, 1.7278109, -15.668411)
+
+[node name="Valla de Metal6" parent="Limite Oeste" unique_id=2051740657 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(-1.3113416e-07, 0, 3, 0, 3, 0, -3, 0, -1.3113416e-07, 16.750778, 2.5303612, -29.770994)
+
+[node name="Valla de Metal5" parent="Limite Oeste" unique_id=1905763213 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(-1.3113416e-07, 0, 3, 0, 3, 0, -3, 0, -1.3113416e-07, 16.679403, 2.5303612, -35.37282)
+
+[node name="N01_Sendero_recto" parent="." unique_id=816324675 instance=ExtResource("path")]
+transform = Transform3D(20.425, 0, 0, 0, 10, 0, 0, 0, 16.37, 0.5099971, 0.30000106, -4.444193)
+
+[node name="O01_Suelo_cesped" parent="." unique_id=183508410 instance=ExtResource("grass")]
+transform = Transform3D(19.555, 0, 0, 0, 11.705, 0, 0, 0, 9.52, 1.0085535, 0.8025503, -34.329254)
+
+[node name="O02_Suelo_tierra_expuesta" parent="." unique_id=502652553 instance=ExtResource("dry")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 12.099373, 0.8821653, -29.21031)
+
+[node name="O02_Suelo_tierra_expuesta2" parent="." unique_id=1017922015 instance=ExtResource("dry")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 13.052846, 0.44261637, -13.339424)
+
+[node name="O02_Suelo_tierra_expuesta3" parent="." unique_id=1403410802 instance=ExtResource("dry")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 13.052846, 0.44261637, 5.032154)
+
+[node name="Limite Este" type="Node3D" parent="." unique_id=1466487049]
+
+[node name="Valla de Metal9" parent="Limite Este" unique_id=454808750 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(-1.3113416e-07, 0, 3, 0, 3, 0, -3, 0, -1.3113416e-07, -16.222141, 2.5303612, -35.272015)
+
+[node name="Valla de Metal22" parent="Limite Este" unique_id=208323971 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(-1.3113416e-07, 0, 3, 0, 3, 0, -3, 0, -1.3113416e-07, -16.320969, 2.5303612, -29.770994)
+
+[node name="Valla de Metal21" parent="Limite Este" unique_id=1951955438 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(-1.3113416e-07, 0, 3, 0, 3, 0, -3, 0, -1.3113416e-07, -16.308006, 1.7278109, -15.853998)
+
+[node name="Valla de Metal20" parent="Limite Este" unique_id=728747670 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(-1.3113416e-07, 0, 3, 0, 3, 0, -3, 0, -1.3113416e-07, -16.367765, 1.7278109, 1.3957629)
+
+[node name="Valla de Metal19" parent="Limite Este" unique_id=82580238 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(-1.3113416e-07, 0, 3, 0, 3, 0, -3, 0, -1.3113416e-07, -16.308006, 1.7278109, 7.0446715)
+
+[node name="Valla de Metal18" parent="Limite Este" unique_id=671999752 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(-1.3113416e-07, 0, 3, 0, 3, 0, -3, 0, -1.3113416e-07, -16.320969, 1.7278109, -4.2438188)
+
+[node name="Valla de Metal17" parent="Limite Este" unique_id=273042286 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(-1.3113416e-07, 0, 3, 0, 3, 0, -3, 0, -1.3113416e-07, -16.392344, 1.7278109, -10.0346985)
+
+[node name="Funcionales" type="Node3D" parent="." unique_id=1687696273]
+transform = Transform3D(-6.5567086e-08, 0, -1.5000001, 0, 1.5, 0, 1.5000001, 0, -6.5567086e-08, 9.722412, 0, -2.70892)
+
+[node name="Dispensador" type="Node3D" parent="Funcionales" unique_id=1569764930]
+transform = Transform3D(1, 0, -7.1054274e-15, 0, 1, 0, 7.1054274e-15, 0, 1, -0.4702139, 0, 0)
+script = ExtResource("recarga")
+recurso = ExtResource("water")
+
+[node name="Semillero" type="Node3D" parent="Funcionales" unique_id=2042721256]
+transform = Transform3D(1.3333333, 0, -7.1054274e-15, 0, 1.3333334, 0, 7.1054274e-15, 0, 1.3333333, -3.6366343, 0, 0.17350006)
+script = ExtResource("recarga")
+costo_nitrogeno = 0
+municion = "semillas"
+recurso = ExtResource("sower")
+dimensiones = Vector3(1.4, 1.5, 1.4)
+
+[node name="Limite Sur" type="Node3D" parent="." unique_id=491142479]
+
+[node name="Valla de Metal26" parent="Limite Sur" unique_id=1285765920 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 7.9472466, 1.7278109, 10.025159)
+
+[node name="Valla de Metal25" parent="Limite Sur" unique_id=1217322548 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 13.694905, 1.7278109, 10.025159)
+
+[node name="Valla de Metal24" parent="Limite Sur" unique_id=1255913168 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -13.32249, 1.7278109, 10.025159)
+
+[node name="Valla de Metal23" parent="Limite Sur" unique_id=1311045354 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -8.311691, 1.7278109, 10.025159)
+
+[node name="Valla de Metal16" parent="Limite Sur" unique_id=75948246 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 2.9364483, 1.7278109, 10.025159)
+
+[node name="Valla de Metal8" parent="Limite Sur" unique_id=1152935410 instance=ExtResource("37_ei7qf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -2.8112104, 1.7278109, 10.025159)
+
+[node name="BordeNorteFisico" type="StaticBody3D" parent="." unique_id=84475333 groups=["no_transparentar"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 3, -38)
+
+[node name="Colision" type="CollisionShape3D" parent="BordeNorteFisico" unique_id=2083602649]
+shape = SubResource("border_horizontal")
+
+[node name="BordeSurFisico" type="StaticBody3D" parent="." unique_id=753727469 groups=["no_transparentar"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 3, 10.05)
+
+[node name="Colision" type="CollisionShape3D" parent="BordeSurFisico" unique_id=1415714153]
+shape = SubResource("border_horizontal")
+
+[node name="Estacion de Reciclaje" parent="." unique_id=685560523 instance=ExtResource("38_442ua")]
+transform = Transform3D(-8.742278e-08, 0, 2, 0, 2, 0, -2, 0, -8.742278e-08, -12.157453, 1.8344347, 3.5141912)
+script = ExtResource("39_glith")
+recarga_habilitada = false
+
+[node name="MusicaNivel" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("ost_explora")
+volume_db = -10.0
+bus = &"Musica"
+script = ExtResource("ost_control")

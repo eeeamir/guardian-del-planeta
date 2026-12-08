@@ -1,6 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3]
-
-[resource]
-resource_name = "amarillo_claro"
-albedo_color = Color(1, 0.886004, 0.26006746, 1)
-roughness = 0.75

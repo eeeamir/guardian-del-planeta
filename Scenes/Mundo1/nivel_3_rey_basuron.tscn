@@ -1,16 +1,15 @@
 [gd_scene format=3 uid="uid://oyd8n2h64erk"]
 
-[ext_resource type="Script" uid="uid://cm8lnqgs2pbgc" path="res://Scripts/nivel_3_rey_basuron.gd" id="1_wqyan"]
+[ext_resource type="Script" uid="uid://cm8lnqgs2pbgc" path="res://Scripts/Mundo1/nivel_3_rey_basuron.gd" id="1_wqyan"]
 [ext_resource type="Texture2D" uid="uid://hmmsg2ok8che" path="res://Assets/Mundo 1/SkyBox2.png" id="2_33uf3"]
 [ext_resource type="PackedScene" uid="uid://c5m6le25xo85f" path="res://Scenes/Personajes/guardian.tscn" id="2_dignb"]
 [ext_resource type="PackedScene" uid="uid://c58kk7pe7ty28" path="res://Scenes/Interfaz/hud_nivel.tscn" id="3_i3hyu"]
-[ext_resource type="AudioStream" uid="uid://brx0eo4bo2m8p" path="res://Audio/musica_menu.wav" id="4_xc8i5"]
+[ext_resource type="AudioStream" uid="uid://07som5leg83j" path="res://Audio/BandaSonora/m1_dia_solar.ogg" id="4_xc8i5"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/foco_contaminacion.tscn" id="5_pxve6"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/mugrin.tscn" id="6_5uiqi"]
 [ext_resource type="PackedScene" uid="uid://2j4cx4n0bx5o" path="res://Assets/Mundo 1/Decoracion/Muro.fbx" id="6_8lw7w"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/ala_sucia_nivel2.tscn" id="7_yhw2q"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/baliza.tscn" id="11_j8epf"]
-[ext_resource type="PackedScene" path="res://Scenes/Objetos/dispensador.tscn" id="12_ohwm6"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/capsula_reparacion.tscn" id="13_pqqc8"]
 [ext_resource type="PackedScene" uid="uid://owhv7tmcd18g" path="res://Scenes/Objetos/foco_acceso_bloqueado.tscn" id="14_8a5x7"]
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/ecodato.tscn" id="15_4gnbp"]
@@ -25,8 +24,12 @@
 [ext_resource type="PackedScene" uid="uid://dydsvaor3cm7s" path="res://Assets/Mundo 1/Pisos modulares/Stone Path.fbx" id="25_f8m0t"]
 [ext_resource type="PackedScene" uid="uid://fkg622vow3v7" path="res://Assets/Mundo 1/Funcionales/Compactadora.fbx" id="25_rghnx"]
 [ext_resource type="PackedScene" uid="uid://bl85qe2qu3y1w" path="res://Assets/Mundo 1/Pisos modulares/Plataforma de Jefe.fbx" id="26_j8epf"]
+[ext_resource type="Script" uid="uid://bgf6q4aigjl8s" path="res://Scripts/Nivel/dispensador.gd" id="27_j8epf"]
 [ext_resource type="PackedScene" uid="uid://bpwomgrodof2o" path="res://Assets/Mundo 1/Pisos modulares/Plataforma Superior.fbx" id="27_ohwm6"]
+[ext_resource type="PackedScene" uid="uid://cwyi7lga8bscq" path="res://Assets/Mundo 2/Funcionales/N37_Deposito_agua.fbx" id="28_ohwm6"]
 [ext_resource type="Script" uid="uid://chocko8gtroel" path="res://Scripts/Nivel/estacion_reciclaje.gd" id="estacion_n3"]
+[ext_resource type="AudioStream" uid="uid://bxjpkolj2qb1n" path="res://Audio/BandaSonora/m1_rey_basuron.ogg" id="ost_boss"]
+[ext_resource type="Script" uid="uid://ccck4dr358wqj" path="res://Scripts/Sistemas/musica_nivel.gd" id="ost_control"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_02w3n"]
 panorama = ExtResource("2_33uf3")
@@ -105,10 +108,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 47.29423)
 [node name="HUD" parent="." unique_id=474500078 instance=ExtResource("3_i3hyu")]
 
 [node name="MusicaNivel" type="AudioStreamPlayer" parent="." unique_id=925704765]
-editor_description = "Provisional: reemplazar por la música del nivel."
 stream = ExtResource("4_xc8i5")
 volume_db = -10.0
 bus = &"Musica"
+script = ExtResource("ost_control")
+tema_combate = ExtResource("ost_boss")
 
 [node name="01_Escenario" type="Node3D" parent="." unique_id=1717068720]
 
@@ -187,7 +191,7 @@ puntos_patrulla = Array[Vector3]([Vector3(0, 0, -3), Vector3(0, 0, 3)])
 residuos = Array[String](["tapa_metal", "periodico"])
 
 [node name="Mugrin_5" parent="07_Juego/SectorA_Vertedero" unique_id=1440211325 instance=ExtResource("6_5uiqi")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.357645, 0.05, 33.882393)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.243815, 0.05, 42.46536)
 id_mugrin = "MG5"
 puntos_patrulla = Array[Vector3]([Vector3(0, 0, -3), Vector3(0, 0, 3)])
 residuos = Array[String](["tapa_metal", "periodico"])
@@ -214,12 +218,6 @@ residuos = Array[String](["bolsa_plastico", "botella_vidrio"])
 
 [node name="Baliza_P01" parent="07_Juego/SectorA_Vertedero" unique_id=1089005569 instance=ExtResource("11_j8epf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5433669, 0.05, 4.5791016)
-
-[node name="Dispensador" parent="07_Juego/SectorA_Vertedero" unique_id=1839497780 instance=ExtResource("12_ohwm6")]
-transform = Transform3D(-0.07390439, 0, 1.2478133, 0, 1.25, 0, -1.2478133, 0, -0.07390439, -24.338007, 0.7571447, 28.139898)
-
-[node name="Dispensador2" parent="07_Juego/SectorA_Vertedero" unique_id=1567045178 instance=ExtResource("12_ohwm6")]
-transform = Transform3D(-0.07390439, 0, 1.2478133, 0, 1.25, 0, -1.2478133, 0, -0.07390439, -24.00149, 0.1569941, -2.4792557)
 
 [node name="Capsula_1" parent="07_Juego/SectorA_Vertedero" unique_id=10974587 instance=ExtResource("13_pqqc8")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0.05, 20.932337)
@@ -274,7 +272,7 @@ id_estacion = "RC_Vertedero"
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5013218, 0.4, -14.5)
 
 [node name="Capsula_2" parent="07_Juego/SectorB_Arena" unique_id=822730815 instance=ExtResource("13_pqqc8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20167351, 0.95, -22)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.017689, 0.95, -9.024934)
 id_objeto = "1-3/CR2"
 
 [node name="Capsula_3" parent="07_Juego/SectorB_Arena" unique_id=1365445900 instance=ExtResource("13_pqqc8")]
@@ -459,7 +457,7 @@ transform = Transform3D(-0.76712906, 0, -1.8399695, 0, 0.99999994, 0, 1.3510329,
 transform = Transform3D(4, 0, 0, 0, 1, 0, 0, 0, 4, -14.740929, -0.19945621, 28.138775)
 
 [node name="Acido6" parent="Acidos" unique_id=1989421686 instance=ExtResource("24_4gnbp")]
-transform = Transform3D(4, 0, 0, 0, 1, 0, 0, 0, 4, 13.120699, -0.19945621, 28.138775)
+transform = Transform3D(4, 0, 0, 0, 1, 0, 0, 0, 4, 13.120699, -0.15958881, 28.138775)
 
 [node name="Plataformas" type="Node3D" parent="." unique_id=1317081368]
 
@@ -470,7 +468,7 @@ transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -21.481407, 0.6870541, 30.208
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -10.625728, 0.39132875, 30.208101)
 
 [node name="Stone Path2" parent="Plataformas" unique_id=1760502642 instance=ExtResource("25_f8m0t")]
-transform = Transform3D(5, 0, 0, 0, 3, 0, 0, 0, 5, 18.063805, 0.5211763, 31.649448)
+transform = Transform3D(5, 0, 0, 0, 3, 0, 0, 0, 5, 18.063805, 0.6709179, 31.649448)
 
 [node name="Muro Limite Oeste" type="Node3D" parent="." unique_id=659229325]
 
@@ -547,3 +545,13 @@ transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 6.5857134, 1.6789863, -1.6213
 
 [node name="Plataforma Superior2" parent="." unique_id=1871414379 instance=ExtResource("27_ohwm6")]
 transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, -8.138339, 1.6789863, -1.6213932)
+
+[node name="Dispensador" type="Node3D" parent="." unique_id=212459774]
+transform = Transform3D(-6.556708e-08, 0, 1.5, 0, 1.5, 0, -1.5, 0, -6.556708e-08, -22.328163, 0, -2.303)
+script = ExtResource("27_j8epf")
+recurso = ExtResource("28_ohwm6")
+
+[node name="Dispensador2" type="Node3D" parent="." unique_id=388759021]
+transform = Transform3D(-6.556708e-08, 0, 1.5, 0, 1.5, 0, -1.5, 0, -6.556708e-08, -23.726181, 0.5309093, 27.722443)
+script = ExtResource("27_j8epf")
+recurso = ExtResource("28_ohwm6")

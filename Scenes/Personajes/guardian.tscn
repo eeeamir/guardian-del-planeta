@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c5m6le25xo85f"]
 
-[ext_resource type="Script" uid="uid://cs5m53w7kspcn" path="res://Scripts/guardian_guia_nivel1.gd" id="1_s8eul"]
+[ext_resource type="Script" uid="uid://cs5m53w7kspcn" path="res://Scripts/Personajes/guardian.gd" id="1_s8eul"]
 [ext_resource type="PackedScene" uid="uid://1f8ghsjim2js" path="res://Assets/Guardian/Guardian with Idle.fbx" id="2_1ky1i"]
 
 [sub_resource type="CapsuleShape3D" id="capsule_col"]

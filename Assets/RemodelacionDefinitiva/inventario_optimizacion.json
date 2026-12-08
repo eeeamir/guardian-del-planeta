@@ -1,0 +1,485 @@
+[
+  {
+    "asset": "valla_marina",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 572,
+      "mallas": 13,
+      "materiales": 1
+    },
+    "despues": {
+      "triangulos": 572,
+      "mallas": 1,
+      "materiales": 1
+    },
+    "dimensiones_blender": [
+      2.3000000715255737,
+      0.3799999952316284,
+      1.4100000858306885
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\valla_marina_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\valla_marina.glb"
+  },
+  {
+    "asset": "valla_celeste",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 484,
+      "mallas": 11,
+      "materiales": 1
+    },
+    "despues": {
+      "triangulos": 484,
+      "mallas": 1,
+      "materiales": 1
+    },
+    "dimensiones_blender": [
+      2.3000000715255737,
+      0.3799999952316284,
+      1.5299999713897705
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\valla_celeste_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\valla_celeste.glb"
+  },
+  {
+    "asset": "muelle_modular",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 440,
+      "mallas": 10,
+      "materiales": 1
+    },
+    "despues": {
+      "triangulos": 440,
+      "mallas": 1,
+      "materiales": 1
+    },
+    "dimensiones_blender": [
+      2.0,
+      2.0,
+      0.30000000819563866
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\muelle_modular_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\muelle_modular.glb"
+  },
+  {
+    "asset": "poste_muelle",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 176,
+      "mallas": 4,
+      "materiales": 1
+    },
+    "despues": {
+      "triangulos": 176,
+      "mallas": 1,
+      "materiales": 1
+    },
+    "dimensiones_blender": [
+      0.30000001192092896,
+      0.30000001192092896,
+      1.4099999070167542
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\poste_muelle_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\poste_muelle.glb"
+  },
+  {
+    "asset": "palmera_costera",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 616,
+      "mallas": 14,
+      "materiales": 1
+    },
+    "despues": {
+      "triangulos": 616,
+      "mallas": 1,
+      "materiales": 1
+    },
+    "dimensiones_blender": [
+      2.799999952316284,
+      2.700000047683716,
+      3.6799999475479126
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\palmera_costera_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\palmera_costera.glb"
+  },
+  {
+    "asset": "rocas_costera",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 132,
+      "mallas": 3,
+      "materiales": 1
+    },
+    "despues": {
+      "triangulos": 132,
+      "mallas": 1,
+      "materiales": 1
+    },
+    "dimensiones_blender": [
+      1.7594451308250427,
+      1.5542733073234558,
+      1.052902489900589
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\rocas_costera_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\rocas_costera.glb"
+  },
+  {
+    "asset": "vegetacion_floral",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 748,
+      "mallas": 17,
+      "materiales": 1
+    },
+    "despues": {
+      "triangulos": 748,
+      "mallas": 1,
+      "materiales": 1
+    },
+    "dimensiones_blender": [
+      1.2868472933769226,
+      1.1982095837593079,
+      0.8052084892988205
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\vegetacion_floral_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\vegetacion_floral.glb"
+  },
+  {
+    "asset": "borde_costero",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 176,
+      "mallas": 4,
+      "materiales": 1
+    },
+    "despues": {
+      "triangulos": 176,
+      "mallas": 1,
+      "materiales": 1
+    },
+    "dimensiones_blender": [
+      1.9900000095367432,
+      0.3799999952316284,
+      0.4399999976158142
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\borde_costero_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\borde_costero.glb"
+  },
+  {
+    "asset": "plataforma_celeste",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 264,
+      "mallas": 6,
+      "materiales": 1
+    },
+    "despues": {
+      "triangulos": 264,
+      "mallas": 1,
+      "materiales": 1
+    },
+    "dimensiones_blender": [
+      2.0,
+      2.0,
+      0.5925000309944153
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\plataforma_celeste_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\plataforma_celeste.glb"
+  },
+  {
+    "asset": "levitador",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 94,
+      "mallas": 3,
+      "materiales": 2
+    },
+    "despues": {
+      "triangulos": 94,
+      "mallas": 1,
+      "materiales": 2
+    },
+    "dimensiones_blender": [
+      0.6499999761581421,
+      0.6499999761581421,
+      1.0400000363588333
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\levitador_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\levitador.glb"
+  },
+  {
+    "asset": "nube_cubica",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 264,
+      "mallas": 6,
+      "materiales": 1
+    },
+    "despues": {
+      "triangulos": 264,
+      "mallas": 1,
+      "materiales": 1
+    },
+    "dimensiones_blender": [
+      2.9250000715255737,
+      2.444999933242798,
+      1.7900000214576721
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\nube_cubica_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\nube_cubica.glb"
+  },
+  {
+    "asset": "portal_marino",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 484,
+      "mallas": 11,
+      "materiales": 3
+    },
+    "despues": {
+      "triangulos": 484,
+      "mallas": 1,
+      "materiales": 3
+    },
+    "dimensiones_blender": [
+      4.199999809265137,
+      0.8300000131130219,
+      3.200000047683716
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\portal_marino_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\portal_marino.glb"
+  },
+  {
+    "asset": "barrera_hoja",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 484,
+      "mallas": 11,
+      "materiales": 1
+    },
+    "despues": {
+      "triangulos": 484,
+      "mallas": 1,
+      "materiales": 1
+    },
+    "dimensiones_blender": [
+      3.25,
+      0.4400000050663948,
+      1.7999999523162842
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\barrera_hoja_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\barrera_hoja.glb"
+  },
+  {
+    "asset": "cartel_tutorial",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 144,
+      "mallas": 4,
+      "materiales": 1
+    },
+    "despues": {
+      "triangulos": 144,
+      "mallas": 1,
+      "materiales": 1
+    },
+    "dimensiones_blender": [
+      2.0,
+      0.21249999850988388,
+      1.8000000715255737
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\cartel_tutorial_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\cartel_tutorial.glb"
+  },
+  {
+    "asset": "estacion_aerea",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 572,
+      "mallas": 15,
+      "materiales": 2
+    },
+    "despues": {
+      "triangulos": 572,
+      "mallas": 1,
+      "materiales": 2
+    },
+    "dimensiones_blender": [
+      2.299999952316284,
+      2.0999999046325684,
+      2.5970208644866943
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\estacion_aerea_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\estacion_aerea.glb"
+  },
+  {
+    "asset": "jardin_restauracion",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 1100,
+      "mallas": 25,
+      "materiales": 1
+    },
+    "despues": {
+      "triangulos": 1100,
+      "mallas": 1,
+      "materiales": 1
+    },
+    "dimensiones_blender": [
+      2.4800000190734863,
+      2.4800000190734863,
+      0.9699999988079071
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\jardin_restauracion_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\jardin_restauracion.glb"
+  },
+  {
+    "asset": "cangrejo_contaminante",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 772,
+      "mallas": 19,
+      "materiales": 2
+    },
+    "despues": {
+      "triangulos": 772,
+      "mallas": 7,
+      "materiales": 2
+    },
+    "dimensiones_blender": [
+      1.980830430984497,
+      1.4309895038604736,
+      1.1186633594334126
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\cangrejo_contaminante_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\cangrejo_contaminante.glb"
+  },
+  {
+    "asset": "dron_marino",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 464,
+      "mallas": 12,
+      "materiales": 3
+    },
+    "despues": {
+      "triangulos": 464,
+      "mallas": 3,
+      "materiales": 3
+    },
+    "dimensiones_blender": [
+      2.049999952316284,
+      0.922158271074295,
+      0.8659221827983856
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\dron_marino_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\dron_marino.glb"
+  },
+  {
+    "asset": "dron_atmosferico",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 464,
+      "mallas": 12,
+      "materiales": 3
+    },
+    "despues": {
+      "triangulos": 464,
+      "mallas": 3,
+      "materiales": 3
+    },
+    "dimensiones_blender": [
+      2.049999952316284,
+      0.922158271074295,
+      0.8659221827983856
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\dron_atmosferico_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\dron_atmosferico.glb"
+  },
+  {
+    "asset": "dron_tormenta",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 464,
+      "mallas": 12,
+      "materiales": 3
+    },
+    "despues": {
+      "triangulos": 464,
+      "mallas": 3,
+      "materiales": 3
+    },
+    "dimensiones_blender": [
+      2.049999952316284,
+      0.922158271074295,
+      0.8659221827983856
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\dron_tormenta_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\dron_tormenta.glb"
+  },
+  {
+    "asset": "kraken_residuos",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 1404,
+      "mallas": 39,
+      "materiales": 1
+    },
+    "despues": {
+      "triangulos": 1404,
+      "mallas": 1,
+      "materiales": 1
+    },
+    "dimensiones_blender": [
+      3.147992730140686,
+      2.14821457862854,
+      2.401968836784363
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\kraken_residuos_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\kraken_residuos.glb"
+  },
+  {
+    "asset": "halo_solaris",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 1320,
+      "mallas": 30,
+      "materiales": 2
+    },
+    "despues": {
+      "triangulos": 1320,
+      "mallas": 1,
+      "materiales": 2
+    },
+    "dimensiones_blender": [
+      5.237892150878906,
+      0.12000000476837158,
+      5.450000286102295
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\halo_solaris_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\halo_solaris.glb"
+  },
+  {
+    "asset": "aerogenerador",
+    "origen": "Creado para la corrección definitiva; originales del equipo intactos",
+    "antes": {
+      "triangulos": 308,
+      "mallas": 7,
+      "materiales": 1
+    },
+    "despues": {
+      "triangulos": 308,
+      "mallas": 2,
+      "materiales": 1
+    },
+    "dimensiones_blender": [
+      2.0668582916259766,
+      0.9100000858306885,
+      3.8000001907348633
+    ],
+    "fuente": "Art\\RemodelacionDefinitiva\\aerogenerador_fuente.blend",
+    "optimizado": "Assets\\RemodelacionDefinitiva\\aerogenerador.glb"
+  }
+]

@@ -1,5 +1,7 @@
 [gd_scene format=3]
 
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf" id="fredoka_bold"]
+
 [ext_resource type="PackedScene" path="res://Assets/Mundo 1/Enemigos/Mugrin.fbx" id="modelo_asset"]
 
 [ext_resource type="Script" path="res://Scripts/Sistemas/visual_ajustable.gd" id="fit_visual"]
@@ -62,6 +64,7 @@ ajuste_exacto = false
 [node name="Modelo" parent="Cuerpo/VisualAsset/Ajuste" instance=ExtResource("modelo_asset")]
 
 [node name="Aviso" type="Label3D" parent="." unique_id=1508514092]
+font = ExtResource("fredoka_bold")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4, 0)
 pixel_size = 0.008
 billboard = 1

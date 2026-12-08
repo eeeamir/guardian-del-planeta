@@ -1,5 +1,11 @@
 [gd_scene format=3 uid="uid://c58kk7pe7ty28"]
 
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Light.ttf" id="fredoka_light"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Regular.ttf" id="fredoka_regular"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf" id="fredoka_medium"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf" id="fredoka_semibold"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf" id="fredoka_bold"]
+
 [ext_resource type="Script" uid="uid://di8b2hlj0c8qe" path="res://Scripts/Interfaz/hud_nivel.gd" id="1_rp670"]
 [ext_resource type="Theme" uid="uid://d1oj2e6ctv7xw" path="res://Scenes/Interfaz/tema_juego.tres" id="2_fuvjt"]
 [ext_resource type="Script" uid="uid://blgehr0jmur7n" path="res://Scripts/Sistemas/icono_material.gd" id="3_dw4rh"]
@@ -683,6 +689,7 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="Etiqueta" type="Label" parent="Raiz/PanelVida/Columna/FilaVida/Leyenda" unique_id=865783925]
+theme_override_fonts/font = ExtResource("fredoka_medium")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.98, 0.96, 0.96, 1)
 theme_override_font_sizes/font_size = 15
@@ -755,6 +762,7 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="Etiqueta" type="Label" parent="Raiz/PanelVida/Columna/FilaBotas/Leyenda" unique_id=155963009]
+theme_override_fonts/font = ExtResource("fredoka_medium")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.93, 0.99, 1, 1)
 theme_override_font_sizes/font_size = 15
@@ -794,6 +802,7 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="Etiqueta" type="Label" parent="Raiz/PanelVida/Columna/GrupoResistencia/Leyenda" unique_id=1103092538]
+theme_override_fonts/font = ExtResource("fredoka_medium")
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.9, 0.5, 1)
 theme_override_font_sizes/font_size = 16
@@ -832,6 +841,7 @@ mouse_filter = 2
 theme_override_constants/separation = 8
 
 [node name="NumeroPaso" type="Label" parent="Raiz/PanelObjetivo/Columna/Cabecera" unique_id=1365235119]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
@@ -840,6 +850,7 @@ theme_override_font_sizes/font_size = 15
 text = "PASO 1/10"
 
 [node name="DistanciaPaso" type="Label" parent="Raiz/PanelObjetivo/Columna/Cabecera" unique_id=46280379]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
@@ -848,6 +859,7 @@ theme_override_font_sizes/font_size = 14
 horizontal_alignment = 2
 
 [node name="TextoObjetivo" type="Label" parent="Raiz/PanelObjetivo/Columna" unique_id=1303044204]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.98, 0.97, 0.88, 1)
@@ -856,6 +868,7 @@ text = "Objetivo"
 autowrap_mode = 3
 
 [node name="TextoIndicaciones" type="Label" parent="Raiz/PanelObjetivo/Columna" unique_id=184930870]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.79, 0.9, 0.85, 1)
@@ -863,6 +876,7 @@ theme_override_font_sizes/font_size = 15
 autowrap_mode = 3
 
 [node name="TextoProgreso" type="Label" parent="Raiz/PanelObjetivo/Columna" unique_id=1670632835]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.63, 0.82, 0.75, 1)
@@ -873,7 +887,7 @@ autowrap_mode = 3
 layout_mode = 0
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -370.0
+offset_left = -430.0
 offset_top = 14.0
 offset_right = -86.0
 offset_bottom = 60.0
@@ -891,6 +905,7 @@ mouse_filter = 2
 theme_override_constants/separation = 10
 
 [node name="TextoXP" type="Label" parent="Raiz/PanelEstado/Columna/FilaXP" unique_id=731716663]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.75, 1, 0.6, 1)
@@ -898,6 +913,7 @@ theme_override_font_sizes/font_size = 26
 text = "XP 0"
 
 [node name="TextoXPNivel" type="Label" parent="Raiz/PanelEstado/Columna/FilaXP" unique_id=736700414]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 8
@@ -918,6 +934,7 @@ mouse_filter = 2
 color = Color(0.35, 0.75, 1, 1)
 
 [node name="TextoMonedas" type="Label" parent="Raiz/PanelEstado/Columna/FilaMonedas" unique_id=1401604635]
+theme_override_fonts/font = ExtResource("fredoka_medium")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 18
@@ -929,12 +946,15 @@ mouse_filter = 2
 theme_override_constants/separation = 8
 
 [node name="Etiqueta" type="Label" parent="Raiz/PanelEstado/Columna/FilaCarga" unique_id=1549773565]
+custom_minimum_size = Vector2(94, 0)
+theme_override_fonts/font = ExtResource("fredoka_medium")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5, 1, 0.9, 1)
 theme_override_font_sizes/font_size = 16
-text = "ECOBLÁSTER"
+text = "LIMPIADOR"
 
 [node name="BarraCarga" type="ProgressBar" parent="Raiz/PanelEstado/Columna/FilaCarga" unique_id=133700510]
+size_flags_horizontal = 3
 unique_name_in_owner = true
 custom_minimum_size = Vector2(150, 14)
 layout_mode = 2
@@ -945,12 +965,51 @@ value = 100.0
 show_percentage = false
 
 [node name="TextoCarga" type="Label" parent="Raiz/PanelEstado/Columna/FilaCarga" unique_id=616078751]
+horizontal_alignment = 2
+custom_minimum_size = Vector2(52, 0)
+theme_override_fonts/font = ExtResource("fredoka_medium")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 16
 text = "100 %"
 
+[node name="FilaSemillas" type="HBoxContainer" parent="Raiz/PanelEstado/Columna"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="Etiqueta" type="Label" parent="Raiz/PanelEstado/Columna/FilaSemillas"]
+custom_minimum_size = Vector2(94, 0)
+theme_override_fonts/font = ExtResource("fredoka_medium")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.76, 1, 0.48, 1)
+theme_override_font_sizes/font_size = 16
+text = "SEMILLAS"
+
+[node name="BarraSemillas" type="ProgressBar" parent="Raiz/PanelEstado/Columna/FilaSemillas"]
+size_flags_horizontal = 3
+unique_name_in_owner = true
+custom_minimum_size = Vector2(150, 14)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+theme_override_styles/fill = SubResource("StyleBoxFlat_7coi6")
+modulate = Color(0.8, 1, 0.55, 1)
+show_percentage = false
+
+[node name="TextoSemillas" type="Label" parent="Raiz/PanelEstado/Columna/FilaSemillas"]
+horizontal_alignment = 2
+custom_minimum_size = Vector2(52, 0)
+theme_override_fonts/font = ExtResource("fredoka_medium")
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "4/4"
+
 [node name="BotonPausa" type="Button" parent="Raiz" unique_id=628876906]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 56)
 layout_mode = 0
@@ -983,6 +1042,7 @@ mouse_filter = 2
 theme_override_constants/separation = 8
 
 [node name="TextoInteraccion" type="Label" parent="Raiz/PanelIndicaciones/Columna" unique_id=1541735206]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.92, 0.35, 1)
@@ -1012,6 +1072,7 @@ mouse_filter = 2
 theme_override_constants/separation = 4
 
 [node name="TextoInventario" type="Label" parent="Raiz/PanelInventario/Columna" unique_id=2089415498]
+theme_override_fonts/font = ExtResource("fredoka_medium")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 17
@@ -1156,6 +1217,7 @@ mouse_filter = 2
 theme_override_constants/separation = 6
 
 [node name="Titulo" type="Label" parent="Raiz/PanelHerramientas/Columna" unique_id=622612391]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.7, 0.9, 1, 1)
 theme_override_font_sizes/font_size = 12
@@ -1169,6 +1231,7 @@ mouse_filter = 2
 theme_override_constants/separation = 5
 
 [node name="Modo1" type="Button" parent="Raiz/PanelHerramientas/Columna/Herramientas" unique_id=1024566821]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 custom_minimum_size = Vector2(112, 112)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -1201,6 +1264,7 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="Modo2" type="Button" parent="Raiz/PanelHerramientas/Columna/Herramientas" unique_id=1114721173]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 custom_minimum_size = Vector2(112, 112)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -1234,6 +1298,7 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="Modo3" type="Button" parent="Raiz/PanelHerramientas/Columna/Herramientas" unique_id=1750214554]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 custom_minimum_size = Vector2(112, 112)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -1267,6 +1332,7 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="Modo4" type="Button" parent="Raiz/PanelHerramientas/Columna/Herramientas" unique_id=1325974943]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 custom_minimum_size = Vector2(112, 112)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -1300,6 +1366,7 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="Modo5" type="Button" parent="Raiz/PanelHerramientas/Columna/Herramientas" unique_id=404228964]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 custom_minimum_size = Vector2(112, 112)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -1333,6 +1400,7 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="Mensaje" type="Label" parent="Raiz" unique_id=1571800846]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 layout_mode = 0
 anchor_left = 0.5
@@ -1371,6 +1439,9 @@ mouse_filter = 2
 theme_override_constants/separation = 6
 
 [node name="TituloEcoDato" type="Label" parent="Raiz/TarjetaEcoDato/Columna" unique_id=1564265907]
+custom_minimum_size = Vector2(370, 0)
+autowrap_mode = 3
+theme_override_fonts/font = ExtResource("fredoka_bold")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.85, 0.35, 1)
@@ -1378,6 +1449,7 @@ theme_override_font_sizes/font_size = 22
 text = "EcoDato"
 
 [node name="TextoEcoDato" type="Label" parent="Raiz/TarjetaEcoDato/Columna" unique_id=772806893]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(370, 0)
 layout_mode = 2
@@ -1400,6 +1472,8 @@ mouse_filter = 2
 theme_override_constants/separation = 4
 
 [node name="TituloInicio" type="Label" parent="Raiz/CartelInicio" unique_id=1793755915]
+autowrap_mode = 3
+theme_override_fonts/font = ExtResource("fredoka_bold")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.99, 0.91, 0.66, 1)
@@ -1408,6 +1482,8 @@ theme_override_font_sizes/font_size = 54
 horizontal_alignment = 1
 
 [node name="SubtituloInicio" type="Label" parent="Raiz/CartelInicio" unique_id=768836146]
+autowrap_mode = 3
+theme_override_fonts/font = ExtResource("fredoka_light")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/outline_size = 8
@@ -1434,6 +1510,8 @@ mouse_filter = 2
 theme_override_constants/separation = 4
 
 [node name="TituloJefe" type="Label" parent="Raiz/PanelJefe/Columna" unique_id=181368653]
+autowrap_mode = 3
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.75, 0.6, 1)
@@ -1451,6 +1529,8 @@ value = 100.0
 show_percentage = false
 
 [node name="EstadoJefe" type="Label" parent="Raiz/PanelJefe/Columna" unique_id=3209327]
+autowrap_mode = 3
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 16
@@ -1465,6 +1545,7 @@ mouse_filter = 2
 script = ExtResource("4_566ke")
 
 [node name="Distancia" type="Label" parent="Raiz/IndicadorBorde" unique_id=1514546815]
+theme_override_fonts/font = ExtResource("fredoka_medium")
 unique_name_in_owner = true
 layout_mode = 0
 anchor_top = 1.0
@@ -1508,6 +1589,8 @@ mouse_filter = 2
 theme_override_constants/separation = 12
 
 [node name="TituloMision" type="Label" parent="Raiz/PanelMision/Ventana/Columna" unique_id=595565102]
+autowrap_mode = 3
+theme_override_fonts/font = ExtResource("fredoka_bold")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.99, 0.91, 0.66, 1)
@@ -1515,6 +1598,8 @@ theme_override_font_sizes/font_size = 44
 horizontal_alignment = 1
 
 [node name="SubtituloMision" type="Label" parent="Raiz/PanelMision/Ventana/Columna" unique_id=401776614]
+autowrap_mode = 3
+theme_override_fonts/font = ExtResource("fredoka_light")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.7, 0.95, 1, 1)
@@ -1522,6 +1607,7 @@ theme_override_font_sizes/font_size = 22
 horizontal_alignment = 1
 
 [node name="HistoriaMision" type="Label" parent="Raiz/PanelMision/Ventana/Columna" unique_id=617642929]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(1000, 0)
 layout_mode = 2
@@ -1529,12 +1615,14 @@ theme_override_font_sizes/font_size = 21
 autowrap_mode = 3
 
 [node name="TituloObjetivos" type="Label" parent="Raiz/PanelMision/Ventana/Columna" unique_id=864753484]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.6, 1, 0.7, 1)
 theme_override_font_sizes/font_size = 22
 text = "LO QUE TIENES QUE HACER"
 
 [node name="ObjetivosMision" type="Label" parent="Raiz/PanelMision/Ventana/Columna" unique_id=1809665569]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(1000, 0)
 layout_mode = 2
@@ -1542,6 +1630,7 @@ theme_override_font_sizes/font_size = 21
 autowrap_mode = 3
 
 [node name="ConsejoMision" type="Label" parent="Raiz/PanelMision/Ventana/Columna" unique_id=1944519299]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(1000, 0)
 layout_mode = 2
@@ -1556,10 +1645,11 @@ theme_override_constants/separation = 16
 alignment = 1
 
 [node name="EmpezarMision" type="Button" parent="Raiz/PanelMision/Ventana/Columna/Botones" unique_id=1376105291]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(320, 62)
 layout_mode = 2
-text = "¡A restaurar!  (Enter)"
+text = "Cerrar"
 
 [node name="Clasificacion" type="Control" parent="Raiz" unique_id=658885904]
 unique_name_in_owner = true
@@ -1592,6 +1682,7 @@ mouse_filter = 2
 theme_override_constants/separation = 14
 
 [node name="Titulo" type="Label" parent="Raiz/Clasificacion/Ventana/Columna" unique_id=1463079484]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.6, 1, 0.7, 1)
 theme_override_font_sizes/font_size = 34
@@ -1599,6 +1690,7 @@ text = "ESTACIÓN DE RECICLAJE"
 horizontal_alignment = 1
 
 [node name="Subtitulo" type="Label" parent="Raiz/Clasificacion/Ventana/Columna" unique_id=1281681909]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 layout_mode = 2
 theme_override_font_sizes/font_size = 19
 text = "Tus residuos:"
@@ -1612,6 +1704,7 @@ theme_override_constants/h_separation = 8
 theme_override_constants/v_separation = 8
 
 [node name="Subtitulo2" type="Label" parent="Raiz/Clasificacion/Ventana/Columna" unique_id=1493124031]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 layout_mode = 2
 theme_override_font_sizes/font_size = 19
 text = "Recipientes (también puedes pulsar 1 a 5):"
@@ -1623,6 +1716,7 @@ theme_override_constants/separation = 12
 alignment = 1
 
 [node name="Compartimiento_plastico" type="Button" parent="Raiz/Clasificacion/Ventana/Columna/Compartimientos" unique_id=607888486]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(205, 170)
 layout_mode = 2
@@ -1643,6 +1737,7 @@ mouse_filter = 2
 script = ExtResource("3_dw4rh")
 
 [node name="Nombre" type="Label" parent="Raiz/Clasificacion/Ventana/Columna/Compartimientos/Compartimiento_plastico" unique_id=1029902773]
+theme_override_fonts/font = ExtResource("fredoka_medium")
 layout_mode = 0
 anchor_top = 1.0
 anchor_right = 1.0
@@ -1657,6 +1752,7 @@ horizontal_alignment = 1
 autowrap_mode = 3
 
 [node name="Compartimiento_papel" type="Button" parent="Raiz/Clasificacion/Ventana/Columna/Compartimientos" unique_id=833168246]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(205, 170)
 layout_mode = 2
@@ -1678,6 +1774,7 @@ script = ExtResource("3_dw4rh")
 categoria = "papel"
 
 [node name="Nombre" type="Label" parent="Raiz/Clasificacion/Ventana/Columna/Compartimientos/Compartimiento_papel" unique_id=808319267]
+theme_override_fonts/font = ExtResource("fredoka_medium")
 layout_mode = 0
 anchor_top = 1.0
 anchor_right = 1.0
@@ -1692,6 +1789,7 @@ horizontal_alignment = 1
 autowrap_mode = 3
 
 [node name="Compartimiento_organico" type="Button" parent="Raiz/Clasificacion/Ventana/Columna/Compartimientos" unique_id=1731288399]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(205, 170)
 layout_mode = 2
@@ -1713,6 +1811,7 @@ script = ExtResource("3_dw4rh")
 categoria = "organico"
 
 [node name="Nombre" type="Label" parent="Raiz/Clasificacion/Ventana/Columna/Compartimientos/Compartimiento_organico" unique_id=276979407]
+theme_override_fonts/font = ExtResource("fredoka_medium")
 layout_mode = 0
 anchor_top = 1.0
 anchor_right = 1.0
@@ -1727,6 +1826,7 @@ horizontal_alignment = 1
 autowrap_mode = 3
 
 [node name="Compartimiento_metal" type="Button" parent="Raiz/Clasificacion/Ventana/Columna/Compartimientos" unique_id=199123694]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(205, 170)
 layout_mode = 2
@@ -1748,6 +1848,7 @@ script = ExtResource("3_dw4rh")
 categoria = "metal"
 
 [node name="Nombre" type="Label" parent="Raiz/Clasificacion/Ventana/Columna/Compartimientos/Compartimiento_metal" unique_id=710562524]
+theme_override_fonts/font = ExtResource("fredoka_medium")
 layout_mode = 0
 anchor_top = 1.0
 anchor_right = 1.0
@@ -1762,6 +1863,7 @@ horizontal_alignment = 1
 autowrap_mode = 3
 
 [node name="Compartimiento_vidrio" type="Button" parent="Raiz/Clasificacion/Ventana/Columna/Compartimientos" unique_id=2036683470]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(205, 170)
 layout_mode = 2
@@ -1783,6 +1885,7 @@ script = ExtResource("3_dw4rh")
 categoria = "vidrio"
 
 [node name="Nombre" type="Label" parent="Raiz/Clasificacion/Ventana/Columna/Compartimientos/Compartimiento_vidrio" unique_id=2142369299]
+theme_override_fonts/font = ExtResource("fredoka_medium")
 layout_mode = 0
 anchor_top = 1.0
 anchor_right = 1.0
@@ -1797,6 +1900,7 @@ horizontal_alignment = 1
 autowrap_mode = 3
 
 [node name="MensajeClasificacion" type="Label" parent="Raiz/Clasificacion/Ventana/Columna" unique_id=914334864]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
@@ -1811,6 +1915,7 @@ theme_override_constants/separation = 16
 alignment = 1
 
 [node name="PedirAyuda" type="Button" parent="Raiz/Clasificacion/Ventana/Columna/Botones" unique_id=326166830]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 visible = false
 custom_minimum_size = Vector2(220, 52)
@@ -1819,6 +1924,7 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_otpw0")
 text = "Pedir ayuda"
 
 [node name="CerrarClasificacion" type="Button" parent="Raiz/Clasificacion/Ventana/Columna/Botones" unique_id=848529116]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(220, 52)
 layout_mode = 2
@@ -1861,48 +1967,57 @@ mouse_filter = 2
 theme_override_constants/separation = 12
 
 [node name="Titulo" type="Label" parent="Raiz/MenuPausa/Ventana/Columnas/Botones" unique_id=1747392202]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.6, 0.95, 1, 1)
 theme_override_font_sizes/font_size = 40
 text = "PAUSA"
 
 [node name="Continuar" type="Button" parent="Raiz/MenuPausa/Ventana/Columnas/Botones" unique_id=1604551349]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
 text = "Continuar"
 
 [node name="VerMision" type="Button" parent="Raiz/MenuPausa/Ventana/Columnas/Botones" unique_id=1915595865]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
+visible = false
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
 text = "Ver la misión"
 
 [node name="VerObjetivos" type="Button" parent="Raiz/MenuPausa/Ventana/Columnas/Botones" unique_id=1866298640]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
 text = "Objetivos"
 
 [node name="VerAyuda" type="Button" parent="Raiz/MenuPausa/Ventana/Columnas/Botones" unique_id=1245749548]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
 text = "Ayuda"
 
 [node name="VerOpciones" type="Button" parent="Raiz/MenuPausa/Ventana/Columnas/Botones" unique_id=2143231447]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
 text = "Opciones"
 
 [node name="ReiniciarBaliza" type="Button" parent="Raiz/MenuPausa/Ventana/Columnas/Botones" unique_id=1422648209]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
 text = "Reiniciar desde baliza"
 
 [node name="VolverMapaPausa" type="Button" parent="Raiz/MenuPausa/Ventana/Columnas/Botones" unique_id=1591738295]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
@@ -1922,14 +2037,22 @@ mouse_filter = 2
 theme_override_constants/separation = 10
 
 [node name="Titulo" type="Label" parent="Raiz/MenuPausa/Ventana/Columnas/Subpaneles/SubObjetivos" unique_id=1056669043]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.99, 0.91, 0.66, 1)
 theme_override_font_sizes/font_size = 28
 text = "Objetivos del nivel"
 
-[node name="ListaObjetivos" type="Label" parent="Raiz/MenuPausa/Ventana/Columnas/Subpaneles/SubObjetivos" unique_id=990843034]
+[node name="ScrollObjetivos" type="ScrollContainer" parent="Raiz/MenuPausa/Ventana/Columnas/Subpaneles/SubObjetivos"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="ListaObjetivos" type="Label" parent="Raiz/MenuPausa/Ventana/Columnas/Subpaneles/SubObjetivos/ScrollObjetivos" unique_id=990843034]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 unique_name_in_owner = true
 layout_mode = 2
+size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 21
 autowrap_mode = 3
 
@@ -1942,12 +2065,14 @@ mouse_filter = 2
 theme_override_constants/separation = 8
 
 [node name="Titulo" type="Label" parent="Raiz/MenuPausa/Ventana/Columnas/Subpaneles/SubAyuda" unique_id=314130085]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.99, 0.91, 0.66, 1)
 theme_override_font_sizes/font_size = 28
 text = "Ayuda"
 
 [node name="Texto" type="Label" parent="Raiz/MenuPausa/Ventana/Columnas/Subpaneles/SubAyuda" unique_id=2032931765]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 layout_mode = 2
 theme_override_font_sizes/font_size = 17
 text = "CONTROLES
@@ -1977,6 +2102,7 @@ mouse_filter = 2
 theme_override_constants/separation = 14
 
 [node name="Titulo" type="Label" parent="Raiz/MenuPausa/Ventana/Columnas/Subpaneles/SubOpciones" unique_id=2003132902]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.99, 0.91, 0.66, 1)
 theme_override_font_sizes/font_size = 28
@@ -1988,6 +2114,7 @@ mouse_filter = 2
 theme_override_constants/separation = 12
 
 [node name="Etiqueta" type="Label" parent="Raiz/MenuPausa/Ventana/Columnas/Subpaneles/SubOpciones/FilaGeneral" unique_id=1401737308]
+theme_override_fonts/font = ExtResource("fredoka_medium")
 custom_minimum_size = Vector2(190, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
@@ -2000,6 +2127,7 @@ layout_mode = 2
 size_flags_vertical = 4
 
 [node name="ValorVolumenGeneral" type="Label" parent="Raiz/MenuPausa/Ventana/Columnas/Subpaneles/SubOpciones/FilaGeneral" unique_id=628222491]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
@@ -2011,6 +2139,7 @@ mouse_filter = 2
 theme_override_constants/separation = 12
 
 [node name="Etiqueta" type="Label" parent="Raiz/MenuPausa/Ventana/Columnas/Subpaneles/SubOpciones/FilaMusica" unique_id=1430623933]
+theme_override_fonts/font = ExtResource("fredoka_medium")
 custom_minimum_size = Vector2(190, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
@@ -2023,6 +2152,7 @@ layout_mode = 2
 size_flags_vertical = 4
 
 [node name="ValorVolumenMusica" type="Label" parent="Raiz/MenuPausa/Ventana/Columnas/Subpaneles/SubOpciones/FilaMusica" unique_id=2100042436]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
@@ -2034,6 +2164,7 @@ mouse_filter = 2
 theme_override_constants/separation = 12
 
 [node name="Etiqueta" type="Label" parent="Raiz/MenuPausa/Ventana/Columnas/Subpaneles/SubOpciones/FilaEfectos" unique_id=1748758794]
+theme_override_fonts/font = ExtResource("fredoka_medium")
 custom_minimum_size = Vector2(190, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
@@ -2046,6 +2177,7 @@ layout_mode = 2
 size_flags_vertical = 4
 
 [node name="ValorVolumenEfectos" type="Label" parent="Raiz/MenuPausa/Ventana/Columnas/Subpaneles/SubOpciones/FilaEfectos" unique_id=244867478]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
@@ -2057,17 +2189,20 @@ mouse_filter = 2
 theme_override_constants/separation = 12
 
 [node name="Etiqueta" type="Label" parent="Raiz/MenuPausa/Ventana/Columnas/Subpaneles/SubOpciones/FilaPantalla" unique_id=541066679]
+theme_override_fonts/font = ExtResource("fredoka_medium")
 custom_minimum_size = Vector2(190, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
 text = "Pantalla completa"
 
 [node name="PantallaCompletaPausa" type="CheckButton" parent="Raiz/MenuPausa/Ventana/Columnas/Subpaneles/SubOpciones/FilaPantalla" unique_id=215482797]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 layout_mode = 2
 focus_mode = 0
 
 [node name="Nota" type="Label" parent="Raiz/MenuPausa/Ventana/Columnas/Subpaneles/SubOpciones" unique_id=1771855248]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.75, 0.8, 0.85, 1)
 theme_override_font_sizes/font_size = 15
@@ -2106,6 +2241,7 @@ mouse_filter = 2
 theme_override_constants/separation = 12
 
 [node name="Titulo" type="Label" parent="Raiz/PantallaVictoria/Ventana/Columna" unique_id=160186941]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.7, 1, 0.6, 1)
 theme_override_font_sizes/font_size = 52
@@ -2113,12 +2249,16 @@ text = "¡Zona restaurada!"
 horizontal_alignment = 1
 
 [node name="XPVictoria" type="Label" parent="Raiz/PantallaVictoria/Ventana/Columna" unique_id=1239087441]
+autowrap_mode = 3
+theme_override_fonts/font = ExtResource("fredoka_medium")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 24
 horizontal_alignment = 1
 
 [node name="RestauracionVictoria" type="Label" parent="Raiz/PantallaVictoria/Ventana/Columna" unique_id=1981425299]
+autowrap_mode = 3
+theme_override_fonts/font = ExtResource("fredoka_bold")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 24
@@ -2130,24 +2270,31 @@ mouse_filter = 2
 theme_override_constants/separation = 4
 
 [node name="Medalla1" type="Label" parent="Raiz/PantallaVictoria/Ventana/Columna/Medallas" unique_id=641021311]
+autowrap_mode = 3
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
 horizontal_alignment = 1
 
 [node name="Medalla2" type="Label" parent="Raiz/PantallaVictoria/Ventana/Columna/Medallas" unique_id=1532359483]
+autowrap_mode = 3
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
 horizontal_alignment = 1
 
 [node name="Medalla3" type="Label" parent="Raiz/PantallaVictoria/Ventana/Columna/Medallas" unique_id=1067629235]
+autowrap_mode = 3
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
 horizontal_alignment = 1
 
 [node name="MaterialesVictoria" type="Label" parent="Raiz/PantallaVictoria/Ventana/Columna" unique_id=1465138032]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
@@ -2155,6 +2302,7 @@ horizontal_alignment = 1
 autowrap_mode = 3
 
 [node name="FraseVictoria" type="Label" parent="Raiz/PantallaVictoria/Ventana/Columna" unique_id=238644494]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.95, 0.7, 1)
@@ -2169,20 +2317,24 @@ theme_override_constants/separation = 18
 alignment = 1
 
 [node name="Repetir" type="Button" parent="Raiz/PantallaVictoria/Ventana/Columna/Botones" unique_id=576662038]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(240, 58)
 layout_mode = 2
 text = "Repetir"
 
 [node name="MapaVictoria" type="Button" parent="Raiz/PantallaVictoria/Ventana/Columna/Botones" unique_id=1841666851]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(240, 58)
 layout_mode = 2
 text = "Mapa"
 
 [node name="Siguiente" type="Button" parent="Raiz/PantallaVictoria/Ventana/Columna/Botones" unique_id=137802673]
+theme_override_font_sizes/font_size = 20
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
-custom_minimum_size = Vector2(240, 58)
+custom_minimum_size = Vector2(340, 58)
 layout_mode = 2
 text = "Siguiente nivel"
 
@@ -2217,6 +2369,7 @@ mouse_filter = 2
 theme_override_constants/separation = 16
 
 [node name="Titulo" type="Label" parent="Raiz/PantallaDerrota/Ventana/Columna" unique_id=1089933916]
+theme_override_fonts/font = ExtResource("fredoka_bold")
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.9, 0.6, 1)
 theme_override_font_sizes/font_size = 46
@@ -2224,6 +2377,7 @@ text = "Inténtalo de nuevo"
 horizontal_alignment = 1
 
 [node name="Texto" type="Label" parent="Raiz/PantallaDerrota/Ventana/Columna" unique_id=1171663376]
+theme_override_fonts/font = ExtResource("fredoka_regular")
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
 text = "Tu experiencia se conserva. ¡El parque te sigue esperando!"
@@ -2231,12 +2385,14 @@ horizontal_alignment = 1
 autowrap_mode = 3
 
 [node name="Reaparecer" type="Button" parent="Raiz/PantallaDerrota/Ventana/Columna" unique_id=888207420]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
 text = "Reaparecer desde la baliza"
 
 [node name="MapaDerrota" type="Button" parent="Raiz/PantallaDerrota/Ventana/Columna" unique_id=117626851]
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 56)
 layout_mode = 2

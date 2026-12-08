@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://b2q5j5rebfs66"]
 
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf" id="fredoka_bold"]
+
 [ext_resource type="Texture2D" uid="uid://cxbv7f3xs26v5" path="res://Img/Backgrounds/menu background.png" id="1_crked"]
 [ext_resource type="Texture2D" uid="uid://d1faecmtudogj" path="res://Img/Logo/Guardian del Planeta Logo.png" id="2_y4xp8"]
 
@@ -214,14 +216,13 @@ texture = ExtResource("1_crked")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="Sombra Logo" type="Panel" parent="." unique_id=1584554287]
+[node name="Sombra Logo" type="Control" parent="." unique_id=1584554287]
 layout_mode = 0
 offset_left = 817.0
 offset_top = 86.0
 offset_right = 993.0
 offset_bottom = 232.0
 mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_lcdqc")
 
 [node name="LogoGuardian" type="TextureRect" parent="Sombra Logo" unique_id=439083718]
 layout_mode = 1
@@ -241,7 +242,6 @@ offset_top = 315.0
 offset_right = 1214.0
 offset_bottom = 720.0
 mouse_filter = 2
-theme_override_styles/panel = SubResource("darkpanel")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1404179270]
 layout_mode = 1
@@ -252,45 +252,21 @@ offset_bottom = 715.0
 theme_override_constants/separation = 19
 
 [node name="Jugar" type="Button" parent="VBoxContainer" unique_id=107987500]
-custom_minimum_size = Vector2(405, 89)
+custom_minimum_size = Vector2(0, 46)
 layout_mode = 2
 mouse_default_cursor_shape = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
-theme_override_font_sizes/font_size = 34
-theme_override_styles/normal = SubResource("green_normal")
-theme_override_styles/pressed = SubResource("green_pressed")
-theme_override_styles/hover = SubResource("green_hover")
-theme_override_styles/focus = SubResource("green_focus")
 text = "JUGAR"
 
 [node name="Opciones" type="Button" parent="VBoxContainer" unique_id=748530716]
-custom_minimum_size = Vector2(405, 89)
+custom_minimum_size = Vector2(0, 46)
 layout_mode = 2
 mouse_default_cursor_shape = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
-theme_override_font_sizes/font_size = 34
-theme_override_styles/normal = SubResource("blue_normal")
-theme_override_styles/pressed = SubResource("blue_pressed")
-theme_override_styles/hover = SubResource("blue_hover")
-theme_override_styles/focus = SubResource("blue_focus")
 text = "OPCIONES"
 
 [node name="Salir" type="Button" parent="VBoxContainer" unique_id=982610321]
-custom_minimum_size = Vector2(405, 89)
+custom_minimum_size = Vector2(0, 46)
 layout_mode = 2
 mouse_default_cursor_shape = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
-theme_override_font_sizes/font_size = 34
-theme_override_styles/normal = SubResource("red_normal")
-theme_override_styles/pressed = SubResource("red_pressed")
-theme_override_styles/hover = SubResource("red_hover")
-theme_override_styles/focus = SubResource("red_focus")
 text = "SALIR"
 
 [node name="MusicaMenu" type="AudioStreamPlayer" parent="."]

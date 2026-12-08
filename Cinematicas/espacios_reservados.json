@@ -1,0 +1,266 @@
+{
+  "estado": "desactivado",
+  "reproducir": false,
+  "origen": "catálogo histórico 71dfcbb",
+  "entradas": [
+    {
+      "id": "C01",
+      "title": "El origen del Guardián",
+      "evento": "inicio de campaña",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "C02",
+      "title": "El bosque en peligro",
+      "evento": "entrada Mundo 2",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "C03",
+      "title": "Ciudad sin aire",
+      "evento": "entrada Mundo 3",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "C04",
+      "title": "Océanos en peligro",
+      "evento": "entrada Mundo 4",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "C05",
+      "title": "Crisis atmosférica",
+      "evento": "entrada Mundo 5",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "J01",
+      "title": "Rey Basurón",
+      "evento": "entrada 1-3",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "J02",
+      "title": "Tronchador",
+      "evento": "entrada 2-3",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "J03",
+      "title": "Señor Smog",
+      "evento": "entrada 3-3",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "J04",
+      "title": "Kraken Plástico",
+      "evento": "entrada 4-3",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "J05",
+      "title": "Solaris",
+      "evento": "entrada 5-3",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "C06",
+      "title": "Un planeta que cuidar",
+      "evento": "victoria 5-3",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TG01",
+      "title": "Movimiento y cámara",
+      "evento": "movimiento",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TG02",
+      "title": "Carrera y resistencia",
+      "evento": "carrera",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TG03",
+      "title": "Salto, doble salto y frenado",
+      "evento": "salto",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TG04",
+      "title": "EcoBláster y apuntado",
+      "evento": "disparo",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TG05",
+      "title": "Recoger residuos e inventario",
+      "evento": "inventario",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TG06",
+      "title": "Clasificación y reciclaje",
+      "evento": "reciclaje",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TG07",
+      "title": "Vida, daño y recuperación",
+      "evento": "daño/vida",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TG08",
+      "title": "Balizas y reaparición",
+      "evento": "baliza",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TG09",
+      "title": "XP, EcoMedallas y recursos",
+      "evento": "XP/medallas",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TG10",
+      "title": "Menú, pausa, Ayuda y cambio de herramienta",
+      "evento": "ayuda/herramientas",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TE01",
+      "title": "Mugrín: limpiar y esquivar",
+      "evento": "1-1",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TE02",
+      "title": "Ala-Sucia: amenazas aéreas",
+      "evento": "1-2",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TE03",
+      "title": "Rey Basurón: armadura, escudo y núcleo",
+      "evento": "1-3",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TE04",
+      "title": "Sembrar y regar",
+      "evento": "2-1",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TE05",
+      "title": "Desactivar máquinas cortadoras",
+      "evento": "2-1/2-2",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TE06",
+      "title": "Apagar incendios y desarmar incendiarias",
+      "evento": "2-2",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TE07",
+      "title": "Tronchador: restauración de la arena",
+      "evento": "2-3",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TE08",
+      "title": "Purificar smog y usar filtros",
+      "evento": "3-1",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TE09",
+      "title": "Desactivar emisores y saboteadores",
+      "evento": "3-2",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TE10",
+      "title": "Señor Smog: torres de aire limpio",
+      "evento": "3-3",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TE11",
+      "title": "Red y recolección acuática",
+      "evento": "4-1",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TE12",
+      "title": "Botas criogénicas y rescate de fauna",
+      "evento": "4-2",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TE13",
+      "title": "Kraken Plástico: rescate y núcleo",
+      "evento": "4-3",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TE14",
+      "title": "Vuelo avanzado y energía",
+      "evento": "5-1",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TE15",
+      "title": "Estabilización de nodos y escudos",
+      "evento": "5-2",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    },
+    {
+      "id": "TE16",
+      "title": "Solaris: combinación de herramientas",
+      "evento": "5-3",
+      "archivo": null,
+      "estado": "pendiente_nueva_produccion"
+    }
+  ]
+}

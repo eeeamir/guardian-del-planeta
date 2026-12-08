@@ -1,6 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3]
-
-[resource]
-resource_name = "corteza_sombra"
-albedo_color = Color(0.49560964, 0.30353206, 0.16409834, 1)
-roughness = 0.76

@@ -39,6 +39,7 @@ func _ready() -> void:
 func _datos_vacios() -> Dictionary:
 	return {
 		"version": 1,
+		"contenidos": {},
 		"xp": 0,
 		"recompensas": [],          # ids de objetivos que ya dieron XP (una sola vez)
 		"niveles": {},              # "1-1": {completado, medallas, restauracion, materiales}
@@ -56,9 +57,14 @@ func cargar() -> void:
 	if archivo == null:
 		return
 	var leido: Variant = JSON.parse_string(archivo.get_as_text())
-	if leido is Dictionary:
+	if leido is Dictionary and leido.get("niveles",{}) is Dictionary:
 		for clave in leido.keys():
 			datos[clave] = leido[clave]
+
+	for clave in ["niveles","monedas","checkpoint","contenidos"]:
+		if not datos.get(clave) is Dictionary: datos[clave] = _datos_vacios()[clave]
+	for clave in ["recompensas","ecodatos"]:
+		if not datos.get(clave) is Array: datos[clave] = []
 
 
 func guardar() -> void:
@@ -71,10 +77,13 @@ func guardar() -> void:
 
 
 func existe_partida() -> bool:
-	return FileAccess.file_exists(RUTA_GUARDADO)
+	if not FileAccess.file_exists(RUTA_GUARDADO): return false
+	var guardado: Variant = JSON.parse_string(FileAccess.get_file_as_string(RUTA_GUARDADO))
+	return guardado is Dictionary and guardado.get("niveles") is Dictionary and (guardado.get("xp") is float or guardado.get("xp") is int)
 
 
 func nueva_partida() -> void:
+	reanudar_desde_baliza = false
 	datos = _datos_vacios()
 	guardar()
 
@@ -100,13 +109,23 @@ func ya_recompensado(id_objetivo: String) -> bool:
 	return id_objetivo in datos["recompensas"]
 
 
+func mundo_2_desbloqueado() -> bool:
+	# La victoria sobre el jefe se registra en el guardado, no solo por XP.
+	return bool(info_nivel("1-3").get("completado", false))
+
+
 func nivel_desbloqueado(nivel: String) -> bool:
-	return xp_total() >= int(XP_REQUERIDA.get(nivel, 999999))
+	if nivel == "1-1": return true
+	var partes: PackedStringArray = nivel.split("-")
+	if partes.size() != 2 or not partes[0].is_valid_int() or not partes[1].is_valid_int(): return false
+	var mundo: int = int(partes[0])
+	var numero: int = int(partes[1])
+	if mundo < 1 or mundo > 5 or numero < 1 or numero > 3: return false
+	var previo: String = "%d-%d" % [mundo if numero > 1 else mundo - 1, numero - 1 if numero > 1 else 3]
+	return bool(info_nivel(nivel).get("completado", false)) or bool(info_nivel(previo).get("completado", false))
 
-
-func xp_faltante(nivel: String) -> int:
-	return maxi(0, int(XP_REQUERIDA.get(nivel, 0)) - xp_total())
-
+func xp_faltante(_nivel: String) -> int:
+	return 0
 
 # ---------------------------------------------------------------- Monedas
 

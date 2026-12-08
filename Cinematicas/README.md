@@ -1,0 +1,3 @@
+# Espacios reservados — producción futura
+
+Los 37 contenidos históricos quedan desactivados. No se restauran ni se reproducen videos, capturas, voces ni reproductores antiguos. El catálogo anterior sigue en el historial (71dfcbb) y en desarrollo/cinematicas-tutoriales. El JSON lista todos los espacios, sin archivo audiovisual. El autoload CinematicasReservadas es un punto de llamada no bloqueante con HABILITADAS=false; entrada de niveles y menú ya llaman a este contrato. Los tutoriales contextuales se reservan por nivel; su disparo individual y el reproductor definitivo se implementarán al rehacer los videos. No activar hasta completar la nueva producción.

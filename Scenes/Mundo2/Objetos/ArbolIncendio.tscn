@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf" id="fredoka_medium"]
+
+[ext_resource type="Script" path="res://Scripts/Mundo2/objetivo_bosque.gd" id="1"]
+
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Contaminacion/N27_Arbol_llamas.fbx" id="asset"]
+[ext_resource type="Script" path="res://Scripts/Mundo2/decoracion_bosque.gd" id="visual"]
+
+[node name="ArbolIncendio" type="Node3D"]
+script = ExtResource("1")
+tipo = "arbol_incendio"
+
+[node name="EditorVista" type="Node3D" parent="."]
+
+[node name="Modelo" type="Node3D" parent="EditorVista"]
+script = ExtResource("visual")
+recurso = ExtResource("asset")
+dimensiones = Vector3(2.5, 3.5, 2.5)
+colision = false
+solo_editor = true
+
+[node name="Etiqueta" type="Label3D" parent="EditorVista"]
+font = ExtResource("fredoka_medium")
+position = Vector3(0, 3.8, 0)
+billboard = 1
+font_size = 36
+pixel_size = 0.006
+text = "Árbol en llamas"

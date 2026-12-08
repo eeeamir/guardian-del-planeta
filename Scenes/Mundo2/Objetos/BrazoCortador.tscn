@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf" id="fredoka_medium"]
+
+[ext_resource type="Script" path="res://Scripts/Mundo2/objetivo_bosque.gd" id="1"]
+
+[ext_resource type="PackedScene" path="res://Assets/Mundo 2/Enemigos/Talador.fbx" id="asset"]
+[ext_resource type="Script" path="res://Scripts/Mundo2/decoracion_bosque.gd" id="visual"]
+
+[node name="BrazoCortador" type="Node3D"]
+script = ExtResource("1")
+tipo = "brazo"
+
+[node name="EditorVista" type="Node3D" parent="."]
+
+[node name="Modelo" type="Node3D" parent="EditorVista"]
+script = ExtResource("visual")
+recurso = ExtResource("asset")
+dimensiones = Vector3(1.8, 1.7, 1.8)
+colision = false
+solo_editor = true
+
+[node name="Etiqueta" type="Label3D" parent="EditorVista"]
+font = ExtResource("fredoka_medium")
+position = Vector3(0, 2.0, 0)
+billboard = 1
+font_size = 36
+pixel_size = 0.006
+text = "Módulo de corte"

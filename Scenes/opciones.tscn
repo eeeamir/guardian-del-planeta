@@ -1,12 +1,15 @@
 [gd_scene format=3 uid="uid://rctukk6sgokh"]
 
-[ext_resource type="Texture2D" uid="uid://dn7b46qfms868" path="res://Img/Banners/Opciones.png" id="banner"]
+[ext_resource type="Texture2D" uid="uid://dn7b46qfms868" path="res://Img/Banners/opciones.png" id="banner"]
 [ext_resource type="Texture2D" uid="uid://cxbv7f3xs26v5" path="res://Img/Backgrounds/menu background.png" id="bg"]
+[ext_resource type="AudioStream" uid="uid://p2jxcb6g3smf" path="res://Audio/clic_menu.wav" id="click"]
+[ext_resource type="FontFile" uid="uid://bn2uwtwgr8k7n" path="res://Assets/Fonts/Fredoka/Fredoka-Bold.ttf" id="fredoka_bold"]
+[ext_resource type="FontFile" uid="uid://bteo3px08r53l" path="res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf" id="fredoka_medium"]
+[ext_resource type="FontFile" uid="uid://d02aaekxm70ia" path="res://Assets/Fonts/Fredoka/Fredoka-Regular.ttf" id="fredoka_regular"]
+[ext_resource type="FontFile" uid="uid://bpsq87p35odt" path="res://Assets/Fonts/Fredoka/Fredoka-SemiBold.ttf" id="fredoka_semibold"]
 [ext_resource type="Script" uid="uid://bwyjgyjtnvrn" path="res://Scripts/opciones.gd" id="logic"]
 [ext_resource type="Texture2D" uid="uid://d1faecmtudogj" path="res://Img/Logo/Guardian del Planeta Logo.png" id="logo"]
-
-[ext_resource type="AudioStream" path="res://Audio/musica_menu.wav" id="music"]
-[ext_resource type="AudioStream" path="res://Audio/clic_menu.wav" id="click"]
+[ext_resource type="AudioStream" uid="uid://brx0eo4bo2m8p" path="res://Audio/musica_menu.wav" id="music"]
 
 [sub_resource type="StyleBoxFlat" id="mainpanel"]
 bg_color = Color(0.02353, 0.19216, 0.37255, 0.9098)
@@ -179,10 +182,10 @@ stretch_mode = 5
 
 [node name="BannerOpciones" type="TextureRect" parent="." unique_id=931046757]
 layout_mode = 1
-offset_left = 707.0
-offset_top = 188.0
-offset_right = 1203.0
-offset_bottom = 261.0
+offset_left = 734.0
+offset_top = 136.0
+offset_right = 1189.0
+offset_bottom = 320.0
 mouse_filter = 2
 texture = ExtResource("banner")
 expand_mode = 1
@@ -195,7 +198,6 @@ offset_top = 271.0
 offset_right = 1350.0
 offset_bottom = 763.0
 mouse_filter = 2
-theme_override_styles/panel = SubResource("mainpanel")
 
 [node name="CabeceraSonido" type="Panel" parent="PanelOpciones" unique_id=1165923283]
 layout_mode = 1
@@ -213,6 +215,7 @@ offset_top = 23.0
 offset_right = 277.0
 offset_bottom = 73.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_bold")
 theme_override_font_sizes/font_size = 26
 text = "♪  SONIDO"
 horizontal_alignment = 1
@@ -225,6 +228,7 @@ offset_top = 85.0
 offset_right = 305.0
 offset_bottom = 130.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_medium")
 theme_override_font_sizes/font_size = 24
 text = "Volumen general"
 vertical_alignment = 1
@@ -245,6 +249,7 @@ offset_top = 85.0
 offset_right = 723.0
 offset_bottom = 130.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_regular")
 theme_override_font_sizes/font_size = 23
 text = "80 %"
 horizontal_alignment = 1
@@ -257,6 +262,7 @@ offset_top = 149.0
 offset_right = 305.0
 offset_bottom = 194.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_medium")
 theme_override_font_sizes/font_size = 24
 text = "Música"
 vertical_alignment = 1
@@ -277,6 +283,7 @@ offset_top = 149.0
 offset_right = 723.0
 offset_bottom = 194.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_regular")
 theme_override_font_sizes/font_size = 23
 text = "60 %"
 horizontal_alignment = 1
@@ -289,6 +296,7 @@ offset_top = 213.0
 offset_right = 305.0
 offset_bottom = 258.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_medium")
 theme_override_font_sizes/font_size = 24
 text = "Efectos"
 vertical_alignment = 1
@@ -309,6 +317,7 @@ offset_top = 213.0
 offset_right = 723.0
 offset_bottom = 258.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_regular")
 theme_override_font_sizes/font_size = 23
 text = "90 %"
 horizontal_alignment = 1
@@ -330,6 +339,7 @@ offset_top = 296.0
 offset_right = 294.0
 offset_bottom = 345.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_bold")
 theme_override_font_sizes/font_size = 24
 text = "▣  RESOLUCIÓN"
 horizontal_alignment = 1
@@ -342,6 +352,7 @@ offset_top = 362.0
 offset_right = 273.0
 offset_bottom = 407.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_medium")
 theme_override_font_sizes/font_size = 24
 text = "Resolución"
 vertical_alignment = 1
@@ -353,6 +364,7 @@ offset_top = 364.0
 offset_right = 712.0
 offset_bottom = 409.0
 mouse_default_cursor_shape = 2
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 theme_override_font_sizes/font_size = 22
 selected = 0
 item_count = 5
@@ -374,6 +386,7 @@ offset_top = 421.0
 offset_right = 317.0
 offset_bottom = 464.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("fredoka_medium")
 theme_override_font_sizes/font_size = 24
 text = "Pantalla completa"
 vertical_alignment = 1
@@ -385,47 +398,33 @@ offset_top = 421.0
 offset_right = 709.0
 offset_bottom = 461.0
 mouse_default_cursor_shape = 2
+theme_override_fonts/font = ExtResource("fredoka_semibold")
 
 [node name="Volver" type="Button" parent="." unique_id=311428728]
 layout_mode = 1
-offset_left = 627.0
+offset_left = 600.0
 offset_top = 794.0
-offset_right = 950.0
+offset_right = 830.0
 offset_bottom = 867.0
 mouse_default_cursor_shape = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
-theme_override_font_sizes/font_size = 27
-theme_override_styles/normal = SubResource("red_normal")
-theme_override_styles/pressed = SubResource("red_pressed")
-theme_override_styles/hover = SubResource("red_hover")
-theme_override_styles/focus = SubResource("red_focus")
-text = "↶   VOLVER"
+text = "Volver"
 
 [node name="Aplicar" type="Button" parent="." unique_id=1766930491]
 layout_mode = 1
-offset_left = 977.0
+theme_type_variation = &"AccionPrincipal"
+offset_left = 1120.0
 offset_top = 794.0
-offset_right = 1322.0
+offset_right = 1350.0
 offset_bottom = 867.0
 mouse_default_cursor_shape = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
-theme_override_font_sizes/font_size = 27
-theme_override_styles/normal = SubResource("green_normal")
-theme_override_styles/pressed = SubResource("green_pressed")
-theme_override_styles/hover = SubResource("green_hover")
-theme_override_styles/focus = SubResource("green_focus")
-text = "✓   APLICAR"
+text = "Aplicar"
 
-[node name="MusicaMenu" type="AudioStreamPlayer" parent="."]
+[node name="MusicaMenu" type="AudioStreamPlayer" parent="." unique_id=663502054]
 stream = ExtResource("music")
 volume_db = -7.0
 autoplay = true
 bus = &"Musica"
 
-[node name="SonidoBotones" type="AudioStreamPlayer" parent="."]
+[node name="SonidoBotones" type="AudioStreamPlayer" parent="." unique_id=1065320054]
 stream = ExtResource("click")
 bus = &"Efectos"

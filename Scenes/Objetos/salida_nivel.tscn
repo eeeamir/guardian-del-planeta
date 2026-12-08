@@ -1,5 +1,7 @@
 [gd_scene format=3]
 
+[ext_resource type="FontFile" path="res://Assets/Fonts/Fredoka/Fredoka-Medium.ttf" id="fredoka_medium"]
+
 [ext_resource type="Script" path="res://Scripts/Nivel/salida_nivel.gd" id="1_c1qyy"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l2buf"]
@@ -58,6 +60,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08, 0)
 mesh = SubResource("CylinderMesh_8w6e1")
 
 [node name="Rotulo" type="Label3D" parent="Bloqueado" unique_id=1017080673]
+font = ExtResource("fredoka_medium")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, 0)
 pixel_size = 0.008
 billboard = 1
@@ -84,6 +87,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, 2.6, 0)
 mesh = SubResource("BoxMesh_i0ioc")
 
 [node name="Rotulo" type="Label3D" parent="Visual" unique_id=483104348]
+font = ExtResource("fredoka_medium")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6, 0)
 pixel_size = 0.008
 billboard = 1
