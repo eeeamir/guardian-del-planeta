@@ -236,7 +236,6 @@ offset_top = 327.0
 offset_right = 1470.0
 offset_bottom = 768.0
 mouse_filter = 2
-theme_override_styles/panel = SubResource("panelbg")
 
 [node name="ContenedorNiveles" type="HBoxContainer" parent="." unique_id=1635414002]
 layout_mode = 1
@@ -250,7 +249,6 @@ theme_override_constants/separation = 24
 [node name="Nivel1" type="PanelContainer" parent="ContenedorNiveles" unique_id=1268699418]
 custom_minimum_size = Vector2(405, 395)
 layout_mode = 2
-theme_override_styles/panel = SubResource("world1")
 
 [node name="Margen" type="MarginContainer" parent="ContenedorNiveles/Nivel1" unique_id=431587907]
 layout_mode = 2
@@ -296,21 +294,13 @@ autowrap_mode = 3
 [node name="Seleccionar" type="Button" parent="ContenedorNiveles/Nivel1/Margen/VBoxContainer" unique_id=1988672829]
 custom_minimum_size = Vector2(0, 59)
 layout_mode = 2
+theme_type_variation = &"AccionPrincipal"
 mouse_default_cursor_shape = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("fredoka_bold")
-theme_override_font_sizes/font_size = 27
-theme_override_styles/normal = SubResource("green_normal")
-theme_override_styles/pressed = SubResource("green_pressed")
-theme_override_styles/hover = SubResource("green_hover")
-theme_override_styles/focus = SubResource("green_focus")
-text = "NIVEL 1"
+text = "Nivel 1"
 
 [node name="Nivel2" type="PanelContainer" parent="ContenedorNiveles" unique_id=399157640]
 custom_minimum_size = Vector2(405, 395)
 layout_mode = 2
-theme_override_styles/panel = SubResource("world1")
 
 [node name="Margen" type="MarginContainer" parent="ContenedorNiveles/Nivel2" unique_id=728302917]
 layout_mode = 2
@@ -356,21 +346,13 @@ autowrap_mode = 3
 [node name="Seleccionar" type="Button" parent="ContenedorNiveles/Nivel2/Margen/VBoxContainer" unique_id=1949119070]
 custom_minimum_size = Vector2(0, 59)
 layout_mode = 2
+theme_type_variation = &"AccionPrincipal"
 mouse_default_cursor_shape = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("fredoka_bold")
-theme_override_font_sizes/font_size = 27
-theme_override_styles/normal = SubResource("green_normal")
-theme_override_styles/pressed = SubResource("green_pressed")
-theme_override_styles/hover = SubResource("green_hover")
-theme_override_styles/focus = SubResource("green_focus")
-text = "NIVEL 2"
+text = "Nivel 2"
 
 [node name="Nivel3" type="PanelContainer" parent="ContenedorNiveles" unique_id=1961490126]
 custom_minimum_size = Vector2(405, 395)
 layout_mode = 2
-theme_override_styles/panel = SubResource("boss_panel")
 
 [node name="Margen" type="MarginContainer" parent="ContenedorNiveles/Nivel3" unique_id=1503031473]
 layout_mode = 2
@@ -416,16 +398,9 @@ autowrap_mode = 3
 [node name="Seleccionar" type="Button" parent="ContenedorNiveles/Nivel3/Margen/VBoxContainer" unique_id=853317065]
 custom_minimum_size = Vector2(0, 59)
 layout_mode = 2
+theme_type_variation = &"AccionPrincipal"
 mouse_default_cursor_shape = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("fredoka_bold")
-theme_override_font_sizes/font_size = 27
-theme_override_styles/normal = SubResource("red_normal")
-theme_override_styles/pressed = SubResource("red_pressed")
-theme_override_styles/hover = SubResource("red_hover")
-theme_override_styles/focus = SubResource("red_focus")
-text = "JEFE FINAL"
+text = "Jefe final"
 
 [node name="Volver" type="Button" parent="." unique_id=226002108]
 layout_mode = 1
@@ -434,15 +409,7 @@ offset_top = 808.0
 offset_right = 315.0
 offset_bottom = 878.0
 mouse_default_cursor_shape = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("fredoka_bold")
-theme_override_font_sizes/font_size = 27
-theme_override_styles/normal = SubResource("red_normal")
-theme_override_styles/pressed = SubResource("red_pressed")
-theme_override_styles/hover = SubResource("red_hover")
-theme_override_styles/focus = SubResource("red_focus")
-text = "↶   VOLVER"
+text = "Volver"
 
 [node name="AvisoNivel" type="AcceptDialog" parent="." unique_id=456868019]
 title = "Próximamente"

@@ -48,16 +48,7 @@ func _ready() -> void:
 	for i in range(3):
 		var tarjeta := PanelContainer.new()
 		tarjeta.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		var estilo := StyleBoxFlat.new()
-		estilo.bg_color = Color(0.04, 0.32, 0.43)
-		estilo.set_corner_radius_all(22)
-		estilo.set_border_width_all(2)
-		estilo.border_color = Color(0.5, 0.83, 0.94)
-		estilo.content_margin_left = 16
-		estilo.content_margin_right = 16
-		estilo.content_margin_top = 16
-		estilo.content_margin_bottom = 16
-		tarjeta.add_theme_stylebox_override("panel", estilo)
+		# Las tarjetas heredan el tema común.
 		fila.add_child(tarjeta)
 		var contenido := VBoxContainer.new()
 		contenido.add_theme_constant_override("separation", 10)
@@ -89,24 +80,24 @@ func _ready() -> void:
 		contenido.add_child(estado)
 		var jugar := Button.new()
 		jugar.disabled = not Progreso.nivel_desbloqueado(id)
-		jugar.text = "Bloqueado: completa el nivel anterior" if jugar.disabled else ("Continuar" if tiene_cp else "Jugar")
+		jugar.text = "Bloqueado" if jugar.disabled else ("Continuar" if tiene_cp else "Jugar")
 		jugar.custom_minimum_size = Vector2(0, 50)
-		jugar.add_theme_font_override("font", MEDIUM)
+		jugar.theme_type_variation = &"AccionPrincipal"
+		jugar.tooltip_text = "Completa el nivel anterior" if jugar.disabled else ""
 		jugar.pressed.connect(_entrar.bind(i, true))
 		contenido.add_child(jugar)
 		var reinicio := Button.new()
 		reinicio.text = "Iniciar desde cero"
 		reinicio.custom_minimum_size = Vector2(0, 44)
-		reinicio.add_theme_font_override("font", MEDIUM)
 		reinicio.visible = tiene_cp or bool(info.get("completado", false))
 		reinicio.pressed.connect(_entrar.bind(i, false))
 		contenido.add_child(reinicio)
 	var salir := Button.new()
 	salir.text = "Volver a los mundos"
 	salir.custom_minimum_size = Vector2(0, 52)
-	salir.add_theme_font_override("font", MEDIUM)
 	salir.pressed.connect(func(): NavegacionGuardian.ir("res://Scenes/seleccion_mundos.tscn"))
 	col.add_child(salir)
+	Configuracion.aplicar_texto(self)
 
 func _entrar(i: int, continuar: bool) -> void:
 	var id: String = "4-%d" % (i+1)

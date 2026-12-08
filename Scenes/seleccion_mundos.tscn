@@ -269,7 +269,6 @@ offset_top = 282.0
 offset_right = 1569.0
 offset_bottom = 792.0
 mouse_filter = 2
-theme_override_styles/panel = SubResource("panelbg")
 
 [node name="ContenedorMundos" type="HBoxContainer" parent="." unique_id=800716722]
 layout_mode = 1
@@ -282,7 +281,6 @@ theme_override_constants/separation = 16
 [node name="Mundo1" type="PanelContainer" parent="ContenedorMundos" unique_id=330450676]
 custom_minimum_size = Vector2(281, 455)
 layout_mode = 2
-theme_override_styles/panel = SubResource("world1")
 
 [node name="Margen" type="MarginContainer" parent="ContenedorMundos/Mundo1" unique_id=2146257668]
 layout_mode = 2
@@ -319,22 +317,13 @@ autowrap_mode = 3
 [node name="Jugar" type="Button" parent="ContenedorMundos/Mundo1/Margen/VBoxContainer" unique_id=923555626]
 custom_minimum_size = Vector2(0, 72)
 layout_mode = 2
+theme_type_variation = &"AccionPrincipal"
 mouse_default_cursor_shape = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("fredoka_semibold")
-theme_override_font_sizes/font_size = 26
-theme_override_styles/normal = SubResource("green_normal")
-theme_override_styles/pressed = SubResource("green_pressed")
-theme_override_styles/hover = SubResource("green_hover")
-theme_override_styles/focus = SubResource("green_focus")
-text = "▶  JUGAR"
+text = "Jugar"
 
 [node name="Mundo2" type="PanelContainer" parent="ContenedorMundos" unique_id=393162422]
 custom_minimum_size = Vector2(281, 455)
 layout_mode = 2
-theme_override_styles/panel = SubResource("world2")
 
 [node name="Margen" type="MarginContainer" parent="ContenedorMundos/Mundo2" unique_id=1473733665]
 layout_mode = 2
@@ -371,22 +360,13 @@ autowrap_mode = 3
 [node name="Jugar" type="Button" parent="ContenedorMundos/Mundo2/Margen/VBoxContainer" unique_id=548497989]
 custom_minimum_size = Vector2(0, 72)
 layout_mode = 2
+theme_type_variation = &"AccionPrincipal"
 mouse_default_cursor_shape = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("fredoka_semibold")
-theme_override_font_sizes/font_size = 26
-theme_override_styles/normal = SubResource("green_normal")
-theme_override_styles/pressed = SubResource("green_pressed")
-theme_override_styles/hover = SubResource("green_hover")
-theme_override_styles/focus = SubResource("green_focus")
-text = "▶  JUGAR"
+text = "Jugar"
 
 [node name="Mundo3" type="PanelContainer" parent="ContenedorMundos" unique_id=2054111570]
 custom_minimum_size = Vector2(281, 455)
 layout_mode = 2
-theme_override_styles/panel = SubResource("world3")
 
 [node name="Margen" type="MarginContainer" parent="ContenedorMundos/Mundo3" unique_id=1803168953]
 layout_mode = 2
@@ -423,22 +403,13 @@ autowrap_mode = 3
 [node name="Jugar" type="Button" parent="ContenedorMundos/Mundo3/Margen/VBoxContainer" unique_id=403642806]
 custom_minimum_size = Vector2(0, 72)
 layout_mode = 2
+theme_type_variation = &"AccionPrincipal"
 mouse_default_cursor_shape = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("fredoka_semibold")
-theme_override_font_sizes/font_size = 26
-theme_override_styles/normal = SubResource("green_normal")
-theme_override_styles/pressed = SubResource("green_pressed")
-theme_override_styles/hover = SubResource("green_hover")
-theme_override_styles/focus = SubResource("green_focus")
-text = "▶  JUGAR"
+text = "Jugar"
 
 [node name="Mundo4" type="PanelContainer" parent="ContenedorMundos" unique_id=1244325687]
 custom_minimum_size = Vector2(281, 455)
 layout_mode = 2
-theme_override_styles/panel = SubResource("world4")
 
 [node name="Margen" type="MarginContainer" parent="ContenedorMundos/Mundo4" unique_id=711410537]
 layout_mode = 2
@@ -475,22 +446,13 @@ autowrap_mode = 3
 [node name="Jugar" type="Button" parent="ContenedorMundos/Mundo4/Margen/VBoxContainer" unique_id=519973072]
 custom_minimum_size = Vector2(0, 72)
 layout_mode = 2
+theme_type_variation = &"AccionPrincipal"
 mouse_default_cursor_shape = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("fredoka_semibold")
-theme_override_font_sizes/font_size = 26
-theme_override_styles/normal = SubResource("green_normal")
-theme_override_styles/pressed = SubResource("green_pressed")
-theme_override_styles/hover = SubResource("green_hover")
-theme_override_styles/focus = SubResource("green_focus")
-text = "▶  JUGAR"
+text = "Jugar"
 
 [node name="Mundo5" type="PanelContainer" parent="ContenedorMundos" unique_id=422899621]
 custom_minimum_size = Vector2(281, 455)
 layout_mode = 2
-theme_override_styles/panel = SubResource("world5")
 
 [node name="Margen" type="MarginContainer" parent="ContenedorMundos/Mundo5" unique_id=632396696]
 layout_mode = 2
@@ -527,17 +489,9 @@ autowrap_mode = 3
 [node name="Jugar" type="Button" parent="ContenedorMundos/Mundo5/Margen/VBoxContainer" unique_id=1081848629]
 custom_minimum_size = Vector2(0, 72)
 layout_mode = 2
+theme_type_variation = &"AccionPrincipal"
 mouse_default_cursor_shape = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("fredoka_semibold")
-theme_override_font_sizes/font_size = 26
-theme_override_styles/normal = SubResource("green_normal")
-theme_override_styles/pressed = SubResource("green_pressed")
-theme_override_styles/hover = SubResource("green_hover")
-theme_override_styles/focus = SubResource("green_focus")
-text = "▶  JUGAR"
+text = "Jugar"
 
 [node name="Volver" type="Button" parent="." unique_id=1258675824]
 layout_mode = 1
@@ -546,16 +500,7 @@ offset_top = 809.0
 offset_right = 328.0
 offset_bottom = 884.0
 mouse_default_cursor_shape = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("fredoka_bold")
-theme_override_font_sizes/font_size = 29
-theme_override_styles/normal = SubResource("red_normal")
-theme_override_styles/pressed = SubResource("red_pressed")
-theme_override_styles/hover = SubResource("red_hover")
-theme_override_styles/focus = SubResource("red_focus")
-text = "←  VOLVER"
+text = "Volver"
 
 [node name="MusicaMenu" type="AudioStreamPlayer" parent="." unique_id=1049047625]
 stream = ExtResource("music")
