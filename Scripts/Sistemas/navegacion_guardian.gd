@@ -22,6 +22,8 @@ var video_sin_avance: float = 0.0
 var audio_suspendido: Array[WeakRef] = []
 var reproductor: VideoStreamPlayer
 var subtitulo_video: Label
+var c01_logo_fondo: TextureRect
+var c01_logo_oficial: TextureRect
 var subtitulos_video: Array = []
 func _ready() -> void:
 	layer = 110
@@ -100,6 +102,7 @@ func _process(delta: float) -> void:
 		for cue in subtitulos_video:
 			if reproductor.stream_position >= float(cue.get("inicio",0)) and reproductor.stream_position < float(cue.get("fin",0)): subtitulo_video.text = String(cue.get("texto",""))
 	if is_instance_valid(reproductor):
+		_actualizar_logo_c01()
 		if reproductor.stream_position > video_ultimo_tiempo:
 			video_ultimo_tiempo = reproductor.stream_position
 			video_sin_avance = 0.0
@@ -350,6 +353,8 @@ func _restaurar_musica() -> void:
 	audio_suspendido.clear()
 	if is_instance_valid(reproductor): reproductor.stop()
 	reproductor = null
+	c01_logo_fondo = null
+	c01_logo_oficial = null
 	subtitulo_video = null
 	subtitulos_video.clear()
 	if not cargando: set_process(false)
@@ -404,6 +409,8 @@ func _reproducir_c01(p) -> void:
 	marco.custom_minimum_size = Vector2(0,480)
 	p.columna.add_child(marco)
 	marco.add_child(reproductor)
+	c01_logo_fondo = _capa_logo_c01("res://Cinematicas/C01_logo_fondo.png")
+	c01_logo_oficial = _capa_logo_c01("res://Cinematicas/C01_logo_oficial.png")
 	subtitulo_video = p.texto("")
 	var leido: Variant = JSON.parse_string(FileAccess.get_file_as_string("res://Cinematicas/C01_subtitulos.json"))
 	subtitulos_video = leido if leido is Array else []
@@ -412,6 +419,25 @@ func _reproducir_c01(p) -> void:
 	reproductor.finished.connect(func(): _terminar_contenido("visto"),CONNECT_ONE_SHOT)
 	reproductor.play()
 	set_process(true)
+func _capa_logo_c01(ruta: String) -> TextureRect:
+	var capa := TextureRect.new()
+	capa.texture = load(ruta) as Texture2D
+	capa.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	capa.stretch_mode = TextureRect.STRETCH_SCALE
+	capa.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	capa.visible = false
+	reproductor.add_child(capa)
+	capa.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	return capa
+
+func _actualizar_logo_c01() -> void:
+	if not is_instance_valid(c01_logo_fondo) or not is_instance_valid(c01_logo_oficial): return
+	var tiempo: float = reproductor.stream_position
+	c01_logo_fondo.visible = tiempo >= 58.4
+	c01_logo_oficial.visible = tiempo >= 58.4
+	c01_logo_fondo.modulate.a = clampf((tiempo - 58.4) / 0.10, 0.0, 1.0)
+	c01_logo_oficial.modulate.a = clampf((tiempo - 58.4) / 1.0, 0.0, 1.0)
+
 func _error_video() -> void:
 	_restaurar_musica()
 	if is_instance_valid(pantalla): pantalla.texto("La reproducción se detuvo. Pulsa Continuar para comenzar la misión.")

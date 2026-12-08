@@ -148,6 +148,7 @@ func _ready() -> void:
 	_reproducir("idle", 0.0)
 	_informar_estado("Arma: guardada")
 	call_deferred("emitir_estado_completo")
+	call_deferred("_aplicar_outline_guardian")
 
 
 func emitir_estado_completo() -> void:
@@ -1016,3 +1017,19 @@ func celebrar() -> void:
 func _informar_estado(texto: String) -> void:
 	# Antes escribía en InterfazGuia; ahora el HUD muestra la carga del EcoBláster.
 	pass
+
+
+## Contorno visual exclusivo del modelo del Guardián; no altera su material base.
+func _aplicar_outline_guardian() -> void:
+	if not is_instance_valid(modelo_guardian):
+		return
+	var contorno := ShaderMaterial.new()
+	contorno.shader = preload("res://Scripts/Sistemas/Render/outline_guardian.gdshader")
+	for nodo in modelo_guardian.find_children("*", "MeshInstance3D", true, false):
+		var malla := nodo as MeshInstance3D
+		if malla.mesh == null or malla.is_in_group("sin_contorno"):
+			continue
+		if is_instance_valid(arma) and arma.is_ancestor_of(malla):
+			continue
+		if malla.material_overlay == null:
+			malla.material_overlay = contorno

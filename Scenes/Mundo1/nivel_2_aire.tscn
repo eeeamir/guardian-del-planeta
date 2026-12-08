@@ -222,9 +222,6 @@ sky_material = SubResource("PanoramaSkyMaterial_tj6kp")
 background_mode = 2
 background_energy_multiplier = 0.67
 sky = SubResource("Sky_1o2o0")
-ssao_enabled = true
-ssao_radius = 0.4
-ssao_intensity = 5.0
 
 [node name="Nivel2Aire" type="Node3D" unique_id=120011471]
 script = ExtResource("1_xra8o")

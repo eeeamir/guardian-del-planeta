@@ -1,7 +1,5 @@
 [gd_scene format=3 uid="uid://mt0rgu7d5cso"]
 
-[ext_resource type="Script" path="res://Scripts/Sistemas/musica_nivel.gd" id="ost_control"]
-
 [ext_resource type="PackedScene" uid="uid://dydsvaor3cm7s" path="res://Assets/Mundo 1/Pisos modulares/Stone Path.fbx" id="2_2iwhu"]
 [ext_resource type="PackedScene" uid="uid://51ovd1vjap00" path="res://Assets/Mundo 1/Pisos modulares/Terreno.fbx" id="2_ay7ru"]
 [ext_resource type="PackedScene" uid="uid://cfjm67vv4qu8t" path="res://Assets/Mundo 1/Vegetacion/Arbol.fbx" id="2_cs0fb"]
@@ -18,7 +16,7 @@
 [ext_resource type="PackedScene" path="res://Scenes/Objetos/salida_nivel.tscn" id="16_50x2q"]
 [ext_resource type="PackedScene" uid="uid://dakrwm3ab2tlf" path="res://Assets/Mundo 1/Decoracion/Poste de Luz.fbx" id="17_gw8sg"]
 [ext_resource type="PackedScene" uid="uid://c58kk7pe7ty28" path="res://Scenes/Interfaz/hud_nivel.tscn" id="17_yjgxf"]
-[ext_resource type="AudioStream" path="res://Audio/BandaSonora/m1_dia_solar.ogg" id="18_657pi"]
+[ext_resource type="AudioStream" uid="uid://07som5leg83j" path="res://Audio/BandaSonora/m1_dia_solar.ogg" id="18_657pi"]
 [ext_resource type="PackedScene" uid="uid://bsa746om1u27o" path="res://Assets/Mundo 1/Decoracion/Valla de Metal.fbx" id="20_he6wt"]
 [ext_resource type="PackedScene" uid="uid://bf8e4601t8dhr" path="res://Assets/Mundo 1/Pisos modulares/Zona Verde.fbx" id="21_ipf0x"]
 [ext_resource type="PackedScene" uid="uid://ihe54aavo5qp" path="res://Assets/Mundo 1/Edificios/Edificio Comercial.fbx" id="22_gw8sg"]
@@ -31,6 +29,7 @@
 [ext_resource type="PackedScene" uid="uid://1f8ghsjim2js" path="res://Assets/Guardian/Guardian with Idle.fbx" id="guardian_visual"]
 [ext_resource type="Script" uid="uid://ruvsg47g8y2o" path="res://Scripts/Mundo1/nivel_1_comunidad.gd" id="logic"]
 [ext_resource type="Script" uid="uid://cs5m53w7kspcn" path="res://Scripts/Personajes/guardian.gd" id="move"]
+[ext_resource type="Script" uid="uid://ccck4dr358wqj" path="res://Scripts/Sistemas/musica_nivel.gd" id="ost_control"]
 
 [sub_resource type="BoxShape3D" id="shape_1"]
 size = Vector3(72, 0.9, 65.84515)
@@ -83,9 +82,7 @@ sky_material = SubResource("PanoramaSkyMaterial_02w3n")
 background_mode = 2
 background_energy_multiplier = 0.67
 sky = SubResource("Sky_1o2o0")
-ssao_enabled = true
-ssao_radius = 0.4
-ssao_intensity = 5.0
+glow_intensity = 0.22
 
 [node name="Nivel1_PrimerProblemaComunidad" type="Node3D" unique_id=1079264817]
 script = ExtResource("logic")
@@ -1115,10 +1112,10 @@ id_objeto = "1-1/M12"
 [node name="HUD" parent="." unique_id=1837283973 instance=ExtResource("17_yjgxf")]
 
 [node name="MusicaNivel" type="AudioStreamPlayer" parent="." unique_id=1200562935]
-script = ExtResource("ost_control")
 stream = ExtResource("18_657pi")
 volume_db = -10.0
 bus = &"Musica"
+script = ExtResource("ost_control")
 
 [node name="Ambiente" type="WorldEnvironment" parent="." unique_id=1608747085]
 environment = SubResource("Environment_lcdqc")
