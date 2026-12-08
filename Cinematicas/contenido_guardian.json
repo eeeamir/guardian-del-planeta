@@ -1,0 +1,377 @@
+{
+  "niveles": {
+    "1-1": {
+      "ruta": "res://Scenes/Mundo1/nivel_1_comunidad.tscn",
+      "titulo": "La comunidad",
+      "mundo": "Comunidad",
+      "imagen": "L01",
+      "ecodato": "Separar los residuos ayuda a recuperar materiales."
+    },
+    "1-2": {
+      "ruta": "res://Scenes/Mundo1/nivel_2_aire.tscn",
+      "titulo": "Amenazas en el aire",
+      "mundo": "Comunidad",
+      "imagen": "L02",
+      "ecodato": "Separar los residuos ayuda a recuperar materiales."
+    },
+    "1-3": {
+      "ruta": "res://Scenes/Mundo1/nivel_3_rey_basuron.tscn",
+      "titulo": "Rey Basurón",
+      "mundo": "Comunidad",
+      "imagen": "L03",
+      "ecodato": "Separar los residuos ayuda a recuperar materiales."
+    },
+    "2-1": {
+      "ruta": "res://Scenes/Mundo2/nivel_1_raices.tscn",
+      "titulo": "Raíces en peligro",
+      "mundo": "Bosque",
+      "imagen": "L04",
+      "ecodato": "Los árboles ofrecen refugio y protegen el suelo."
+    },
+    "2-2": {
+      "ruta": "res://Scenes/Mundo2/nivel_2_incendios.tscn",
+      "titulo": "Incendios en la arboleda",
+      "mundo": "Bosque",
+      "imagen": "L05",
+      "ecodato": "Los árboles ofrecen refugio y protegen el suelo."
+    },
+    "2-3": {
+      "ruta": "res://Scenes/Mundo2/nivel_3_tronchador.tscn",
+      "titulo": "Tronchador",
+      "mundo": "Bosque",
+      "imagen": "L06",
+      "ecodato": "Los árboles ofrecen refugio y protegen el suelo."
+    },
+    "3-1": {
+      "ruta": "res://Scenes/Mundo3/nivel_3_1_ciudad_humo.tscn",
+      "titulo": "Ciudad sin aire",
+      "mundo": "Ciudad",
+      "imagen": "L07",
+      "ecodato": "Reducir emisiones ayuda a cuidar el aire."
+    },
+    "3-2": {
+      "ruta": "res://Scenes/Mundo3/nivel_3_2_filtros.tscn",
+      "titulo": "Instalaciones de filtración",
+      "mundo": "Ciudad",
+      "imagen": "L08",
+      "ecodato": "Reducir emisiones ayuda a cuidar el aire."
+    },
+    "3-3": {
+      "ruta": "res://Scenes/Mundo3/nivel_3_3_senor_smog.tscn",
+      "titulo": "Señor Smog",
+      "mundo": "Ciudad",
+      "imagen": "L09",
+      "ecodato": "Reducir emisiones ayuda a cuidar el aire."
+    },
+    "4-1": {
+      "ruta": "res://Scenes/Mundo4/nivel_1_costa.tscn",
+      "titulo": "Costa contaminada",
+      "mundo": "Océano",
+      "imagen": "L10",
+      "ecodato": "Los residuos de tierra pueden llegar al océano."
+    },
+    "4-2": {
+      "ruta": "res://Scenes/Mundo4/nivel_2_amenazas.tscn",
+      "titulo": "Amenazas bajo el agua",
+      "mundo": "Océano",
+      "imagen": "L11",
+      "ecodato": "Los residuos de tierra pueden llegar al océano."
+    },
+    "4-3": {
+      "ruta": "res://Scenes/Mundo4/nivel_3_kraken.tscn",
+      "titulo": "Kraken Plástico",
+      "mundo": "Océano",
+      "imagen": "L12",
+      "ecodato": "Los residuos de tierra pueden llegar al océano."
+    },
+    "5-1": {
+      "ruta": "res://Scenes/Mundo5/nivel_1_vuelo.tscn",
+      "titulo": "Vuelo entre nubes",
+      "mundo": "Cielo",
+      "imagen": "L13",
+      "ecodato": "La capa de ozono nos protege de la radiación UV."
+    },
+    "5-2": {
+      "ruta": "res://Scenes/Mundo5/nivel_2_escudos.tscn",
+      "titulo": "Escudos atmosféricos",
+      "mundo": "Cielo",
+      "imagen": "L14",
+      "ecodato": "La capa de ozono nos protege de la radiación UV."
+    },
+    "5-3": {
+      "ruta": "res://Scenes/Mundo5/nivel_3_solaris.tscn",
+      "titulo": "Solaris",
+      "mundo": "Cielo",
+      "imagen": "L15",
+      "ecodato": "La capa de ozono nos protege de la radiación UV."
+    }
+  },
+  "contenidos": {
+    "TG01": {
+      "titulo": "Muévete por el entorno",
+      "texto": "Explora una zona segura. Sigue la flecha hacia el objetivo y mira la distancia.",
+      "acciones": "mover_arriba,mover_izquierda,mover_abajo,mover_derecha",
+      "nivel": "1-1",
+      "imagen": "L01_HUD",
+      "categoria": "General"
+    },
+    "TG02": {
+      "titulo": "Corre y descansa",
+      "texto": "Mantén carrera mientras avanzas. La resistencia se consume al correr y se recupera cuando descansas.",
+      "acciones": "correr",
+      "nivel": "1-1",
+      "imagen": "TG02",
+      "categoria": "General"
+    },
+    "TG03": {
+      "titulo": "Salta con cuidado",
+      "texto": "Pulsa salto para superar un desnivel. Puedes hacer un segundo impulso en el aire; mantener salto frena el descenso y consume energía.",
+      "acciones": "saltar",
+      "nivel": "1-1",
+      "imagen": "TG03",
+      "categoria": "General"
+    },
+    "TG04": {
+      "titulo": "Limpia con el EcoBláster",
+      "texto": "Apunta con el ratón hacia un foco y usa el limpiador. Observa el depósito de agua y busca suministros cuando se agote.",
+      "acciones": "disparar",
+      "nivel": "1-1",
+      "imagen": "TG04",
+      "categoria": "General"
+    },
+    "TG05": {
+      "titulo": "Interactúa",
+      "texto": "Acércate hasta ver la indicación E. Interactúa con el objeto señalado: balizas, suministros y estaciones.",
+      "acciones": "interactuar",
+      "nivel": "1-1",
+      "imagen": "TG05",
+      "categoria": "General"
+    },
+    "TG06": {
+      "titulo": "Recoge y administra",
+      "texto": "Recoge residuos con E en tierra. Las ranuras muestran el inventario: si se llena, visita una estación antes de seguir.",
+      "acciones": "interactuar",
+      "nivel": "1-1",
+      "imagen": "TG06",
+      "categoria": "General"
+    },
+    "TG07": {
+      "titulo": "Clasifica los materiales",
+      "texto": "En una estación, elige un residuo y luego su recipiente. Puedes usar 1 a 5. Un error conserva el residuo y puedes pedir una pista.",
+      "acciones": "interactuar",
+      "nivel": "1-1",
+      "imagen": "TG07",
+      "categoria": "General"
+    },
+    "TG08": {
+      "titulo": "Cuida tu vida",
+      "texto": "Los corazones muestran tu vida. Evita los avisos de ataque y busca cápsulas de recuperación. Consultar ayuda no resta vida ni recompensas.",
+      "acciones": "",
+      "nivel": "1-1",
+      "imagen": "L01_HUD",
+      "categoria": "General"
+    },
+    "TG09": {
+      "titulo": "Guarda en una baliza",
+      "texto": "Activa la baliza con E. Guarda el estado del nivel; desde Continuar puedes recuperar el checkpoint válido.",
+      "acciones": "interactuar",
+      "nivel": "1-1",
+      "imagen": "TG09",
+      "categoria": "General"
+    },
+    "TG10": {
+      "titulo": "Lee tu misión",
+      "texto": "Consulta el paso actual, la distancia, el agua, la energía y tus residuos. El menú de pausa permite revisar objetivos y el Manual del Guardián.",
+      "acciones": "pausa,ayuda",
+      "nivel": "1-1",
+      "imagen": "L01_HUD",
+      "categoria": "General"
+    },
+    "TE01": {
+      "titulo": "Recupera la comunidad",
+      "texto": "Limpia los focos con agua y neutraliza Mugrines. Recoge los residuos que dejan y clasifícalos para recuperar materiales.",
+      "acciones": "cambiar_modo,disparar,interactuar",
+      "nivel": "1-1",
+      "imagen": "TE01",
+      "categoria": "Mundos"
+    },
+    "TE02": {
+      "titulo": "Vigila el aire",
+      "texto": "Las amenazas aéreas anuncian sus ataques. Desplázate y apunta hacia Ala-Sucia; recoge los residuos después de neutralizarlo.",
+      "acciones": "cambiar_modo,disparar,interactuar",
+      "nivel": "1-2",
+      "imagen": "TE02",
+      "categoria": "Mundos"
+    },
+    "TE03": {
+      "titulo": "Observa al Rey Basurón",
+      "texto": "Lee el aviso del jefe y los objetivos de la fase. Atiende los elementos señalados y esquiva los ataques; la guía cambia cuando avanza el combate.",
+      "acciones": "cambiar_modo,disparar,interactuar",
+      "nivel": "1-3",
+      "imagen": "TE03",
+      "categoria": "Mundos"
+    },
+    "TE04": {
+      "titulo": "Siembra y riega",
+      "texto": "Selecciona Sembrador con Q o su tarjeta. Siembra en las parcelas indicadas; cambia al limpiador para regar con el mismo depósito de agua.",
+      "acciones": "cambiar_modo,disparar,interactuar",
+      "nivel": "2-1",
+      "imagen": "TE04",
+      "categoria": "Mundos"
+    },
+    "TE05": {
+      "titulo": "Devuelve vida al bosque",
+      "texto": "Una parcela necesita siembra y riego. Observa su crecimiento y completa las parcelas señaladas; recicla también los materiales recuperados.",
+      "acciones": "cambiar_modo,disparar,interactuar",
+      "nivel": "2-1",
+      "imagen": "TE05",
+      "categoria": "Mundos"
+    },
+    "TE06": {
+      "titulo": "Detén los incendios",
+      "texto": "Apaga fuego con el limpiador. Neutraliza la maquinaria que genera nuevas amenazas, siembra y riega las parcelas indicadas.",
+      "acciones": "cambiar_modo,disparar,interactuar",
+      "nivel": "2-2",
+      "imagen": "TE06",
+      "categoria": "Mundos"
+    },
+    "TE07": {
+      "titulo": "Interpreta a Tronchador",
+      "texto": "Las señales y la guía muestran el objetivo actual. Protege la vegetación, evita las advertencias y adapta tus acciones cuando cambie la fase.",
+      "acciones": "cambiar_modo,disparar,interactuar",
+      "nivel": "2-3",
+      "imagen": "TE07",
+      "categoria": "Mundos"
+    },
+    "TE08": {
+      "titulo": "Respira en la ciudad",
+      "texto": "Usa Purificador contra el smog. Vigila el filtro de la máscara y el oxígeno; busca las estaciones de filtración y suministros antes de agotarlos.",
+      "acciones": "cambiar_modo,disparar,interactuar",
+      "nivel": "3-1",
+      "imagen": "TE08",
+      "categoria": "Mundos"
+    },
+    "TE09": {
+      "titulo": "Recupera la filtración",
+      "texto": "Desactiva emisores y atiende a los saboteadores. Restaura las instalaciones indicadas y administra agua y filtro para continuar limpiando.",
+      "acciones": "cambiar_modo,disparar,interactuar",
+      "nivel": "3-2",
+      "imagen": "TE09",
+      "categoria": "Mundos"
+    },
+    "TE10": {
+      "titulo": "Observa a Señor Smog",
+      "texto": "Mira las advertencias del jefe y la misión actual. El escudo, las instalaciones y el núcleo cambian durante el combate; sigue las señales de cada fase.",
+      "acciones": "cambiar_modo,disparar,interactuar",
+      "nivel": "3-3",
+      "imagen": "TE10",
+      "categoria": "Mundos"
+    },
+    "TE11": {
+      "titulo": "Camina y recoge en el océano",
+      "texto": "Las botas crean apoyo de hielo automáticamente al caminar sobre agua y consumen criogenia. Usa Red para fauna y residuos marinos; en tierra recoge con E.",
+      "acciones": "cambiar_modo,disparar,interactuar",
+      "nivel": "4-1",
+      "imagen": "TE11",
+      "categoria": "Mundos"
+    },
+    "TE12": {
+      "titulo": "Protege la fauna marina",
+      "texto": "Acércate con cuidado y usa Red en los objetivos marinos. Recarga criogenia antes de cruzar y vuelve a una estación para vaciar tu inventario.",
+      "acciones": "cambiar_modo,disparar,interactuar",
+      "nivel": "4-2",
+      "imagen": "TE12",
+      "categoria": "Mundos"
+    },
+    "TE13": {
+      "titulo": "Interpreta al Kraken",
+      "texto": "Observa las señales de ataque y las zonas de los tentáculos. La guía muestra qué recuperar en cada fase. Conserva criogenia para los cruces.",
+      "acciones": "cambiar_modo,disparar,interactuar",
+      "nivel": "4-3",
+      "imagen": "TE13",
+      "categoria": "Mundos"
+    },
+    "TE14": {
+      "titulo": "Vuela entre plataformas",
+      "texto": "Pulsa E en una plataforma de vuelo. Aterriza en el destino y recupera energía en suministros antes del siguiente trayecto. El vuelo avanzado pertenece al Mundo 5.",
+      "acciones": "cambiar_modo,disparar,interactuar",
+      "nivel": "5-1",
+      "imagen": "TE14",
+      "categoria": "Mundos"
+    },
+    "TE15": {
+      "titulo": "Estabiliza las instalaciones",
+      "texto": "Selecciona Estabilizador y apunta a los nodos habilitados. Respeta los escudos y dependencias; evita las señales de peligro entre plataformas.",
+      "acciones": "cambiar_modo,disparar,interactuar",
+      "nivel": "5-2",
+      "imagen": "TE15",
+      "categoria": "Mundos"
+    },
+    "TE16": {
+      "titulo": "Restaura el equilibrio con Solaris",
+      "texto": "El encuentro tiene cuatro fases. Usa únicamente las herramientas habilitadas en cada momento y consulta la indicación del objetivo. El Sol no es un enemigo: restauras instalaciones alteradas.",
+      "acciones": "cambiar_modo,disparar,interactuar",
+      "nivel": "5-3",
+      "imagen": "TE16",
+      "categoria": "Mundos",
+      "imagenes": [
+        "TE16",
+        "SOL02",
+        "SOL03",
+        "SOL04"
+      ]
+    },
+    "C01": {
+      "titulo": "El origen del Guardián",
+      "texto": "La introducción estará disponible cuando termine la producción del tráiler. Puedes comenzar la misión ahora.",
+      "acciones": "",
+      "nivel": "1-1",
+      "imagen": "L01",
+      "categoria": "Historia"
+    },
+    "C02": {
+      "titulo": "El bosque en peligro",
+      "texto": "La comunidad comienza a recuperarse, pero los bosques también necesitan ayuda. La tala y los incendios amenazan la vegetación. Usa el Sembrador y el limpiador para regar y apagar incendios.",
+      "acciones": "cambiar_modo",
+      "nivel": "2-1",
+      "imagen": "L04",
+      "categoria": "Historia",
+      "icono": "res://Assets/UI/Herramientas/sembrar.png"
+    },
+    "C03": {
+      "titulo": "Ciudad sin aire",
+      "texto": "El bosque vuelve a respirar, pero una nube de contaminación cubre la ciudad. Recupera el aire limpio con el Purificador y cuida el filtro de tu máscara.",
+      "acciones": "cambiar_modo",
+      "nivel": "3-1",
+      "imagen": "L07",
+      "categoria": "Historia",
+      "icono": "res://Assets/UI/Herramientas/purificar.png"
+    },
+    "C04": {
+      "titulo": "Océanos en peligro",
+      "texto": "El cielo de la ciudad comienza a despejarse. Los residuos que llegaron al océano amenazan la fauna. Usa Red en el mar, E en tierra y las botas criogénicas para cruzar.",
+      "acciones": "cambiar_modo,interactuar",
+      "nivel": "4-1",
+      "imagen": "L10",
+      "categoria": "Historia",
+      "icono": "res://Assets/UI/Herramientas/red.png"
+    },
+    "C05": {
+      "titulo": "Crisis atmosférica",
+      "texto": "Los océanos recuperan su equilibrio. En la atmósfera hay instalaciones alteradas: usa el vuelo avanzado y el Estabilizador para recuperarlas. La capa de ozono protege de radiación UV; el calentamiento global se relaciona con gases de efecto invernadero.",
+      "acciones": "",
+      "nivel": "5-1",
+      "imagen": "L13",
+      "categoria": "Historia",
+      "icono": "res://Assets/UI/Herramientas/estabilizar.png"
+    },
+    "C06": {
+      "titulo": "Un planeta lleno de vida",
+      "texto": "El Guardián ha ayudado a recuperar los cinco mundos. Cuidar el planeta continúa: pequeñas acciones de muchas personas producen grandes cambios. Puedes volver para explorar y mejorar tus resultados.",
+      "acciones": "",
+      "nivel": "5-3",
+      "imagen": "FIN01",
+      "categoria": "Historia"
+    }
+  }
+}
