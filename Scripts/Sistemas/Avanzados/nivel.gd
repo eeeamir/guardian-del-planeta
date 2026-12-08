@@ -601,7 +601,7 @@ func _al_activar_baliza(b: Node3D) -> void:
 func _reaparecer() -> void:
 	Progreso.reanudar_desde_baliza = not derrota_por_vacio and not Progreso.checkpoint_de(id_nivel()).is_empty()
 	get_tree().paused = false
-	get_tree().reload_current_scene()
+	NavegacionGuardian.ir(get_tree().current_scene.scene_file_path,false)
 
 func _repetir() -> void:
 	Progreso.borrar_checkpoint(id_nivel())
@@ -635,15 +635,15 @@ func _ir_siguiente() -> void:
 	get_tree().paused = false
 	if numero < 3 and bool(Progreso.info_nivel(id_nivel()).get("completado",false)):
 		Progreso.reanudar_desde_baliza = false
-		get_tree().change_scene_to_file(siguiente_nivel())
+		NavegacionGuardian.ir(siguiente_nivel())
 	elif MUNDO == 4 and numero == 3 and bool(Progreso.info_nivel(id_nivel()).get("completado", false)):
-		get_tree().change_scene_to_file("res://Scenes/Mundo5/nivel_1_vuelo.tscn")
+		NavegacionGuardian.ir("res://Scenes/Mundo5/nivel_1_vuelo.tscn")
 	else:
 		_volver_niveles()
 
 func _volver_niveles() -> void:
 	get_tree().paused = false
-	get_tree().change_scene_to_file("res://Scenes/Mundo%d/seleccion_desarrollo.tscn" % MUNDO)
+	NavegacionGuardian.ir("res://Scenes/Mundo%d/seleccion_desarrollo.tscn" % MUNDO)
 
 func _exit_tree() -> void:
 	# La calidad local no se filtra a la campaña ni modifica project.godot.
@@ -661,5 +661,5 @@ func _reiniciar_desde_baliza() -> void:
 	if derrota_por_vacio:
 		Progreso.reanudar_desde_baliza=false
 		get_tree().paused=false
-		get_tree().reload_current_scene()
+		NavegacionGuardian.ir(get_tree().current_scene.scene_file_path,false)
 	else: super._reiniciar_desde_baliza()

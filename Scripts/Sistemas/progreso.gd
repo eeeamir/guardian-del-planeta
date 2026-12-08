@@ -39,6 +39,7 @@ func _ready() -> void:
 func _datos_vacios() -> Dictionary:
 	return {
 		"version": 1,
+		"contenidos": {},
 		"xp": 0,
 		"recompensas": [],          # ids de objetivos que ya dieron XP (una sola vez)
 		"niveles": {},              # "1-1": {completado, medallas, restauracion, materiales}
@@ -56,9 +57,14 @@ func cargar() -> void:
 	if archivo == null:
 		return
 	var leido: Variant = JSON.parse_string(archivo.get_as_text())
-	if leido is Dictionary:
+	if leido is Dictionary and leido.get("niveles",{}) is Dictionary:
 		for clave in leido.keys():
 			datos[clave] = leido[clave]
+
+	for clave in ["niveles","monedas","checkpoint","contenidos"]:
+		if not datos.get(clave) is Dictionary: datos[clave] = _datos_vacios()[clave]
+	for clave in ["recompensas","ecodatos"]:
+		if not datos.get(clave) is Array: datos[clave] = []
 
 
 func guardar() -> void:
@@ -71,10 +77,13 @@ func guardar() -> void:
 
 
 func existe_partida() -> bool:
-	return FileAccess.file_exists(RUTA_GUARDADO)
+	if not FileAccess.file_exists(RUTA_GUARDADO): return false
+	var guardado: Variant = JSON.parse_string(FileAccess.get_file_as_string(RUTA_GUARDADO))
+	return guardado is Dictionary and guardado.get("niveles") is Dictionary and (guardado.get("xp") is float or guardado.get("xp") is int)
 
 
 func nueva_partida() -> void:
+	reanudar_desde_baliza = false
 	datos = _datos_vacios()
 	guardar()
 

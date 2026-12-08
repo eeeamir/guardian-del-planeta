@@ -31,19 +31,19 @@ func _ready() -> void:
         $MusicaMenu.stream.loop_mode = AudioStreamWAV.LOOP_FORWARD
 
 func _abrir_mundo_1() -> void:
-    get_tree().change_scene_to_file("res://Scenes/niveles_mundo_1.tscn")
+    NavegacionGuardian.ir("res://Scenes/niveles_mundo_1.tscn")
 
 func _abrir_mundo_2() -> void:
     if Progreso.mundo_2_desbloqueado():
-        get_tree().change_scene_to_file("res://Scenes/Mundo2/seleccion_bosque_desarrollo.tscn")
+        NavegacionGuardian.ir("res://Scenes/Mundo2/seleccion_bosque_desarrollo.tscn")
 
 func _abrir_mundo_3() -> void:
     if Progreso.nivel_desbloqueado("3-1"):
-        get_tree().change_scene_to_file("res://Scenes/Mundo3/niveles_mundo_3.tscn")
+        NavegacionGuardian.ir("res://Scenes/Mundo3/niveles_mundo_3.tscn")
 
 func _abrir_mundo_avanzado(numero: int) -> void:
     if Progreso.nivel_desbloqueado("%d-1" % numero):
-        get_tree().change_scene_to_file("res://Scenes/Mundo%d/seleccion_desarrollo.tscn" % numero)
+        NavegacionGuardian.ir("res://Scenes/Mundo%d/seleccion_desarrollo.tscn" % numero)
 
 func _proximamente(numero: int) -> void:
     $SonidoBotones.play()
@@ -51,7 +51,7 @@ func _proximamente(numero: int) -> void:
     $AvisoProximamente.popup_centered()
 
 func _volver() -> void:
-    get_tree().change_scene_to_file("res://Scenes/menu_principal.tscn")
+    NavegacionGuardian.ir("res://Scenes/menu_principal.tscn")
 
 func _unhandled_key_input(event: InputEvent) -> void:
     if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_ESCAPE:

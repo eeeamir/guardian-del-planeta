@@ -314,4 +314,4 @@ func terminar_nivel(xp_cierre: int = -1) -> void:
 
 func _volver_niveles() -> void:
 	get_tree().paused = false
-	get_tree().change_scene_to_file(D.MAPA)
+	NavegacionGuardian.ir(D.MAPA)

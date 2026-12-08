@@ -24,6 +24,7 @@ Configuracion="*res://Scripts/Sistemas/configuracion.gd"
 Progreso="*res://Scripts/Sistemas/progreso.gd"
 Sonidos="*res://Scripts/Sistemas/sonidos.gd"
 CinematicasReservadas="*res://Scripts/Sistemas/cinematicas_reservadas.gd"
+NavegacionGuardian="*res://Scripts/Sistemas/navegacion_guardian.gd"
 
 [display]
 

@@ -1,0 +1,22 @@
+[
+  {
+    "suite": "ui",
+    "exit": 0,
+    "segundos": 28.634958899812773
+  },
+  {
+    "suite": "consolidacion",
+    "exit": 0,
+    "segundos": 72.43173599988222
+  },
+  {
+    "suite": "m2",
+    "exit": 0,
+    "segundos": 86.147506600013
+  },
+  {
+    "suite": "m4",
+    "exit": 0,
+    "segundos": 81.83245669980533
+  }
+]

@@ -13,6 +13,13 @@ func _ready() -> void:
     $Volver.pressed.connect(_volver)
     $Aplicar.pressed.connect(_aplicar)
     _cargar()
+    var acceso := Button.new()
+    acceso.text = "Accesibilidad y calidad"
+    acceso.position = Vector2(80,760)
+    acceso.custom_minimum_size = Vector2(360,60)
+    add_child(acceso)
+    acceso.pressed.connect(NavegacionGuardian.opciones_accesibles)
+    Configuracion.aplicar_texto(self)
     general.value_changed.connect(_actualizar_audio)
     musica.value_changed.connect(_actualizar_audio)
     efectos.value_changed.connect(_actualizar_audio)
@@ -66,7 +73,7 @@ func _aplicar() -> void:
 func _volver() -> void:
     # Los volúmenes se guardan al salir aunque no se pulse APLICAR.
     Configuracion.guardar()
-    get_tree().change_scene_to_file("res://Scenes/menu_principal.tscn")
+    NavegacionGuardian.ir("res://Scenes/menu_principal.tscn")
 
 func _unhandled_key_input(event: InputEvent) -> void:
     if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_ESCAPE:

@@ -105,7 +105,7 @@ func _ready() -> void:
 	salir.text = "Volver a los mundos"
 	salir.custom_minimum_size = Vector2(0, 52)
 	salir.add_theme_font_override("font", MEDIUM)
-	salir.pressed.connect(func(): get_tree().change_scene_to_file("res://Scenes/seleccion_mundos.tscn"))
+	salir.pressed.connect(func(): NavegacionGuardian.ir("res://Scenes/seleccion_mundos.tscn"))
 	col.add_child(salir)
 
 func _entrar(i: int, continuar: bool) -> void:
@@ -115,9 +115,9 @@ func _entrar(i: int, continuar: bool) -> void:
 		Progreso.borrar_checkpoint(id)
 		Progreso.guardar()
 	Progreso.reanudar_desde_baliza = continuar and not Progreso.checkpoint_de(id).is_empty()
-	get_tree().change_scene_to_file(RUTAS[i])
+	NavegacionGuardian.ir(RUTAS[i])
 
 func _unhandled_key_input(event: InputEvent) -> void:
 	if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_ESCAPE:
 		get_viewport().set_input_as_handled()
-		get_tree().change_scene_to_file("res://Scenes/seleccion_mundos.tscn")
+		NavegacionGuardian.ir("res://Scenes/seleccion_mundos.tscn")

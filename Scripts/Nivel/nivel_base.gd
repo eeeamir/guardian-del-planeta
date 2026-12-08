@@ -122,6 +122,7 @@ func _tareas_extra() -> Array:
 # ================================================================== Inicio
 
 func _ready() -> void:
+	Configuracion.aplicar_calidad.call_deferred(self)
 	call_deferred("_optimizar_superficies")
 	camara.look_at(jugador.global_position + Vector3(0, 1.4, 0), Vector3.UP)
 	punto_inicio = jugador.global_position
@@ -141,6 +142,7 @@ func _ready() -> void:
 	_actualizar_todo()
 	_iniciar_musica()
 	if restaurado:
+		CinematicasReservadas.entrada_nivel(id_nivel(),self)
 		hud.titulo_inicio(titulo_nivel(), "Continúas desde la baliza")
 		_empezo = true
 	else:
@@ -159,7 +161,7 @@ func _optimizar_superficies() -> void:
 	preload("res://Scripts/Sistemas/Render/sombras_exactas.gd").aplicar(self)
 
 func _empezar() -> void:
-	CinematicasReservadas.entrada_nivel(id_nivel())
+	CinematicasReservadas.entrada_nivel(id_nivel(),self)
 	_empezo = true
 	hud.titulo_inicio(titulo_nivel(), subtitulo_nivel())
 
@@ -253,6 +255,7 @@ func _process(delta: float) -> void:
 
 
 func _al_hacer_accion(accion: String) -> void:
+	if id_nivel() == "1-1" and accion == "correr": CinematicasReservadas.solicitar("TG02")
 	if accion == "mover":
 		tiempo_moviendo += get_process_delta_time()
 		if tiempo_moviendo > 1.2:
@@ -284,6 +287,7 @@ func _avanzar_pasos(silencioso: bool) -> void:
 
 func _actualizar_todo() -> void:
 	var p: Dictionary = paso_actual()
+	CinematicasReservadas.paso_contextual(String(p.get("id","")))
 	var indicacion: String = String(p.get("indicacion", ""))
 	if indicacion.is_empty():
 		indicacion = String(p.get("teclas", ""))
@@ -893,7 +897,7 @@ func _reaparecer() -> void:
 func _reiniciar_desde_baliza() -> void:
 	Progreso.reanudar_desde_baliza = not Progreso.checkpoint_de(id_nivel()).is_empty()
 	get_tree().paused = false
-	get_tree().reload_current_scene()
+	NavegacionGuardian.ir(get_tree().current_scene.scene_file_path,false)
 
 
 # ================================================================== Cierre
@@ -939,19 +943,12 @@ func terminar_nivel(xp_cierre: int = -1) -> void:
 
 
 func _id_de_escena(ruta: String) -> String:
-	if ruta in ["res://Scenes/Mundo2/seleccion_bosque_desarrollo.tscn", "res://Scenes/Mundo2/nivel_1_raices.tscn"]:
-		return "2-1"
-	if ruta.contains("nivel_2"):
-		return "1-2"
-	if ruta.contains("nivel_3"):
-		return "1-3"
-	return ""
-
+	return NavegacionGuardian.id_de_ruta(ruta)
 
 func _repetir() -> void:
 	Progreso.reanudar_desde_baliza = false
 	get_tree().paused = false
-	get_tree().reload_current_scene()
+	NavegacionGuardian.ir(get_tree().current_scene.scene_file_path,false)
 
 
 func _ir_siguiente() -> void:
@@ -959,11 +956,11 @@ func _ir_siguiente() -> void:
 	var siguiente: String = siguiente_nivel()
 	if siguiente != "" and Progreso.nivel_desbloqueado(_id_de_escena(siguiente)):
 		Progreso.reanudar_desde_baliza = false
-		get_tree().change_scene_to_file(siguiente)
+		NavegacionGuardian.ir(siguiente)
 	else:
 		_volver_niveles()
 
 
 func _volver_niveles() -> void:
 	get_tree().paused = false
-	get_tree().change_scene_to_file("res://Scenes/niveles_mundo_1.tscn")
+	NavegacionGuardian.ir("res://Scenes/niveles_mundo_1.tscn")

@@ -1,0 +1,652 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+PASS | M4 optimización conserva todos los triángulos
+PASS | M4 superficies reducidas: 170
+PASS | M5 optimización conserva todos los triángulos
+PASS | M5 superficies reducidas: 22
+PASS | partida nueva abre 1.1
+PASS | partida nueva bloquea 1-2
+PASS | partida nueva bloquea 1-3
+PASS | partida nueva bloquea 2-1
+PASS | partida nueva bloquea 2-2
+PASS | partida nueva bloquea 2-3
+PASS | partida nueva bloquea 3-1
+PASS | partida nueva bloquea 3-2
+PASS | partida nueva bloquea 3-3
+PASS | partida nueva bloquea 4-1
+PASS | partida nueva bloquea 4-2
+PASS | partida nueva bloquea 4-3
+PASS | partida nueva bloquea 5-1
+PASS | partida nueva bloquea 5-2
+PASS | partida nueva bloquea 5-3
+PASS | XP no salta objetivos
+PASS | avance secuencial 1-1
+PASS | avance secuencial 1-2
+PASS | avance secuencial 1-3
+PASS | avance secuencial 2-1
+PASS | avance secuencial 2-2
+PASS | avance secuencial 2-3
+PASS | avance secuencial 3-1
+PASS | avance secuencial 3-2
+PASS | avance secuencial 3-3
+PASS | avance secuencial 4-1
+PASS | avance secuencial 4-2
+PASS | avance secuencial 4-3
+PASS | avance secuencial 5-1
+PASS | avance secuencial 5-2
+PASS | avance secuencial 5-3
+PASS | progresión persiste tras recarga
+CARGA res://Scenes/Mundo1/nivel_1_comunidad.tscn
+PASS | recurso res://Scenes/Mundo1/nivel_1_comunidad.tscn
+PASS | 1-1 jugador y cinco corazones
+PASS | 1-1 una baliza física
+PASS | 1-1 HUD solo muestra herramientas disponibles
+PASS | 1-1 botones de tamaño común de M1
+CARGA res://Scenes/Mundo1/nivel_2_aire.tscn
+PASS | recurso res://Scenes/Mundo1/nivel_2_aire.tscn
+PASS | 1-2 jugador y cinco corazones
+PASS | 1-2 una baliza física
+PASS | 1-2 HUD solo muestra herramientas disponibles
+PASS | 1-2 botones de tamaño común de M1
+CARGA res://Scenes/Mundo1/nivel_3_rey_basuron.tscn
+PASS | recurso res://Scenes/Mundo1/nivel_3_rey_basuron.tscn
+PASS | 1-3 jugador y cinco corazones
+PASS | 1-3 una baliza física
+PASS | 1-3 HUD solo muestra herramientas disponibles
+PASS | 1-3 botones de tamaño común de M1
+CARGA res://Scenes/Mundo2/nivel_1_raices.tscn
+PASS | recurso res://Scenes/Mundo2/nivel_1_raices.tscn
+PASS | 2-1 jugador y cinco corazones
+PASS | 2-1 una baliza física
+PASS | 2-1 HUD solo muestra herramientas disponibles
+PASS | 2-1 botones de tamaño común de M1
+CARGA res://Scenes/Mundo2/nivel_2_incendios.tscn
+PASS | recurso res://Scenes/Mundo2/nivel_2_incendios.tscn
+PASS | 2-2 jugador y cinco corazones
+PASS | 2-2 una baliza física
+PASS | 2-2 HUD solo muestra herramientas disponibles
+PASS | 2-2 botones de tamaño común de M1
+CARGA res://Scenes/Mundo2/nivel_3_tronchador.tscn
+PASS | recurso res://Scenes/Mundo2/nivel_3_tronchador.tscn
+PASS | 2-3 jugador y cinco corazones
+PASS | 2-3 una baliza física
+PASS | 2-3 HUD solo muestra herramientas disponibles
+PASS | 2-3 botones de tamaño común de M1
+PASS | 2-3 transición definida
+CARGA res://Scenes/Mundo3/nivel_3_1_ciudad_humo.tscn
+PASS | recurso res://Scenes/Mundo3/nivel_3_1_ciudad_humo.tscn
+PASS | 3-1 jugador y cinco corazones
+PASS | 3-1 una baliza física
+PASS | 3-1 HUD solo muestra herramientas disponibles
+PASS | 3-1 botones de tamaño común de M1
+PASS | 3-1 sin sembrador
+PASS | 3-1 herramienta antigua recuperada
+CARGA res://Scenes/Mundo3/nivel_3_2_filtros.tscn
+PASS | recurso res://Scenes/Mundo3/nivel_3_2_filtros.tscn
+PASS | 3-2 jugador y cinco corazones
+PASS | 3-2 una baliza física
+PASS | 3-2 HUD solo muestra herramientas disponibles
+PASS | 3-2 botones de tamaño común de M1
+PASS | 3-2 sin sembrador
+PASS | 3-2 herramienta antigua recuperada
+CARGA res://Scenes/Mundo3/nivel_3_3_senor_smog.tscn
+PASS | recurso res://Scenes/Mundo3/nivel_3_3_senor_smog.tscn
+PASS | 3-3 jugador y cinco corazones
+PASS | 3-3 una baliza física
+PASS | 3-3 HUD solo muestra herramientas disponibles
+PASS | 3-3 botones de tamaño común de M1
+PASS | 3-3 transición definida
+PASS | 3-3 sin sembrador
+PASS | 3-3 herramienta antigua recuperada
+PASS | Smog bloquea control y física
+PASS | Smog restaura controles
+PASS | Smog restaura cámara
+PASS | Smog conserva recursos durante presentación
+PASS | Smog evita daño de presentación
+PASS | Smog fase 1 termina al absorber ocho nubes
+PASS | Smog guarda fase 2
+PASS | Smog generadores abren fase 3
+PASS | Smog tres torres exponen núcleo
+PASS | Smog derrota espera desintegración
+PASS | Smog derrota restaura cámara y controles
+CARGA res://Scenes/Mundo4/nivel_1_costa.tscn
+PASS | recurso res://Scenes/Mundo4/nivel_1_costa.tscn
+PASS | 4-1 jugador y cinco corazones
+PASS | 4-1 una baliza física
+PASS | 4-1 HUD solo muestra herramientas disponibles
+PASS | 4-1 botones de tamaño común de M1
+PASS | 4-1 distribución de herramientas
+PASS | 4-1 botas exclusivas
+PASS | 4-1 dependencia válida R01 Recoger
+PASS | 4-1 dependencia válida R02 Red
+PASS | 4-1 dependencia válida R03 Red
+PASS | 4-1 dependencia válida B01 Red
+PASS | 4-1 dependencia válida B01 Limpieza
+PASS | 4-1 dependencia válida B01 Red
+PASS | 4-1 dependencia válida R04 Red
+PASS | 4-1 dependencia válida F01 Red
+PASS | 4-1 dependencia válida R05 Recoger
+PASS | 4-1 dependencia válida BX00 Red
+PASS | 4-1 dependencia válida BX01 Red
+PASS | 4-1 dependencia válida BX02 Red
+PASS | 4-1 dependencia válida BX03 Red
+PASS | 4-1 dependencia válida BX04 Red
+PASS | 4-1 dependencia válida BX05 Recoger
+PASS | 4-1 dependencia válida AX01 Limpieza
+PASS | 4-1 dependencia válida AX01 Limpieza
+PASS | 4-1 dependencia válida AX01 Recoger
+PASS | 4-1 dependencia válida AX02 Limpieza
+PASS | 4-1 dependencia válida AX02 Limpieza
+PASS | 4-1 dependencia válida AX02 Recoger
+PASS | 4-1 modo legado válido 2
+PASS | 4-1 modo legado válido 3
+PASS | 4-1 modo legado válido 5
+PASS | 4-1 modo legado válido 6
+PASS | 4-1 inventario lleno conserva residuo
+PASS | 4-1 acción R02 Red
+PASS | 4-1 acción R03 Red
+PASS | 4-1 acción BX00 Red
+PASS | 4-1 acción BX01 Red
+PASS | 4-1 acción BX02 Red
+PASS | 4-1 acción BX03 Red
+PASS | 4-1 acción BX04 Red
+PASS | 4-1 acción AX01 Limpieza
+PASS | 4-1 combate no entrega inventario
+PASS | 4-1 acción AX01 Limpieza
+PASS | 4-1 combate no entrega inventario
+PASS | 4-1 acción B01 Red
+PASS | 4-1 acción R04 Red
+PASS | 4-1 acción F01 Red
+PASS | 4-1 acción AX02 Limpieza
+PASS | 4-1 combate no entrega inventario
+PASS | 4-1 acción B01 Limpieza
+PASS | 4-1 combate no entrega inventario
+PASS | 4-1 acción AX02 Limpieza
+PASS | 4-1 combate no entrega inventario
+PASS | 4-1 acción B01 Red
+PASS | 4-1 obligatorios alcanzables por secuencias
+PASS | 4-1 restaurar sin duplicar recompensas
+PASS | 4-1 guía hacia recarga renovable Limpieza
+PASS | 4-1 guía hacia recarga renovable Hielo
+PASS | 4-1 suministro de agua renovable SuministroBalizaEntrada
+PASS | 4-1 reserva criogénica de ida y vuelta
+PASS | 4-1 suministro de agua renovable Dispensador
+PASS | 4-1 reserva criogénica de ida y vuelta
+PASS | 4-1 suministro de agua renovable ReservaMuelle
+PASS | 4-1 reserva criogénica de ida y vuelta
+CARGA res://Scenes/Mundo4/nivel_2_amenazas.tscn
+PASS | recurso res://Scenes/Mundo4/nivel_2_amenazas.tscn
+PASS | 4-2 jugador y cinco corazones
+PASS | 4-2 una baliza física
+PASS | 4-2 HUD solo muestra herramientas disponibles
+PASS | 4-2 botones de tamaño común de M1
+PASS | 4-2 distribución de herramientas
+PASS | 4-2 botas exclusivas
+PASS | 4-2 dependencia válida H01 Botas
+PASS | 4-2 dependencia válida H02 Botas
+PASS | 4-2 dependencia válida H01R Botas
+PASS | 4-2 dependencia válida H02R Botas
+PASS | 4-2 dependencia válida F01 Red
+PASS | 4-2 dependencia válida R01 Recoger
+PASS | 4-2 dependencia válida F02 Red
+PASS | 4-2 dependencia válida S01 Red
+PASS | 4-2 dependencia válida S01 Limpieza
+PASS | 4-2 dependencia válida S01 Red
+PASS | 4-2 dependencia válida R02 Recoger
+PASS | 4-2 dependencia válida R03 Recoger
+PASS | 4-2 dependencia válida F03 Red
+PASS | 4-2 dependencia válida BN01 Red
+PASS | 4-2 dependencia válida BN01 Limpieza
+PASS | 4-2 dependencia válida BN01 Red
+PASS | 4-2 dependencia válida BX00 Red
+PASS | 4-2 dependencia válida BX01 Red
+PASS | 4-2 dependencia válida BX02 Red
+PASS | 4-2 dependencia válida BX03 Red
+PASS | 4-2 dependencia válida BX04 Red
+PASS | 4-2 dependencia válida BX05 Recoger
+PASS | 4-2 dependencia válida AX01 Limpieza
+PASS | 4-2 dependencia válida AX01 Limpieza
+PASS | 4-2 dependencia válida AX01 Recoger
+PASS | 4-2 dependencia válida AX02 Limpieza
+PASS | 4-2 dependencia válida AX02 Limpieza
+PASS | 4-2 dependencia válida AX02 Red
+PASS | 4-2 dependencia válida AX03 Limpieza
+PASS | 4-2 dependencia válida AX03 Limpieza
+PASS | 4-2 dependencia válida AX03 Red
+PASS | 4-2 dependencia válida AX04 Limpieza
+PASS | 4-2 dependencia válida AX04 Limpieza
+PASS | 4-2 dependencia válida AX04 Recoger
+PASS | 4-2 modo legado válido 2
+PASS | 4-2 modo legado válido 3
+PASS | 4-2 modo legado válido 5
+PASS | 4-2 modo legado válido 6
+PASS | 4-2 acción F01 Red
+PASS | 4-2 inventario lleno conserva residuo
+PASS | 4-2 acción BX00 Red
+PASS | 4-2 acción BX01 Red
+PASS | 4-2 acción BX02 Red
+PASS | 4-2 acción BX03 Red
+PASS | 4-2 acción BX04 Red
+PASS | 4-2 acción AX01 Limpieza
+PASS | 4-2 combate no entrega inventario
+PASS | 4-2 acción AX02 Limpieza
+PASS | 4-2 combate no entrega inventario
+PASS | 4-2 acción AX01 Limpieza
+PASS | 4-2 combate no entrega inventario
+PASS | 4-2 acción AX02 Limpieza
+PASS | 4-2 combate no entrega inventario
+PASS | 4-2 acción AX02 Red
+PASS | 4-2 acción F02 Red
+PASS | 4-2 acción S01 Red
+PASS | 4-2 acción F03 Red
+PASS | 4-2 acción BN01 Red
+PASS | 4-2 acción AX03 Limpieza
+PASS | 4-2 combate no entrega inventario
+PASS | 4-2 acción AX04 Limpieza
+PASS | 4-2 combate no entrega inventario
+PASS | 4-2 acción S01 Limpieza
+PASS | 4-2 combate no entrega inventario
+PASS | 4-2 acción BN01 Limpieza
+PASS | 4-2 combate no entrega inventario
+PASS | 4-2 acción AX03 Limpieza
+PASS | 4-2 combate no entrega inventario
+PASS | 4-2 acción AX04 Limpieza
+PASS | 4-2 combate no entrega inventario
+PASS | 4-2 acción S01 Red
+PASS | 4-2 acción BN01 Red
+PASS | 4-2 acción AX03 Red
+PASS | 4-2 obligatorios alcanzables por secuencias
+PASS | 4-2 restaurar sin duplicar recompensas
+PASS | 4-2 guía hacia recarga renovable Limpieza
+PASS | 4-2 guía hacia recarga renovable Hielo
+PASS | 4-2 suministro de agua renovable SuministroBalizaEntrada
+PASS | 4-2 reserva criogénica de ida y vuelta
+PASS | 4-2 suministro de agua renovable Dispensador
+PASS | 4-2 reserva criogénica de ida y vuelta
+PASS | 4-2 suministro de agua renovable DispensadorMar
+PASS | 4-2 reserva criogénica de ida y vuelta
+PASS | 4-2 suministro de agua renovable SuministroBalizaFinal
+PASS | 4-2 reserva criogénica de ida y vuelta
+PASS | 4-2 suministro de agua renovable ReservaFlotante
+PASS | 4-2 reserva criogénica de ida y vuelta
+CARGA res://Scenes/Mundo4/nivel_3_kraken.tscn
+PASS | recurso res://Scenes/Mundo4/nivel_3_kraken.tscn
+PASS | 4-3 jugador y cinco corazones
+PASS | 4-3 una baliza física
+PASS | 4-3 HUD solo muestra herramientas disponibles
+PASS | 4-3 botones de tamaño común de M1
+PASS | 4-3 transición definida
+PASS | 4-3 distribución de herramientas
+PASS | 4-3 botas exclusivas
+PASS | 4-3 dependencia válida H01 Botas
+PASS | 4-3 dependencia válida H02 Botas
+PASS | 4-3 dependencia válida H01R Botas
+PASS | 4-3 dependencia válida H02R Botas
+PASS | 4-3 dependencia válida B01 Red
+PASS | 4-3 dependencia válida B01 Red
+PASS | 4-3 dependencia válida B02 Red
+PASS | 4-3 dependencia válida B02 Red
+PASS | 4-3 dependencia válida B03 Red
+PASS | 4-3 dependencia válida B03 Red
+PASS | 4-3 dependencia válida F01 Red
+PASS | 4-3 dependencia válida F02 Red
+PASS | 4-3 dependencia válida F03 Red
+PASS | 4-3 dependencia válida N01 Recoger
+PASS | 4-3 dependencia válida N01 Clasificar
+PASS | 4-3 dependencia válida R01 Recoger
+PASS | 4-3 dependencia válida ACCESO Recoger
+PASS | 4-3 dependencia válida BX00 Recoger
+PASS | 4-3 dependencia válida BX01 Recoger
+PASS | 4-3 dependencia válida BX02 Red
+PASS | 4-3 dependencia válida BX03 Red
+PASS | 4-3 dependencia válida BX04 Red
+PASS | 4-3 dependencia válida BX05 Red
+PASS | 4-3 dependencia válida AX01 Limpieza
+PASS | 4-3 dependencia válida AX01 Limpieza
+PASS | 4-3 dependencia válida AX01 Recoger
+PASS | 4-3 dependencia válida AX02 Limpieza
+PASS | 4-3 dependencia válida AX02 Limpieza
+PASS | 4-3 dependencia válida AX02 Recoger
+PASS | 4-3 modo legado válido 2
+PASS | 4-3 modo legado válido 3
+PASS | 4-3 modo legado válido 5
+PASS | 4-3 modo legado válido 6
+PASS | 4-3 inventario lleno conserva residuo
+PASS | 4-3 acción BX02 Red
+PASS | 4-3 acción BX03 Red
+PASS | 4-3 acción BX04 Red
+PASS | 4-3 acción BX05 Red
+PASS | 4-3 acción AX01 Limpieza
+PASS | 4-3 combate no entrega inventario
+PASS | 4-3 acción AX02 Limpieza
+PASS | 4-3 combate no entrega inventario
+PASS | 4-3 acción AX01 Limpieza
+PASS | 4-3 combate no entrega inventario
+PASS | 4-3 acción AX02 Limpieza
+PASS | 4-3 combate no entrega inventario
+PASS | 4-3 acción B01 Red
+PASS | 4-3 acción B02 Red
+PASS | 4-3 acción B03 Red
+PASS | 4-3 acción B01 Red
+PASS | 4-3 acción B02 Red
+PASS | 4-3 acción B03 Red
+PASS | 4-3 acción F01 Red
+PASS | 4-3 acción F02 Red
+PASS | 4-3 acción F03 Red
+PASS | 4-3 obligatorios alcanzables por secuencias
+PASS | 4-3 restaurar sin duplicar recompensas
+PASS | 4-3 guía hacia recarga renovable Limpieza
+PASS | 4-3 guía hacia recarga renovable Hielo
+PASS | 4-3 suministro de agua renovable SuministroBalizaEntrada
+PASS | 4-3 reserva criogénica de ida y vuelta
+PASS | 4-3 suministro de agua renovable Dispensador
+PASS | 4-3 reserva criogénica de ida y vuelta
+PASS | 4-3 suministro de agua renovable DispensadorMar
+PASS | 4-3 reserva criogénica de ida y vuelta
+PASS | 4-3 suministro de agua renovable SuministroBalizaFinal
+PASS | 4-3 reserva criogénica de ida y vuelta
+PASS | 4-3 suministro de agua renovable ReservaFlotante
+PASS | 4-3 reserva criogénica de ida y vuelta
+CARGA res://Scenes/Mundo5/nivel_1_vuelo.tscn
+PASS | recurso res://Scenes/Mundo5/nivel_1_vuelo.tscn
+PASS | 5-1 jugador y cinco corazones
+PASS | 5-1 una baliza física
+PASS | 5-1 HUD solo muestra herramientas disponibles
+PASS | 5-1 botones de tamaño común de M1
+PASS | 5-1 distribución de herramientas
+PASS | 5-1 botas exclusivas
+PASS | 5-1 dependencia válida V01 Vuelo
+PASS | 5-1 dependencia válida V01R Vuelo
+PASS | 5-1 dependencia válida V02 Vuelo
+PASS | 5-1 dependencia válida V02R Vuelo
+PASS | 5-1 dependencia válida N01 Estabilizador
+PASS | 5-1 dependencia válida N02 Estabilizador
+PASS | 5-1 dependencia válida N03 Estabilizador
+PASS | 5-1 dependencia válida N04 Estabilizador
+PASS | 5-1 dependencia válida E01 Estabilizador
+PASS | 5-1 dependencia válida E01 Limpieza
+PASS | 5-1 dependencia válida E01 Recoger
+PASS | 5-1 residuo con apoyo E01
+PASS | 5-1 dependencia válida N05 Estabilizador
+PASS | 5-1 dependencia válida BX00 Recoger
+PASS | 5-1 residuo con apoyo BX00
+PASS | 5-1 dependencia válida BX01 Recoger
+PASS | 5-1 residuo con apoyo BX01
+PASS | 5-1 dependencia válida BX02 Recoger
+PASS | 5-1 residuo con apoyo BX02
+PASS | 5-1 dependencia válida BX03 Recoger
+PASS | 5-1 residuo con apoyo BX03
+PASS | 5-1 dependencia válida AX01 Estabilizador
+PASS | 5-1 dependencia válida AX01 Limpieza
+PASS | 5-1 dependencia válida AX01 Recoger
+PASS | 5-1 residuo con apoyo AX01
+PASS | 5-1 dependencia válida AX02 Estabilizador
+PASS | 5-1 dependencia válida AX02 Limpieza
+PASS | 5-1 dependencia válida AX02 Recoger
+PASS | 5-1 residuo con apoyo AX02
+PASS | 5-1 modo legado válido 2
+PASS | 5-1 modo legado válido 3
+PASS | 5-1 modo legado válido 5
+PASS | 5-1 modo legado válido 6
+PASS | 5-1 acción N01 Estabilizador
+PASS | 5-1 combate no entrega inventario
+PASS | 5-1 acción N02 Estabilizador
+PASS | 5-1 combate no entrega inventario
+PASS | 5-1 inventario lleno conserva residuo
+PASS | 5-1 acción AX01 Estabilizador
+PASS | 5-1 combate no entrega inventario
+PASS | 5-1 acción AX01 Limpieza
+PASS | 5-1 combate no entrega inventario
+PASS | 5-1 acción N03 Estabilizador
+PASS | 5-1 combate no entrega inventario
+PASS | 5-1 acción N04 Estabilizador
+PASS | 5-1 combate no entrega inventario
+PASS | 5-1 acción E01 Estabilizador
+PASS | 5-1 combate no entrega inventario
+PASS | 5-1 acción N05 Estabilizador
+PASS | 5-1 combate no entrega inventario
+PASS | 5-1 acción AX02 Estabilizador
+PASS | 5-1 combate no entrega inventario
+PASS | 5-1 acción E01 Limpieza
+PASS | 5-1 combate no entrega inventario
+PASS | 5-1 acción AX02 Limpieza
+PASS | 5-1 combate no entrega inventario
+PASS | 5-1 obligatorios alcanzables por secuencias
+PASS | 5-1 restaurar sin duplicar recompensas
+PASS | 5-1 guía hacia recarga renovable Limpieza
+PASS | 5-1 guía hacia recarga renovable Estabilizador
+PASS | 5-1 suministro de agua renovable SuministroBalizaEntrada
+PASS | 5-1 suministro de agua renovable SuministrosEntrada
+PASS | 5-1 suministro de agua renovable SuministrosCentro
+PASS | 5-1 suministro de agua renovable SuministroBalizaFinal
+PASS | 5-1 suministro de agua renovable ReservaFinal
+CARGA res://Scenes/Mundo5/nivel_2_escudos.tscn
+PASS | recurso res://Scenes/Mundo5/nivel_2_escudos.tscn
+PASS | 5-2 jugador y cinco corazones
+PASS | 5-2 una baliza física
+PASS | 5-2 HUD solo muestra herramientas disponibles
+PASS | 5-2 botones de tamaño común de M1
+PASS | 5-2 distribución de herramientas
+PASS | 5-2 botas exclusivas
+PASS | 5-2 dependencia válida V01 Vuelo
+PASS | 5-2 dependencia válida V01R Vuelo
+PASS | 5-2 dependencia válida V02 Vuelo
+PASS | 5-2 dependencia válida V02R Vuelo
+PASS | 5-2 dependencia válida S01 Estabilizador
+PASS | 5-2 dependencia válida S01 Estabilizador
+PASS | 5-2 dependencia válida N01 Estabilizador
+PASS | 5-2 dependencia válida S02 Estabilizador
+PASS | 5-2 dependencia válida S02 Estabilizador
+PASS | 5-2 dependencia válida E01 Estabilizador
+PASS | 5-2 dependencia válida E01 Limpieza
+PASS | 5-2 dependencia válida E01 Recoger
+PASS | 5-2 residuo con apoyo E01
+PASS | 5-2 dependencia válida S03 Estabilizador
+PASS | 5-2 dependencia válida S03 Estabilizador
+PASS | 5-2 dependencia válida N02 Estabilizador
+PASS | 5-2 dependencia válida BX00 Recoger
+PASS | 5-2 residuo con apoyo BX00
+PASS | 5-2 dependencia válida BX01 Recoger
+PASS | 5-2 residuo con apoyo BX01
+PASS | 5-2 dependencia válida BX02 Recoger
+PASS | 5-2 residuo con apoyo BX02
+PASS | 5-2 dependencia válida BX03 Recoger
+PASS | 5-2 residuo con apoyo BX03
+PASS | 5-2 dependencia válida AX01 Estabilizador
+PASS | 5-2 dependencia válida AX01 Limpieza
+PASS | 5-2 dependencia válida AX01 Recoger
+PASS | 5-2 residuo con apoyo AX01
+PASS | 5-2 dependencia válida AX02 Estabilizador
+PASS | 5-2 dependencia válida AX02 Limpieza
+PASS | 5-2 dependencia válida AX02 Recoger
+PASS | 5-2 residuo con apoyo AX02
+PASS | 5-2 dependencia válida AX03 Estabilizador
+PASS | 5-2 dependencia válida AX03 Limpieza
+PASS | 5-2 dependencia válida AX03 Recoger
+PASS | 5-2 residuo con apoyo AX03
+PASS | 5-2 modo legado válido 2
+PASS | 5-2 modo legado válido 3
+PASS | 5-2 modo legado válido 5
+PASS | 5-2 modo legado válido 6
+PASS | 5-2 acción S01 Estabilizador
+PASS | 5-2 combate no entrega inventario
+PASS | 5-2 acción N01 Estabilizador
+PASS | 5-2 combate no entrega inventario
+PASS | 5-2 inventario lleno conserva residuo
+PASS | 5-2 acción AX01 Estabilizador
+PASS | 5-2 combate no entrega inventario
+PASS | 5-2 acción AX02 Estabilizador
+PASS | 5-2 combate no entrega inventario
+PASS | 5-2 acción S01 Estabilizador
+PASS | 5-2 combate no entrega inventario
+PASS | 5-2 acción AX01 Limpieza
+PASS | 5-2 combate no entrega inventario
+PASS | 5-2 acción AX02 Limpieza
+PASS | 5-2 combate no entrega inventario
+PASS | 5-2 acción S02 Estabilizador
+PASS | 5-2 combate no entrega inventario
+PASS | 5-2 acción E01 Estabilizador
+PASS | 5-2 combate no entrega inventario
+PASS | 5-2 acción S03 Estabilizador
+PASS | 5-2 combate no entrega inventario
+PASS | 5-2 acción N02 Estabilizador
+PASS | 5-2 combate no entrega inventario
+PASS | 5-2 acción AX03 Estabilizador
+PASS | 5-2 combate no entrega inventario
+PASS | 5-2 acción S02 Estabilizador
+PASS | 5-2 combate no entrega inventario
+PASS | 5-2 acción E01 Limpieza
+PASS | 5-2 combate no entrega inventario
+PASS | 5-2 acción S03 Estabilizador
+PASS | 5-2 combate no entrega inventario
+PASS | 5-2 acción AX03 Limpieza
+PASS | 5-2 combate no entrega inventario
+PASS | 5-2 obligatorios alcanzables por secuencias
+PASS | 5-2 restaurar sin duplicar recompensas
+PASS | 5-2 guía hacia recarga renovable Limpieza
+PASS | 5-2 guía hacia recarga renovable Estabilizador
+PASS | 5-2 suministro de agua renovable SuministroBalizaEntrada
+PASS | 5-2 suministro de agua renovable SuministrosEntrada
+PASS | 5-2 suministro de agua renovable SuministrosCentro
+PASS | 5-2 suministro de agua renovable SuministroBalizaFinal
+PASS | 5-2 suministro de agua renovable ReservaFinal
+CARGA res://Scenes/Mundo5/nivel_3_solaris.tscn
+PASS | recurso res://Scenes/Mundo5/nivel_3_solaris.tscn
+PASS | 5-3 jugador y cinco corazones
+PASS | 5-3 una baliza física
+PASS | 5-3 HUD solo muestra herramientas disponibles
+PASS | 5-3 botones de tamaño común de M1
+PASS | 5-3 distribución de herramientas
+PASS | 5-3 botas exclusivas
+PASS | 5-3 dependencia válida V01 Vuelo
+PASS | 5-3 dependencia válida V01R Vuelo
+PASS | 5-3 dependencia válida V02 Vuelo
+PASS | 5-3 dependencia válida V02R Vuelo
+PASS | 5-3 dependencia válida R01 Limpieza
+PASS | 5-3 dependencia válida R01 Recoger
+PASS | 5-3 dependencia válida R01 Clasificar
+PASS | 5-3 residuo con apoyo R01
+PASS | 5-3 dependencia válida R02 Limpieza
+PASS | 5-3 dependencia válida R02 Recoger
+PASS | 5-3 dependencia válida R02 Clasificar
+PASS | 5-3 residuo con apoyo R02
+PASS | 5-3 dependencia válida R03 Limpieza
+PASS | 5-3 dependencia válida R03 Recoger
+PASS | 5-3 dependencia válida R03 Clasificar
+PASS | 5-3 residuo con apoyo R03
+PASS | 5-3 dependencia válida P01 Sembrador
+PASS | 5-3 dependencia válida P01 Limpieza
+PASS | 5-3 dependencia válida P02 Sembrador
+PASS | 5-3 dependencia válida P02 Limpieza
+PASS | 5-3 dependencia válida N01 Estabilizador
+PASS | 5-3 dependencia válida A01 Purificador
+PASS | 5-3 dependencia válida A02 Purificador
+PASS | 5-3 dependencia válida A02 Limpieza
+PASS | 5-3 dependencia válida A02 Recoger
+PASS | 5-3 residuo con apoyo A02
+PASS | 5-3 dependencia válida W01 Purificador
+PASS | 5-3 dependencia válida W01 Recoger
+PASS | 5-3 residuo con apoyo W01
+PASS | 5-3 dependencia válida W02 Purificador
+PASS | 5-3 dependencia válida W02 Recoger
+PASS | 5-3 residuo con apoyo W02
+PASS | 5-3 dependencia válida N02 Estabilizador
+PASS | 5-3 dependencia válida N03 Estabilizador
+PASS | 5-3 dependencia válida S01 Estabilizador
+PASS | 5-3 dependencia válida S01 Estabilizador
+PASS | 5-3 dependencia válida N04 Estabilizador
+PASS | 5-3 dependencia válida BX00 Recoger
+PASS | 5-3 residuo con apoyo BX00
+PASS | 5-3 dependencia válida BX01 Recoger
+PASS | 5-3 residuo con apoyo BX01
+PASS | 5-3 dependencia válida BX02 Recoger
+PASS | 5-3 residuo con apoyo BX02
+PASS | 5-3 dependencia válida BX03 Recoger
+PASS | 5-3 residuo con apoyo BX03
+PASS | 5-3 dependencia válida AX01 Estabilizador
+PASS | 5-3 dependencia válida AX01 Limpieza
+PASS | 5-3 dependencia válida AX01 Recoger
+PASS | 5-3 residuo con apoyo AX01
+PASS | 5-3 dependencia válida AX02 Estabilizador
+PASS | 5-3 dependencia válida AX02 Limpieza
+PASS | 5-3 dependencia válida AX02 Recoger
+PASS | 5-3 residuo con apoyo AX02
+PASS | 5-3 dependencia válida AX03 Estabilizador
+PASS | 5-3 dependencia válida AX03 Limpieza
+PASS | 5-3 dependencia válida AX03 Recoger
+PASS | 5-3 residuo con apoyo AX03
+PASS | 5-3 dependencia válida AX04 Estabilizador
+PASS | 5-3 dependencia válida AX04 Limpieza
+PASS | 5-3 dependencia válida AX04 Recoger
+PASS | 5-3 residuo con apoyo AX04
+PASS | 5-3 modo legado válido 2
+PASS | 5-3 modo legado válido 3
+PASS | 5-3 modo legado válido 5
+PASS | 5-3 modo legado válido 6
+PASS | 5-3 acción R01 Limpieza
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 inventario lleno conserva residuo
+PASS | 5-3 acción AX01 Estabilizador
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción AX02 Estabilizador
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción AX01 Limpieza
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción AX02 Limpieza
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción R02 Limpieza
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción R03 Limpieza
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción P01 Sembrador
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción P02 Sembrador
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción P01 Limpieza
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción P02 Limpieza
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción N01 Estabilizador
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción A01 Purificador
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción A02 Purificador
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción W01 Purificador
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción W02 Purificador
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción A02 Limpieza
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción N02 Estabilizador
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción N03 Estabilizador
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción S01 Estabilizador
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción N04 Estabilizador
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción AX03 Estabilizador
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción AX04 Estabilizador
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción S01 Estabilizador
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción AX03 Limpieza
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 acción AX04 Limpieza
+PASS | 5-3 combate no entrega inventario
+PASS | 5-3 obligatorios alcanzables por secuencias
+PASS | 5-3 restaurar sin duplicar recompensas
+PASS | 5-3 guía hacia recarga renovable Limpieza
+PASS | 5-3 guía hacia recarga renovable Estabilizador
+PASS | 5-3 suministro de agua renovable SuministroBalizaEntrada
+PASS | 5-3 suministro de agua renovable SuministrosEntrada
+PASS | 5-3 suministro de agua renovable SuministrosCentro
+PASS | 5-3 suministro de agua renovable SuministroBalizaFinal
+PASS | 5-3 suministro de agua renovable ReservaFinal
+PASS | botón de avance 1 al mundo siguiente
+PASS | botón de avance 2 al mundo siguiente
+PASS | botón de avance 3 al mundo siguiente
+PASS | botón de avance 4 al mundo siguiente
+RESULTADO CONSOLIDACION 634/634 fallos=0
