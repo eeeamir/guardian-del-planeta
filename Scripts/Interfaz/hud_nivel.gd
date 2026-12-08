@@ -185,6 +185,7 @@ func set_monedas(cantidad: int) -> void:
 ## Una sola tarjeta lateral mantiene el paso actual visible hasta completarlo.
 func set_paso(numero: int, total: int, objetivo: String, indicacion: String) -> void:
 	var etiqueta: String = "PASO %d/%d" % [numero, total] if numero <= total else "MISIÓN COMPLETADA"
+	if %NumeroPaso.text==etiqueta and %TextoObjetivo.text==objetivo and %TextoIndicaciones.text==indicacion:return
 	if %NumeroPaso.text != etiqueta:
 		%NumeroPaso.text = etiqueta
 	%TextoObjetivo.text = objetivo
@@ -194,9 +195,12 @@ func set_paso(numero: int, total: int, objetivo: String, indicacion: String) -> 
 
 
 func set_progreso(texto: String) -> void:
-	%TextoProgreso.text = texto.replace("   ", "  ·  ")
-	%TextoProgreso.visible = not texto.is_empty() and not %PanelJefe.visible
-	_ajustar_panel_paso()
+	var nuevo: String=texto.replace("   ", "  ·  ")
+	var mostrar: bool=not texto.is_empty() and not %PanelJefe.visible
+	var cambio: bool=%TextoProgreso.text!=nuevo or %TextoProgreso.visible!=mostrar
+	%TextoProgreso.text = nuevo
+	%TextoProgreso.visible = mostrar
+	if cambio:_ajustar_panel_paso()
 
 
 func _ajustar_panel_paso() -> void:

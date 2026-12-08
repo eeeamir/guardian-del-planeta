@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://drdx36jbcp4q5"]
 
-[ext_resource type="Script" uid="uid://bnyyxe8ek7gu3" path="res://Scripts/nivel_2_aire.gd" id="1_xra8o"]
+[ext_resource type="Script" uid="uid://bnyyxe8ek7gu3" path="res://Scripts/Mundo1/nivel_2_aire.gd" id="1_xra8o"]
 [ext_resource type="PackedScene" uid="uid://c5m6le25xo85f" path="res://Scenes/Personajes/guardian.tscn" id="2_uem2s"]
 [ext_resource type="PackedScene" uid="uid://c58kk7pe7ty28" path="res://Scenes/Interfaz/hud_nivel.tscn" id="3_vwn48"]
 [ext_resource type="AudioStream" uid="uid://brx0eo4bo2m8p" path="res://Audio/musica_menu.wav" id="4_l5hxy"]

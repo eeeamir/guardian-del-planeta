@@ -20,6 +20,8 @@ signal interaccion_cambiada(texto: String)
 signal mensaje(texto: String)
 signal derrotado
 signal accion_tutorial(accion: String)
+var _ultimo_texto_interaccion: String = ""
+var _interaccion_informada: bool = false
 
 @export_group("Movimiento")
 @export var velocidad: float = 6.5
@@ -908,7 +910,7 @@ func _buscar_interactuable() -> void:
 	if mejor == interactuable_actual:
 		if mejor != null:
 			# El texto puede cambiar (por ejemplo, inventario lleno).
-			interaccion_cambiada.emit(String(mejor.call("texto_interaccion", self)))
+			_informar_interaccion(String(mejor.call("texto_interaccion", self)))
 		return
 	if interactuable_actual != null and is_instance_valid(interactuable_actual) and interactuable_actual.has_method("resaltar"):
 		interactuable_actual.call("resaltar", false)
@@ -916,9 +918,17 @@ func _buscar_interactuable() -> void:
 	if mejor != null:
 		if mejor.has_method("resaltar"):
 			mejor.call("resaltar", true)
-		interaccion_cambiada.emit(String(mejor.call("texto_interaccion", self)))
+		_informar_interaccion(String(mejor.call("texto_interaccion", self)))
 	else:
-		interaccion_cambiada.emit("")
+		_informar_interaccion("")
+
+## El texto se consulta cada tick (puede cambiar por inventario/estado), pero
+## no se vuelve a dibujar el mismo indicador mediante señales redundantes.
+func _informar_interaccion(texto: String) -> void:
+	if _interaccion_informada and texto==_ultimo_texto_interaccion:return
+	_interaccion_informada=true
+	_ultimo_texto_interaccion=texto
+	interaccion_cambiada.emit(texto)
 
 
 func inventario_lleno() -> bool:

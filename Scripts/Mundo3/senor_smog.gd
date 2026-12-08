@@ -2,8 +2,8 @@ class_name SenorSmog
 extends Node3D
 ## Señor Smog, jefe del Mundo 3 (GDD 6.4). Torbellino simbólico de humo
 ## alimentado por chimeneas y robots. Su barra es "Contaminación": no es
-## daño físico. MODELO PROVISIONAL: el FBX definitivo (M3 O18) está
-## aplazado; aquí se arma con nubes del Mundo 3 y se rotula como provisional.
+## daño físico. Diseño aprobado: las capas de nubes, ojos, núcleo y escudo
+## forman su representación definitiva; no sustituir por el antiguo O18.
 ##
 ## Fases (cada transición depende de objetivos ambientales, no de daño):
 ##  1. Lanza nubes pequeñas: absorber NUBES_FASE_1 con el purificador.
@@ -54,7 +54,7 @@ func _construir() -> void:
 	_torbellino = Node3D.new()
 	_torbellino.name = "Torbellino"
 	add_child(_torbellino)
-	# Espiral de nubes del Mundo 3 (provisional).
+	# Espiral aprobada; Capa* es contrato de la animación de desintegración.
 	var rutas: Array[String] = ["Contaminacion/N34_Nube_smog_densa.fbx", "Contaminacion/O05_Nube_de_smog.fbx", "Contaminacion/N35_Nube_smog_ligera.fbx"]
 	for i in range(9):
 		var capa: Node3D = Node3D.new()
@@ -112,7 +112,7 @@ func _construir() -> void:
 	f.position.y = 4.0
 	_blanco.add_child(f)
 	add_child(_blanco)
-	_rotulo = U.letrero(self, "modelo provisional", 0.4, Color(0.85, 0.85, 0.9, 0.7), 26)
+	_rotulo = U.letrero(self, "Señor Smog", 0.4, Color(0.85, 0.85, 0.9, 0.7), 26)
 
 
 func reunir(gens: Array[Node3D], trs: Array[Node3D]) -> void:

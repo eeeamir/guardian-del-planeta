@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://oyd8n2h64erk"]
 
-[ext_resource type="Script" uid="uid://cm8lnqgs2pbgc" path="res://Scripts/nivel_3_rey_basuron.gd" id="1_wqyan"]
+[ext_resource type="Script" uid="uid://cm8lnqgs2pbgc" path="res://Scripts/Mundo1/nivel_3_rey_basuron.gd" id="1_wqyan"]
 [ext_resource type="Texture2D" uid="uid://hmmsg2ok8che" path="res://Assets/Mundo 1/SkyBox2.png" id="2_33uf3"]
 [ext_resource type="PackedScene" uid="uid://c5m6le25xo85f" path="res://Scenes/Personajes/guardian.tscn" id="2_dignb"]
 [ext_resource type="PackedScene" uid="uid://c58kk7pe7ty28" path="res://Scenes/Interfaz/hud_nivel.tscn" id="3_i3hyu"]

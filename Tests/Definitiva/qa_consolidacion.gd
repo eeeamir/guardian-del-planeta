@@ -30,7 +30,7 @@ func probar_geometria() -> void:
 		var triangulos: int = 0
 		for malla in mallas:
 			for i in range(malla.mesh.get_surface_count()): triangulos += malla.mesh.surface_get_array_index_len(i)/3 if malla.mesh.surface_get_array_index_len(i)>0 else malla.mesh.surface_get_array_len(i)/3
-		var reduccion: int = preload("res://Scripts/Sistemas/Avanzados/superficies_cubicas.gd").aplicar(modelo)
+		var reduccion: int = preload("res://Scripts/Sistemas/Render/superficies_cubicas.gd").aplicar(modelo)
 		var despues: int = 0
 		for malla in mallas:
 			for i in range(malla.mesh.get_surface_count()): despues += malla.mesh.surface_get_array_index_len(i)/3 if malla.mesh.surface_get_array_index_len(i)>0 else malla.mesh.surface_get_array_len(i)/3

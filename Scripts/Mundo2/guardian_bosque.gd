@@ -1,4 +1,4 @@
-extends "res://Scripts/guardian_guia_nivel1.gd"
+extends "res://Scripts/Personajes/guardian.gd"
 const REGLAS = preload("res://Scripts/Mundo2/reglas_bosque.gd")
 signal modo_forestal_cambiado(nombre: String)
 var modo_forestal: int = 0

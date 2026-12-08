@@ -1,4 +1,4 @@
-extends "res://Scripts/guardian_guia_nivel1.gd"
+extends "res://Scripts/Personajes/guardian.gd"
 var MUNDO: int = 4
 var MODOS_LOCAL: Array[String] = ["Limpieza", "Red"]
 signal modo_local_cambiado(nombre: String)

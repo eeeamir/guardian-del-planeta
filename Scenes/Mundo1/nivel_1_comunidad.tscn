@@ -27,8 +27,8 @@
 [ext_resource type="Script" uid="uid://chocko8gtroel" path="res://Scripts/Nivel/estacion_reciclaje.gd" id="estacion_logica"]
 [ext_resource type="Script" uid="uid://be6hw0p3owle5" path="res://Scripts/Sistemas/visual_ajustable.gd" id="fit_visual"]
 [ext_resource type="PackedScene" uid="uid://1f8ghsjim2js" path="res://Assets/Guardian/Guardian with Idle.fbx" id="guardian_visual"]
-[ext_resource type="Script" uid="uid://ruvsg47g8y2o" path="res://Scripts/nivel_1_comunidad.gd" id="logic"]
-[ext_resource type="Script" uid="uid://cs5m53w7kspcn" path="res://Scripts/guardian_guia_nivel1.gd" id="move"]
+[ext_resource type="Script" uid="uid://ruvsg47g8y2o" path="res://Scripts/Mundo1/nivel_1_comunidad.gd" id="logic"]
+[ext_resource type="Script" uid="uid://cs5m53w7kspcn" path="res://Scripts/Personajes/guardian.gd" id="move"]
 
 [sub_resource type="BoxShape3D" id="shape_1"]
 size = Vector3(72, 0.9, 65.84515)

@@ -312,16 +312,6 @@ func terminar_nivel(xp_cierre: int = -1) -> void:
 			b.text = "Mundo 4 en preparación"
 
 
-func _ir_siguiente() -> void:
-	get_tree().paused = false
-	var siguiente: String = siguiente_nivel()
-	if siguiente != "" and Progreso.nivel_desbloqueado(_id_de_escena(siguiente)):
-		Progreso.reanudar_desde_baliza = false
-		get_tree().change_scene_to_file(siguiente)
-	else:
-		_volver_niveles()
-
-
 func _volver_niveles() -> void:
 	get_tree().paused = false
 	get_tree().change_scene_to_file(D.MAPA)
