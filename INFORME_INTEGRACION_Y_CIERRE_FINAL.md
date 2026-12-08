@@ -1,5 +1,7 @@
 # Informe de integración y cierre final
 
+> Actualización del 8 de diciembre: la etapa de integración de las 26 láminas finales y el video C01 completo está documentada en [INFORME_CIERRE_TUTORIALES_Y_C01.md](INFORME_CIERRE_TUTORIALES_Y_C01.md). Los estados siguientes describen la entrega anterior.
+
 Rama: `integracion/juego-completo`. Base oficial optimizada: `c45161167d2c0703be3e808fdba7d9cfb9dbc27e`.
 
 ## Resultado y límite de esta entrega

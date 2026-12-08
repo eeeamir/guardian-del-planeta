@@ -1,0 +1,1 @@
+{"casos":[{"caso":"música del menú no suena simultáneamente con C01","ok":true},{"caso":"música restaurada al omitir","ok":true},{"caso":"video liberado y pausa restaurada","ok":true},{"caso":"archivo final termina naturalmente y devuelve el flujo","ok":true}],"fallos":0,"pruebas":4}

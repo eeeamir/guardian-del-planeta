@@ -1,0 +1,270 @@
+{
+	"casos": [
+		{
+			"caso": "TG01 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TG01 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TG02 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TG02 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TG03 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TG03 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TG04 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TG04 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TG05 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TG05 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TG06 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TG06 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TG07 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TG07 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TG08 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TG08 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TG09 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TG09 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TG10 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TG10 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TE01 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TE01 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TE02 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TE02 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TE03 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TE03 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TE04 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TE04 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TE05 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TE05 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TE06 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TE06 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TE07 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TE07 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TE08 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TE08 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TE09 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TE09 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TE10 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TE10 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TE11 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TE11 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TE12 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TE12 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TE13 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TE13 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TE14 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TE14 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TE15 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TE15 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "TE16 lámina final 16:9",
+			"ok": true
+		},
+		{
+			"caso": "TE16 botones dentro de franja segura",
+			"ok": true
+		},
+		{
+			"caso": "catálogo de 26 tutoriales",
+			"ok": true
+		},
+		{
+			"caso": "foco de teclado en botón habilitado",
+			"ok": true
+		},
+		{
+			"caso": "Siguiente conserva secuencia",
+			"ok": true
+		},
+		{
+			"caso": "Anterior conserva secuencia",
+			"ok": true
+		},
+		{
+			"caso": "instrucciones nativas accesibles",
+			"ok": true
+		},
+		{
+			"caso": "regreso a categoría del manual",
+			"ok": true
+		},
+		{
+			"caso": "consultar/omitir conserva pausa previa",
+			"ok": true
+		},
+		{
+			"caso": "persistencia de omisión",
+			"ok": true
+		},
+		{
+			"caso": "C01 decodifica y avanza",
+			"ok": true
+		},
+		{
+			"caso": "C01 suspende música del menú",
+			"ok": false
+		},
+		{
+			"caso": "omitir libera video y devuelve flujo",
+			"ok": true
+		},
+		{
+			"caso": "omitir restaura música y pausa",
+			"ok": true
+		},
+		{
+			"caso": "C01 termina naturalmente y devuelve flujo",
+			"ok": true
+		},
+		{
+			"caso": "fallo de reproducción libera el recurso",
+			"ok": true
+		}
+	],
+	"fallos": 1,
+	"pruebas": 66
+}

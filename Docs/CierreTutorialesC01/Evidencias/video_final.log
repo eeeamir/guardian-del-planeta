@@ -1,0 +1,11 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Your video card drivers are known to have low quality OpenGL 3.3 support, switching to ANGLE.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8229)
+OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: aaebda1c5a40) - Compatibility - Using Device: Google Inc. (Intel) - ANGLE (Intel, Intel(R) UHD Graphics (0x00004E71) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2130)
+
+AUDIO ANTES driver=WASAPI stream=(res://Audio/musica_menu.wav):<AudioStreamWAV#-9223371998434949613> length=8.0 paused_tree=false
+AUDIO bus=Musica playing=false paused=true registrados=1
+PASS | música del menú no suena simultáneamente con C01
+PASS | música restaurada al omitir
+PASS | video liberado y pausa restaurada
+PASS | archivo final termina naturalmente y devuelve el flujo

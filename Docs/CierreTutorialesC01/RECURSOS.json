@@ -1,0 +1,184 @@
+{
+  "fecha": "2026-12-08",
+  "base": "d68a0",
+  "fuentes": [
+    {
+      "archivo": "Tutoriales_Guardian_Completos.zip",
+      "bytes": 20589725,
+      "sha256": "ebcff1141e1c9477b50db44553d866daf1e27935345df65b662db8361c9eaecd"
+    },
+    {
+      "archivo": "Guardian_del_Planeta_Trailer_Oficial.mp4",
+      "bytes": 37355098,
+      "sha256": "addc6eef74d6baa943ca110c7900127a59758da3b60d1fdaca2f186cae484542"
+    }
+  ],
+  "tutoriales": [
+    {
+      "id": "TG01",
+      "archivo": "Assets/UI/Tutoriales/TG01.webp",
+      "instrucciones_nativas": "Usa WASD o las flechas para caminar.",
+      "controles": "mover_arriba,mover_izquierda,mover_abajo,mover_derecha"
+    },
+    {
+      "id": "TG02",
+      "archivo": "Assets/UI/Tutoriales/TG02.webp",
+      "instrucciones_nativas": "Mantén Mayús mientras avanzas. Si te cansas, descansa. La barra de resistencia se recupera al dejar de correr.",
+      "controles": "correr"
+    },
+    {
+      "id": "TG03",
+      "archivo": "Assets/UI/Tutoriales/TG03.webp",
+      "instrucciones_nativas": "Pulsa Espacio para saltar. Pulsa otra vez en el aire. Mantén Espacio al caer para frenar. Frenar el descenso consume energía.",
+      "controles": "saltar"
+    },
+    {
+      "id": "TG04",
+      "archivo": "Assets/UI/Tutoriales/TG04.webp",
+      "instrucciones_nativas": "Apunta con el ratón y pulsa clic izquierdo para limpiar.",
+      "controles": "disparar"
+    },
+    {
+      "id": "TG05",
+      "archivo": "Assets/UI/Tutoriales/TG05.webp",
+      "instrucciones_nativas": "Acércate a un objeto y pulsa E para interactuar.",
+      "controles": "interactuar"
+    },
+    {
+      "id": "TG06",
+      "archivo": "Assets/UI/Tutoriales/TG06.webp",
+      "instrucciones_nativas": "Acércate a un residuo y pulsa E para recogerlo. Tienes 6 espacios. Si se llenan, ve a una estación de reciclaje. En tierra recoges con E; en el océano, los objetivos marinos requieren Red.",
+      "controles": "interactuar"
+    },
+    {
+      "id": "TG07",
+      "archivo": "Assets/UI/Tutoriales/TG07.webp",
+      "instrucciones_nativas": "Elige un residuo y selecciona el recipiente correcto. Puedes usar las teclas 1 a 5. Si te equivocas, inténtalo otra vez.",
+      "controles": "interactuar"
+    },
+    {
+      "id": "TG08",
+      "archivo": "Assets/UI/Tutoriales/TG08.webp",
+      "instrucciones_nativas": "Esquiva a los enemigos. Si te golpean, pierdes vida. Si pierdes todos tus corazones, vuelve a intentarlo desde la baliza o el inicio.",
+      "controles": ""
+    },
+    {
+      "id": "TG09",
+      "archivo": "Assets/UI/Tutoriales/TG09.webp",
+      "instrucciones_nativas": "Activa la baliza con E para guardar tu avance. En los mundos 1–3 también recarga municiones al activarla. En los mundos 4 y 5, la baliza guarda: recupera tus recursos en los suministros.",
+      "controles": "interactuar"
+    },
+    {
+      "id": "TG10",
+      "archivo": "Assets/UI/Tutoriales/TG10.webp",
+      "instrucciones_nativas": "Vida y botas: cuida tus corazones y energía. Objetivo: qué hacer ahora. XP y recursos: progreso y carga. Herramientas: modo activo. Inventario: residuos recogidos.",
+      "controles": "pausa,ayuda"
+    },
+    {
+      "id": "TE01",
+      "archivo": "Assets/UI/Tutoriales/TE01.webp",
+      "instrucciones_nativas": "Apunta y limpia la basura y los Mugrines. Recoge los residuos con E y clasifícalos en la estación.",
+      "controles": "disparar,interactuar"
+    },
+    {
+      "id": "TE02",
+      "archivo": "Assets/UI/Tutoriales/TE02.webp",
+      "instrucciones_nativas": "Observa al enemigo aéreo, esquiva sus ataques y usa el limpiador cuando esté a tu alcance.",
+      "controles": "disparar,saltar"
+    },
+    {
+      "id": "TE03",
+      "archivo": "Assets/UI/Tutoriales/TE03.webp",
+      "instrucciones_nativas": "Fase 1: limpia las 6 placas. Fase 2: limpia a sus ayudantes, clasifica sus residuos y activa la compactadora con E. Fase 3: limpia el núcleo y clasifica los residuos de cada ciclo. Esquiva los ataques y sigue los objetivos.",
+      "controles": "disparar,interactuar"
+    },
+    {
+      "id": "TE04",
+      "archivo": "Assets/UI/Tutoriales/TE04.webp",
+      "instrucciones_nativas": "Elige el sembrador: Pulsa Q o su icono para seleccionarlo. Planta una semilla: Apunta a la parcela y haz clic izquierdo. Riega con el limpiador: Cambia de herramienta con Q y usa agua sobre la parcela.",
+      "controles": "cambiar_modo,disparar"
+    },
+    {
+      "id": "TE05",
+      "archivo": "Assets/UI/Tutoriales/TE05.webp",
+      "instrucciones_nativas": "Siembra: Busca una parcela y planta una semilla. Riega: Usa el limpiador para ayudarla a crecer. Restaura: Completa las parcelas y recicla los materiales recuperados.",
+      "controles": "cambiar_modo,disparar"
+    },
+    {
+      "id": "TE06",
+      "archivo": "Assets/UI/Tutoriales/TE06.webp",
+      "instrucciones_nativas": "Apunta al fuego: Usa el limpiador desde una zona segura. Detén las máquinas: Lanza agua a la maquinaria que provoca incendios. Recupera el bosque: Siembra, riega y recoge el metal con E.",
+      "controles": "cambiar_modo,disparar,interactuar"
+    },
+    {
+      "id": "TE07",
+      "archivo": "Assets/UI/Tutoriales/TE07.webp",
+      "instrucciones_nativas": "Fase 1 · Corte: Protege los árboles y moja los módulos de corte. Fase 2 · Incendios: Apaga el fuego y desactiva los módulos incendiarios con agua. Fase 3 · Núcleo: Siembra y riega para abrir el escudo. Moja el núcleo expuesto.",
+      "controles": "cambiar_modo,disparar"
+    },
+    {
+      "id": "TE08",
+      "archivo": "Assets/UI/Tutoriales/TE08.webp",
+      "instrucciones_nativas": "Elige el purificador: Pulsa Q para cambiar de herramienta. Apunta al humo y haz clic izquierdo. Cuida tu filtro: El humo y el purificador gastan filtro. Sal del humo si te quedas sin él. Recarga a tiempo: Usa las estaciones de filtrado gratuitas o canjea oxígeno por filtros. Apaga los emisores con E junto a su terminal.",
+      "controles": "cambiar_modo,disparar,interactuar"
+    },
+    {
+      "id": "TE09",
+      "archivo": "Assets/UI/Tutoriales/TE09.webp",
+      "instrucciones_nativas": "Detén al saboteador: Espera a que baje. Usa el limpiador y moja al saboteador dos veces. Recupera los equipos: Repara los purificadores y apaga los emisores siguiendo las indicaciones. Limpia el sector: Usa el purificador contra el smog y los robots emisores. Vigila tu filtro. Anillo rojo: el saboteador bajará allí. ¡Prepárate!",
+      "controles": "cambiar_modo,disparar,interactuar"
+    },
+    {
+      "id": "TE10",
+      "archivo": "Assets/UI/Tutoriales/TE10.webp",
+      "instrucciones_nativas": "Fase 1 · Nubes: Absorbe las nubes pequeñas con el purificador. Fase 2 · Generadores: Apaga las fuentes de smog y esquiva los ataques. Fase 3 · Núcleo: Enciende las tres torres de aire limpio. Purifica el núcleo cuando se exponga. Sigue el objetivo de cada fase y vigila tu filtro.",
+      "controles": "cambiar_modo,disparar,interactuar"
+    },
+    {
+      "id": "TE11",
+      "archivo": "Assets/UI/Tutoriales/TE11.webp",
+      "instrucciones_nativas": "Camina hacia el agua: Las botas crean hielo bajo tus pies automáticamente. Cuida tu criogenia: Vigila la reserva y recárgala en el muelle antes de cruzar. Recoge los residuos: En tierra, pulsa E. En el mar, selecciona Red con Q y haz clic. No necesitas seleccionar un modo de hielo.",
+      "controles": "cambiar_modo,disparar,interactuar"
+    },
+    {
+      "id": "TE12",
+      "archivo": "Assets/UI/Tutoriales/TE12.webp",
+      "instrucciones_nativas": "Selecciona la red: Pulsa Q hasta elegir Red. Acércate al objetivo marino. Libera a los animales: Apunta a la fauna atrapada y haz clic izquierdo con la red. Recoge y recicla: Recupera los residuos flotantes y vuelve a una estación de reciclaje. Recarga la criogenia antes de cruzar el agua.",
+      "controles": "cambiar_modo,disparar,interactuar"
+    },
+    {
+      "id": "TE13",
+      "archivo": "Assets/UI/Tutoriales/TE13.webp",
+      "instrucciones_nativas": "Fase 1 · Brazos: Retira los residuos de los brazos y esquiva los ataques. Fase 2 · Fauna: Usa la red para liberar a los animales atrapados. Fase 3 · Núcleo: Captura el núcleo y cruza el hielo hasta la estación flotante para clasificarlo. Sigue la guía y conserva criogenia para los cruces.",
+      "controles": "cambiar_modo,disparar,interactuar"
+    },
+    {
+      "id": "TE14",
+      "archivo": "Assets/UI/Tutoriales/TE14.webp",
+      "instrucciones_nativas": "Despega: Acércate a la plataforma de vuelo y pulsa E. Necesitas 30 de energía. Cruza por el aire: Sigue el trayecto hacia la plataforma de destino. Evita las señales de peligro. Aterriza y recarga: Recupera energía en los suministros antes del siguiente vuelo. El vuelo avanzado solo está disponible en el Mundo 5.",
+      "controles": "interactuar"
+    },
+    {
+      "id": "TE15",
+      "archivo": "Assets/UI/Tutoriales/TE15.webp",
+      "instrucciones_nativas": "Elige el estabilizador: Pulsa Q hasta seleccionar Estabilizador. Actúa sobre el objetivo: Apunta al nodo o escudo indicado y haz clic izquierdo. Sigue la guía: Completa los objetivos en orden y evita las zonas de peligro. Vigila la carga del estabilizador y recárgala cuando sea necesario.",
+      "controles": "cambiar_modo,disparar,interactuar"
+    },
+    {
+      "id": "TE16",
+      "archivo": "Assets/UI/Tutoriales/TE16.webp",
+      "instrucciones_nativas": "Fase 1 · Limpieza: Limpia, recoge y clasifica los residuos del escudo. Fase 2 · Naturaleza: Siembra, riega con el limpiador y estabiliza. Fase 3 · Aire limpio: Purifica el aire y recupera las instalaciones de filtración. Fase 4 · Equilibrio: Vuela, esquiva los pulsos y estabiliza los últimos nodos. El Sol no es el enemigo: recupera las instalaciones alteradas.",
+      "controles": "cambiar_modo,disparar,interactuar"
+    }
+  ],
+  "video": {
+    "ruta": "Cinematicas/C01.ogv",
+    "duracion": 66.005333,
+    "bytes": 21223403,
+    "completo": true,
+    "autorizacion": "El usuario confirmó usar el video completo de 66 segundos",
+    "subtitulos": "Sin pista o transcripción aportada; compatibilidad JSON conservada",
+    "calidad_theora": 5,
+    "ffmpeg": "9.0.2"
+  }
+}

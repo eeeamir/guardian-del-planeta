@@ -1,0 +1,17 @@
+{
+  "duracion": "66.000000",
+  "bytes": "21223403",
+  "streams": [
+    {
+      "codec": "theora",
+      "tipo": "video",
+      "ancho": 1280,
+      "alto": 720
+    },
+    {
+      "codec": "vorbis",
+      "tipo": "audio"
+    }
+  ],
+  "decodificacion_completa_exit": 0
+}
