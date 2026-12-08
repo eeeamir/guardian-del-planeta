@@ -1,0 +1,74 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+PASS | seis capítulos y 26 tutoriales sin duplicados
+PASS | TG01 tiene contenido
+PASS | TG01 consulta libre
+PASS | TG02 tiene contenido
+PASS | TG02 consulta libre
+PASS | TG03 tiene contenido
+PASS | TG03 consulta libre
+PASS | TG04 tiene contenido
+PASS | TG04 consulta libre
+PASS | TG05 tiene contenido
+PASS | TG05 consulta libre
+PASS | TG06 tiene contenido
+PASS | TG06 consulta libre
+PASS | TG07 tiene contenido
+PASS | TG07 consulta libre
+PASS | TG08 tiene contenido
+PASS | TG08 consulta libre
+PASS | TG09 tiene contenido
+PASS | TG09 consulta libre
+PASS | TG10 tiene contenido
+PASS | TG10 consulta libre
+PASS | TE01 tiene contenido
+PASS | TE02 tiene contenido
+PASS | TE03 tiene contenido
+PASS | TE04 tiene contenido
+PASS | TE05 tiene contenido
+PASS | TE06 tiene contenido
+PASS | TE07 tiene contenido
+PASS | TE08 tiene contenido
+PASS | TE09 tiene contenido
+PASS | TE10 tiene contenido
+PASS | TE11 tiene contenido
+PASS | TE12 tiene contenido
+PASS | TE13 tiene contenido
+PASS | TE14 tiene contenido
+PASS | TE15 tiene contenido
+PASS | TE16 tiene contenido
+PASS | C01 tiene contenido
+PASS | C02 tiene contenido
+PASS | C03 tiene contenido
+PASS | C04 tiene contenido
+PASS | C05 tiene contenido
+PASS | C06 tiene contenido
+PASS | sin spoilers de mundos bloqueados
+PASS | Nueva partida conserva accesibilidad
+PASS | manual mantiene pausa anterior
+PASS | volver del manual conserva pausa
+PASS | tutorial devuelve estado activo
+PASS | vistos y omitidos persisten
+PASS | omitir no completa objetivos
+PASS | guardado anterior migra sin perder XP
+PASS | fallo de carga ofrece salida segura
+PASS | final desbloqueado por victoria real registrada
+PASS | resultados distinguen niveles y medallas
+PASS | cargador real abre 1-1
+PASS | cargador real abre 1-2
+PASS | cargador real abre 1-3
+PASS | cargador real abre 2-1
+PASS | cargador real abre 2-2
+PASS | cargador real abre 2-3
+PASS | cargador real abre 3-1
+PASS | cargador real abre 3-2
+PASS | cargador real abre 3-3
+PASS | cargador real abre 4-1
+PASS | cargador real abre 4-2
+PASS | cargador real abre 4-3
+PASS | cargador real abre 5-1
+PASS | cargador real abre 5-2
+PASS | cargador real abre 5-3
+RESULTADO UI 69/69
+WARNING: 46 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)

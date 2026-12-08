@@ -1,0 +1,282 @@
+{
+	"casos": [
+		{
+			"aprobado": true,
+			"caso": "seis capítulos y 26 tutoriales sin duplicados"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG01 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG01 consulta libre"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG02 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG02 consulta libre"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG03 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG03 consulta libre"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG04 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG04 consulta libre"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG05 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG05 consulta libre"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG06 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG06 consulta libre"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG07 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG07 consulta libre"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG08 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG08 consulta libre"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG09 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG09 consulta libre"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG10 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TG10 consulta libre"
+		},
+		{
+			"aprobado": true,
+			"caso": "TE01 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TE02 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TE03 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TE04 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TE05 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TE06 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TE07 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TE08 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TE09 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TE10 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TE11 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TE12 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TE13 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TE14 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TE15 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "TE16 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "C01 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "C02 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "C03 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "C04 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "C05 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "C06 tiene contenido"
+		},
+		{
+			"aprobado": true,
+			"caso": "sin spoilers de mundos bloqueados"
+		},
+		{
+			"aprobado": true,
+			"caso": "Nueva partida conserva accesibilidad"
+		},
+		{
+			"aprobado": true,
+			"caso": "manual mantiene pausa anterior"
+		},
+		{
+			"aprobado": true,
+			"caso": "volver del manual conserva pausa"
+		},
+		{
+			"aprobado": true,
+			"caso": "tutorial devuelve estado activo"
+		},
+		{
+			"aprobado": true,
+			"caso": "vistos y omitidos persisten"
+		},
+		{
+			"aprobado": true,
+			"caso": "omitir no completa objetivos"
+		},
+		{
+			"aprobado": true,
+			"caso": "guardado anterior migra sin perder XP"
+		},
+		{
+			"aprobado": true,
+			"caso": "fallo de carga ofrece salida segura"
+		},
+		{
+			"aprobado": true,
+			"caso": "final desbloqueado por victoria real registrada"
+		},
+		{
+			"aprobado": true,
+			"caso": "resultados distinguen niveles y medallas"
+		},
+		{
+			"aprobado": true,
+			"caso": "cargador real abre 1-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "cargador real abre 1-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "cargador real abre 1-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "cargador real abre 2-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "cargador real abre 2-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "cargador real abre 2-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "cargador real abre 3-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "cargador real abre 3-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "cargador real abre 3-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "cargador real abre 4-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "cargador real abre 4-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "cargador real abre 4-3"
+		},
+		{
+			"aprobado": true,
+			"caso": "cargador real abre 5-1"
+		},
+		{
+			"aprobado": true,
+			"caso": "cargador real abre 5-2"
+		},
+		{
+			"aprobado": true,
+			"caso": "cargador real abre 5-3"
+		}
+	],
+	"fallos": 0,
+	"pruebas": 69
+}

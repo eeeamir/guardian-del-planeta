@@ -1,0 +1,259 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+PASS M2 | Mundo 2 bloqueado en partida nueva
+PASS M2 | XP sola no desbloquea Mundo 2
+PASS M2 | Victoria del Rey Basurón desbloquea solo 2-1
+PASS M2 | No regar antes de sembrar
+PASS M2 | Sembrar
+PASS M2 | Regar
+PASS M2 | Solo dos modos forestales
+PASS M2 | Modo retirado no activa objetivos
+PASS M2 | Migración de modos guardados
+PASS M2 | cortadora no admite semillas
+PASS M2 | cortadora se enfría con agua
+PASS M2 | Talador resiste dos impactos
+PASS M2 | Talador destruido en tres impactos
+PASS M2 | incendiaria no admite semillas
+PASS M2 | incendiaria se enfría con agua
+PASS M2 | incendiaria se desactiva con agua
+PASS M2 | brazo no admite semillas
+PASS M2 | brazo se enfría con agua
+PASS M2 | brazo se desactiva con agua
+PASS M2 | lanzador no admite semillas
+PASS M2 | lanzador se enfría con agua
+PASS M2 | lanzador se desactiva con agua
+PASS M2 | Árbol: apagar antes de sembrar
+PASS M2 | No sembrar sobre llamas
+PASS M2 | Árbol: sembrar parcela
+PASS M2 | Árbol: regar brote
+PASS M2 | Núcleo expuesto admite agua
+PASS M2 | Núcleo generador resiste tres impactos
+PASS M2 | Núcleo generador no admite semillas
+PASS M2 | Primer impacto detiene producción sin destruir núcleo
+PASS M2 | Dependencia de fuego
+PASS M2 | Núcleo protegido
+PASS M2 | No duplicar objetivo
+PASS M2 | Fase cerrada
+PASS M2 | carga de escena res://Scenes/Mundo2/nivel_1_raices.tscn
+PASS M2 | Inicio directo sin pantalla de misión
+PASS M2 | 2-1 identidad
+PASS M2 | 2-1 cantidad de EcoDatos según escena
+PASS M2 | 2-1 salida bloqueada
+PASS M2 | 2-1 denominador inicial según mapa
+PASS M2 | 2-1 monedas visibles al repetir
+PASS M2 | 2-1 EcoDatos visibles aunque estén en el álbum
+PASS M2 | 2-1 moneda solo se recoge una vez por intento
+PASS M2 | 2-1 EcoDato recogido y contado
+PASS M2 | 2-1 cámara del Mundo 1
+PASS M2 | 2-1 emisor en los pies del modelo
+PASS M2 | 2-1 solo selector lateral forestal
+PASS M2 | 2-1 herramienta futura oculta 3
+PASS M2 | 2-1 herramienta futura oculta 4
+PASS M2 | 2-1 herramienta futura oculta 5
+PASS M2 | 2-1 Q selecciona Sembrador
+PASS M2 | 2-1 Q selecciona Limpieza y riego
+PASS M2 | 2-1 Q selecciona Sembrador
+PASS M2 | 2-1 Q selecciona Limpieza y riego
+PASS M2 | 2-1 clic lateral selecciona Sembrador
+PASS M2 | 2-1 modo futuro no seleccionable
+PASS M2 | 2-1 baliza recarga todo
+PASS M2 | 2-1 baliza deja de ofrecer interacción
+PASS M2 | 2-1 baliza usada no recarga otra vez
+PASS M2 | 2-1 baliza usada no sobrescribe checkpoint
+PASS M2 | 2-1 recargas diferenciadas
+PASS M2 | 2-1 dispensador solo limpiador
+PASS M2 | 2-1 dispensador igual al Mundo 1
+PASS M2 | 2-1 semillero solo semillas
+PASS M2 | 2-1 dos recargas pagadas y semillero gratis
+PASS M2 | 2-1 semillas independientes del limpiador
+PASS M2 | 2-1 baliza guarda
+PASS M2 | 2-1 baliza no duplica XP
+PASS M2 | 2-1 IDs únicos
+PASS M2 | 2-1 cápsula como Mundo 1
+PASS M2 | 2-1 C05 separado de C02
+PASS M2 | 2-1 radio e intervalo 2.2, aviso 1.2, alcance de detección conservado
+PASS M2 | 2-1 checkpoint guarda EcoDatos de este intento
+PASS M2 | 2-1 obstáculos de cámara registrados
+PASS M2 | 2-1 objetivo recibe chorro de agua compartido
+PASS M2 | 2-1 herramienta inválida no penaliza
+PASS M2 | 2-1 P01 Sembrador
+PASS M2 | 2-1 P02 Sembrador
+PASS M2 | 2-1 P01 Limpieza y riego
+PASS M2 | 2-1 P02 Limpieza y riego
+PASS M2 | 2-1 P03 Sembrador
+PASS M2 | 2-1 P04 Sembrador
+PASS M2 | 2-1 C02 Limpieza y riego
+PASS M2 | 2-1 C05 Limpieza y riego
+PASS M2 | 2-1 C03 Limpieza y riego
+PASS M2 | 2-1 C04 Limpieza y riego
+PASS M2 | 2-1 P06 Sembrador
+PASS M2 | 2-1 P03 Limpieza y riego
+PASS M2 | 2-1 P04 Limpieza y riego
+PASS M2 | 2-1 C02 Limpieza y riego
+PASS M2 | 2-1 C05 Limpieza y riego
+PASS M2 | 2-1 C03 Limpieza y riego
+PASS M2 | 2-1 C04 Limpieza y riego
+PASS M2 | 2-1 P06 Limpieza y riego
+PASS M2 | 2-1 C02 Limpieza y riego
+PASS M2 | 2-1 C05 Limpieza y riego
+PASS M2 | 2-1 C03 Limpieza y riego
+PASS M2 | 2-1 C04 Limpieza y riego
+PASS M2 | 2-1 objetivos completos
+PASS M2 | 2-1 tres metales de C02
+PASS M2 | 2-1 tres metales de C05
+PASS M2 | 2-1 tres metales de C03
+PASS M2 | 2-1 tres metales de C04
+PASS M2 | 2-1 objetivos opcionales según mapa
+PASS M2 | 2-1 opcional disponible
+PASS M2 | 2-1 opcional completo
+PASS M2 | 2-1 objetivo repetido sin recompensa
+PASS M2 | 2-1 denominador estable
+PASS M2 | 2-1 salida activa
+PASS M2 | 2-1 faltan metal y EcoDatos
+PASS M2 | 2-1 material recuperable
+PASS M2 | 2-1 material recuperable
+PASS M2 | 2-1 material recuperable
+PASS M2 | 2-1 material recuperable
+PASS M2 | 2-1 material recuperable
+PASS M2 | 2-1 material recuperable
+PASS M2 | 2-1 material recuperable
+PASS M2 | 2-1 material recuperable
+PASS M2 | 2-1 material recuperable
+PASS M2 | 2-1 material recuperable
+PASS M2 | 2-1 material recuperable
+PASS M2 | 2-1 material recuperable
+PASS M2 | 2-1 residuos clasificados según mapa
+PASS M2 | 2-1 100 % alcanzable con todas las tareas
+PASS M2 | 2-1 resultado persistente
+PASS M2 | carga de escena res://Scenes/Mundo2/nivel_2_incendios.tscn
+PASS M2 | Inicio directo sin pantalla de misión
+PASS M2 | 2-2 identidad
+PASS M2 | 2-2 base remodelada y transición a 2-3
+PASS M2 | 2-2 monedas independientes de 2-1
+PASS M2 | 2-2 cantidad de EcoDatos según escena
+PASS M2 | 2-2 EcoDato sobre cerillos
+PASS M2 | 2-2 EcoDato sobre brasas
+PASS M2 | 2-2 salida bloqueada
+PASS M2 | 2-2 denominador inicial según mapa
+PASS M2 | 2-2 monedas visibles al repetir
+PASS M2 | 2-2 EcoDatos visibles aunque estén en el álbum
+PASS M2 | 2-2 moneda solo se recoge una vez por intento
+PASS M2 | 2-2 EcoDato recogido y contado
+PASS M2 | 2-2 cámara del Mundo 1
+PASS M2 | 2-2 emisor en los pies del modelo
+PASS M2 | 2-2 solo selector lateral forestal
+PASS M2 | 2-2 herramienta futura oculta 3
+PASS M2 | 2-2 herramienta futura oculta 4
+PASS M2 | 2-2 herramienta futura oculta 5
+PASS M2 | 2-2 Q selecciona Sembrador
+PASS M2 | 2-2 Q selecciona Limpieza y riego
+PASS M2 | 2-2 Q selecciona Sembrador
+PASS M2 | 2-2 Q selecciona Limpieza y riego
+PASS M2 | 2-2 clic lateral selecciona Sembrador
+PASS M2 | 2-2 modo futuro no seleccionable
+PASS M2 | 2-2 baliza recarga todo
+PASS M2 | 2-2 baliza deja de ofrecer interacción
+PASS M2 | 2-2 baliza usada no recarga otra vez
+PASS M2 | 2-2 baliza usada no sobrescribe checkpoint
+PASS M2 | 2-2 recargas diferenciadas
+PASS M2 | 2-2 dispensador solo limpiador
+PASS M2 | 2-2 dispensador igual al Mundo 1
+PASS M2 | 2-2 semillero solo semillas
+PASS M2 | 2-2 dos recargas pagadas y semillero gratis
+PASS M2 | 2-2 semillas independientes del limpiador
+PASS M2 | 2-2 baliza guarda
+PASS M2 | 2-2 baliza no duplica XP
+PASS M2 | 2-2 IDs únicos
+PASS M2 | 2-2 cápsula como Mundo 1
+PASS M2 | 2-2 árboles y focos registrados
+PASS M2 | 2-2 incendiaria usa proyectil de partículas
+PASS M2 | 2-2 incendiaria agrandada
+PASS M2 | 2-2 suelo de entrada excluido de transparencia
+PASS M2 | 2-2 núcleo accesible desde el inicio
+PASS M2 | 2-2 núcleo entrega tres metales
+PASS M2 | 2-2 máximo dos bichitos activos
+PASS M2 | 2-2 bichitos no inflan el porcentaje
+PASS M2 | 2-2 núcleo mojado deja de generar
+PASS M2 | 2-2 tres impactos generan un foco
+PASS M2 | 2-2 foco nuevo pendiente
+PASS M2 | 2-2 foco incluido en checkpoint
+PASS M2 | 2-2 objetivo recibe chorro de agua compartido
+PASS M2 | 2-2 herramienta inválida no penaliza
+PASS M2 | 2-2 C02 Limpieza y riego
+PASS M2 | 2-2 C03 Limpieza y riego
+PASS M2 | 2-2 P06 Sembrador
+PASS M2 | 2-2 A01 Limpieza y riego
+PASS M2 | 2-2 A02 Limpieza y riego
+PASS M2 | 2-2 F01 Limpieza y riego
+PASS M2 | 2-2 O09_Foco_incendio5 Limpieza y riego
+PASS M2 | 2-2 F02 Limpieza y riego
+PASS M2 | 2-2 F03 Limpieza y riego
+PASS M2 | 2-2 F04 Limpieza y riego
+PASS M2 | 2-2 I01 Limpieza y riego
+PASS M2 | 2-2 I02 Limpieza y riego
+PASS M2 | 2-2 N01 Limpieza y riego
+PASS M2 | 2-2 FD_I01_1 Limpieza y riego
+PASS M2 | 2-2 C02 Limpieza y riego
+PASS M2 | 2-2 C03 Limpieza y riego
+PASS M2 | 2-2 P06 Limpieza y riego
+PASS M2 | 2-2 A01 Sembrador
+PASS M2 | 2-2 A02 Sembrador
+PASS M2 | 2-2 I01 Limpieza y riego
+PASS M2 | 2-2 I02 Limpieza y riego
+PASS M2 | 2-2 N01 Limpieza y riego
+PASS M2 | 2-2 C02 Limpieza y riego
+PASS M2 | 2-2 C03 Limpieza y riego
+PASS M2 | 2-2 A01 Limpieza y riego
+PASS M2 | 2-2 A02 Limpieza y riego
+PASS M2 | 2-2 objetivos completos
+PASS M2 | 2-2 tres metales de C02
+PASS M2 | 2-2 tres metales de C03
+PASS M2 | 2-2 objetivos opcionales según mapa
+PASS M2 | 2-2 denominador estable
+PASS M2 | 2-2 salida activa
+PASS M2 | 2-2 faltan metal y EcoDatos
+PASS M2 | 2-2 material recuperable
+PASS M2 | 2-2 material recuperable
+PASS M2 | 2-2 material recuperable
+PASS M2 | 2-2 material recuperable
+PASS M2 | 2-2 material recuperable
+PASS M2 | 2-2 material recuperable
+PASS M2 | 2-2 material recuperable
+PASS M2 | 2-2 material recuperable
+PASS M2 | 2-2 material recuperable
+PASS M2 | 2-2 material recuperable
+PASS M2 | 2-2 material recuperable
+PASS M2 | 2-2 residuos clasificados según mapa
+PASS M2 | 2-2 100 % alcanzable con todas las tareas
+PASS M2 | 2-2 resultado persistente
+PASS M2 | carga de escena res://Scenes/Mundo2/nivel_3_tronchador.tscn
+PASS M2 | Inicio directo sin pantalla de misión
+PASS M2 | 2-3 diecinueve objetivos de escena registrados, incluido el tronco
+PASS M2 | 2-3 EcoDato propio
+PASS M2 | 2-3 consola bloqueada inicialmente
+PASS M2 | 2-3 barrera física
+PASS M2 | 2-3 parcelas bloqueadas hasta fase 3
+PASS M2 | 2-3 cámara alejada 44 % respecto de la base
+PASS M2 | 2-3 tronco obligatorio pendiente
+PASS M2 | 2-3 tronco pendiente bloquea la consola
+PASS M2 | 2-3 tronco apagado desaparece sin colisión
+PASS M2 | 2-3 tronco suma restauración
+PASS M2 | 2-3 consola habilitada tras limpiar ruta
+PASS M2 | 2-3 barrera baja y empieza fase 1
+PASS M2 | 2-3 consola no reutilizable
+PASS M2 | 2-3 jefe inactivo hasta cruzar la compuerta
+PASS M2 | 2-3 presentación al entrar a la arena
+PASS M2 | 2-3 vuelve al control del jugador después de la presentación
+PASS M2 | 2-3 botones de las sierras visibles
+PASS M2 | 2-3 la armadura no recibe daño
+PASS M2 | 2-3 ocho impactos en los módulos de corte
+PASS M2 | 2-3 fase 2 requiere además refuerzos y reciclaje
+PASS M2 | 2-3 seis metales y refuerzos habilitan fase 3
+PASS M2 | 2-3 escudo protege el núcleo
+PASS M2 | 2-3 cuatro parcelas restauradas
+PASS M2 | 2-3 salida espera la secuencia de derrota
+PASS M2 | 2-3 retorno de cámara y control tras muerte
+PASS M2 | 2-3 jefe derrotado y salida habilitada
+PASS M2 | 2-3 restauración del 100 % alcanzable
+PASS M2 | 2-3 checkpoint conserva puerta y fase
+RESULTADO M2: 256/256 PASS; fallos=0

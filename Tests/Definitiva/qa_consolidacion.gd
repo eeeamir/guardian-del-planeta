@@ -150,6 +150,8 @@ func probar_transiciones() -> void:
 		get_tree().current_scene = origen
 		await get_tree().process_frame
 		origen.call("_ir_siguiente")
+		var limite_carga: int = Time.get_ticks_msec()+60000
+		while NavegacionGuardian.ocupada and Time.get_ticks_msec()<limite_carga: await get_tree().process_frame
 		await get_tree().process_frame
 		await get_tree().process_frame
 		verificar(get_tree().current_scene.scene_file_path == RUTAS[indice+1],"botón de avance "+str(indice/3+1)+" al mundo siguiente")

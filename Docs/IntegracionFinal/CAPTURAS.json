@@ -1,0 +1,621 @@
+[
+  {
+    "id": "L01",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\L01.png",
+    "uso": [
+      "C01",
+      "1-1"
+    ],
+    "bytes": 38684,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/L01.webp"
+  },
+  {
+    "id": "L02",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\L02.png",
+    "uso": [
+      "1-2"
+    ],
+    "bytes": 16194,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/L02.webp"
+  },
+  {
+    "id": "L03",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\L03.png",
+    "uso": [
+      "1-3"
+    ],
+    "bytes": 12388,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/L03.webp"
+  },
+  {
+    "id": "L04",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\L04.png",
+    "uso": [
+      "C02",
+      "2-1"
+    ],
+    "bytes": 43698,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/L04.webp"
+  },
+  {
+    "id": "L05",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\L05.png",
+    "uso": [
+      "2-2"
+    ],
+    "bytes": 29758,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/L05.webp"
+  },
+  {
+    "id": "L06",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\L06.png",
+    "uso": [
+      "2-3"
+    ],
+    "bytes": 45818,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/L06.webp"
+  },
+  {
+    "id": "L07",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\L07.png",
+    "uso": [
+      "C03",
+      "3-1"
+    ],
+    "bytes": 12832,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/L07.webp"
+  },
+  {
+    "id": "L08",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\L08.png",
+    "uso": [
+      "3-2"
+    ],
+    "bytes": 12120,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/L08.webp"
+  },
+  {
+    "id": "L09",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\L09.png",
+    "uso": [
+      "3-3"
+    ],
+    "bytes": 12946,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/L09.webp"
+  },
+  {
+    "id": "L10",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\L10.png",
+    "uso": [
+      "C04",
+      "4-1"
+    ],
+    "bytes": 78908,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/L10.webp"
+  },
+  {
+    "id": "L11",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\L11.png",
+    "uso": [
+      "4-2"
+    ],
+    "bytes": 81680,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/L11.webp"
+  },
+  {
+    "id": "L12",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\L12.png",
+    "uso": [
+      "4-3"
+    ],
+    "bytes": 88812,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/L12.webp"
+  },
+  {
+    "id": "L13",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\L13.png",
+    "uso": [
+      "C05",
+      "5-1"
+    ],
+    "bytes": 83758,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/L13.webp"
+  },
+  {
+    "id": "L14",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\L14.png",
+    "uso": [
+      "5-2"
+    ],
+    "bytes": 86250,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/L14.webp"
+  },
+  {
+    "id": "L15",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\L15.png",
+    "uso": [
+      "5-3"
+    ],
+    "bytes": 107772,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/L15.webp"
+  },
+  {
+    "id": "L01_HUD",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\L01_HUD.png",
+    "uso": [
+      "TG01",
+      "TG08",
+      "TG10"
+    ],
+    "bytes": 58254,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/L01_HUD.webp"
+  },
+  {
+    "id": "TG02",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TG02.png",
+    "uso": [
+      "TG02"
+    ],
+    "bytes": 66256,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TG02.webp"
+  },
+  {
+    "id": "TG03",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TG03.png",
+    "uso": [
+      "TG03"
+    ],
+    "bytes": 70748,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TG03.webp"
+  },
+  {
+    "id": "TG04",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TG04.png",
+    "uso": [
+      "TG04"
+    ],
+    "bytes": 86706,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TG04.webp"
+  },
+  {
+    "id": "TG05",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TG05.png",
+    "uso": [
+      "TG05"
+    ],
+    "bytes": 59640,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TG05.webp"
+  },
+  {
+    "id": "TG06",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TG06.png",
+    "uso": [
+      "TG06"
+    ],
+    "bytes": 85806,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TG06.webp"
+  },
+  {
+    "id": "TG07",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TG07.png",
+    "uso": [
+      "TG07"
+    ],
+    "bytes": 59962,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TG07.webp"
+  },
+  {
+    "id": "TG09",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TG09.png",
+    "uso": [
+      "TG09"
+    ],
+    "bytes": 67646,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TG09.webp"
+  },
+  {
+    "id": "TE01",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TE01.png",
+    "uso": [
+      "TE01"
+    ],
+    "bytes": 86706,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TE01.webp"
+  },
+  {
+    "id": "TE02",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TE02.png",
+    "uso": [
+      "TE02"
+    ],
+    "bytes": 45496,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TE02.webp"
+  },
+  {
+    "id": "TE03",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TE03.png",
+    "uso": [
+      "TE03"
+    ],
+    "bytes": 54448,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TE03.webp"
+  },
+  {
+    "id": "TE04",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TE04.png",
+    "uso": [
+      "TE04"
+    ],
+    "bytes": 59210,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TE04.webp"
+  },
+  {
+    "id": "TE05",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TE05.png",
+    "uso": [
+      "TE05"
+    ],
+    "bytes": 60376,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TE05.webp"
+  },
+  {
+    "id": "TE06",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TE06.png",
+    "uso": [
+      "TE06"
+    ],
+    "bytes": 79884,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TE06.webp"
+  },
+  {
+    "id": "TE07",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TE07.png",
+    "uso": [
+      "TE07"
+    ],
+    "bytes": 77464,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TE07.webp"
+  },
+  {
+    "id": "TE08",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TE08.png",
+    "uso": [
+      "TE08"
+    ],
+    "bytes": 58182,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TE08.webp"
+  },
+  {
+    "id": "TE09",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TE09.png",
+    "uso": [
+      "TE09"
+    ],
+    "bytes": 52716,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TE09.webp"
+  },
+  {
+    "id": "TE10",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TE10.png",
+    "uso": [
+      "TE10"
+    ],
+    "bytes": 42586,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TE10.webp"
+  },
+  {
+    "id": "TE11",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TE11.png",
+    "uso": [
+      "TE11"
+    ],
+    "bytes": 103144,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TE11.webp"
+  },
+  {
+    "id": "TE12",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TE12.png",
+    "uso": [
+      "TE12"
+    ],
+    "bytes": 102908,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TE12.webp"
+  },
+  {
+    "id": "TE13",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TE13.png",
+    "uso": [
+      "TE13"
+    ],
+    "bytes": 153448,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TE13.webp"
+  },
+  {
+    "id": "TE14",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TE14.png",
+    "uso": [
+      "TE14"
+    ],
+    "bytes": 101146,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TE14.webp"
+  },
+  {
+    "id": "TE15",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TE15.png",
+    "uso": [
+      "TE15"
+    ],
+    "bytes": 105086,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TE15.webp"
+  },
+  {
+    "id": "TE16",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\TE16.png",
+    "uso": [
+      "TE16"
+    ],
+    "bytes": 135812,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/TE16.webp"
+  },
+  {
+    "id": "FIN01",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\FIN01.png",
+    "uso": [
+      "C06",
+      "C06"
+    ],
+    "bytes": 107672,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/FIN01.webp"
+  },
+  {
+    "id": "FIN02",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\FIN02.png",
+    "uso": [
+      "C06"
+    ],
+    "bytes": 97266,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/FIN02.webp"
+  },
+  {
+    "id": "FIN03",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\FIN03.png",
+    "uso": [
+      "C06"
+    ],
+    "bytes": 79608,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/FIN03.webp"
+  },
+  {
+    "id": "FIN04",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\FIN04.png",
+    "uso": [
+      "C06"
+    ],
+    "bytes": 75542,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/FIN04.webp"
+  },
+  {
+    "id": "FIN05",
+    "origen": "C:\\Users\\allan\\OneDrive\\Documents\\GODOT\\Proyectos\\Guardian_del_Planeta_3D\\Integracion_Trabajo\\seleccionadas\\FIN05.png",
+    "uso": [
+      "C06"
+    ],
+    "bytes": 74248,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/FIN05.webp"
+  },
+  {
+    "id": "SOL02",
+    "origen": "C:\\Users\\allan\\.codex\\worktrees\\mundos45\\guardian-del-planeta\\Docs\\Consolidacion\\Evidencias\\5-3_herramientas_fase_2.png",
+    "uso": [
+      "TE16"
+    ],
+    "bytes": 102270,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/SOL02.webp"
+  },
+  {
+    "id": "SOL03",
+    "origen": "C:\\Users\\allan\\.codex\\worktrees\\mundos45\\guardian-del-planeta\\Docs\\Consolidacion\\Evidencias\\5-3_herramientas_fase_3.png",
+    "uso": [
+      "TE16"
+    ],
+    "bytes": 99524,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/SOL03.webp"
+  },
+  {
+    "id": "SOL04",
+    "origen": "C:\\Users\\allan\\.codex\\worktrees\\mundos45\\guardian-del-planeta\\Docs\\Consolidacion\\Evidencias\\5-3_herramientas_fase_4.png",
+    "uso": [
+      "TE16"
+    ],
+    "bytes": 100136,
+    "resolucion": [
+      1280,
+      720
+    ],
+    "produccion": "Assets/UI/Integracion/SOL04.webp"
+  }
+]
